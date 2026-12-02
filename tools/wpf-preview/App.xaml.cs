@@ -26,13 +26,15 @@ public partial class App : Application
         var scenario = Option("--demo");
         Func<Controller> connect = piped ? Controller.FromPipe : () => new Controller(
             Option("--controller") ?? Path.Combine(AppContext.BaseDirectory, "yaac.exe"),
-            scenario == "fresh" ? "fresh" : "fleet", Option("--theme") ?? "dark");
+            Option("--scene") ?? (scenario == "fresh" ? "fresh" : "fleet"), Option("--theme") ?? "dark");
         var target = Option("--capture-ui");
         var display = new MainWindow(connect, demo: !piped || scenario is not null,
             tray: target is null && args.Args.Contains("--tray"));
         MainWindow = display;
         if (target is null)
             display.Show();
+        else if (Option("--scene") is string scene)
+            display.ShowCaptureScene(scene, target, Option("--capture-menu"));
         else
             _ = display.CaptureDemoAsync(connect, target);
     }

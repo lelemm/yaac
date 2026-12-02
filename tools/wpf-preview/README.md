@@ -35,3 +35,20 @@ Copy-Item target/release/yaac.exe dist/wpf-preview/yaac.exe
 
 Keep the entire output folder together. To test a native local provider, use an installer build
 or include the Windows YAAC daemon and its Node runtime as described in the install guide.
+
+## Capture a desktop review scene
+
+Pass an ID from the Rust screenshot table to both the demo controller and the preview.
+With a matching Windows controller next to the preview, for example:
+
+```powershell
+.\Yaac.WpfPreview.exe --controller .\yaac.exe --demo fleet --scene 102 --theme dark --capture-ui C:\Temp\102-dark.png
+```
+
+Use `light` for the paired capture. Scene 08 opens the model selector, 28 and 131 open the
+related-agents card. To open another available composer selector pass `--capture-menu effort`,
+`--capture-menu mode` or `--capture-menu agents`. In pipe mode the launching process supplies the
+same scene to `yaac --wpf-controller <id> <theme>`. Capture mode realizes the window for text,
+virtualized lists, popups and asynchronous file/terminal frames. An owned dialog also produces
+a `.dialog.png` client-area image. Native popup placement is constrained by the actual monitor.
+The older `--capture-ui` invocation without a scene retains its offscreen path.

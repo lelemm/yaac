@@ -203,6 +203,15 @@ public partial class ComposerView
         button.MinWidth = menu ? 40 : 28;
     }
 
+    internal ContextMenu OpenMenuForCapture(string id)
+    {
+        var button = ControlActions.Children.OfType<OptionButton>()
+            .FirstOrDefault(option => option.Option?.Id == id && option.IsEnabled);
+        button?.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        return button?.ContextMenu is { IsOpen: true } menu ? menu
+            : throw new InvalidOperationException($"The composer menu '{id}' is unavailable in this scene.");
+    }
+
     private OptionButton CreateAction(string id)
     {
         var button = new OptionButton

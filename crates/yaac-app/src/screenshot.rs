@@ -310,7 +310,7 @@ impl Shots {
     }
 }
 
-fn setup(app: &mut YaacApp, id: &str) {
+pub(crate) fn setup(app: &mut YaacApp, id: &str) {
     let scenario = if matches!(id, "07" | "08" | "09") { Scenario::Fresh } else { Scenario::Fleet };
     app.reset_demo(scenario);
     app.ui.timeline = crate::timeline::TimelineUi::default();

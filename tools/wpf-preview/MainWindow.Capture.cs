@@ -1,0 +1,95 @@
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Interop;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Threading;
+
+namespace Yaac.WpfPreview;
+
+public partial class MainWindow
+{
+    private string? captureScene;
+
+    private string? captureMenu;
+
+    internal void ShowCaptureScene(string scene, string file, string? menu)
+    {
+        captureScene = scene;
+        captureMenu = menu ?? (scene == "08" ? "model" : null);
+        captureFile = file;
+        WindowState = WindowState.Normal;
+        WindowStartupLocation = WindowStartupLocation.Manual;
+        Left = 0;
+        Top = 0;
+        bool sidePane = scene.StartsWith("term-") || scene.StartsWith("pane-") && !scene.StartsWith("pane-docked");
+        Width = MinWidth = sidePane || scene == "21" ? 960 : 1280;
+        Height = MinHeight = sidePane ? 587 : scene == "21" ? 720 : 800;
+        ((FrameworkElement)Content).Width = Width;
+        ((FrameworkElement)Content).Height = Height;
+        ShowActivated = false;
+        ShowInTaskbar = false;
+        Opacity = 0;
+        Show();
+    }
+
+    private async Task SaveCaptureScene()
+    {
+        try
+        {
+            // The controller streams terminal and file frames separately from shell layout.
+            await Task.Delay(600);
+            var root = (FrameworkElement)Content;
+            root.UpdateLayout();
+            if (captureScene is "28" or "131")
+                AgentsPane.OpenCardForCapture();
+            if (captureMenu is not null) ComposerPane.OpenMenuForCapture(captureMenu);
+            await Dispatcher.InvokeAsync(() => {}, DispatcherPriority.ApplicationIdle);
+            if (dialog is { IsVisible: true } dialogWindow)
+                SaveVisual(dialogWindow, dialogWindow.RenderSize, System.IO.Path.ChangeExtension(captureFile, ".dialog.png")!);
+            var size = root.RenderSize;
+            var drawing = new DrawingVisual();
+            using (var context = drawing.RenderOpen())
+            {
+                context.DrawRectangle(Background, null, new Rect(size));
+                DrawCaptureLayer(context, root, new Point());
+                foreach (var source in PresentationSource.CurrentSources.OfType<HwndSource>())
+                {
+                    if (source.RootVisual is not FrameworkElement layer || layer == this) continue;
+                    // A dialog's client tree or a PopupRoot (menus, floating agent card).
+                    if (layer is Window window && window.Content is FrameworkElement content)
+                        layer = content;
+                    if (!layer.IsVisible || layer.ActualWidth <= 0 || layer.ActualHeight <= 0) continue;
+                    var origin = root.PointFromScreen(layer.PointToScreen(new Point()));
+                    if (layer == dialog?.Content)
+                        context.DrawRectangle(dialog.Background, null, new Rect(origin, layer.RenderSize));
+                    DrawCaptureLayer(context, layer, origin);
+                }
+            }
+            SaveVisual(drawing, size, captureFile!);
+            // This one-shot process owns no hub or tray. Native menu shutdown can wait
+            // indefinitely for the dispatcher on headless Windows desktops.
+            Environment.Exit(0);
+        }
+        catch (Exception error) { FailCapture(error.ToString()); }
+    }
+
+    private static void SaveVisual(Visual visual, Size size, string path)
+    {
+        var image = new RenderTargetBitmap((int)Math.Ceiling(size.Width), (int)Math.Ceiling(size.Height),
+            96, 96, PixelFormats.Pbgra32);
+        image.Render(visual);
+        var png = new PngBitmapEncoder();
+        png.Frames.Add(BitmapFrame.Create(image));
+        using var file = System.IO.File.Create(path);
+        png.Save(file);
+    }
+
+    private static void DrawCaptureLayer(DrawingContext context, FrameworkElement layer, Point origin)
+    {
+        var rect = new Rect(layer.RenderSize);
+        if (rect.IsEmpty || rect.Width == 0 || rect.Height == 0) return;
+        var brush = new VisualBrush(layer) { ViewboxUnits = BrushMappingMode.Absolute, Viewbox = rect };
+        context.DrawRectangle(brush, null, new Rect(origin, layer.RenderSize));
+    }
+}

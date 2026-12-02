@@ -359,7 +359,10 @@ public partial class MainWindow : Window
         if (captureFile is not null && !captureQueued && hasShell && views.TryGetProperty("transcript", out _))
         {
             captureQueued = true;
-            Dispatcher.InvokeAsync(SaveDemoCapture, System.Windows.Threading.DispatcherPriority.ApplicationIdle);
+            if (captureScene is null)
+                Dispatcher.InvokeAsync(SaveDemoCapture, System.Windows.Threading.DispatcherPriority.ApplicationIdle);
+            else
+                _ = SaveCaptureScene();
         }
         if (views.TryGetProperty("sidebar", out _) || views.TryGetProperty("agents", out _)
             || views.TryGetProperty("shell", out _) || views.TryGetProperty("transcript", out _) || views.TryGetProperty("transcriptPreview", out _))

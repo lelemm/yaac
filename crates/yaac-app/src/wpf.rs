@@ -132,11 +132,13 @@ impl Frontend {
 }
 
 pub(super) fn controller_main(scenario: Option<&str>, theme: Option<&str>) -> ExitCode {
+    let scene = scenario.filter(|id| crate::screenshot::SCREENS.iter().any(|(key, _)| key == id));
     let scenario = match scenario {
         Some("fleet") => Scenario::Fleet,
+        _ if scene.is_some() => Scenario::Fleet,
         Some("fresh") => Scenario::Fresh,
         _ => {
-            eprintln!("YAAC: expected a WPF demo scenario (fleet or fresh)");
+            eprintln!("YAAC: expected fleet, fresh, or a demo screenshot scene ID");
             return ExitCode::FAILURE;
         }
     };
@@ -147,7 +149,7 @@ pub(super) fn controller_main(scenario: Option<&str>, theme: Option<&str>) -> Ex
     };
     let launch = demo_launch(scenario, theme);
     let commands = Connection::new(io::BufReader::new(io::stdin()));
-    match serve(launch, commands, io::stdout().lock(), None) {
+    match serve_scene(launch, commands, io::stdout().lock(), None, scene) {
         Ok(()) => ExitCode::SUCCESS,
         Err(error) if error.kind() == io::ErrorKind::BrokenPipe => ExitCode::SUCCESS,
         Err(error) => {
@@ -227,7 +229,11 @@ pub(super) fn capture(theme: crate::theme_capture::ThemeInput, output: &std::pat
 
 /// Runs the window controller until the input closes or the window quits. Each view frame is
 /// written to `stdout` as one line of JSON and flushed.
-pub(crate) fn serve(launch: crate::Launch, commands: Connection, mut stdout: impl Write, capture_theme: Option<crate::theme_capture::ThemeInput>) -> io::Result<()> {
+pub(crate) fn serve(launch: crate::Launch, commands: Connection, stdout: impl Write, capture_theme: Option<crate::theme_capture::ThemeInput>) -> io::Result<()> {
+    serve_scene(launch, commands, stdout, capture_theme, None)
+}
+
+fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Write, capture_theme: Option<crate::theme_capture::ThemeInput>, scene: Option<&str>) -> io::Result<()> {
     let Connection { sender, receiver } = commands;
     let browser_dirty = Arc::new(AtomicBool::new(false));
     let wake_browser = {
@@ -251,7 +257,13 @@ pub(crate) fn serve(launch: crate::Launch, commands: Connection, mut stdout: imp
             let _ = sender.try_send(Input::Wake);
         }
     });
+    let theme = launch.theme;
     let mut app = YaacApp::from_ctx(&ctx, launch);
+    if let Some(scene) = scene {
+        crate::screenshot::setup(&mut app, scene);
+        app.ui.theme = theme;
+        app.host_windows = true;
+    }
     if let Some(theme) = capture_theme {
         theme.apply(&mut app);
     }

@@ -550,6 +550,8 @@ public partial class AgentsView : UserControl
             OpenCard();
     }
 
+    internal void OpenCardForCapture() => OpenCard(focus: true);
+
     private void OpenCard(bool focus = false, bool hidden = false)
     {
         if (!IsLoaded || !IsVisible || IsDocked || _draggingPill || _waitForExit)
