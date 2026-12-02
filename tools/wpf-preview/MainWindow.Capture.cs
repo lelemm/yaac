@@ -45,8 +45,6 @@ public partial class MainWindow
                 AgentsPane.OpenCardForCapture();
             if (captureMenu is not null) ComposerPane.OpenMenuForCapture(captureMenu);
             await Dispatcher.InvokeAsync(() => {}, DispatcherPriority.ApplicationIdle);
-            if (dialog is { IsVisible: true } dialogWindow)
-                SaveVisual(dialogWindow, dialogWindow.RenderSize, System.IO.Path.ChangeExtension(captureFile, ".dialog.png")!);
             var size = root.RenderSize;
             var drawing = new DrawingVisual();
             using (var context = drawing.RenderOpen())
@@ -61,8 +59,6 @@ public partial class MainWindow
                         layer = content;
                     if (!layer.IsVisible || layer.ActualWidth <= 0 || layer.ActualHeight <= 0) continue;
                     var origin = root.PointFromScreen(layer.PointToScreen(new Point()));
-                    if (layer == dialog?.Content)
-                        context.DrawRectangle(dialog.Background, null, new Rect(origin, layer.RenderSize));
                     DrawCaptureLayer(context, layer, origin);
                 }
             }

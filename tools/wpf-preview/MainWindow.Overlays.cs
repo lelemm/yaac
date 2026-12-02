@@ -1,3 +1,4 @@
+using Yaac.WpfPreview.Views;
 using System.Globalization;
 using System.Text.Json;
 using System.Windows;
@@ -21,32 +22,40 @@ public partial class MainWindow
     private StackPanel? dialogFields;
     private StackPanel? dialogExtras;
     private PullRequestForm? pullRequestForm;
+    private ForkForm? forkForm;
     private string? fieldSignature;
     private string? dialogFieldRevision;
     private string? dialogExtrasSignature;
     private readonly Dictionary<string, Func<object?>> fieldValues = new();
 
-    private const double DialogWidth = 560;
+    internal ModalSurface Overlay(string title, double maxHeight) => new(this, title, maxHeight);
 
-    private Window Overlay(string title, double maxHeight) => new()
+    internal void AddModal(ModalSurface surface)
     {
-        Owner = this,
-        Title = title,
-        Width = DialogWidth * fontScale,
-        MaxHeight = maxHeight,
-        SizeToContent = SizeToContent.Height,
-        WindowStartupLocation = WindowStartupLocation.CenterOwner,
-        ShowInTaskbar = false,
-        FontFamily = FontFamily,
-        FontSize = FontSize,
-        Background = Palette.Brush("YaacCanvas"),
-        Foreground = Palette.Brush("YaacText"),
-    };
+        if (ModalLayer.Children.Count > 1)
+            ModalLayer.Children[^1].Visibility = Visibility.Collapsed;
+        ModalBackground.IsEnabled = false;
+        AgentsPane.DismissFloatingCard();
+        CloseRailHover();
+        ModalLayer.Children.Add(surface);
+        ModalLayer.Visibility = Visibility.Visible;
+    }
 
-    private void UpdateDialogWidth()
+    internal bool RemoveModal(ModalSurface surface)
     {
-        if (dialog is not null)
-            dialog.Width = DialogWidth * fontScale;
+        bool top = ModalLayer.Children[^1] == surface;
+        ModalLayer.Children.Remove(surface);
+        if (ModalLayer.Children.Count == 1)
+        {
+            ModalLayer.Visibility = Visibility.Collapsed;
+            ModalBackground.IsEnabled = true;
+        }
+        else if (top)
+        {
+            ModalLayer.Children[^1].Visibility = Visibility.Visible;
+            ModalLayer.Children[^1].Focus();
+        }
+        return top;
     }
 
     private void OpenCommander()
@@ -201,6 +210,7 @@ public partial class MainWindow
             var previous = dialog;
             dialog = null;
             pullRequestForm = null;
+            forkForm = null;
             fieldValues.Clear();
             previous?.Close();
         }
@@ -211,11 +221,11 @@ public partial class MainWindow
             fieldSignature = null;
             dialogFieldRevision = null;
             dialogExtrasSignature = null;
-            dialog = Overlay(Text(data, "title"), Math.Max(360, ActualHeight - 50));
+            dialog = Overlay(id == "fork" ? "Fork this thread" : Text(data, "title"), Math.Max(360, ActualHeight - 50));
+            AutomationProperties.SetAutomationId(dialog, $"dialog.{id}");
             var content = new DockPanel();
-            var surface = new Border { Padding = new Thickness(16), Child = content };
-            surface.SetResourceReference(LayoutTransformProperty, "YaacUiScale");
-            var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Right };
+            
+            var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Left };
             DockPanel.SetDock(buttons, Dock.Bottom);
             dialogSubmit = new Button
             {
@@ -231,7 +241,7 @@ public partial class MainWindow
                     : fieldValues.ToDictionary(field => field.Key, field => field.Value()),
             });
             var cancel = new Button { Content = id is "mode" or "ultrafast" or "pullRequest" or "project" or "mute" or "fork" or "quit" ? "Cancel" : "Close",
-                IsCancel = id != "updateNotice", Visibility = id == "updateNotice" ? Visibility.Collapsed : Visibility.Visible,
+                Visibility = id == "updateNotice" ? Visibility.Collapsed : Visibility.Visible,
                 MinWidth = 80, Margin = new Thickness(0, 10, 0, 0) };
             dialogCancel = cancel;
             cancel.Click += (_, _) => Send("dialog.cancel", new { id, instance });
@@ -243,7 +253,7 @@ public partial class MainWindow
                 all.Click += (_, _) => Send("dialog.action", new { id, instance, action = "all" });
                 buttons.Children.Add(all);
             }
-            buttons.Children.Add(dialogSubmit);
+            buttons.Children.Insert(0, dialogSubmit);
             buttons.Children.Add(cancel);
             content.Children.Add(buttons);
             dialogBody = new TextBlock { TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 0, 8) };
@@ -257,6 +267,12 @@ public partial class MainWindow
                 pullRequestForm = new PullRequestForm(this, instance);
                 form.Children.Add(pullRequestForm);
             }
+            else if (id == "fork" && data.Value("forkDetails").ValueKind == JsonValueKind.Object)
+            {
+                forkForm = new ForkForm(this, instance);
+                form.Children.Add(forkForm);
+                dialogBody.Visibility = Visibility.Collapsed;
+            }
             else
             {
                 form.Children.Add(dialogFields);
@@ -264,7 +280,7 @@ public partial class MainWindow
                 form.Children.Add(dialogHint);
             }
             content.Children.Add(new ScrollViewer { Content = form, VerticalScrollBarVisibility = ScrollBarVisibility.Auto });
-            dialog.Content = surface;
+            dialog.Content = content;
             var window = dialog;
             window.PreviewKeyDown += (_, e) =>
             {
@@ -285,6 +301,11 @@ public partial class MainWindow
                         Send("dialog.cancel", new { id, instance });
                 }
             };
+            if (id is "mode" or "ultrafast")
+            {
+                dialogSubmit.Background = Palette.Brush("YaacFailure");
+                dialogSubmit.Foreground = Palette.Brush("YaacCanvas");
+            }
             dialog.Show();
             if (modeTree) dialogSubmit.Focus();
             else if (id is "mode" or "ultrafast") cancel.Focus();
@@ -297,11 +318,16 @@ public partial class MainWindow
         dialogSubmit.IsEnabled = blocked.Length == 0;
         dialogSubmit.ToolTip = blocked.Length == 0 ? null : blocked;
         ToolTipService.SetShowOnDisabled(dialogSubmit, true);
+        if (forkForm is { } fork)
+        {
+            fork.Render(data);
+            return;
+        }
         if (pullRequestForm is { } pr)
         {
             var canCancel = !Flag(data, "creating");
             dialogCancel!.IsEnabled = canCancel;
-            dialogCancel.IsCancel = canCancel;
+
             pr.Render(data);
             return;
         }

@@ -13,7 +13,7 @@ namespace Yaac.WpfPreview;
 /// it was cancelled), as Esc does; **Later** only hides it — it stays in Needs you.
 public partial class MainWindow
 {
-    private Window? inboxWindow;
+    private ModalSurface? inboxWindow;
     private string? inboxKey;
     private DialogLayoutView? inboxLayout;
     private TextBlock? inboxSource;
@@ -84,7 +84,6 @@ public partial class MainWindow
         {
             inboxWindow = Overlay(Text(data, "title"), Math.Max(360, ActualHeight - 50));
             var body = new StackPanel();
-            var heading = new TextBlock { Text = Text(data, "title"), FontSize = 17, FontWeight = FontWeights.SemiBold, TextWrapping = TextWrapping.Wrap };
             inboxSource = new TextBlock { TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 2, 0, 0) };
             inboxSource.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
             inboxGone = new TextBlock { TextWrapping = TextWrapping.Wrap };
@@ -93,14 +92,12 @@ public partial class MainWindow
             inboxActions = new WrapPanel { Margin = new Thickness(0, 10, 0, 0) };
             inboxLayout = new DialogLayoutView(inboxValues);
             inboxLayout.Pressed += button => Send("inbox.action", new { target, requestId, action = $"dialog:{button}", values = inboxLayout.Values });
-            body.Children.Add(heading);
             body.Children.Add(inboxSource);
             body.Children.Add(inboxGone);
             body.Children.Add(inboxLayout);
             body.Children.Add(inboxStatus);
             body.Children.Add(inboxActions);
-            var surface = new Border { Padding = new Thickness(16), Child = new ScrollViewer { Content = body, VerticalScrollBarVisibility = ScrollBarVisibility.Auto } };
-            surface.SetResourceReference(LayoutTransformProperty, "YaacUiScale");
+            var surface = new Border { Child = new ScrollViewer { Content = body, VerticalScrollBarVisibility = ScrollBarVisibility.Auto } };
             inboxWindow.Content = surface;
             var window = inboxWindow;
             window.PreviewKeyDown += (_, e) =>
@@ -109,9 +106,7 @@ public partial class MainWindow
                 if (e.Key == Key.Escape)
                 {
                     e.Handled = true;
-                    Send("inbox.action", inboxPending
-                        ? new { target, requestId, action = "dialogDismiss" }
-                        : new { target, requestId, action = "later" });
+                    Send("inbox.action", new { target, requestId, action = "later" });
                 }
             };
             window.Closing += (_, e) =>

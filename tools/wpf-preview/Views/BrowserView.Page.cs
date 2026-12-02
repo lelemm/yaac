@@ -12,7 +12,7 @@ namespace Yaac.WpfPreview.Views;
 public partial class BrowserView
 {
     private ContextMenu? pageMenu;
-    private Window? pageDialog;
+    private ModalSurface? pageDialog;
     private Action? dismissHostMenu;
     private Action? dismissHostDialog;
     private Rect? popupBounds;
@@ -263,15 +263,8 @@ public partial class BrowserView
         panel.Children.Add(buttons);
         var confirm = new Button { Content = "OK", IsDefault = true, MinWidth = 65 };
         buttons.Children.Add(confirm);
-        var dialog = new Window
-        {
-            Owner = owner, Title = "Browser dialog", Width = 430,
-            WindowStartupLocation = WindowStartupLocation.CenterOwner,
-            ShowInTaskbar = false, SizeToContent = SizeToContent.Height, ResizeMode = ResizeMode.NoResize,
-            Content = panel, FontFamily = FontFamily, FontSize = FontSize,
-        };
-        dialog.SetResourceReference(BackgroundProperty, "YaacCanvas");
-        dialog.SetResourceReference(ForegroundProperty, "YaacText");
+        var dialog = ((MainWindow)owner).Overlay("Browser dialog", 460);
+        dialog.Content = panel;
         bool accepted = false, canceledByHost = false;
         confirm.Click += (_, _) => { accepted = true; dialog.Close(); };
         if (kind != 0)

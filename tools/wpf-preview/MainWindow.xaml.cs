@@ -22,7 +22,7 @@ public partial class MainWindow : Window
     private bool settingsOpen;
     private bool closed;
     private string? activeDialog;
-    private Window? dialog;
+    private ModalSurface? dialog;
     private double fontScale = 1;
     private bool firstRun;
     private readonly Cursor previewCursor;
@@ -129,7 +129,7 @@ public partial class MainWindow : Window
         fontScale = scale;
         Application.Current.Resources["YaacUiScale"] = new ScaleTransform(scale, scale);
         WindowChrome.GetWindowChrome(this).CaptionHeight = 42 * scale;
-        UpdateDialogWidth();
+
 
         // In-tree popups copy the accumulated layout transform when they open.
         ComposerPane.DismissPickers();
@@ -304,7 +304,18 @@ public partial class MainWindow : Window
         }
         if (frame.TryGetProperty("error", out var error))
         {
-            if (dialog is { IsVisible: true }) MessageBox.Show(dialog, error.GetString(), "YAAC");
+            if (dialog is { IsVisible: true })
+            {
+                var errorDialog = Overlay("YAAC", 400);
+                var panel = new StackPanel();
+                panel.Children.Add(new TextBlock { Text = error.GetString(), TextWrapping = TextWrapping.Wrap });
+                var close = new Button { Content = "Close", HorizontalAlignment = HorizontalAlignment.Left };
+                close.Click += (_, _) => errorDialog.Close();
+                panel.Children.Add(close);
+                errorDialog.Content = panel;
+                errorDialog.Show();
+                close.Focus();
+            }
             else SetLocalStatus(error.GetString());
         }
         if (frame.TryGetProperty("copy", out var copy)) Send("shell.copy", copy.GetString());
@@ -515,7 +526,7 @@ public partial class MainWindow : Window
     {
         AgentsPane.DismissFloatingCard();
         CloseRailHover();
-        dialog?.Hide();
+
         Hide();
     }
 
@@ -525,7 +536,7 @@ public partial class MainWindow : Window
         if (!IsVisible) Show();
         if (WindowState == WindowState.Minimized) WindowState = visibleState;
         Activate();
-        if (dialog is { IsVisible: false }) dialog.Show();
+
     }
 
     private void QuitWindow()
@@ -670,6 +681,7 @@ public partial class MainWindow : Window
 
     private void WindowKey(object sender, KeyEventArgs args)
     {
+        if (ModalLayer.IsVisible) return;
         ReportBrowserInput(ThreadContent.IsKeyboardFocusWithin);
         var key = args.Key == Key.System ? args.SystemKey : args.Key;
         if (ImageOverlay.IsVisible)
@@ -738,7 +750,7 @@ public partial class MainWindow : Window
     private void WindowMouse(object sender, MouseButtonEventArgs args)
     {
         ReportBrowserInput(ThreadContent.IsMouseOver);
-        if (SettingsPane.IsRecordingShortcut || CommanderOverlay.IsVisible || ImageOverlay.IsVisible ||
+        if (ModalLayer.IsVisible || SettingsPane.IsRecordingShortcut || CommanderOverlay.IsVisible || ImageOverlay.IsVisible ||
             BrowserPane.IsMouseOver) return;
         var logical = args.ChangedButton switch
         {

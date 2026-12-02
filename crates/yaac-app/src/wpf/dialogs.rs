@@ -196,6 +196,17 @@ pub(super) fn view(app: &YaacApp) -> Value {
         if fork::can_keep_children(state, &d.key) {
             fields.push(json!({ "id": "keepChildren", "label": "Keep children", "type": "check", "value": d.keep_children }));
         }
+        let fork_details = json!({
+            "from": v.from, "at": v.at, "chosen": v.chosen, "instance": v.instance_line,
+            "result": format!("{} {}", v.result_word, v.result_text), "reason": v.reason,
+            "carried": v.carried, "notCarried": v.not_carried, "size": v.size, "notice": v.notice,
+            "preview": v.preview, "loading": v.preview_loading, "open": d.preview_open,
+            "unavailable": v.unavailable, "handoff": v.handoff,
+            "groups": v.destinations.iter().map(|dest| json!({
+                "id": dest.instance, "label": dest.name, "reason": dest.reason,
+                "native": dest.native, "models": dest.models,
+            })).collect::<Vec<_>>(),
+        });
         let body = [
             Some(v.at),
             v.instance_line,
@@ -212,7 +223,7 @@ pub(super) fn view(app: &YaacApp) -> Value {
         .flatten()
         .collect::<Vec<_>>()
         .join("\n\n");
-        form(
+        let mut result = form(
             "fork",
             &format!("Fork {}", v.from),
             &body,
@@ -222,7 +233,9 @@ pub(super) fn view(app: &YaacApp) -> Value {
                 &v.confirm
             },
             fields,
-        )
+        );
+        result["forkDetails"] = fork_details;
+        result
     } else if let Some(d) = &state.mode_confirm {
         let v = mode_confirm::view(state, d);
         let body = [vec![format!("{}{}{}", v.body.0, v.mode_name, v.body.1)], v.lines, vec![v.footer]]
@@ -490,7 +503,10 @@ pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), St
                     if let Some(provider) = v["provider"].as_str()
                         && fields.destinations.iter().any(|dest| dest.instance.as_str() == provider && dest.reason.is_none()) {
                         let instance = InstanceId::from(provider);
-                        d.choice = fork::ForkChoice { instance: instance.clone(), model: None };
+                        let model = v["model"].as_str().and_then(|id| fields.destinations.iter()
+                            .find(|dest| dest.instance == instance)?.models.iter()
+                            .find(|(model, _, _)| model.as_str() == id).map(|(model, _, _)| model.clone()));
+                        d.choice = fork::ForkChoice { instance: instance.clone(), model };
                         app.client.fork_preview(&d.key, &instance);
                     } else if let Some(model) = v["model"].as_str()
                         && fields.destinations.iter().any(|dest| dest.instance == d.choice.instance

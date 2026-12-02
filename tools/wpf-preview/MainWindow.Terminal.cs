@@ -16,13 +16,13 @@ public partial class MainWindow
     private string panelThread = "";
     private bool TerminalFocused => BrowserPane.TerminalFocused || panelTabs?.TerminalFocused == true;
 
-    private Window? terminalPasteDialog;
+    private ModalSurface? terminalPasteDialog;
     private void ConfirmTerminalPaste(JsonElement prompt)
     {
         terminalPasteDialog?.Close();
         var dialog = Overlay("Paste into terminal", 260);
         terminalPasteDialog = dialog;
-        var box = new StackPanel { Margin = new Thickness(16) };
+        var box = new StackPanel();
         box.Children.Add(new TextBlock { Text = $"Paste {prompt.GetProperty("lines").GetInt32()} lines? They will run." });
         var remember = new CheckBox { Content = "Don’t ask again", Margin = new Thickness(0,12,0,12) };
         box.Children.Add(remember);

@@ -49,6 +49,6 @@ Use `light` for the paired capture. Scene 08 opens the model selector, 28 and 13
 related-agents card. To open another available composer selector pass `--capture-menu effort`,
 `--capture-menu mode` or `--capture-menu agents`. In pipe mode the launching process supplies the
 same scene to `yaac --wpf-controller <id> <theme>`. Capture mode realizes the window for text,
-virtualized lists, popups and asynchronous file/terminal frames. An owned dialog also produces
-a `.dialog.png` client-area image. Native popup placement is constrained by the actual monitor.
+virtualized lists, popups and asynchronous file/terminal frames. Application dialogs are rendered on the scrim inside the main window. Native popup placement
+is constrained by the actual monitor.
 The older `--capture-ui` invocation without a scene retains its offscreen path.
