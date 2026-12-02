@@ -34,7 +34,7 @@ public partial class App : Application
         if (target is null)
             display.Show();
         else if (Option("--scene") is string scene)
-            display.ShowCaptureScene(scene, target, Option("--capture-menu"));
+            display.ShowCaptureScene(scene, target, Option("--capture-menu"), Option("--theme") ?? "dark");
         else
             _ = display.CaptureDemoAsync(connect, target);
     }

@@ -10,12 +10,14 @@ namespace Yaac.WpfPreview;
 public partial class MainWindow
 {
     private string? captureScene;
+    private string? captureTheme;
 
     private string? captureMenu;
 
-    internal void ShowCaptureScene(string scene, string file, string? menu)
+    internal void ShowCaptureScene(string scene, string file, string? menu, string theme)
     {
         captureScene = scene;
+        captureTheme = theme;
         captureMenu = menu ?? (scene == "08" ? "model" : null);
         captureFile = file;
         WindowState = WindowState.Normal;
@@ -62,6 +64,7 @@ public partial class MainWindow
                     DrawCaptureLayer(context, layer, origin);
                 }
             }
+            WriteCaptureAnchors(root);
             SaveVisual(drawing, size, captureFile!);
             // This one-shot process owns no hub or tray. Native menu shutdown can wait
             // indefinitely for the dispatcher on headless Windows desktops.
