@@ -74,7 +74,6 @@ public partial class MainWindow
         {
             if (!SidebarRail.IsVisible) CloseRailHover();
         };
-        Deactivated += (_, _) => CloseRailHover();
     }
 
     private JsonElement railStatus;
@@ -335,6 +334,7 @@ public partial class MainWindow
             preview.Content = null;
             if (railHover == preview)
             {
+                railHoverTimer.Stop();
                 railHover = null;
                 railHoverAnchor = null;
                 railPreview.Content = null;
