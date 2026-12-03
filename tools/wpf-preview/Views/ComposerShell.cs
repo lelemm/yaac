@@ -49,7 +49,10 @@ public partial class ComposerView
         shellHistory = Items(shell, "history").Select(item => item.ValueKind == JsonValueKind.String ? item.GetString() ?? "" : "")
             .Where(command => command.Length > 0).ToArray();
         if (ShellIcon.Content is null)
-            ShellIcon.Content = PaneIcon.Draw("Terminal", 14);
+        {
+            ShellIcon.Content = new IconGlyph { Symbol = "terminal" };
+            ShellIcon.Margin = new Thickness(0, 0, InteractionSurface.Metric("space.s"), 0);
+        }
     }
 
     private static IEnumerable<JsonElement> Items(JsonElement value, string name) =>
@@ -64,22 +67,25 @@ public partial class ComposerView
         ShellBar.Visibility = VisibleWhen(on);
         ShellTint.Visibility = VisibleWhen(on);
         Markdown.Visibility = VisibleWhen(!on);
+        VoiceButton.Visibility = VisibleWhen(!on && voiceAction is not null);
+        CallButton.Visibility = VisibleWhen(!on && callOffered);
         var font = on ? YaacFonts.CodeResource : YaacFonts.UiResource;
-        var size = on ? 13.5 : 14.5;
+        var size = on ? "Design.type.mono.size" : "Design.type.message.size";
         if (!Equals(Editor.FontFamily, Application.Current.Resources[font]))
             Editor.SetResourceReference(Control.FontFamilyProperty, font);
-        if (Editor.FontSize != size) Editor.FontSize = size;
-        if (on)
-            EditorPlate.SetResourceReference(Border.BorderBrushProperty, "YaacShell");
-        else
-            EditorPlate.ClearValue(Border.BorderBrushProperty);
+        if (!Equals(Editor.FontSize, Application.Current.Resources[size]))
+            Editor.SetResourceReference(Control.FontSizeProperty, size);
         Placeholder.Text = on ? ShellPlaceholder : normalPlaceholder;
         System.Windows.Automation.AutomationProperties.SetName(Editor, Placeholder.Text);
         ShowHint();
         ShowSubmitButtons();
     }
 
-    private void ShowHint() => DisplayText(Hint, shellMode && shellHint.Length > 0 ? shellHint : normalHint);
+    private void ShowHint()
+    {
+        var hint = shellMode ? shellHint : normalHint;
+        DisplayText(Hint, hint.Length > 0 || shellMode ? hint : callAvailabilityHint);
+    }
 
     /// The buttons beside the field. In `!` mode: Run (or Queue run), no attach, no Send now. The
     /// view carries both sets, so leaving the mode restores the message buttons at once.
@@ -89,9 +95,9 @@ public partial class ComposerView
         var send = run ? shellRun : normalSend;
         SetButton(SendButton, send, editingEnabled, sendKeyLabel, showShortcut: true);
         DecorateRunButton(run ? send?.Label : null, sendKeyLabel);
-        SetButton(AttachButton, shellMode ? null : attachAction, editingEnabled);
-        if (!shellMode && attachAction is not null)
-            AttachButton.Content = "\uF0C6";
+        SetButton(AttachButton, shellMode ? null : attachAction, editingEnabled, icon: "attach");
+        double gap = InteractionSurface.Metric("space.xs");
+        AttachButton.Margin = new Thickness(0, 0, gap, 0);
         SetButton(SendNowButton, shellMode ? null : sendNowAction, editingEnabled, nowKeyLabel);
         UpdateSendButtons();
     }
@@ -101,14 +107,12 @@ public partial class ComposerView
     {
         if (label is null)
             return;
-        var row = new StackPanel { Orientation = Orientation.Horizontal };
-        var icon = PaneIcon.Draw("Terminal", 13);
-        icon.Margin = new Thickness(0, 0, 5, 0);
-        if (icon is Viewbox { Child: Canvas { Children: [System.Windows.Shapes.Path path] } })
-            path.SetBinding(System.Windows.Shapes.Shape.StrokeProperty,
-                new System.Windows.Data.Binding(nameof(Foreground)) { Source = SendButton });
-        row.Children.Add(icon);
-        row.Children.Add(new TextBlock { Text = $"{label}  {(shortcut == "Enter" ? "↵" : shortcut)}", VerticalAlignment = VerticalAlignment.Center });
+        var row = IconGlyph.ButtonFace(label, shortcut, true);
+        row.Children.Insert(0, new IconGlyph
+        {
+            Symbol = "terminal",
+            Margin = new Thickness(0, 0, InteractionSurface.Metric("space.s"), 0),
+        });
         SendButton.Content = row;
     }
 

@@ -17,7 +17,6 @@ public partial class MainWindow
 
     private void InitializeBrowser()
     {
-        PaneIcon.Set(ComposerPane.TerminalToggle, "Terminal");
         ComposerPane.TerminalToggle.Click += (_, _) => Send("shell.shortcut", new { id = ToggleTerminal });
         ChatRegion.SizeChanged += (_, e) => { if (e.HeightChanged) SizeTerminalPanel(); };
         ComposerColumn.SizeChanged += (_, e) => { if (panelOpen && e.HeightChanged) SizeTerminalPanel(); };
