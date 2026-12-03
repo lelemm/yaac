@@ -48,9 +48,13 @@ public partial class MainWindow
                 await PoseTranscriptForCapture(root);
             if (captureScene is "28" or "131")
                 AgentsPane.OpenCardForCapture();
-            if (captureMenu is not null && !await OpenSideMenuForCapture(captureMenu))
+            if (captureMenu is not (null or "keyboard") && !await OpenSideMenuForCapture(captureMenu))
                 ComposerPane.OpenMenuForCapture(captureMenu);
             await Dispatcher.InvokeAsync(() => {}, DispatcherPriority.ApplicationIdle);
+            if (captureMenu != "keyboard")
+                foreach (var flyout in RootMenuLayer.Children.OfType<WindowFlyout>())
+                    if (flyout.Content is FlatMenu menu) menu.ShowKeyboardCursor(false);
+            await Dispatcher.InvokeAsync(() => {}, DispatcherPriority.Render);
             var size = root.RenderSize;
             var drawing = new DrawingVisual();
             using (var context = drawing.RenderOpen())

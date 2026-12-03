@@ -88,7 +88,8 @@ public class InteractionSurface : Border
         bool pressed = enabled && StateIs("pressed", Down || IsMouseOver && Mouse.LeftButton == MouseButtonState.Pressed);
         bool selected = StateIs("selected", Selected) || StateIs("current", false);
         bool multi = enabled && StateIs("multi", Multi);
-        bool focused = enabled && StateIs("focus", Focused || IsKeyboardFocusWithin);
+        bool keyboardRing = TemplatedParent is not MenuItem || FlatMenu.GetShowsKeyboardCursor(this);
+        bool focused = enabled && StateIs("focus", keyboardRing && (Focused || IsKeyboardFocusWithin));
         double r = CornerRadius.TopLeft;
         Rect rect = new(RenderSize);
         string? role = (multi || selected) && hover ? "YaacSelectedHover" : multi ? "YaacMulti" :

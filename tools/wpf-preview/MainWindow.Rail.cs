@@ -110,7 +110,7 @@ public partial class MainWindow
                 ShowRailHover(anchor, row);
         }
         else if (SidebarPane.IsVisible)
-            await SidebarPane.PrepareCapturePose();
+            await SidebarPane.PrepareCapturePose(captureMenu == "keyboard");
         if (captureScene == "02h")
         {
             SidebarPane.PoseCaptureRow("devbox/t-ci", "hover");

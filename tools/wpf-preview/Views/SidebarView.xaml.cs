@@ -695,7 +695,7 @@ public partial class SidebarView : UserControl
             if (row is null || Ancestor<PullRequestBadge>(source) is not null)
                 return;
             var target = (FrameworkElement?)ContainerAt(source) ?? StickyHeader;
-            OpenItemMenu(row, target);
+            OpenItemMenu(row, target)?.ShowKeyboardCursor(true);
         }
         else
         {
@@ -725,12 +725,12 @@ public partial class SidebarView : UserControl
         e.Handled = true;
     }
 
-    private void OpenItemMenu(SidebarItem row, FrameworkElement anchor, Point? pointer = null)
+    private FlatMenu? OpenItemMenu(SidebarItem row, FrameworkElement anchor, Point? pointer = null)
     {
         bool forBulk = row.Kind == SidebarItemKind.Row && selected.Count >= 2 && selected.Contains(row);
         string scope = forBulk ? "sidebar.bulk" : row.Kind == SidebarItemKind.Header
             ? "sidebar.group-context" : "sidebar.thread";
-        ShowMenu(anchor,
+        return ShowMenu(anchor,
             () => !items.Contains(row) ? [] : forBulk ? SelectionMenu() : row.State.Actions,
             action =>
             {

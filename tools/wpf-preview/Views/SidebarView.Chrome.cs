@@ -2,6 +2,7 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
+using System.Windows.Input;
 using System.Windows.Threading;
 
 namespace Yaac.WpfPreview.Views;
@@ -35,7 +36,7 @@ public partial class SidebarView
 
     internal JsonElement CapturePose => lastView.Get("capture");
 
-    internal async Task PrepareCapturePose()
+    internal async Task PrepareCapturePose(bool keyboardMenu)
     {
         var pose = CapturePose;
         var picks = pose.Get("selection").Items().Select(id => id.GetString()).ToHashSet();
@@ -62,8 +63,17 @@ public partial class SidebarView
             Threads.ScrollIntoView(item);
             await Dispatcher.InvokeAsync(() => Threads.UpdateLayout(), DispatcherPriority.Loaded);
         }
-        if (Threads.ItemContainerGenerator.ContainerFromItem(item) is ListBoxItem anchor)
+        if (Threads.ItemContainerGenerator.ContainerFromItem(item) is not ListBoxItem anchor) return;
+        if (!keyboardMenu)
+        {
             OpenItemMenu(item, anchor);
+            return;
+        }
+        var key = new KeyEventArgs(Keyboard.PrimaryDevice, PresentationSource.FromVisual(anchor), Environment.TickCount, Key.Apps)
+            { RoutedEvent = Keyboard.PreviewKeyDownEvent };
+        anchor.RaiseEvent(key);
+        if (!key.Handled || activeMenu is not { IsOpen: true })
+            throw new InvalidOperationException("The Apps key did not open the sidebar row menu.");
     }
 
     internal void PoseCaptureRow(string threadId, string pose)
