@@ -515,6 +515,17 @@ public partial class TranscriptView : UserControl
         MaybePage();
     }
 
+    internal bool PoseApprovalFocusForCapture(string requestId)
+    {
+        foreach (var (row, container) in RealizedContainers())
+        {
+            if (row.Kind == "approval" && row.Data.Value("requestId").OptionalText() == requestId
+                && FindVisual<TranscriptRowView>(container) is { } view)
+                return view.PoseApprovalFocusForCapture();
+        }
+        return false;
+    }
+
     private bool AtBottom() => scroll is null || scroll.ScrollableHeight - scroll.VerticalOffset < 1;
 
     private ScrollPin CapturePin()

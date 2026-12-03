@@ -98,6 +98,7 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
     let mut fields = vec![];
     let mut dialog = None;
     let mut approval_meta = None;
+    let mut approval_explanation = None;
     let mut approval_note = None;
     let (kind, title, text) = match &request.body {
         RequestBody::Approval(a) => {
@@ -110,6 +111,9 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
             for f in &a.changes {
                 parts.push(json!({ "kind": "diff", "text": f.diff.as_deref().unwrap_or(f.path.as_str()), "label": f.path }));
             }
+            approval_explanation = a.command_explanation.as_ref().map(|text| json!({
+                "label": requests::EXPLANATION_LABEL, "text": text,
+            }));
             approval_meta = Some(json!({
                 "cwd": a.cwd,
                 "startedByAgent": pending && requests::started_by_agent(transcript, &item.turn_id),
@@ -130,8 +134,7 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
             (
                 "approval",
                 requests::approval_title(a).to_owned(),
-                [a.command_explanation.as_ref().map(|text| format!("{}\n{text}", requests::EXPLANATION_LABEL)),
-                    (pending && a.command_explanation.is_none() && requests::explanation_input(a).is_some() && state.hub.explanations.main.is_some() && transcript.explanations.get(&request.request_id) != Some(&false)).then(|| "Explaining…".to_owned()),
+                [(pending && a.command_explanation.is_none() && requests::explanation_input(a).is_some() && state.hub.explanations.main.is_some() && transcript.explanations.get(&request.request_id) != Some(&false)).then(|| "Explaining…".to_owned()),
                     requests::approval_reason(a), a.scope.clone()]
                     .into_iter()
                     .flatten()
@@ -220,6 +223,7 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
         "requestLocation": (request.state == RequestState::Pending).then(|| json!({ "target":key.target,"threadId":key.thread,"requestId":request.request_id })),
         "kind": kind, "title": title, "text": text, "tone": tone, "status": label, "needsAttention": needs_attention,
         "origin": origin, "approvalMeta": approval_meta, "approvalWarning": approval_note,
+        "approvalExplanation": approval_explanation,
         "actions": actions, "parts": parts, "questions": questions, "fields": fields, "dialog": dialog })
 }
 
@@ -1419,7 +1423,8 @@ mod tests {
         assert!(card["origin"].is_null());
         assert_eq!(card["parts"][0]["kind"], "approvalCommand");
         assert_eq!(card["parts"][0]["text"], "setsid sleep 30 &");
-        assert!(card["text"].as_str().unwrap().contains("AI explanation — check the command\nStarts a 30-second wait in the background."));
+        assert_eq!(card["approvalExplanation"]["label"], "AI explanation — check the command");
+        assert_eq!(card["approvalExplanation"]["text"], "Starts a 30-second wait in the background.");
         assert!(card["text"].as_str().unwrap().contains("What 'setsid' starts can't be checked before it runs"), "{card}");
 
         request.state = RequestState::Resolved;
