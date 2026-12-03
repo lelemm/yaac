@@ -25,7 +25,7 @@ public partial class MainWindow
         {
             if (e == root) return local;
             if (root.IsAncestorOf(e)) return e.TransformToAncestor(root).TransformBounds(local);
-            // WPF menus and the agents card use their own presentation sources.
+            // Native surfaces that still have a separate presentation source use screen coordinates.
             return new Rect(root.PointFromScreen(e.PointToScreen(local.TopLeft)),
                 root.PointFromScreen(e.PointToScreen(local.BottomRight)));
         }
@@ -106,6 +106,8 @@ public partial class MainWindow
                     if (!visible.IsEmpty && visible.Width > 0 && visible.Height > 0)
                     {
                         var label = (cell == null ? SideCaptureText(element, id) : null) ?? element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
+                        if (id.StartsWith("transcript.row.~worked:", StringComparison.Ordinal))
+                            label = FindNamedElement<TextBlock>(visual, "WorkedTitle");
                         bool listRow = cell == null && (id.StartsWith("agents.row.", StringComparison.Ordinal)
                             || id.StartsWith("sidebar.row.", StringComparison.Ordinal));
                         if (element == ComposerPane.ContextMeter) label = ComposerPane.ContextLabel;
@@ -128,12 +130,13 @@ public partial class MainWindow
                             ink.Union(LabelBounds(model.Children[0] as TextBlock));
                         if (id == "sidebar.bar.needs")
                             ink.Union(LabelBounds(FindNamedElement<IconGlyph>(element, "")));
-                        if (listRow) ink.Intersect(visible);
+                        if (listRow || id.StartsWith("transcript.row.", StringComparison.Ordinal)) ink.Intersect(visible);
                         var text = ink.IsEmpty ? null : RectValues(ink);
                         bool action = element is ButtonBase or MenuItem or TextBoxBase or ListBoxItem
                             || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
                             || element == railPreview;
-                        var hit = cell != null || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
+                        var hit = cell == null && hitArea == visual && hitArea != element ? RectValues(visible) :
+                            cell != null || hitArea != element ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             action && (element.IsHitTestVisible || !element.IsEnabled) ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.
                         bool textAnchor = element == ThreadTitle ||
@@ -157,8 +160,9 @@ public partial class MainWindow
 
     private static Rect GlyphRunBounds(Drawing drawing)
     {
-        if (drawing is GlyphRunDrawing { GlyphRun: { } run })
+        if (drawing is GlyphRunDrawing { GlyphRun: { } run } glyphs)
         {
+            if (glyphs.ForegroundBrush is SolidColorBrush { Color.A: 0 }) return Rect.Empty;
             var bounds = run.ComputeAlignmentBox();
             bounds.Offset(run.BaselineOrigin.X, run.BaselineOrigin.Y);
             return bounds;

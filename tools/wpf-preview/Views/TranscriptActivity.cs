@@ -200,12 +200,17 @@ internal sealed class TranscriptActivity : StackPanel
         {
             disclosure.Margin = new Thickness(6, 0, 0, 0);
             var resting = data.Value("leadAtRest").OptionalText();
-            if (worked && resting != null && resting.Length < lead.Length && lead.StartsWith(resting, StringComparison.Ordinal))
+            if (worked)
             {
-                var label = Label("", tone);
-                label.Inlines.Add(resting);
-                workedHint = new Run(lead[resting.Length..]);
-                label.Inlines.Add(workedHint);
+                var label = Label(lead, tone);
+                label.Name = "WorkedTitle";
+                if (resting != null && resting.Length < lead.Length && lead.StartsWith(resting, StringComparison.Ordinal))
+                {
+                    label.Inlines.Clear();
+                    label.Inlines.Add(resting);
+                    workedHint = new Run(lead[resting.Length..]);
+                    label.Inlines.Add(workedHint);
+                }
                 line.Children.Add(label);
             }
             else AddLabel(line, lead, tone);
