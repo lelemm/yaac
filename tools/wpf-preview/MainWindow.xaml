@@ -234,13 +234,14 @@
               <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
             <StackPanel x:Name="HeaderDetails">
-              <DockPanel HorizontalAlignment="Left">
+              <DockPanel x:Name="SubtitleRow" HorizontalAlignment="Left">
                 <StackPanel DockPanel.Dock="Right" x:Name="HeaderBudget" Visibility="Collapsed" Orientation="Horizontal">
                   <TextBlock Text=" · Agent budget reached · " VerticalAlignment="Center" Foreground="{DynamicResource YaacMuted}"
                              FontSize="{DynamicResource Design.type.caption.size}"/>
                   <Button Content="Continue" Click="ContinueClicked" FontSize="{DynamicResource Design.type.caption.size}" Padding="0" MinHeight="0" Style="{StaticResource YaacLinkButton}" />
                 </StackPanel>
-                <TextBlock x:Name="ThreadLocation" FontSize="{DynamicResource Design.type.caption.size}" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" Foreground="{DynamicResource YaacMuted}" TextTrimming="CharacterEllipsis" />
+                <StackPanel x:Name="DraftSelectorsHost" DockPanel.Dock="Right" Orientation="Horizontal"/>
+                <TextBlock x:Name="ThreadLocation" VerticalAlignment="Center" FontSize="{DynamicResource Design.type.caption.size}" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" Foreground="{DynamicResource YaacMuted}" TextTrimming="CharacterEllipsis" />
               </DockPanel>
               <StackPanel x:Name="HeaderLinks" Orientation="Horizontal" />
               <Button x:Name="BrowserExternalFallback" HorizontalAlignment="Left" Visibility="Collapsed"

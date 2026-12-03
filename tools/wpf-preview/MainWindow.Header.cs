@@ -37,7 +37,7 @@ public partial class MainWindow
         ThreadTitle.Text = Text(shell, "title");
         var stateLine = shell.Value("stateLine");
         var word = stateLine.Value("state").Text();
-        var rest = stateLine.Value("rest").OptionalText() ?? Text(shell, "location");
+        var rest = stateLine.Value("rest").OptionalText() ?? shell.Value("draftTarget").OptionalText() ?? Text(shell, "location");
         ThreadLocation.Inlines.Clear();
         if (word.Length > 0)
             ThreadLocation.Inlines.Add(new Run(word) { Foreground = MarkColor(stateLine.Value("tone").Text()) });

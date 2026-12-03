@@ -245,6 +245,11 @@ public partial class TranscriptView : UserControl
         var empty = items.Count == 0
             ? view.Value("loading").Flag() ? "Loading…" : view.Value("emptyText").OptionalText() ?? ""
             : "";
+        var draft = view.Value("draft").Flag();
+        Grid.SetColumn(Empty, draft ? 0 : 1);
+        Grid.SetColumnSpan(Empty, draft ? 2 : 1);
+        Empty.Margin = draft ? new Thickness(0) : new Thickness(16, 24, 44, 0);
+        Empty.VerticalAlignment = draft ? VerticalAlignment.Center : VerticalAlignment.Top;
         Empty.Text = empty;
         Empty.Visibility = empty.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
 

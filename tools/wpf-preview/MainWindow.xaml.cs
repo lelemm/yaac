@@ -32,6 +32,7 @@ public partial class MainWindow : Window
     internal MainWindow(Func<Controller> connect, bool demo, bool tray)
     {
         InitializeComponent();
+        ComposerPane.AttachDraftSelectors(DraftSelectorsHost);
         using (var stream = Application.GetResourceStream(new Uri("Assets/zoom-in.cur", UriKind.Relative)).Stream)
             previewCursor = new Cursor(stream, scaleWithDpi: true);
         InitializeRail();
@@ -589,7 +590,7 @@ public partial class MainWindow : Window
         var width = Math.Min(preferredChatWidth, ColumnMaximum(viewport));
         var gutter = (viewport - width) / 2;
         var mark = Metric("row.icon") + Metric("row.gap");
-        var reserve = 4 * Metric("control.height") + (CaptionUpdate?.Visibility == Visibility.Visible ? CaptionUpdate.Width : 0);
+        var reserve = Metric("space.s") + 4 * Metric("control.height") + (CaptionUpdate?.Visibility == Visibility.Visible ? CaptionUpdate.Width : 0);
         CaptionThreadHeader.Margin = new Thickness(Math.Max(0, gutter - mark), 0,
             Math.Max(ThreadContent.ActualWidth - viewport + gutter, reserve), 0);
         HeaderDetails.Margin = new Thickness(gutter, 0, gutter, Metric("space.panelInset"));

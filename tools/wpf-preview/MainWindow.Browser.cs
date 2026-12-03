@@ -72,7 +72,7 @@ public partial class MainWindow
             BrowserChatColumn.Width = new GridLength(full ? 0 : active ? ratio : 1, GridUnitType.Star);
             BrowserColumn.Width = new GridLength(full ? 1 : active ? 1 - ratio : 0, GridUnitType.Star);
         }
-        ThreadLocation.Visibility = showChatTab ? Visibility.Collapsed : Visibility.Visible;
+        SubtitleRow.Visibility = showChatTab ? Visibility.Collapsed : Visibility.Visible;
         UpdateDockLayout();
         BrowserPane.Render(state);
         RenderTerminalPanel(state);

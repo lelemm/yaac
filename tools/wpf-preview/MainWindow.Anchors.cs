@@ -39,7 +39,7 @@ public partial class MainWindow
                 string? id = element switch
                 {
                     _ when element == ThreadTitle => "thread.title",
-                    _ when element == ThreadLocation => "thread.subtitle",
+                    _ when element == SubtitleRow => "thread.subtitle",
                     _ when element == TranscriptPane => "thread.transcript",
                     _ when element == ComposerPane => "composer",
                     _ when element == ComposerPane.ControlActions => "composer.controls",
@@ -61,7 +61,7 @@ public partial class MainWindow
                 }
                 if (!string.IsNullOrEmpty(id) && element.RenderSize.Width > 0 && element.RenderSize.Height > 0)
                 {
-                    FrameworkElement visual = element;
+                    FrameworkElement visual = cell is null ? SideCaptureVisual(element) : element;
                     FrameworkElement hitArea = element is TranscriptActivity activity ? activity.LineHitArea : element;
                     if (element is TranscriptRowView { DataContext: TranscriptRow { IsActivity: true } } &&
                         FindNamedElement<TranscriptActivity>(element, "") is { } leaf)
@@ -81,7 +81,7 @@ public partial class MainWindow
                     visible.Intersect(viewport);
                     if (!visible.IsEmpty && visible.Width > 0 && visible.Height > 0)
                     {
-                        var label = element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
+                        var label = (cell == null ? SideCaptureText(element, id) : null) ?? element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
                         double[]? text = null;
                         if (label is not null && label.Text.Length > 0)
                         {

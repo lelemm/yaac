@@ -27,7 +27,12 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
         } else {
             ("", None)
         };
-        return json!({ "title": title, "location": location, "links": [], "banners": [] });
+        let draft_target = match state.selection {
+            Selection::NewThread(id) => state.new_threads.iter().find(|d| d.id == id)
+                .and_then(|d| d.target.as_ref()).map(|t| state.target_name(t)),
+            _ => None,
+        };
+        return json!({ "title": title, "location": location, "draftTarget": draft_target, "links": [], "banners": [] });
     };
     let Some(h) = header::header(state, map, key) else {
         return json!({});

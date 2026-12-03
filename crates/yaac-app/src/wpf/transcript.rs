@@ -28,6 +28,16 @@ fn peer_action(app: &YaacApp, peer_data: &MeshPeer, gone: bool) -> Value {
     action
 }
 
+/// Split the UTF-8 range at the controller boundary. Native text APIs index UTF-16.
+fn compact_line(text: String, link: Option<(std::ops::Range<usize>, Option<ThreadKey>)>,
+    glyph: &str, body: Vec<String>, receipt: Option<String>, action: &Value) -> Value {
+    let (before, name, after) = link.map_or((text.as_str(), "", ""), |(span, _)| {
+        (&text[..span.start], &text[span.clone()], &text[span.end..])
+    });
+    json!({ "text": text, "before": before, "name": name, "after": after,
+        "action": action, "glyph": glyph, "body": body, "receipt": receipt })
+}
+
 fn budget_card(app: &YaacApp, key: &ThreadKey, text: &str) -> Value {
     let state = &app.client.state;
     let exhausted = yaac_core::agents::root_of(state, key)
@@ -319,7 +329,11 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
                 .map(|(label, text)| json!({ "kind": "code", "label": label, "text": text, "expanded": false }))
                 .collect();
             tool_images(app, key, item, t, &mut parts);
-            json!({ "kind": "call", "mark": mark, "lead": line.lead, "after": line.after,
+            let (text, link) = line.one_line();
+            let glyph = if failed { "failed" } else if item.status == ItemStatus::InProgress { "spinner" }
+                else { match mark { "↗" => "mesh-out", "↙" => "mesh-in", _ => "" } };
+            let compact = compact_line(text, link, glyph, line.body(), None, pills.first().unwrap_or(&Value::Null));
+            json!({ "compactLine": compact, "kind": "call", "mark": mark, "lead": line.lead, "after": line.after,
                 "preview": line.preview, "tail": tail, "pills": pills, "tone": if failed { "error" } else { "muted" },
                 "heading": detail.heading, "message": detail.text, "result": detail.result, "receipt": detail.status,
                 "disclosureLabel": "Raw call",
@@ -413,6 +427,12 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
             "pills": m.targets.iter().map(|t| peer_action(app, &t.peer, false)).collect::<Vec<_>>() }),
         _ => json!({ "kind": "activity", "mark": "•", "lead": item.kind() }),
     };
+    if row["kind"] == "call" && let Some(mesh) = activity::mesh_line(&app.client.state, map, item) {
+        let glyph = if mesh.failed { "failed" } else { match mesh.mark {
+            activity::LineMark::Sent => "mesh-out", activity::LineMark::Received => "mesh-in", _ => "",
+        }};
+        row["compactLine"] = compact_line(mesh.text, mesh.link, glyph, Vec::new(), mesh.receipt, &row["pills"][0]);
+    }
     let complete = item.status != ItemStatus::InProgress;
     if let Some(parts) = row["parts"].as_array_mut() {
         for (index, part) in parts.iter_mut().enumerate() {
@@ -742,10 +762,12 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, markdown: &mut super::mark
             #[cfg(feature = "hub")]
             let text = if app.wsl_update_failed() { format!("{text} Retry in Settings → Advanced → Hub.") } else { text };
             text
+        } else if matches!(state.selection, Selection::NewThread(_)) {
+            "Describe what you want done.".to_owned()
         } else {
             String::new()
         };
-        return json!({ "emptyText": empty, "rows": [] });
+        return json!({ "emptyText": empty, "draft": matches!(state.selection, Selection::NewThread(_)), "rows": [] });
     };
     conversation(app, map, markdown, key, false)
 }
