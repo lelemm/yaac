@@ -280,6 +280,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
     app.display.first_frame();
     app.images.use_wpf();
     let mut previous = Map::new();
+    let mut commander_reply = None;
     let mut composer_history: Option<Arc<[String]>> = None;
     let mut composer_history_loading = false;
     let mut selected_settings_target = None;
@@ -460,8 +461,12 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             {
                 transcript::diff(old, view);
             }
-            if !changes.is_empty() {
-                write_frame(&mut stdout, &json!({ "views": changes }))?;
+            if !changes.is_empty() || commander_reply.is_some() {
+                let mut frame = json!({ "views": changes });
+                if let Some(reply) = commander_reply.take() {
+                    frame["commanderReply"] = reply;
+                }
+                write_frame(&mut stdout, &frame)?;
                 previous = current;
             }
         }
@@ -495,6 +500,18 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             Ok(Input::Command(frame)) => {
                 let command = string(&frame, "command");
                 let payload = &frame["payload"];
+                if command == "commander.pick" && let Some(request) = payload["request"].as_u64() {
+                    let action = match navigation::command(&mut app, &ctx, command, payload) {
+                        Ok(action) => action,
+                        Err(message) => {
+                            write_frame(&mut stdout, &json!({ "error": message }))?;
+                            None
+                        }
+                    };
+                    commander_reply = Some(json!({ "request": request, "action": action }));
+                    once = true;
+                    continue;
+                }
                 if command == "shell.browserInteraction" {
                     let id = optional_string(payload, "threadId");
                     let key = id.and_then(|id| key(&app, id));
@@ -938,7 +955,7 @@ fn dispatch(
             app.ui.focus_search = true;
             None
         }
-        cmd if cmd.starts_with("commander.") => return navigation::command(app, ctx, cmd, payload),
+        cmd if cmd.starts_with("commander.") => return navigation::command(app, ctx, cmd, payload).map(|_| ()),
         "shell.needs" => Some(Action::NeedsNext),
         "shell.stream" => Some(Action::StreamReply),
         "updates.daemonNow" => {

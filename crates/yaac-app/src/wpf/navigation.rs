@@ -30,7 +30,7 @@ pub(super) fn command(
     ctx: &egui::Context,
     cmd: &str,
     payload: &Value,
-) -> Result<(), String> {
+) -> Result<Option<&'static str>, String> {
     match cmd {
         "commander.open" => {
             if app.ui.commander.is_none() {
@@ -47,9 +47,18 @@ pub(super) fn command(
         }
         "commander.pick" => {
             let Some(ui) = app.ui.commander.take() else {
-                return Ok(());
+                return Ok(None);
             };
             let id = string(payload, "id");
+            // The desktop echoes the visible page and query with the pick. In-flight steps
+            // and searches can otherwise apply an index from a different list.
+            if payload["request"].is_u64() {
+                let step = ui.step.map_or("", |(cmd, _)| commands::def_of(cmd).id);
+                if string(payload, "step") != step || string(payload, "query") != ui.query {
+                    app.ui.commander = Some(ui);
+                    return Ok(None);
+                }
+            }
             let mut actions = Vec::new();
             let rows = commander::rows(app, &ui);
             let found = if let Some((cmd, _)) = ui.step {
@@ -57,11 +66,23 @@ pub(super) fn command(
                     && let Some(Row::Step(row)) = rows.into_iter().nth(index)
                     && row.reason.is_none()
                 {
-                    if string(payload, "query") != ui.query { app.ui.commander = Some(ui); return Ok(()); }
+                    if string(payload, "query") != ui.query { app.ui.commander = Some(ui); return Ok(None); }
                     commander::run_step(app, cmd, row.value, &mut actions);
                     true
                 } else { false }
             } else if let Some(Row::Cmd(row)) = rows.into_iter().find(|row| matches!(row, Row::Cmd(row) if commands::def_of(row.cmd).id == id && row.avail.enabled())) {
+                if payload["request"].is_u64()
+                    && matches!(row.cmd, commands::Cmd::PrevMessage | commands::Cmd::NextMessage | commands::Cmd::CopySelection)
+                {
+                    if matches!(row.cmd, commands::Cmd::PrevMessage | commands::Cmd::NextMessage)
+                        && selected_thread(app).is_none_or(|key| key.address().as_str() != string(payload, "threadId"))
+                    {
+                        app.ui.commander = Some(ui);
+                        return Ok(None);
+                    }
+                    commands::note_recent(&mut app.ui.recent, id);
+                    return Ok(Some(commands::def_of(row.cmd).id));
+                }
                 let card = ui.card(app).cloned();
                 commander::run(app, ctx, row.cmd, card, true, &mut actions);
                 commands::note_recent(&mut app.ui.recent, id);
@@ -75,7 +96,7 @@ pub(super) fn command(
         }
         _ => return Err(format!("Unknown Commander action {cmd}")),
     }
-    Ok(())
+    Ok(None)
 }
 
 fn focused_card(app: &YaacApp, payload: &Value) -> Option<(ThreadKey, ItemId)> {
@@ -152,6 +173,26 @@ mod tests {
     use super::*;
     use yaac_core::demo::threads;
     use yaac_protocol::{ItemBody, RequestState};
+
+    #[test]
+    fn native_commander_pick_checks_the_page_query_and_thread_before_acknowledging() {
+        let ctx = egui::Context::default();
+        let mut app = crate::app::tests::demo_app(&ctx);
+        crate::screenshot::setup(&mut app, "66");
+        let thread = selected_thread(&app).unwrap().address();
+        let pick = |app: &mut YaacApp, query: &str, thread_id: &str| {
+            command(app, &ctx, "commander.pick", &json!({
+                "request": 1, "id": "prev-message", "step": "", "query": query, "threadId": thread_id,
+            })).unwrap()
+        };
+        assert_eq!(pick(&mut app, "", thread.as_str()), None, "a root pick cannot act inside a step");
+        assert_eq!(command_view(&app)["step"], "model");
+        command(&mut app, &ctx, "commander.back", &Value::Null).unwrap();
+        assert_eq!(pick(&mut app, "old query", thread.as_str()), None);
+        assert_eq!(pick(&mut app, "", "another thread"), None);
+        assert_eq!(pick(&mut app, "", thread.as_str()), Some("prev-message"));
+        assert_eq!(pick(&mut app, "", thread.as_str()), None, "the accepted pick closed the page");
+    }
 
     #[test]
     fn commander_keeps_the_focused_approval_scoped_to_its_thread() {

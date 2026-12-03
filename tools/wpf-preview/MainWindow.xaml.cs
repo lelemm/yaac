@@ -320,6 +320,10 @@ public partial class MainWindow : Window
         }
         if (frame.TryGetProperty("copy", out var copy)) Send("shell.copy", copy.GetString());
         if (!frame.TryGetProperty("views", out var views)) return;
+        bool hasTranscript = views.TryGetProperty("transcript", out var transcript);
+        bool hasComposer = views.TryGetProperty("composer", out var composer);
+        if (hasTranscript) renderedTranscriptThread = Text(transcript, "threadId");
+        if (hasComposer) renderedComposerKey = Text(composer, "key");
         if (views.TryGetProperty("paneSizing", out var panes)) RenderPaneSizing(panes);
         bool hasShell = views.TryGetProperty("shell", out var shell);
         if (hasShell)
@@ -337,7 +341,7 @@ public partial class MainWindow : Window
             RenderRailStatus(sidebar);
             SetRailData(sidebar);
         }
-        if (views.TryGetProperty("transcript", out var transcript)) TranscriptPane.Render(transcript);
+        if (hasTranscript) TranscriptPane.Render(transcript);
         if (views.TryGetProperty("transcriptPreview", out var preview))
         {
             if (preview.ValueKind != JsonValueKind.Object)
@@ -352,7 +356,7 @@ public partial class MainWindow : Window
         }
         if (views.TryGetProperty("composerMessageHistory", out var composerHistory))
             ComposerPane.SetMessageHistory(composerHistory);
-        if (views.TryGetProperty("composer", out var composer))
+        if (hasComposer)
         {
             ComposerPane.Render(composer);
             if (Flag(composer, "focus")) Send("shell.focusComposerDone");
@@ -372,6 +376,7 @@ public partial class MainWindow : Window
             }
             Send("shell.focusSearchDone");
         }
+        if (frame.TryGetProperty("commanderReply", out var reply)) ApplyCommanderReply(reply);
         if (captureScene?.StartsWith("ux-states-") == true && views.TryGetProperty("designSheet", out var sheet))
             RenderStateSheet(sheet);
         if (captureFile is not null && !captureQueued && hasShell && views.TryGetProperty("transcript", out _))
