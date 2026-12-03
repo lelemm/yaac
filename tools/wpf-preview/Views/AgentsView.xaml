@@ -118,16 +118,18 @@
       <preview:InteractionSurface x:Name="Row" Height="{DynamicResource Design.row.three}" Background="Transparent"
           Selected="{Binding Data.IsSelf}" Focused="{Binding IsKeyboardFocusWithin, ElementName=Row}"
           PreviewMouseRightButtonUp="OnRowRightClick" PreviewKeyDown="OnRowKeyDown" ToolTip="{Binding Data.Tooltip}">
-        <Grid Margin="12,6" TextElement.Foreground="{DynamicResource YaacText}">
+        <Grid TextElement.Foreground="{DynamicResource YaacText}">
+          <Button x:Name="OpenRow" Style="{StaticResource AgentsLink}" Click="OpenAgent" Padding="0"
+                  HorizontalContentAlignment="Stretch" IsEnabled="{Binding Data.CanOpen}"
+                  AutomationProperties.Name="{Binding Data.Title}" AutomationProperties.HelpText="{Binding Data.Tooltip}">
+            <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent"/></ControlTemplate></Button.Template>
+          </Button>
+          <Grid Margin="12,6">
           <Grid.RowDefinitions>
             <RowDefinition Height="{DynamicResource Design.type.rowTitle.line.grid}"/>
             <RowDefinition Height="{DynamicResource Design.type.ui.line.grid}"/>
             <RowDefinition Height="{DynamicResource Design.type.caption.line.grid}"/>
           </Grid.RowDefinitions>
-          <Button x:Name="OpenRow" Grid.RowSpan="3" Style="{StaticResource AgentsLink}" Click="OpenAgent" Padding="0"
-                  HorizontalContentAlignment="Stretch" IsEnabled="{Binding Data.CanOpen}" AutomationProperties.Name="{Binding Data.Title}">
-            <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent"/></ControlTemplate></Button.Template>
-          </Button>
           <Grid IsHitTestVisible="False">
             <Grid.ColumnDefinitions>
               <ColumnDefinition Width="24"/><ColumnDefinition/><ColumnDefinition Width="Auto"/>
@@ -138,7 +140,7 @@
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
             <TextBlock x:Name="Title" Grid.Column="1" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}" FontWeight="Normal"
                        TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
-            <TextBlock x:Name="MarkWord" Grid.Column="3" Margin="0,0,8,0" Text="{Binding Data.MarkLabel}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
+            <TextBlock x:Name="MarkWord" Grid.Column="3" Margin="0,0,8,0" Text="{Binding Data.MarkLabel}" Style="{StaticResource AgentsMeta}"/>
             <Ellipse Grid.Column="2" x:Name="UnreadDot" Width="{DynamicResource Design.row.unreadDot}"
                      Height="{DynamicResource Design.row.unreadDot}" Fill="{DynamicResource YaacUnseen}" Margin="8,0,8,0"
                      Visibility="{Binding Data.Unseen, Converter={StaticResource AgentsVisible}}"/>
@@ -172,6 +174,7 @@
             <TextBlock preview:OptionalMetadata.DropPriority="2" Text="{Binding Data.Model}"/>
             <TextBlock preview:OptionalMetadata.DropPriority="3" Text="{Binding Data.Target}"/>
           </preview:OptionalMetadata>
+          </Grid>
         </Grid>
       </preview:InteractionSurface>
       <DataTemplate.Triggers>

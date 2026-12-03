@@ -51,7 +51,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
         return json!({ "visible": false, "threadId": thread.address() });
     };
     let now = app.now();
-    let docked = app.ui.panel == PanelMode::Docked || app.ui.pr_more_force.is_some();
+    let docked = app.ui.panel == PanelMode::Docked;
     let card_groups = agents::card_groups(&panel);
     if let Some(ctx) = ctx {
         if docked {
