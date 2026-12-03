@@ -387,7 +387,7 @@ public partial class ComposerView
             actions = actions.Append(new ComposerAction("", trigger.Footer, false, false, "", false, [], Section: true));
 
         Reconcile<OptionMenuItem, ComposerAction>(
-            owner.Items, actions, action => action.Id, CreateMenuItem,
+            owner.Items, actions, action => action.Section ? $"section:{action.Id}" : $"choice:{action.Id}", CreateMenuItem,
             (item, action) =>
             {
                 var isSame = item.Option == action;
