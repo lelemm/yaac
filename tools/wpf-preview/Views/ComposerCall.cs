@@ -6,7 +6,6 @@ namespace Yaac.WpfPreview.Views;
 
 public partial class ComposerView
 {
-    private string callAvailabilityHint = "";
     private bool callOffered;
 
     private void RenderCall(JsonElement call)
@@ -18,8 +17,6 @@ public partial class ComposerView
 
         var consent = Field(desktop, "consent").String();
         var error = Field(desktop, "error").String();
-        callAvailabilityHint = Field(desktop, "reason").String();
-        ShowHint();
         var status = Field(desktop, "status").String();
         var clock = Field(desktop, "clock").String();
         if (clock.Length > 0)

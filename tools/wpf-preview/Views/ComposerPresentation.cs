@@ -18,7 +18,7 @@ public partial class ComposerView
 
     private sealed record ComposerAction(
         string Id, string Label, bool Enabled, bool Checked, string Detail, bool Warn, ComposerAction[] Children,
-        string Prefix = "", string Value = "", string Trailing = "", string Footer = "", string Tone = "",
+        string Prefix = "", string Value = "", string Trailing = "", string Footer = "", string Tone = "", string AnchorId = "",
         bool Section = false, bool Default = false, bool Image = false, bool Inspectable = false);
 
     private sealed class OptionButton : Button
@@ -60,6 +60,7 @@ public partial class ComposerView
             Field(value, "trailing").String(),
             Field(value, "footer").String(),
             Field(value, "tone").String(),
+            Field(value, "anchorId").String(),
             Field(value, "section").ComposerFlag(),
             Field(value, "default").ComposerFlag(),
             Field(value, "image").ComposerFlag(),
@@ -140,6 +141,7 @@ public partial class ComposerView
     private void FormatDraftSelector(OptionButton button, ComposerAction action)
     {
         button.Style = (Style)FindResource("ComposerDraftSelector");
+        button.Padding = new Thickness(0, 0, InteractionSurface.Metric("control.padXSmall"), 0);
         var face = new DockPanel { IsHitTestVisible = false };
         var separator = new TextBlock { Text = " · " };
         separator.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
@@ -174,9 +176,10 @@ public partial class ComposerView
         var selectorTail = InteractionSurface.Metric("space.xs");
         var percent = Field(view, "contextPercent");
         var hasPercent = percent.ValueKind == JsonValueKind.Number && percent.TryGetDouble(out _);
-        ContextMeter.Margin = new Thickness(selectors.Length > 0 ? gap - selectorTail : 0, 0, 0, 0);
+        ContextSlot.Margin = new Thickness(selectors.Length > 0 ? gap - selectorTail : 0, 0, 0, 0);
         ForkActions.Margin = new Thickness(hasPercent ? gap : selectors.Length > 0 ? gap - selectorTail : 0, 0, 0, 0);
-        ContextMeter.Visibility = VisibleWhen(hasPercent);
+        ContextSlot.Visibility = VisibleWhen(hasPercent);
+        TerminalToggle.Margin = new Thickness(actions.Length > 0 || hasPercent ? InteractionSurface.Metric("space.s") : 0, 0, 0, 0);
         if (hasPercent)
         {
             ContextProgress.Value = Math.Clamp(percent.GetDouble(), 0, 100);
@@ -184,6 +187,17 @@ public partial class ComposerView
         }
         DisplayText(ControlNote, Field(view, "note").String());
         ControlActions.Visibility = VisibleWhen(actions.Length > 0 || hasPercent || ControlNote.Visibility == Visibility.Visible || TerminalToggle.Visibility == Visibility.Visible);
+    }
+
+    internal Rect OccupiedControlBounds()
+    {
+        var right = 0d;
+        foreach (var child in ControlActions.Children.OfType<FrameworkElement>().Where(child => child.IsVisible))
+        {
+            var bounds = child.TransformToAncestor(ControlActions).TransformBounds(new Rect(child.RenderSize));
+            right = Math.Max(right, bounds.Right);
+        }
+        return new Rect(0, 0, right, ControlActions.ActualHeight);
     }
 
     private void RenderActions(Panel panel, ComposerAction[] actions, bool available = true, bool anchorControls = false)
@@ -358,7 +372,7 @@ public partial class ComposerView
         {
             var inDraftHeader = draftSelectorsInHeader && button.Parent == ProjectActions;
             button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: !inDraftHeader);
-            if (button.Option?.Id == "model")
+            if (button.Option?.Id is "model" or "project")
             {
                 menu.SetResourceReference(WidthProperty, "Design.menu.width");
                 menu.SetResourceReference(MinWidthProperty, "Design.menu.width");
@@ -399,8 +413,9 @@ public partial class ComposerView
                     return;
                 item.Style = (Style)FindResource(action.Section ? "ComposerMenuSection" : "ComposerMenuItem");
                 var model = trigger.Id == "model" && !action.Section;
-                item.Header = model ? ModelMenuFace(action) : action.Label;
-                item.InputGestureText = action.Section ? action.Detail : model ? "" : action.Trailing;
+                item.Header = model ? ModelMenuFace(action)
+                    : action.Section && action.Detail.Length > 0 ? $"{action.Label} · {action.Detail}" : action.Label;
+                item.InputGestureText = action.Section || model ? "" : action.Trailing;
                 item.Focusable = !action.Section;
                 item.IsEnabled = action.Enabled;
                 item.IsChecked = action.Checked;
@@ -412,7 +427,8 @@ public partial class ComposerView
                 AutomationProperties.SetName(item, action.Label);
                 AutomationProperties.SetItemStatus(item, action.Checked ? "Current" : "");
                 AutomationProperties.SetHelpText(item, detail);
-                AutomationProperties.SetAutomationId(item, action.Section ? "" : "live.menu.item." + action.Id);
+                var anchor = action.AnchorId.Length > 0 ? action.AnchorId : action.Id;
+                AutomationProperties.SetAutomationId(item, action.Section ? "" : "live.menu.item." + anchor);
             });
     }
 
