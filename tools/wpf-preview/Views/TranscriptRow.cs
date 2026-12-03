@@ -113,13 +113,12 @@ internal sealed class TranscriptRow : INotifyPropertyChanged
     public Thickness Spacing { get; private set; }
     public bool IsActivity => Kind is "activity" or "worked" or "changes" or "call" or "tool";
 
-    public bool SetSpacing(TranscriptRow? prior, bool last)
+    public bool SetSpacing(TranscriptRow? prior)
     {
         var gap = prior is null || (IsActivity && prior.IsActivity && Data.Value("turnId").Text() == prior.Data.Value("turnId").Text()) ? 0 :
             InteractionSurface.Metric(Kind == "user" || prior.Kind == "user" ? "space.sectionGap" : "space.panelInset");
-        var tail = last ? InteractionSurface.Metric(Kind == "user" ? "space.sectionGap" : "space.panelInset") : 0;
-        if (Spacing.Top == gap && Spacing.Bottom == tail) return false;
-        Spacing = new Thickness(0, gap, 0, tail);
+        if (Spacing.Top == gap) return false;
+        Spacing = new Thickness(0, gap, 0, 0);
         Revision++;
         PropertyChanged?.Invoke(this, new(nameof(Spacing)));
         return true;

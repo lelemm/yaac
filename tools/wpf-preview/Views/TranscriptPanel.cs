@@ -56,20 +56,25 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         // and the saved reading position refer to the painted row below that margin.
         var anchorTop = requestedRow is null ? firstTop : requestedTop - requestedRow.Spacing.Top;
         var offset = requestedOffset ?? VerticalOffset;
+        // History paging and streaming change which kind of item is last. Keep
+        // the same trailing room in scroll coordinates across those transitions.
+        var tail = rows.Length == 0 ? 0 : InteractionSurface.Metric("space.sectionGap");
+        double extent = 0;
         requestedOffset = null;
 
         void RefreshTops()
         {
             for (var i = 0; i < rows.Length; i++)
                 tops[i + 1] = tops[i] + Estimate(rows[i], width);
+            extent = tops[^1] + tail;
             if (stickToEnd)
-                offset = tops[^1] - viewport;
+                offset = extent - viewport;
             else if (anchorIndex >= 0)
             {
                 var height = tops[anchorIndex + 1] - tops[anchorIndex];
                 offset = tops[anchorIndex] - Math.Max(anchorTop, 1 - height);
             }
-            offset = Math.Clamp(offset, 0, Math.Max(0, tops[^1] - viewport));
+            offset = Math.Clamp(offset, 0, Math.Max(0, extent - viewport));
         }
 
         // A clipped row can be much taller than its estimate, especially after rewrapping.
@@ -117,9 +122,9 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
             firstVisible = null;
         }
 
-        var changed = ExtentHeight != tops[^1] || ViewportHeight != viewport || VerticalOffset != offset
+        var changed = ExtentHeight != extent || ViewportHeight != viewport || VerticalOffset != offset
             || ViewportWidth != width;
-        ExtentHeight = tops[^1];
+        ExtentHeight = extent;
         ViewportHeight = viewport;
         ViewportWidth = width;
         VerticalOffset = offset;

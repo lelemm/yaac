@@ -239,7 +239,7 @@ public partial class TranscriptView : UserControl
         for (var i = 0; i < next.Count; i++)
         {
             var item = next[i];
-            dataChanged |= item.SetSpacing(i == 0 ? null : next[i - 1], i == next.Count - 1);
+            dataChanged |= item.SetSpacing(i == 0 ? null : next[i - 1]);
             if (i < items.Count && ReferenceEquals(items[i], item))
                 continue;
             if (added.Contains(item))
