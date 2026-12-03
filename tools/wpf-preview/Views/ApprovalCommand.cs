@@ -25,7 +25,9 @@ internal sealed class ApprovalCommand : Border
         text.SetTypography("mono");
 
         var copy = TranscriptText.CopyButton(() => Command, "Copy command");
+        copy.Foreground = TranscriptColors.Muted;
         var disclosure = TranscriptText.SmallButton("Show full command");
+        disclosure.Foreground = TranscriptColors.Muted;
         preview = new CommandPreview(text, copy, disclosure, () => state.Expanded.GetValueOrDefault(key));
         preview.Children.Add(text);
         preview.Children.Add(copy);
@@ -55,15 +57,16 @@ internal sealed class ApprovalCommand : Border
         {
             copy.Measure(available);
             var copyReserve = copy.DesiredSize.Width + InteractionSurface.Metric("space.s");
-            text.Measure(new Size(Math.Max(0, available.Width - copyReserve), double.PositiveInfinity));
+            var textWidth = Math.Max(0, available.Width - copyReserve);
+            text.Measure(new Size(textWidth, double.PositiveInfinity));
             var open = expanded();
             var lineHeight = InteractionSurface.Metric("type.mono.line");
             var lines = (int)Math.Round(text.DesiredSize.Height / lineHeight);
             textHeight = open ? text.DesiredSize.Height : Math.Min(3 * lineHeight, text.DesiredSize.Height);
             disclosure.Visibility = lines > 3 ? Visibility.Visible : Visibility.Collapsed;
-            disclosure.Content = open ? "Hide command" : $"Show all {lines} lines";
-            disclosure.Measure(available);
-            return new Size(Math.Max(text.DesiredSize.Width + copyReserve, disclosure.DesiredSize.Width),
+            disclosure.Content = open ? "Show fewer lines" : $"Show all {lines} lines";
+            disclosure.Measure(new Size(textWidth, available.Height));
+            return new Size(Math.Max(text.DesiredSize.Width, disclosure.DesiredSize.Width) + copyReserve,
                 Math.Max(lineHeight, textHeight) + disclosure.DesiredSize.Height);
         }
 
@@ -80,7 +83,7 @@ internal sealed class ApprovalCommand : Border
             // Center the small button on the first line, using two DIP of the plate's padding.
             copy.Arrange(new Rect(finalSize.Width - copyWidth, (lineHeight - copyHeight) / 2, copyWidth, copyHeight));
             var disclosureSize = disclosure.DesiredSize;
-            disclosure.Arrange(new Rect(new Point(finalSize.Width - disclosureSize.Width, Math.Max(lineHeight, textHeight)),
+            disclosure.Arrange(new Rect(new Point(textWidth - disclosureSize.Width, Math.Max(lineHeight, textHeight)),
                 disclosureSize));
             return finalSize;
         }

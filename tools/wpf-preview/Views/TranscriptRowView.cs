@@ -165,8 +165,9 @@ public sealed partial class TranscriptRowView : UserControl
             content.Children.Add(details);
         if (row.Kind == "approval")
         {
-            content.Children.Add(approvalMeta);
+            content.Children.Add(approvalExplanation);
             content.Children.Add(body);
+            content.Children.Add(approvalMeta);
         }
         content.Children.Add(attachments);
         content.Children.Add(questions);
@@ -193,6 +194,7 @@ public sealed partial class TranscriptRowView : UserControl
         escape = default;
         requestId = null;
         AutomationProperties.SetAutomationId(plate, "");
+        AutomationProperties.SetAutomationId(title, "");
         approvalMeta.Children.Clear();
         content.Children.Clear();
         diagram = null;
