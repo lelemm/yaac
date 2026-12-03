@@ -19,7 +19,6 @@ internal sealed class TranscriptText : ContentControl
 
     private readonly string key;
     private readonly TranscriptRowState state;
-    private readonly Func<string?> copyMessage;
     private TextBox? plain;
     private RichTextBox? rich;
     private readonly List<Piece> pieces = new();
@@ -39,11 +38,10 @@ internal sealed class TranscriptText : ContentControl
 
     private static readonly object CodePadding = new();
 
-    public TranscriptText(string key, TranscriptRowState state, Func<string?> copyMessage)
+    public TranscriptText(string key, TranscriptRowState state)
     {
         this.key = key;
         this.state = state;
-        this.copyMessage = copyMessage;
         Visibility = Visibility.Collapsed;
     }
 
@@ -443,37 +441,40 @@ internal sealed class TranscriptText : ContentControl
         box.MinHeight = 0;
         box.VerticalScrollBarVisibility = ScrollBarVisibility.Disabled;
         box.HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled;
-        var menu = new ContextMenu();
-        var selection = new MenuItem { Header = "Copy", Command = ApplicationCommands.Copy, CommandTarget = box };
-        var message = new MenuItem { Header = "Copy message" };
-        var code = new MenuItem { Header = "Copy code" };
-        string? codeText = null;
-        message.Click += (_, _) => Copy(copyMessage());
-        code.Click += (_, _) => Copy(codeText);
-        menu.Opened += (_, _) =>
+        // An explicit null disables WPF's stock editor menu. The transcript routes
+        // context input once at the list so a rich text child and its row share one menu.
+        box.ContextMenu = null;
+    }
+
+    internal System.Windows.Controls.Primitives.TextBoxBase? ContextEditor =>
+        Content as System.Windows.Controls.Primitives.TextBoxBase;
+
+    internal string? SelectedText() => Content switch
+    {
+        TextBox editor => editor.SelectedText,
+        RichTextBox editor => WithoutCodePadding(editor.Selection.Start, editor.Selection.End) ?? editor.Selection.Text,
+        _ => null,
+    };
+
+    internal (string Label, string Text)? CodeAt(Point? point, int? selectionOffset)
+    {
+        var source = ReferenceEquals(Content, plain) && mode is ("code" or "command") ? text : null;
+        if (Content is RichTextBox editor)
         {
-            message.Visibility = copyMessage() is null ? Visibility.Collapsed : Visibility.Visible;
-            codeText = ReferenceEquals(box, plain) && mode is ("code" or "command") ? text : null;
-            if (box is RichTextBox editor)
-            {
-                var position = Mouse.GetPosition(editor);
-                var pointer = editor.IsMouseOver ? editor.GetPositionFromPoint(position, snapToText: true)
-                    : editor.Selection.Start;
-                codeText = pointer?.Paragraph?.Tag as string;
-            }
-            code.Header = mode switch
-            {
-                "diff" => "Copy diff",
-                "commandPreview" => "Copy command",
-                "terminal" => "Copy output",
-                _ => "Copy code",
-            };
-            code.Visibility = codeText is null ? Visibility.Collapsed : Visibility.Visible;
+            var pointer = point is { } position
+                ? editor.GetPositionFromPoint(TranslatePoint(position, editor), snapToText: true)
+                : selectionOffset is { } offset ? PositionAt(editor, offset) : editor.Selection.Start;
+            source = pointer?.Paragraph?.Tag as string;
+        }
+        if (source is null) return null;
+        var label = mode switch
+        {
+            "diff" => "Copy diff",
+            "commandPreview" => "Copy command",
+            "terminal" => "Copy output",
+            _ => "Copy code",
         };
-        menu.Items.Add(selection);
-        menu.Items.Add(message);
-        menu.Items.Add(code);
-        box.ContextMenu = menu;
+        return (label, source);
     }
 
     internal static void Copy(string? value) => TryCopy(value);

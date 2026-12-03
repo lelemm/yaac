@@ -40,7 +40,7 @@ internal sealed class TranscriptActivity : StackPanel
     private bool groupOpen;
     private string mark = "";
 
-    public TranscriptActivity(TranscriptRowState state, Func<string?> copy, Action<JsonElement> open,
+    public TranscriptActivity(TranscriptRowState state, Action<JsonElement> open,
         FrameworkElement details, Action showDetails, bool call)
     {
         this.state = state;
@@ -95,8 +95,8 @@ internal sealed class TranscriptActivity : StackPanel
         expandedArea.Children.Add(guide);
         expandedArea.Children.Add(expanded);
         expanded.Children.Add(peers);
-        message = new TranscriptText("call-message", state, copy) { Foreground = TranscriptColors.Text };
-        result = new TranscriptText("call-result", state, copy) { Foreground = TranscriptColors.Text };
+        message = new TranscriptText("call-message", state) { Foreground = TranscriptColors.Text };
+        result = new TranscriptText("call-result", state) { Foreground = TranscriptColors.Text };
         expanded.Children.Add(message);
         expanded.Children.Add(receipt);
         expanded.Children.Add(resultLabel);
