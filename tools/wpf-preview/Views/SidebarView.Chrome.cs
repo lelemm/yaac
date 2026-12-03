@@ -175,7 +175,8 @@ public partial class SidebarView
         var counts = new StackPanel { Orientation = Orientation.Horizontal };
         foreach (string count in statusData.Text("counts").Split(' ', StringSplitOptions.RemoveEmptyEntries))
         {
-            var label = ChromeCaption(count);
+            var label = new DirectionCount { Count = count };
+            label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
             label.Margin = new Thickness(UsageMeter.Metric("glyphGap", "space.xs"), 0, 0, 0);
             counts.Children.Add(label);
         }
@@ -202,7 +203,15 @@ public partial class SidebarView
         if (sender is not Button anchor) return;
         var menu = new ContextMenu();
         var lines = new StackPanel { Margin = new Thickness(12, 4, 12, 8), MaxWidth = 440 };
-        lines.Children.Add(ChromeCaption(statusData.Text("detail")));
+        string counts = statusData.Text("counts");
+        if (counts.Length > 0 && !counts.Contains('↓')) counts += " ↓0";
+        var hub = new DockPanel();
+        var sync = ChromeCaption(counts);
+        sync.Margin = new Thickness(8, 0, 0, 0);
+        DockPanel.SetDock(sync, Dock.Right);
+        hub.Children.Add(sync);
+        hub.Children.Add(ChromeCaption(statusData.Text("detail").Split(" · ", 2)[0]));
+        lines.Children.Add(hub);
         foreach (var target in statusData.Get("targets").Items())
             lines.Children.Add(ChromeCaption(target.GetString() ?? ""));
         foreach (var account in usageData.Items())
@@ -243,7 +252,9 @@ public partial class SidebarView
 
     private static TextBlock ChromeCaption(string text)
     {
-        var label = new TextBlock { Text = text, VerticalAlignment = VerticalAlignment.Center, TextWrapping = TextWrapping.Wrap };
+        var label = SymbolText.Label(text);
+        label.VerticalAlignment = VerticalAlignment.Center;
+        label.TextWrapping = TextWrapping.Wrap;
         label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
         label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
         return label;

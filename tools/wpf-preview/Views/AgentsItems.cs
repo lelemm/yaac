@@ -274,19 +274,17 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
         return new(identity, id, raw, data, actions);
 
         string Part(string kind, char sign) => projection.Available ?
-            PrefixSpace(projection.GitPart(kind)) : WithArrow(git.CountText(kind), sign);
-
-        static string PrefixSpace(string text) => text.Length == 0 ? "" : " " + text;
+            projection.GitPart(kind) : WithSign(git.CountText(kind), sign);
     }
 
     private static string Joined(string delimiter, params string[] values) =>
         string.Join(delimiter, values.Where(value => !string.IsNullOrWhiteSpace(value)));
 
-    private static string WithArrow(string text, char arrow)
+    private static string WithSign(string text, char sign)
     {
         if (text == "")
             return "";
-        return text.StartsWith(arrow) ? $" {text}" : $" {arrow}{text}";
+        return text.StartsWith(sign) ? text : sign + text;
     }
 
     private static readonly Dictionary<string, Geometry> Logos = new(StringComparer.Ordinal);

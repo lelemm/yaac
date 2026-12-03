@@ -799,7 +799,7 @@ public partial class SidebarView : UserControl
                 item.Visibility = VisibilityOf(choice is not null);
                 if (choice is null)
                     return;
-                item.Header = choice.Label.Replace("_", "__");
+                SymbolText.SetMenuHeader(item, choice.Label);
                 item.IsEnabled = choice.Enabled;
                 item.IsCheckable = choice.Checked.HasValue;
                 item.IsChecked = choice.Checked.GetValueOrDefault();

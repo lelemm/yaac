@@ -243,16 +243,17 @@
                   <preview:IconGlyph DockPanel.Dock="Left" Symbol="branch" Width="12" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"/>
                   <TextBlock Text="{Binding State.Branch}" ToolTip="{Binding State.Branch}" Style="{StaticResource SidebarQuietLabel}"/>
                 </DockPanel>
-                <StackPanel preview:OptionalMetadata.DropPriority="{Binding State.GitPriority}" Orientation="Horizontal">
+                <preview:OptionalMetadata preview:OptionalMetadata.DropPriority="{Binding State.GitPriority}" Gap="4"
+                                          TextElement.Foreground="{DynamicResource YaacMuted}">
                   <TextBlock Text="{Binding State.Added}" Foreground="{DynamicResource YaacSuccess}" ToolTip="Files added"
-                             Style="{StaticResource SidebarOptionalLabel}" />
+                             Style="{StaticResource SidebarOptionalLabel}" Margin="0" />
                   <TextBlock Text="{Binding State.Modified}" Foreground="{DynamicResource YaacWarning}" ToolTip="Files modified"
-                             Style="{StaticResource SidebarOptionalLabel}" />
+                             Style="{StaticResource SidebarOptionalLabel}" Margin="0" />
                   <TextBlock Text="{Binding State.Deleted}" Foreground="{DynamicResource YaacFailure}" ToolTip="Files deleted"
-                             Style="{StaticResource SidebarOptionalLabel}" />
-                  <TextBlock Text="{Binding State.Ahead}" ToolTip="Commits ahead" Style="{StaticResource SidebarOptionalLabel}" />
-                  <TextBlock Text="{Binding State.Behind}" ToolTip="Commits behind" Style="{StaticResource SidebarOptionalLabel}" />
-                </StackPanel>
+                             Style="{StaticResource SidebarOptionalLabel}" Margin="0" />
+                  <preview:DirectionCount Count="{Binding State.Ahead}" ToolTip="Commits ahead" />
+                  <preview:DirectionCount Count="{Binding State.Behind}" ToolTip="Commits behind" />
+                </preview:OptionalMetadata>
                 <local:PullRequestBadge Part="Number" FontWeight="Bold" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
                                         preview:OptionalMetadata.DropPriority="{Binding State.PrPriority}"
                                         Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" />
