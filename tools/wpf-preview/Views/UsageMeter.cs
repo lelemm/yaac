@@ -16,7 +16,7 @@ internal static class UsageMeter
         {
             Orientation = Orientation.Horizontal,
             VerticalAlignment = VerticalAlignment.Center,
-            Margin = compact ? new Thickness(0, 4, 0, 0) : new Thickness(0, 0, 4, 0),
+            Margin = compact ? new Thickness(0, 4, 0, 0) : new Thickness(0, 0, 2, 0),
             Opacity = account.Flag("stale") ? .55 : 1,
         };
         if (!compact)
@@ -28,24 +28,25 @@ internal static class UsageMeter
                 : new IconGlyph { Symbol = "person", FontSize = 12, Foreground = ink };
             mark.Width = 12;
             mark.VerticalAlignment = VerticalAlignment.Center;
-            mark.Margin = new Thickness(0, 0, 4, 0);
+            mark.Margin = new Thickness(0, 0, 2, 0);
             meter.Children.Add(mark);
         }
 
         Brush accent = BrushFrom(account.Text("color"));
-        foreach (var segment in bar.Get("segments").Items())
+        var segments = bar.Get("segments").Items().ToArray();
+        for (int i = 0; i < segments.Length; i++)
         {
-            var fill = segment.GetDouble();
+            var fill = segments[i].GetDouble();
             meter.Children.Add(new Border
             {
-                Width = compact ? 4 : 2, Height = 4, CornerRadius = new CornerRadius(1), Margin = new Thickness(0, 0, 1, 0),
+                Width = compact ? 4 : 2, Height = 4, CornerRadius = new CornerRadius(1), Margin = new Thickness(0, 0, i + 1 == segments.Length ? 0 : 1, 0),
                 VerticalAlignment = VerticalAlignment.Center, Background = fill == 0 ? Palette.Brush("YaacMuted") : accent,
                 Opacity = fill == 0 ? .22 : fill,
             });
         }
         if (!compact && bar.Flag("near"))
         {
-            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(4, 0, 0, 0) };
+            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(2, 0, 0, 0) };
             label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
             label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
             meter.Children.Add(label);

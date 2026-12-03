@@ -340,6 +340,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             json!({
                 "label": h.left, "count": s.count, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| if h.retry { "offline" } else { s.as_str() }),
                 "tone": h.connection.as_ref().map(|(mark, _)| tone(*mark)), "temporary": h.temporary,
+                "detail": h.connection.as_ref().map(|(_, details)| details),
                 "olderDaemon": h.older_daemon, "toggle": toggle, "primary": retry, "actions": actions,
             })
         });

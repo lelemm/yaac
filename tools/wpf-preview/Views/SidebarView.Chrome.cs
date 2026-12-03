@@ -198,21 +198,21 @@ public partial class SidebarView
             menu.Items.Add(update);
         }
         if (CreateHubMenu() is { } hubsMenu)
-            menu.Items.Add(hubsMenu);
+            AddLink("Switch hub", hubsMenu);
         if (ScenesMenu is { } scenes)
+            AddLink("Play the story", scenes);
+
+        void AddLink(string label, ContextMenu destination)
         {
-            var play = new MenuItem { Header = "Play the story" };
-            var entries = scenes.Items.Cast<object>().ToArray();
-            scenes.Items.Clear();
-            foreach (var item in entries) play.Items.Add(item);
-            menu.Items.Add(play);
-            menu.Closed += (_, _) =>
+            var link = new MenuItem { Header = label };
+            link.Click += (_, _) =>
             {
-                var children = play.Items.Cast<object>().ToArray();
-                play.Items.Clear();
-                foreach (var child in children) scenes.Items.Add(child);
+                menu.IsOpen = false;
+                Dispatcher.InvokeAsync(() => OpenChromeMenu(destination, anchor, PlacementMode.Top), DispatcherPriority.Input);
             };
+            menu.Items.Add(link);
         }
+
         OpenChromeMenu(menu, anchor, PlacementMode.Top);
     }
 
