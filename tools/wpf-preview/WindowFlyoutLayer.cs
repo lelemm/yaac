@@ -73,6 +73,12 @@ public sealed class WindowFlyoutLayer : Panel
         return true;
     }
 
+    internal void DismissAll(bool restoreFocus = false)
+    {
+        if (Children.Count > 0)
+            Hide((WindowFlyout)Children[0], restoreFocus);
+    }
+
     private void OutsidePress(object sender, MouseButtonEventArgs e)
     {
         if (e.OriginalSource is not DependencyObject source) return;
@@ -103,7 +109,7 @@ public sealed class WindowFlyoutLayer : Panel
         {
             if (!ReferenceEquals(owner, sender)) return;
             if (IsKeyboardFocusWithin) Keyboard.ClearFocus();
-            while (Top is { } top) Hide(top, false);
+            DismissAll();
         }));
     }
 }

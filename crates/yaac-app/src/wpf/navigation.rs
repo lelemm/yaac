@@ -6,22 +6,49 @@ pub(super) fn command_view(app: &YaacApp) -> Value {
     let Some(ui) = &app.ui.commander else {
         return Value::Null;
     };
+    let step = ui.step.map(|(cmd, _)| commands::def_of(cmd));
+    let model = if ui.step.is_some_and(|(_, kind)| kind == commands::StepKind::Model) {
+        commander::with_ctx(app, ui.card(app), |ctx| commands::control_row(ctx).and_then(|row| row.model))
+    } else {
+        None
+    };
     let rows = commander::rows(app, ui).into_iter().enumerate().map(|(index, row)| match row {
         Row::Cmd(row) => {
-            let detail = match row.avail { Avail::Disabled(ref why) => Some(why), _ => None };
+            let def = commands::def_of(row.cmd);
+            let detail = match row.avail { Avail::Disabled(ref why) => why, _ => def.explain };
             json!({
-                "id": commands::def_of(row.cmd).id, "label": row.name, "detail": detail,
+                "id": def.id, "label": row.name, "detail": detail,
                 "enabled": row.avail.enabled(), "checked": row.checked,
                 "heading": row.heading, "key": app.ui.bindings.label(row.cmd),
             })
         }
-        Row::Step(row) => json!({
-            "id": index.to_string(), "label": row.label, "detail": row.reason.as_ref().or(row.detail.as_ref()),
-            "enabled": row.reason.is_none(), "checked": row.current,
-        }),
+        Row::Step(row) => {
+            let mut detail = row.reason.clone().or(row.detail);
+            let mut anchor = None;
+            let mut default = false;
+            if let commands::StepValue::Model(instance, model_id) = &row.value {
+                anchor = Some(format!("model:[{instance},{model_id}]"));
+                if let Some(group) = model.as_ref().and_then(|m| m.groups.iter().find(|g| &g.instance == instance))
+                    && let Some(entry) = group.models.iter().find(|m| &m.id == model_id)
+                {
+                    default = entry.is_default;
+                    if row.reason.is_none() {
+                        detail = Some(match &entry.effort_range {
+                            Some(effort) => format!("{} · {effort}", group.name),
+                            None => group.name.clone(),
+                        });
+                    }
+                }
+            }
+            json!({
+                "id": index.to_string(), "anchorId": anchor, "label": row.label, "detail": detail,
+                "enabled": row.reason.is_none(), "checked": row.current, "default": default,
+            })
+        }
     }).collect::<Vec<_>>();
     json!({
-        "rows": rows, "query": ui.query, "step": ui.step.map(|(cmd, _)| commands::def_of(cmd).id),
+        "rows": rows, "query": ui.query, "step": step.map(|def| def.id),
+        "stepLabel": step.map(|def| def.name.trim_end_matches('…')),
     })
 }
 
