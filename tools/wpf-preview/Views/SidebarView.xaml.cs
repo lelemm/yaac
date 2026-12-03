@@ -880,7 +880,9 @@ public partial class SidebarView : UserControl
         SelectionBar.Visibility = VisibilityOf(hasSelection || showNotice);
         var actions = hasSelection ? bulk.Items : notice.Items;
         var buttons = Buttons(actions).Where(action => action.Id != LocalClear.Id && !action.Id.EndsWith(".dismiss", StringComparison.Ordinal)).ToArray();
-        var inline = buttons.Where(action => action.Children.Count == 0).Take(2).ToArray();
+        var inline = buttons.Where(action => action.Children.Count == 0).Take(2)
+            .Select(action => hasSelection ? action with { Label = action.Label.TrimEnd('…') } : action)
+            .ToArray();
         if (SelectionActions.ItemsSource is not IEnumerable<SidebarAction> old || !old.SequenceEqual(inline))
             SelectionActions.ItemsSource = inline;
         SelectionLabel.Text = hasSelection ? $"{selected.Count} selected" : noticeLabel;
@@ -888,7 +890,14 @@ public partial class SidebarView : UserControl
         ClearSelection.Visibility = VisibilityOf(hasSelection || showNotice);
         ClearSelection.ToolTip = hasSelection ? "Clear selection (Esc)" : "Dismiss";
         System.Windows.Automation.AutomationProperties.SetName(ClearSelection, hasSelection ? "Clear selection" : "Dismiss");
-        MoreBulkActions.Visibility = VisibilityOf(buttons.Length > inline.Length);
+        MoreBulkActions.Visibility = VisibilityOf(!hasSelection && buttons.Length > inline.Length);
+        DockPanel.SetDock(SelectionActions, hasSelection ? Dock.Left : Dock.Right);
+        int desiredLabelIndex = hasSelection ? 2 : 3;
+        if (SelectionContent.Children.IndexOf(SelectionLabel) != desiredLabelIndex)
+        {
+            SelectionContent.Children.Remove(SelectionLabel);
+            SelectionContent.Children.Insert(desiredLabelIndex, SelectionLabel);
+        }
     }
 
     private void OnBarAction(object sender, RoutedEventArgs e)
@@ -935,6 +944,15 @@ public partial class SidebarView : UserControl
     {
         if (sender is Button { DataContext: SidebarItem row } button)
             OpenItemMenu(row, button, PlacementMode.Bottom);
+    }
+
+    private void OnHeaderSurfaceClick(object sender, MouseButtonEventArgs e)
+    {
+        if (sender is not FrameworkElement { DataContext: SidebarItem { State.Toggle.Enabled: true } item }
+            || e.OriginalSource is not DependencyObject source || Ancestor<Button>(source) is not null)
+            return;
+        InvokeAction(item.State.Toggle, [], item.SectionId);
+        e.Handled = true;
     }
 
     private void OnHeaderToggle(object sender, RoutedEventArgs e)

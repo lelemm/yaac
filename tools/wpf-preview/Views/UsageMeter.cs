@@ -16,19 +16,13 @@ internal static class UsageMeter
         {
             Orientation = Orientation.Horizontal,
             VerticalAlignment = VerticalAlignment.Center,
-            Margin = compact ? new Thickness(0, 4, 0, 0) : new Thickness(0, 0, 2, 0),
+            Margin = compact ? new Thickness(0, 4, 0, 0) : new Thickness(0, 0, 4, 0),
             Opacity = account.Flag("stale") ? .55 : 1,
         };
         if (!compact)
         {
-            var logo = AgentsRow.ReadLogo(account.Text("logo"));
-            Brush ink = BrushFrom(account.Text("logoColor"));
-            FrameworkElement mark = logo is not null
-                ? new Path { Data = logo, Fill = ink, Stretch = Stretch.Uniform, Height = 12 }
-                : new IconGlyph { Symbol = "person", FontSize = 12, Foreground = ink };
-            mark.Width = 12;
-            mark.VerticalAlignment = VerticalAlignment.Center;
-            mark.Margin = new Thickness(0, 0, 2, 0);
+            var mark = ProviderMark(account);
+            mark.Margin = new Thickness(0, 0, 4, 0);
             meter.Children.Add(mark);
         }
 
@@ -39,14 +33,14 @@ internal static class UsageMeter
             var fill = segments[i].GetDouble();
             meter.Children.Add(new Border
             {
-                Width = compact ? 4 : 2, Height = 4, CornerRadius = new CornerRadius(1), Margin = new Thickness(0, 0, i + 1 == segments.Length ? 0 : 1, 0),
+                Width = 4, Height = 4, CornerRadius = new CornerRadius(1), Margin = new Thickness(0, 0, i + 1 == segments.Length ? 0 : 1, 0),
                 VerticalAlignment = VerticalAlignment.Center, Background = fill == 0 ? Palette.Brush("YaacMuted") : accent,
                 Opacity = fill == 0 ? .22 : fill,
             });
         }
         if (!compact && bar.Flag("near"))
         {
-            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(2, 0, 0, 0) };
+            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(4, 0, 0, 0) };
             label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
             label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
             meter.Children.Add(label);
@@ -60,6 +54,31 @@ internal static class UsageMeter
             .SelectMany(account => account.Get("bars").Items().Select(bar => (Account: account, Bar: bar)))
             .GroupBy(item => item.Account.Text("label"))
             .Select(group => group.MaxBy(item => Used(item.Bar)));
+
+    internal static FrameworkElement RailBar(JsonElement account, JsonElement bar)
+    {
+        var cell = new StackPanel
+        {
+            Height = InteractionSurface.Metric("control.heightSmall"),
+            HorizontalAlignment = HorizontalAlignment.Center,
+        };
+        cell.Children.Add(ProviderMark(account));
+        cell.Children.Add(StatusBar(account, bar, true));
+        return cell;
+    }
+
+    private static FrameworkElement ProviderMark(JsonElement account)
+    {
+        double size = InteractionSurface.Metric("type.caption.size");
+        var logo = AgentsRow.ReadLogo(account.Text("logo"));
+        Brush ink = BrushFrom(account.Text("logoColor"));
+        FrameworkElement mark = logo is not null
+            ? new Path { Data = logo, Fill = ink, Stretch = Stretch.Uniform }
+            : new IconGlyph { Symbol = "person", FontSize = size, Foreground = ink };
+        mark.Width = mark.Height = size;
+        mark.VerticalAlignment = VerticalAlignment.Center;
+        return mark;
+    }
 
     internal static int Used(JsonElement bar) =>
         bar.Get("percent") is { ValueKind: JsonValueKind.Number } number ? number.GetInt32() : 0;

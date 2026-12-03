@@ -148,17 +148,21 @@ internal sealed class SidebarItemState
         Actions = SidebarAction.ReadList(value.Get("actions"));
         if (kind == SidebarItemKind.Header)
         {
-            Title = value.Text("label");
+            var header = value.Get("projection");
+            bool projected = header.ValueKind == JsonValueKind.Object;
+            Title = projected ? header.Text("name") : value.Text("label");
             Machine = value.Text("machine");
             Connection = value.Text("connection");
             Tone = value.Text("tone");
-            Detail = value.Text("detail");
-            Temporary = value.Flag("temporary");
-            OlderDaemon = value.Flag("olderDaemon");
+            Detail = projected ? header.Text("connectionDetail") : value.Text("detail");
+            GroupTarget = projected ? header.Text("target") :
+                Machine.Length > 0 && Connection.Length > 0 ? $"{Machine} · {Connection}" : Machine + Connection;
+            Temporary = projected ? header.Flag("temporary") : value.Flag("temporary");
+            OlderDaemon = projected ? header.Flag("older") : value.Flag("olderDaemon");
             Toggle = SidebarAction.Read(value.Get("toggle"));
             Primary = SidebarAction.Read(value.Get("primary"));
-            HeaderGlyph = Temporary ? "◌" : "";
-            if (Toggle is not null && value.Get("count") is { ValueKind: JsonValueKind.Number } count && count.GetInt32() > 0)
+            var groupCount = projected ? header.Get("count") : value.Get("count");
+            if (groupCount is { ValueKind: JsonValueKind.Number } count && count.GetInt32() > 0)
             {
                 string n = count.GetInt32().ToString();
                 if (Title.EndsWith(" · " + n, StringComparison.Ordinal)) Title = Title[..^(3 + n.Length)];
@@ -168,30 +172,35 @@ internal sealed class SidebarItemState
                     GroupCount = n;
                     GroupSign = collapsed ? "+" : "−";
                 }
-                else if (collapsed) Title += " · " + n;
+                else if (projected ? header.Flag("folded") : collapsed) Title += " · " + n;
             }
-            TemporaryGlyph = Toggle is not null && Temporary ? "◌" : "";
             return;
         }
 
-        Title = value.Text("title");
-        Right = value.Text("right");
-        Status = value.Text("status");
+        var projection = new ListRowProjection(value.Get("projection"));
+        var display = projection.View;
+        var lead = projection.Lead;
+        Title = projection.Available ? display.Text("title") : value.Text("title");
+        Right = projection.Available ? display.Text("trailing") : value.Text("right");
+        Status = projection.Available ? lead.Text("word") : value.Text("status");
         CopyId = value.Text("copyId");
-        Tone = value.Text("tone");
+        Tone = projection.Available ? lead.Text("mark") : value.Text("tone");
         Glyph = value.Text("glyph");
-        Fast = value.Flag("fast");
-        Ultrafast = value.Flag("ultrafast");
+        Fast = projection.Available ? lead.Flag("fast") : value.Flag("fast");
+        Ultrafast = projection.Available ? lead.Flag("ultrafast") : value.Flag("ultrafast");
         Detail = value.Text("detail");
         Selected = value.Flag("selected");
-        Unseen = value.Flag("unseen");
+        Unseen = projection.Available ? display.Flag("unread") : value.Flag("unseen");
         UnreadDot = value.Get("unreadDot").ValueKind != JsonValueKind.False;
-        RowPadding = new Thickness(value.Flag("child") ? 28 : 12, 6, 12, 6);
-        Muted = value.Flag("muted");
-        ReadOnly = value.Flag("readOnly");
-        Forked = value.Flag("forked");
+        ReadOnly = projection.Available ? display.Flag("locked") : value.Flag("readOnly");
+        RowPadding = new Thickness(value.Flag("child") || ReadOnly ? 28 : 12, 6, 12, 6);
+        Muted = projection.Available ? display.Flag("quiet") : value.Flag("muted");
+        Forked = projection.Available ? display.Flag("forked") : value.Flag("forked");
         Draggable = value.Flag("draggable");
-        Badge = PullRequestBadgeState.Read(value.Get("badge"));
+        Badge = !projection.Available || projection.Meta("pr").ValueKind == JsonValueKind.Object
+            ? PullRequestBadgeState.Read(value.Get("badge")) : null;
+        PrPriority = projection.DropPriority("pr", 2);
+        GitPriority = projection.DropPriority("git", 1);
         HarnessName = value.Text("providerName");
         HarnessLogo = AgentsRow.ReadLogo(value.Text("logo"));
         HarnessColor = value.Text("logoColor") is { Length: > 0 } harnessColor
@@ -211,7 +220,8 @@ internal sealed class SidebarItemState
         if (value.Get("line2") is not { ValueKind: JsonValueKind.Object } line)
             return;
         HasLine2 = true;
-        Provider = line.Text("provider");
+        var provider = projection.Meta("provider");
+        Provider = projection.Available ? provider.Text("name") : line.Text("provider");
         ProviderLogo = AgentsRow.ReadLogo(line.Text("logo"));
         ProviderLogoColor = line.Text("logoColor") is { Length: > 0 } color
             ? AgentsRow.ReadColor(color) : Palette.Brush("YaacMuted");
@@ -220,13 +230,13 @@ internal sealed class SidebarItemState
             HarnessLogo = ProviderLogo;
             HarnessColor = line.Text("logoColor") is { Length: > 0 } ? ProviderLogoColor : Palette.Brush("YaacText");
         }
-        Branch = line.Text("branch");
-        Added = Count(line, "added", "+");
-        Modified = Count(line, "modified", "~");
-        Deleted = Count(line, "deleted", "−");
-        Ahead = Count(line, "ahead", "↑");
-        Behind = Count(line, "behind", "↓");
-        Workers = Count(line, "workers", "");
+        Branch = projection.Available ? projection.Meta("branch").Text("name") : line.Text("branch");
+        Added = projection.Available ? projection.GitPart("added") : Count(line, "added", "+");
+        Modified = projection.Available ? projection.GitPart("modified") : Count(line, "modified", "~");
+        Deleted = projection.Available ? projection.GitPart("deleted") : Count(line, "deleted", "−");
+        Ahead = projection.Available ? projection.GitPart("ahead") : Count(line, "ahead", "↑");
+        Behind = projection.Available ? projection.GitPart("behind") : Count(line, "behind", "↓");
+        Workers = projection.Available ? Count(display.Get("metaTrailing"), "count", "") : Count(line, "workers", "");
     }
 
     public string ProviderInitial => string.IsNullOrWhiteSpace(Provider) ? "" : System.Globalization.StringInfo.GetNextTextElement(Provider).ToUpperInvariant();
@@ -249,17 +259,17 @@ internal sealed class SidebarItemState
     public string Connection { get; } = "";
     public bool Temporary { get; }
     public bool OlderDaemon { get; }
-    public string GroupTarget => Machine.Length > 0 && Connection.Length > 0 ? $"{Machine} · {Connection}" : Machine + Connection;
+    public string GroupTarget { get; } = "";
     public bool CountButton { get; }
     public string GroupSign { get; } = "";
     public string GroupCount { get; } = "";
-    public string HeaderGlyph { get; } = "";
-    public string TemporaryGlyph { get; } = "";
     public bool HasActions => Actions.Count > 0;
     public bool HasToggle => Toggle is not null;
     public SidebarAction? Toggle { get; }
     public SidebarAction? Primary { get; }
     public PullRequestBadgeState? Badge { get; }
+    public int PrPriority { get; }
+    public int GitPriority { get; }
     public string HarnessName { get; } = "";
     public Geometry? HarnessLogo { get; }
     public Brush? HarnessColor { get; }
@@ -280,7 +290,7 @@ internal sealed class SidebarItemState
     public string Behind { get; } = "";
     public string Workers { get; } = "";
 
-    public string MarkIcon => Tone switch
+    public string MarkIcon => ReadOnly ? "lock" : Tone switch
     {
         "needs" or "needs you" or "needsYou" => "needs-you",
         "waiting" or "background" or "paused" or "failed" or "done" => Tone,

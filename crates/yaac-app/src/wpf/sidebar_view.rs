@@ -309,7 +309,8 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
     let picked = app.ui.list_sel.in_order(&order);
     let group = |s: &Section, rail: bool| {
         let header = s.header.as_ref().map(|h| {
-            let toggle = (rail || crate::sidebar::can_toggle_section(app, s)).then(|| {
+            let projection = yaac_core::row_view::header(s, rail || crate::sidebar::can_toggle_section(app, s));
+            let toggle = projection.as_ref().is_some_and(|view| view.toggles).then(|| {
                 let label = format!("{} {}", if s.collapsed { "Expand" } else { "Collapse" }, h.left);
                 json!({ "id": "section.toggle", "label": label, "detail": label, "enabled": true })
             });
@@ -338,7 +339,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
                 actions.push(action("section.discovery", label, true));
             }
             json!({
-                "label": h.left, "count": s.count, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| if h.retry { "offline" } else { s.as_str() }),
+                "projection": projection, "label": h.left, "count": s.count, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| if h.retry { "offline" } else { s.as_str() }),
                 "tone": h.connection.as_ref().map(|(mark, _)| tone(*mark)), "temporary": h.temporary,
                 "detail": h.connection.as_ref().map(|(_, details)| details),
                 "olderDaemon": h.older_daemon, "toggle": toggle, "primary": retry, "actions": actions,
@@ -369,8 +370,9 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             let color = logo.and_then(|(_, color)| color)
                 .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
             let badge = pull_requests::badge(state, &r.key);
+            let projection = yaac_core::row_view::sidebar_row(state, s, r);
             json!({
-                "id": r.key.address(), "copyId": yaac_core::thread_menu::copy_id(state, &r.key),
+                "id": r.key.address(), "projection": projection, "copyId": yaac_core::thread_menu::copy_id(state, &r.key),
                 "title": r.title, "right": right, "status": display.mark.word(),
                 "tone": tone(display.mark), "detail": detail(state, &r.key, &display),
                 "selected": r.selected, "unseen": display.unseen, "readOnly": display.read_only,

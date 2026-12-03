@@ -31,8 +31,8 @@ public partial class MainWindow
         };
         RailHover.CustomPopupPlacementCallback = (popup, target, _) =>
         [
-            new(new Point(target.Width + 7, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
-            new(new Point(-popup.Width - 7, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
+            new(new Point(target.Width + 12, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
+            new(new Point(-popup.Width - 12, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
         ];
         railHoverTimer.Tick += (_, _) =>
         {
@@ -79,13 +79,15 @@ public partial class MainWindow
         railStatus = status.Snapshot();
         railUsage = usage.Snapshot();
         RailIndicators.Children.Clear();
-        RailIndicators.Children.Add(new IconGlyph
+        foreach (var (account, bar) in UsageMeter.Providers(usage))
+            RailIndicators.Children.Add(UsageMeter.RailBar(account, bar));
+        var hub = new Grid { Height = InteractionSurface.Metric("row.one") };
+        hub.Children.Add(new IconGlyph
         {
             Symbol = status.Flag("reachable") ? "connected" : "disconnected",
             Foreground = Palette.Brush("YaacMuted"),
         });
-        foreach (var (account, bar) in UsageMeter.Providers(usage))
-            RailIndicators.Children.Add(UsageMeter.StatusBar(account, bar, true));
+        RailIndicators.Children.Add(hub);
     }
 
     private async Task PrepareSideCaptureScene()
@@ -127,11 +129,14 @@ public partial class MainWindow
             if (header.ValueKind == JsonValueKind.Object)
             {
                 var heading = (Button)Place("header", id, () => CreateRailHeading(id));
-                var text = header.Text("label").Split(" · ", 2)[0];
-                var label = (TextBlock)heading.Content;
-                var count = header.Get("count");
-                label.Text = collapsed && count.ValueKind == JsonValueKind.Number && count.GetInt32() > 0
-                    ? $"{text} · {count.GetInt32()}" : text;
+                var projection = header.Get("projection");
+                var text = projection.ValueKind == JsonValueKind.Object
+                    ? projection.Text("name") : header.Text("label").Split(" · ", 2)[0];
+                var count = projection.ValueKind == JsonValueKind.Object ? projection.Get("count") : header.Get("count");
+                bool folded = projection.ValueKind == JsonValueKind.Object ? projection.Flag("folded") : collapsed;
+                if (heading.Content is TextBlock label && label is not IconGlyph)
+                    label.Text = folded && count.ValueKind == JsonValueKind.Number && count.GetInt32() > 0
+                        ? $"{text} · {count.GetInt32()}" : text;
                 heading.Margin = gap ? new Thickness(0, 8, 0, 0) : new Thickness();
                 gap = true;
                 heading.ToolTip = collapsed ? $"{text} (collapsed)" : text;
@@ -195,10 +200,20 @@ public partial class MainWindow
 
     private Button CreateRailHeading(string id)
     {
-        var label = new TextBlock { MaxWidth = 110, TextTrimming = TextTrimming.CharacterEllipsis };
+        TextBlock label;
+        if (id == "pinned")
+            label = new IconGlyph { Symbol = "pin" };
+        else
+        {
+            label = new TextBlock
+            {
+                MaxWidth = 110,
+                TextTrimming = TextTrimming.CharacterEllipsis,
+                LayoutTransform = new RotateTransform(-90),
+            };
+            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        }
         label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
-        label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
-        label.LayoutTransform = new RotateTransform(-90);
         var heading = new Button
         {
             Tag = "sidebar.group." + id,

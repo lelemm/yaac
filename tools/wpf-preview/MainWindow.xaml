@@ -140,45 +140,45 @@
             <RowDefinition Height="Auto" />
           </Grid.RowDefinitions>
           <StackPanel>
-            <Grid Height="{DynamicResource Design.shell.titlebar}">
-              <Button x:Name="RailExpand" Style="{StaticResource RailButton}" Click="SidebarClicked"
+            <TextBlock x:Name="RailWordmark" Text="Y" Height="{DynamicResource Design.shell.titlebar}"
+                       FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" HorizontalAlignment="Center" Padding="0,9,0,0" />
+            <Button x:Name="RailExpand" Style="{StaticResource RailButton}" Click="SidebarClicked"
                       VerticalAlignment="Center" AutomationProperties.Name="Expand sidebar"
                       ToolTip="Expand the sidebar (Ctrl+B)" shell:WindowChrome.IsHitTestVisibleInChrome="True">
-                <preview:IconGlyph Symbol="sidebar" />
-              </Button>
-            </Grid>
+              <preview:IconGlyph Symbol="sidebar-off" />
+            </Button>
             <Button x:Name="RailNew" Style="{StaticResource RailButton}" Click="RailNewClicked"
                     AutomationProperties.Name="New thread" ToolTip="New thread (Ctrl+N)">
               <preview:IconGlyph Symbol="add" />
             </Button>
-            <UniformGrid Rows="1" Margin="4,0">
-              <Button x:Name="RailBack" Padding="0" Click="BackClicked" AutomationProperties.Name="Back">
+            <StackPanel>
+              <Button x:Name="RailBack" Style="{StaticResource RailButton}" Click="BackClicked" AutomationProperties.Name="Back">
                 <preview:IconGlyph Symbol="back" />
               </Button>
-              <Button x:Name="RailForward" Padding="0" Click="ForwardClicked" AutomationProperties.Name="Forward">
+              <Button x:Name="RailForward" Style="{StaticResource RailButton}" Click="ForwardClicked" AutomationProperties.Name="Forward">
                 <preview:IconGlyph Symbol="forward" />
               </Button>
-            </UniformGrid>
+            </StackPanel>
           </StackPanel>
           <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled"
                         ScrollChanged="RailScrolled">
             <StackPanel x:Name="RailItems" />
           </ScrollViewer>
           <StackPanel Grid.Row="2" Margin="0,0,0,8">
+            <Button x:Name="RailNeeds" Width="40" Style="{StaticResource RailButton}" Click="NeedsClicked" Visibility="Collapsed"
+                    Foreground="{DynamicResource YaacFailure}" AutomationProperties.Name="Needs you" ToolTip="Needs you (Ctrl+J)">
+              <StackPanel Orientation="Horizontal">
+                <preview:IconGlyph Symbol="needs-you" Width="16" Margin="0,0,4,0" />
+                <TextBlock x:Name="RailNeedsCount" VerticalAlignment="Center" FontWeight="Bold" FontSize="{DynamicResource Design.type.caption.size}" />
+              </StackPanel>
+            </Button>
+            <Button x:Name="RailStatus" Width="40" Style="{StaticResource RailButton}" Click="RailStatusClicked"
+                    AutomationProperties.Name="Usage and hub" ToolTip="Usage and hub">
+              <StackPanel x:Name="RailIndicators" />
+            </Button>
             <Button x:Name="RailSettings" Style="{StaticResource RailButton}" Click="SettingsClicked"
                     AutomationProperties.Name="Settings" ToolTip="Settings (Ctrl+,)">
               <preview:IconGlyph Symbol="gear" />
-            </Button>
-            <Button x:Name="RailStatus" Style="{StaticResource RailButton}" Click="RailStatusClicked"
-                    AutomationProperties.Name="Usage and hub" ToolTip="Usage and hub">
-              <StackPanel x:Name="RailIndicators" Margin="0,4" />
-            </Button>
-            <Button x:Name="RailNeeds" Style="{StaticResource RailButton}" Click="NeedsClicked" Visibility="Collapsed"
-                    Foreground="{DynamicResource YaacFailure}" AutomationProperties.Name="Needs you" ToolTip="Needs you (Ctrl+J)">
-              <StackPanel Orientation="Horizontal">
-                <preview:IconGlyph Symbol="needs-you" Margin="0,0,4,0" />
-                <TextBlock x:Name="RailNeedsCount" FontWeight="Bold" FontSize="{DynamicResource Design.type.caption.size}" />
-              </StackPanel>
             </Button>
           </StackPanel>
           <Popup x:Name="RailHover" Placement="Custom" AllowsTransparency="True" Focusable="False"

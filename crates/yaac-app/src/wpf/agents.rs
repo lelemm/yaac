@@ -27,10 +27,11 @@ fn row(app: &YaacApp, row: &AgentRow, now: i64) -> Value {
         .and_then(|(_, color)| color)
         .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
     let link = row.open_key();
+    let projection = yaac_core::row_view::agent_row(&app.client.state, row, now);
     let badge = link.and_then(|key| pull_requests::badge(&app.client.state, key));
     let actions = link.map_or_else(Vec::new, |key| sidebar_view::menu(app, key));
     json!({
-        "id": row_id(row), "title": row.title, "canOpen": link.is_some(), "self": row.is_self, "provider": row.provider,
+        "id": row_id(row), "projection": projection, "title": row.title, "canOpen": link.is_some(), "self": row.is_self, "provider": row.provider,
         "workers": row.key.as_ref().and_then(|key| app.client.state.summary(key)).map_or(0, |s| s.children),
         "model": row.model, "target": row.target, "origin": row.origin, "subagent": row.subagent,
         "lastAction": row.last_action, "activity": row.activity, "age": row.activity_age(now), "mark": sidebar_view::tone(row.display.mark),

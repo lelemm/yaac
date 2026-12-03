@@ -97,6 +97,24 @@
                    AutomationProperties.HeadingLevel="Level2" Style="{StaticResource AgentsMeta}" />
       </Grid>
     </DataTemplate>
+    <DataTemplate x:Key="AgentsSpawnedBy">
+      <Grid Tag="Section" Margin="0,8,0,0" Height="{DynamicResource Design.row.one}">
+        <DockPanel Margin="12,0">
+          <TextBlock x:Name="Title" DockPanel.Dock="Left" Text="Spawned by" Style="{StaticResource AgentsMeta}" />
+          <TextBlock x:Name="StaticParent" Text="{Binding Data.Title}" Margin="4,0,0,0" Style="{StaticResource AgentsMeta}" />
+          <Button x:Name="ParentLink" Style="{StaticResource AgentsLink}" IsEnabled="{Binding Data.CanOpen}"
+                  HorizontalAlignment="Left" Padding="4,0" Content="{Binding Data.Title}" Click="OpenAgent"
+                  FontWeight="Bold" FontSize="{DynamicResource Design.type.caption.size}" Visibility="Collapsed"
+                  ToolTip="{Binding Data.Tooltip}" />
+        </DockPanel>
+      </Grid>
+      <DataTemplate.Triggers>
+        <DataTrigger Binding="{Binding Data.CanOpen}" Value="True">
+          <Setter TargetName="ParentLink" Property="Visibility" Value="Visible" />
+          <Setter TargetName="StaticParent" Property="Visibility" Value="Collapsed" />
+        </DataTrigger>
+      </DataTemplate.Triggers>
+    </DataTemplate>
     <DataTemplate x:Key="AgentsInfo">
       <Grid Height="{DynamicResource Design.type.ui.line.grid}">
         <TextBlock Text="{Binding Data.Title}" Margin="12,0" Style="{StaticResource AgentsMeta}" />
@@ -141,7 +159,11 @@
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
             <TextBlock x:Name="Title" Grid.Column="1" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}" FontWeight="Normal"
                        TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
-            <TextBlock x:Name="MarkWord" Grid.Column="3" Margin="0,0,8,0" Text="{Binding Data.MarkLabel}" Style="{StaticResource AgentsMeta}"/>
+            <StackPanel Grid.Column="3" Orientation="Horizontal" Margin="0,0,8,0">
+              <preview:IconGlyph Symbol="{Binding Data.Flow}" FontSize="{DynamicResource Design.type.caption.size}" Margin="0,0,8,0"
+                                 Visibility="{Binding Data.HasFlow, Converter={StaticResource AgentsVisible}}" />
+              <TextBlock x:Name="MarkWord" Text="{Binding Data.MarkLabel}" Style="{StaticResource AgentsMeta}" />
+            </StackPanel>
             <Ellipse Grid.Column="2" x:Name="UnreadDot" Width="{DynamicResource Design.row.unreadDot}"
                      Height="{DynamicResource Design.row.unreadDot}" Fill="{DynamicResource YaacUnseen}" Margin="8,0,8,0"
                      Visibility="{Binding Data.Unseen, Converter={StaticResource AgentsVisible}}"/>
@@ -167,21 +189,21 @@
             <TextBlock IsHitTestVisible="False">
               <Run Foreground="{DynamicResource YaacSuccess}" Text="{Binding Data.Added,Mode=OneWay}"/><Run Foreground="{DynamicResource YaacWarning}" Text="{Binding Data.Modified,Mode=OneWay}"/><Run Foreground="{DynamicResource YaacFailure}" Text="{Binding Data.Deleted,Mode=OneWay}"/><Run Text="{Binding Data.Ahead,Mode=OneWay}"/><Run Text="{Binding Data.Behind,Mode=OneWay}"/>
             </TextBlock>
-            <StackPanel Orientation="Horizontal" preview:OptionalMetadata.DropPriority="1" Visibility="{Binding Data.HasWorkers, Converter={StaticResource AgentsVisible}}">
+            <StackPanel Orientation="Horizontal" preview:OptionalMetadata.DropPriority="{Binding Data.WorkersPriority}" Visibility="{Binding Data.HasWorkers, Converter={StaticResource AgentsVisible}}">
               <TextBlock Text="{DynamicResource Design.icons.people}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
               <TextBlock Text="{Binding Data.Workers}"/>
             </StackPanel>
             <local:PullRequestBadge FontWeight="Bold" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}" Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"/>
-            <TextBlock preview:OptionalMetadata.DropPriority="2" Text="{Binding Data.Model}"/>
-            <TextBlock preview:OptionalMetadata.DropPriority="3" Text="{Binding Data.Target}"/>
+            <TextBlock preview:OptionalMetadata.DropPriority="{Binding Data.ModelPriority}" Text="{Binding Data.Model}"/>
+            <TextBlock preview:OptionalMetadata.DropPriority="{Binding Data.TargetPriority}" Text="{Binding Data.Target}"/>
           </preview:OptionalMetadata>
           </Grid>
         </Grid>
       </preview:InteractionSurface>
       <DataTemplate.Triggers>
         <DataTrigger Binding="{Binding Data.Unseen}" Value="True"><Setter TargetName="Title" Property="FontWeight" Value="Bold"/></DataTrigger>
-        <DataTrigger Binding="{Binding Data.Attention}" Value="True"><Setter TargetName="MarkWord" Property="Foreground" Value="{DynamicResource YaacFailure}"/></DataTrigger>
-        <DataTrigger Binding="{Binding Data.Failed}" Value="True"><Setter TargetName="MarkWord" Property="Foreground" Value="{DynamicResource YaacFailure}"/></DataTrigger>
+        <DataTrigger Binding="{Binding Data.AttentionWord}" Value="True"><Setter TargetName="MarkWord" Property="Foreground" Value="{DynamicResource YaacFailure}"/></DataTrigger>
+        <DataTrigger Binding="{Binding Data.Finished}" Value="True"><Setter TargetName="Title" Property="Foreground" Value="{DynamicResource YaacMuted}"/></DataTrigger>
         <DataTrigger Binding="{Binding Data.HasLogo}" Value="True"><Setter TargetName="FallbackProvider" Property="Visibility" Value="Collapsed"/></DataTrigger>
         <DataTrigger Binding="{Binding MenuOpen}" Value="True"><Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacHover}"/></DataTrigger>
         <MultiDataTrigger><MultiDataTrigger.Conditions>
@@ -199,7 +221,7 @@
     <local:AgentsTemplates x:Key="AgentsTemplates" DockRow="{StaticResource AgentsDockRow}"
                            PillRow="{StaticResource AgentsPillRow}" PillLabel="{StaticResource AgentsPillLabel}"
                            Rule="{StaticResource AgentsRuleLine}" More="{StaticResource AgentsMore}"
-                           Heading="{StaticResource AgentsHeading}" Info="{StaticResource AgentsInfo}"
+                           Heading="{StaticResource AgentsHeading}" SpawnedBy="{StaticResource AgentsSpawnedBy}" Info="{StaticResource AgentsInfo}"
                            Root="{StaticResource AgentsRoot}" Fold="{StaticResource AgentsFold}" />
 
     <Style x:Key="AgentsList" TargetType="ListBox" BasedOn="{StaticResource YaacVerticalList}">
