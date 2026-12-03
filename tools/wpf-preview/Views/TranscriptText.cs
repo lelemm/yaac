@@ -639,10 +639,16 @@ internal sealed class TranscriptText : ContentControl
             table.Columns.Add(new TableColumn { Width = new GridLength(1, GridUnitType.Star) });
         var x = InteractionSurface.Metric("space.m");
         var y = InteractionSurface.Metric("space.s");
+        var hairline = InteractionSurface.Metric("line.hairline");
         for (var i = 0; i < rows.Length; i++)
         {
             var row = new TableRow();
             group.Rows.Add(row);
+            var isHeader = i == 0 && hasHeader;
+            var hasHeaderRule = isHeader && rows.Length > 1;
+            var top = i == 0 ? 0 : y;
+            var bottom = i == rows.Length - 1 ? 0 : y;
+            if (hasHeaderRule) bottom -= hairline;
             for (var column = 0; column < columns; column++)
             {
                 var paragraph = new Paragraph
@@ -652,12 +658,12 @@ internal sealed class TranscriptText : ContentControl
                 };
                 if (column < rows[i].GetArrayLength())
                     AddSpans(paragraph, rows[i][column]);
-                var cell = new TableCell(paragraph) { Padding = new Thickness(column == 0 ? 0 : x, y, x, y) };
-                if (i == 0 && hasHeader)
+                var cell = new TableCell(paragraph) { Padding = new Thickness(0, top, x, bottom) };
+                if (isHeader) cell.FontWeight = FontWeights.Bold;
+                if (hasHeaderRule)
                 {
-                    cell.FontWeight = FontWeights.Bold;
                     cell.BorderBrush = TranscriptColors.Rule;
-                    cell.BorderThickness = new Thickness(0, 0, 0, InteractionSurface.Metric("line.hairline"));
+                    cell.BorderThickness = new Thickness(0, 0, 0, hairline);
                 }
                 row.Cells.Add(cell);
             }
