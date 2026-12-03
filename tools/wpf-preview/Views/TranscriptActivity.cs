@@ -13,7 +13,7 @@ internal sealed class TranscriptActivity : StackPanel
     private readonly DockPanel line = new() { MinHeight = 28, ClipToBounds = true, LastChildFill = false };
     internal FrameworkElement LineHitArea => linePlate;
     private readonly ActivityDisclosure linePlate = new() { Background = Brushes.Transparent };
-    private readonly DockPanel expandedArea = new() { Margin = new Thickness(8, 8, 8, 8) };
+    private readonly DockPanel expandedArea = new();
     private readonly StackPanel expanded = new();
     private readonly WrapPanel peers = new();
     private readonly TextBlock receipt = Label("");
@@ -47,6 +47,8 @@ internal sealed class TranscriptActivity : StackPanel
         this.call = call;
         this.open = open;
         this.showDetails = showDetails;
+        double inset = InteractionSurface.Metric("space.s");
+        expandedArea.Margin = new Thickness(inset, InteractionSurface.Metric("space.xs"), inset, inset);
         linePlate.ToggleRequested += Toggle;
         linePlate.MinHeight = InteractionSurface.Metric("row.activity");
         linePlate.Padding = new Thickness(8, 0, 8, 0);
