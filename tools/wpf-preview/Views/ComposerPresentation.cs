@@ -5,8 +5,10 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Media;
+using System.Windows.Input;
+using System.Windows.Interop;
+using System.Windows.Shapes;
 using System.Windows.Media.Imaging;
-using Path = System.Windows.Shapes.Path;
 
 namespace Yaac.WpfPreview.Views;
 
@@ -15,16 +17,18 @@ public partial class ComposerView
     private enum RowKind { Notice, Queue, Command, Attachment }
 
     private sealed record ComposerAction(
-        string Id, string Label, bool Enabled, bool Checked, string Detail, string Tone, bool Warn, ComposerAction[] Children);
+        string Id, string Label, bool Enabled, bool Checked, string Detail, bool Warn, ComposerAction[] Children,
+        string Prefix = "", string Value = "", string Trailing = "", string Footer = "", string Tone = "",
+        bool Section = false, bool Default = false, bool Image = false, bool Inspectable = false);
 
     private sealed class OptionButton : Button
     {
         public ComposerAction? Option { get; set; }
-        public Path? SpeedBolt { get; set; }
     }
 
-    private sealed class OptionMenuItem : MenuItem
+    private sealed class OptionMenuItem(string id) : MenuItem
     {
+        public string Id { get; } = id;
         public ComposerAction? Option { get; set; }
     }
 
@@ -49,9 +53,17 @@ public partial class ComposerView
             Field(value, "enabled").ComposerFlag(),
             Field(value, "checked").ComposerFlag(),
             Field(value, "detail").String(),
-            Field(value, "tone").String(),
             Field(value, "warn").ComposerFlag(),
-            ReadActions(Field(value, "children")));
+            ReadActions(Field(value, "children")),
+            Field(value, "prefix").String(),
+            Field(value, "value").String(),
+            Field(value, "trailing").String(),
+            Field(value, "footer").String(),
+            Field(value, "tone").String(),
+            Field(value, "section").ComposerFlag(),
+            Field(value, "default").ComposerFlag(),
+            Field(value, "image").ComposerFlag(),
+            Field(value, "inspectable").ComposerFlag());
     }
 
     private static ComposerAction[] ReadActions(JsonElement value) =>
@@ -70,18 +82,25 @@ public partial class ComposerView
     }
 
     private static void SetButton(Button button, ComposerAction? action, bool available = true,
-        string? shortcut = null, bool showShortcut = false)
+        string? shortcut = null, bool showShortcut = false, string? icon = null)
     {
         button.Visibility = VisibleWhen(action is not null);
         button.IsEnabled = available && action?.Enabled == true;
         if (action is null)
             return;
 
-        if (button is not OptionButton { SpeedBolt: not null })
+        if (icon is not null)
+            button.Content = new IconGlyph { Symbol = icon };
+        else if (action.Prefix.Length > 0)
+            button.Content = SelectorFace(action.Prefix, action.Value, action.Warn);
+        else if (action.Children.Length > 0)
+            button.Content = SelectorFace(action.Label, action.Warn);
+        else
             button.Content = showShortcut
                 ? IconGlyph.ButtonFace(action.Label, shortcut ?? "", InteractionSurface.GetFilledButton(button))
-                : action.Children.Length > 0 ? SelectorFace(action.Label) : action.Label;
-        AutomationProperties.SetName(button, action.Label);
+                : action.Label;
+        AutomationProperties.SetName(button, action.Prefix.Length > 0 ? $"{action.Prefix} {action.Value}" : action.Label);
+        AutomationProperties.SetHelpText(button, action.Detail);
         AutomationProperties.SetAcceleratorKey(button, shortcut ?? "");
         var tip = action.Detail.Length == 0 ? action.Label : action.Detail;
         button.ToolTip = shortcut is null ? tip : $"{tip} ({shortcut})";
@@ -110,11 +129,15 @@ public partial class ComposerView
         {
             "model" => 0, "effort" => 1, "fast" or "speed" => 2, "mode" => 3, "agents" => 4, _ => 5,
         }).ToArray();
-        RenderActions(ControlActions, selectors);
-        RenderActions(ForkActions, actions.Where(a => a.Id == "fork").ToArray());
+        RenderActions(ControlActions, selectors, anchorControls: true);
+        RenderActions(ForkActions, actions.Where(a => a.Id == "fork").ToArray(), anchorControls: true);
 
+        var gap = InteractionSurface.Metric("space.l");
+        var selectorTail = InteractionSurface.Metric("space.xs");
         var percent = Field(view, "contextPercent");
         var hasPercent = percent.ValueKind == JsonValueKind.Number && percent.TryGetDouble(out _);
+        ContextMeter.Margin = new Thickness(selectors.Length > 0 ? gap - selectorTail : 0, 0, 0, 0);
+        ForkActions.Margin = new Thickness(hasPercent ? gap : selectors.Length > 0 ? gap - selectorTail : 0, 0, 0, 0);
         ContextMeter.Visibility = VisibleWhen(hasPercent);
         if (hasPercent)
         {
@@ -125,101 +148,135 @@ public partial class ComposerView
         ControlActions.Visibility = VisibleWhen(actions.Length > 0 || hasPercent || ControlNote.Visibility == Visibility.Visible || TerminalToggle.Visibility == Visibility.Visible);
     }
 
-    private void RenderActions(Panel panel, ComposerAction[] actions, bool available = true)
+    private void RenderActions(Panel panel, ComposerAction[] actions, bool available = true, bool anchorControls = false)
     {
         Reconcile<OptionButton, ComposerAction>(
             panel.Children, actions, action => action.Id, CreateAction,
             (button, action) =>
             {
+                var changed = button.Option is null || !SameAction(button.Option, action);
                 button.Option = action;
-                SetButton(button, action, available);
-                AutomationProperties.SetItemStatus(button, action.Checked ? "On" : "");
-                button.FontWeight = action.Checked ? FontWeights.SemiBold : FontWeights.Normal;
-                if (action.Id == "mode")
+                if (!changed && button.IsEnabled == (available && (action.Enabled || action.Inspectable)))
+                    return;
+
+                SetButton(button, action with { Enabled = action.Enabled || action.Inspectable }, available);
+                AutomationProperties.SetItemStatus(button, action.Id == "fast" ? action.Checked ? "On" : "Off" : "");
+                if (anchorControls)
                 {
-                    if (action.Warn)
+                    var speed = action.Id is "fast" or "speed";
+                    if (speed)
                     {
-                        button.SetResourceReference(ForegroundProperty, "YaacFailure");
-                        button.ContentTemplate ??= (DataTemplate)FindResource("PermissionWarningLabel");
-                    }
-                    else
-                    {
-                        button.ClearValue(ForegroundProperty);
-                        button.ClearValue(ContentControl.ContentTemplateProperty);
-                    }
-                }
-                if (button.SpeedBolt is { } bolt)
-                {
-                    var color = action.Tone switch
-                    {
-                        "ultrafast" => "YaacUltrafast",
-                        "fast" => "YaacFast",
-                        _ when action.Checked => "YaacFast",
-                        _ => "YaacMuted",
-                    };
-                    var active = color != "YaacMuted";
-                    var ink = Palette.Brush(color);
-                    bolt.Stroke = ink;
-                    bolt.Fill = active ? ink : null;
-                    if (active)
-                        button.Background = Palette.Brush("YaacSelected");
-                    else
-                        button.ClearValue(BackgroundProperty);
-                    if (action.Id == "speed")
+                        button.Style = (Style)FindResource("ComposerSpeedButton");
+                        button.Content = SpeedBolt(action.Tone);
                         AutomationProperties.SetName(button, action.Detail);
+                    }
+                    else if (action.Id != "fork")
+                        button.Style = (Style)FindResource("ComposerSelector");
+                    AutomationProperties.SetAutomationId(button, "live.composer.controls." + (speed ? "speed" : action.Id));
                 }
 
-                if (button.ContextMenu is { IsOpen: true } menu)
+                if (button.ContextMenu is { } menu)
                 {
                     if (button.IsEnabled && action.Children.Length > 0)
-                        RenderMenu(menu, action.Children);
+                        RenderMenu(menu, action);
                     else
                         menu.IsOpen = false;
                 }
             });
     }
 
-    internal static StackPanel SelectorFace(string fullLabel)
+    private static bool SameAction(ComposerAction before, ComposerAction after) =>
+        before with { Children = after.Children } == after
+        && before.Children.Length == after.Children.Length
+        && before.Children.Zip(after.Children, SameAction).All(equal => equal);
+
+    private static FrameworkElement SelectorFace(string fullLabel, bool warning)
     {
-        var split = fullLabel.Split([" · ", ": "], 2, StringSplitOptions.None);
-        return SelectorFace(split.Length == 2 ? split[0] : "", split[^1]);
+        var split = fullLabel.Split(": ", 2, StringSplitOptions.None);
+        return SelectorFace(split.Length == 2 ? split[0] : "", split[^1], warning);
     }
 
-    internal static StackPanel SelectorFace(string label, string value)
+    internal static FrameworkElement SelectorFace(string label, string value, bool warning = false)
     {
-        var face = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+        var face = new DockPanel { VerticalAlignment = VerticalAlignment.Center, IsHitTestVisible = false };
         if (label.Length > 0)
         {
-            var prefix = new TextBlock { Text = label, Margin = new Thickness(0, 0, InteractionSurface.Metric("space.xs"), 0) };
+            var prefix = new TextBlock { Text = label };
+            prefix.Margin = new Thickness(0, 0, InteractionSurface.Metric("space.xs"), 0);
             prefix.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
             face.Children.Add(prefix);
         }
-        face.Children.Add(new TextBlock { Text = value });
+        if (warning)
+        {
+            var mark = new IconGlyph { Symbol = "warning", Margin = new Thickness(0, 0, InteractionSurface.Metric("space.xs"), 0) };
+            mark.SetResourceReference(TextBlock.ForegroundProperty, "YaacFailure");
+            face.Children.Add(mark);
+        }
+        face.Children.Add(new TextBlock { Text = value, TextTrimming = TextTrimming.CharacterEllipsis });
         return face;
     }
 
-    private void SetSpeedIcon(OptionButton button, bool menu)
+    private Polygon SpeedBolt(string tone)
     {
-        var bolt = new Path
+        var size = InteractionSurface.Metric("row.icon");
+        var outline = (PointCollection)FindResource("Design.drawn.bolt.points");
+        var points = new PointCollection(outline.Select(point => new Point((point.X + 0.5) * size, (point.Y + 0.5) * size)));
+        points.Freeze();
+        var bolt = new Polygon
         {
-            Data = (Geometry)FindResource("YaacSpeedBolt"), Stretch = Stretch.Uniform, Width = 12, Height = 18,
-            StrokeThickness = 1.3, StrokeLineJoin = PenLineJoin.Round,
-            VerticalAlignment = VerticalAlignment.Center,
+            Points = points, Width = size, Height = size, Stretch = Stretch.None,
+            StrokeLineJoin = PenLineJoin.Round, IsHitTestVisible = false,
         };
-        var content = new StackPanel { Orientation = Orientation.Horizontal, IsHitTestVisible = false };
-        content.Children.Add(bolt);
-        button.SpeedBolt = bolt;
-        button.Content = content;
-        button.MinWidth = menu ? 40 : 28;
+        if (tone is "fast" or "ultrafast")
+            bolt.SetResourceReference(Shape.FillProperty, tone == "fast" ? "YaacFast" : "YaacUltrafast");
+        else
+        {
+            bolt.StrokeThickness = Math.Max(InteractionSurface.Metric("drawn.bolt.stroke") * size,
+                InteractionSurface.Metric("drawn.bolt.strokeMin"));
+            bolt.SetResourceReference(Shape.StrokeProperty, "YaacMuted");
+        }
+        return bolt;
+    }
+
+    private void CloseOptionMenus()
+    {
+        foreach (var button in ControlActions.Children.OfType<OptionButton>().Concat(ProjectActions.Children.OfType<OptionButton>()))
+            if (button.ContextMenu is { } menu)
+                menu.IsOpen = false;
     }
 
     internal ContextMenu OpenMenuForCapture(string id)
     {
         var button = ControlActions.Children.OfType<OptionButton>()
             .FirstOrDefault(option => option.Option?.Id == id && option.IsEnabled);
-        button?.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
-        return button?.ContextMenu is { IsOpen: true } menu ? menu
-            : throw new InvalidOperationException($"The composer menu '{id}' is unavailable in this scene.");
+        if (button is not null)
+        {
+            FitCapturePopupToMonitor(button);
+            button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        }
+        if (button?.ContextMenu is not { IsOpen: true } menu)
+            throw new InvalidOperationException($"The composer menu '{id}' is unavailable in this scene.");
+        // A capture window stays inactive. Paint the current keyboard cursor even
+        // when Windows will not give the popup real keyboard focus.
+        var current = MenuCursor(menu);
+        if (current is not null)
+            InteractionSurface.SetPose(current, "hover");
+        return menu;
+    }
+
+    private static void FitCapturePopupToMonitor(FrameworkElement trigger)
+    {
+        if (Window.GetWindow(trigger) is not { } window
+            || PresentationSource.FromVisual(trigger)?.CompositionTarget is not { } coordinates)
+            return;
+        var screen = System.Windows.Forms.Screen.FromHandle(new WindowInteropHelper(window).Handle);
+        if (coordinates.TransformToDevice.Transform(new Vector(window.ActualWidth, 0)).X <= screen.WorkingArea.Width)
+            return;
+        // The hidden capture window can be wider than the desktop. Move the window instead
+        // of letting Windows clamp the popup away from its trigger inside that viewport.
+        var shift = screen.WorkingArea.Left - trigger.PointToScreen(new Point()).X;
+        window.Left += coordinates.TransformFromDevice.Transform(new Vector(shift, 0)).X;
+        window.UpdateLayout();
     }
 
     private OptionButton CreateAction(string id)
@@ -229,70 +286,136 @@ public partial class ComposerView
             Tag = id,
             Style = (Style)FindResource("ComposerButton"),
         };
-        if (id is "fast" or "speed")
-            SetSpeedIcon(button, id == "speed");
         button.Unloaded += (_, _) =>
         {
             if (button.ContextMenu is { } menu)
                 menu.IsOpen = false;
         };
+        button.PreviewKeyDown += (_, e) =>
+        {
+            if (e.Key != Key.Enter || button.Option?.Children.Length is not > 0)
+                return;
+            OpenMenu(button);
+            e.Handled = true;
+        };
         button.Click += (_, _) =>
         {
-            if (button.Option is not { Enabled: true } action)
+            if (button.Option is not { } action || !button.IsEnabled)
                 return;
-            if (action.Children.Length == 0)
-            {
+            if (action.Children.Length > 0)
+                OpenMenu(button);
+            else
                 InvokeAction(action);
-                return;
-            }
-            var menu = button.ContextMenu ??= DropdownPlacement.CreateMenu(button, preferAbove: true);
-            RenderMenu(menu, action.Children);
-            menu.IsOpen = true;
         };
         return button;
     }
 
-    private void RenderMenu(ItemsControl owner, ComposerAction[] actions)
+    private void OpenMenu(OptionButton button)
+    {
+        var menu = button.ContextMenu;
+        if (menu is null)
+        {
+            button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: true);
+            if (button.Option?.Id == "model")
+            {
+                menu.SetResourceReference(WidthProperty, "Design.menu.width");
+                menu.SetResourceReference(MinWidthProperty, "Design.menu.width");
+            }
+            menu.Opened += (_, _) =>
+            {
+                // A selected row may itself be unavailable, for example a model turned off in Settings.
+                var current = MenuCursor(menu);
+                current?.Focus();
+                current?.BringIntoView();
+            };
+        }
+        if (button.Option is { } option)
+            RenderMenu(menu, option);
+        menu.IsOpen = true;
+    }
+
+    private static OptionMenuItem? MenuCursor(ContextMenu menu)
+    {
+        var items = menu.Items.OfType<OptionMenuItem>().Where(i => i.IsEnabled).ToArray();
+        return items.FirstOrDefault(i => i.IsChecked) ?? items.FirstOrDefault();
+    }
+
+    private void RenderMenu(ItemsControl owner, ComposerAction trigger)
     {
         static IEnumerable<ComposerAction> Flatten(ComposerAction[] entries, bool enabled = true)
         {
             foreach (var entry in entries)
             {
-                if (entry.Children.Length == 0)
-                    yield return entry with { Enabled = enabled && entry.Enabled };
-                else
+                if (entry.Section || entry.Children.Length > 0)
                 {
-                    yield return entry with { Enabled = false, Children = [] };
-                    foreach (var child in Flatten(entry.Children, enabled && entry.Enabled)) yield return child;
+                    yield return entry with { Enabled = false, Section = true, Children = [] };
+                    foreach (var child in Flatten(entry.Children, enabled && entry.Enabled))
+                        yield return child;
                 }
+                else
+                    yield return entry with { Enabled = enabled && entry.Enabled };
             }
         }
-        actions = Flatten(actions).ToArray();
+        var actions = Flatten(trigger.Children);
+        if (trigger.Footer.Length > 0)
+            actions = actions.Append(new ComposerAction("source", trigger.Footer, false, false, "", false, [], Section: true));
+
         Reconcile<OptionMenuItem, ComposerAction>(
             owner.Items, actions, action => action.Id, CreateMenuItem,
             (item, action) =>
             {
-                item.Header = action.Label;
-                item.IsEnabled = action.Enabled;
-                item.IsCheckable = action.Checked;
-                item.IsChecked = action.Checked;
-                item.ToolTip = action.Detail.Length == 0 ? null : action.Detail;
-                AutomationProperties.SetHelpText(item, action.Detail);
+                var isSame = item.Option == action;
                 item.Option = action;
-
+                if (isSame)
+                    return;
+                item.Style = (Style)FindResource(action.Section ? "ComposerMenuSection" : "ComposerMenuItem");
+                var model = trigger.Id == "model" && !action.Section;
+                item.Header = model ? ModelMenuFace(action) : action.Label;
+                item.InputGestureText = action.Section ? action.Detail : model ? "" : action.Trailing;
+                item.Focusable = !action.Section;
+                item.IsEnabled = action.Enabled;
+                item.IsChecked = action.Checked;
+                var detail = model ? string.Join(" · ", new[] {
+                    action.Label, action.Default ? "default" : "",
+                    action.Image ? "Supports images" : "", action.Detail
+                }.Where(text => text.Length > 0)) : action.Detail;
+                item.ToolTip = detail.Length == 0 ? null : detail;
+                AutomationProperties.SetName(item, action.Label);
+                AutomationProperties.SetItemStatus(item, action.Checked ? "Current" : "");
+                AutomationProperties.SetHelpText(item, detail);
+                AutomationProperties.SetAutomationId(item, action.Section ? "" : "live.menu.item." + action.Id);
             });
+    }
+
+    private static FrameworkElement ModelMenuFace(ComposerAction action)
+    {
+        var label = new TextBlock { Text = action.Label, TextTrimming = TextTrimming.CharacterEllipsis };
+        var face = new ComposerModelFace { ClipToBounds = true };
+        face.Children.Add(label);
+        face.Children.Add(Caption(action.Default ? "default" : ""));
+        var image = new IconGlyph { Symbol = "image", Visibility = VisibleWhen(action.Image) };
+        image.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        image.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+        face.Children.Add(image);
+        face.Children.Add(Caption(action.Trailing));
+        return face;
+
+        static TextBlock Caption(string text)
+        {
+            var caption = new TextBlock { Text = text, VerticalAlignment = VerticalAlignment.Center };
+            caption.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+            caption.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+            return caption;
+        }
     }
 
     private OptionMenuItem CreateMenuItem(string id)
     {
-        var item = new OptionMenuItem { Tag = id, Style = (Style)FindResource("YaacMenuItem") };
+        var item = new OptionMenuItem(id);
         item.Click += (_, e) =>
         {
-            if (ReferenceEquals(e.OriginalSource, item) && item.Option is { } action && action.Children.Length == 0)
-            {
-                item.IsChecked = action.Checked;
-                InvokeAction(action);
-            }
+            if (ReferenceEquals(e.OriginalSource, item))
+                InvokeAction(item.Option);
         };
         return item;
     }
@@ -533,25 +656,27 @@ public partial class ComposerView
         Func<TData, string> getId, Func<string, TControl> create, Action<TControl, TData> update)
         where TControl : FrameworkElement
     {
+        static string? ControlId(TControl control) => control is OptionMenuItem item ? item.Id : control.Tag as string;
+
         var entries = source.Select(value => (Id: getId(value), Value: value))
             .Where(entry => entry.Id.Length > 0).DistinctBy(entry => entry.Id).ToArray();
         var present = entries.Select(entry => entry.Id).ToHashSet(StringComparer.Ordinal);
         for (var index = children.Count - 1; index >= 0; index--)
         {
-            if (children[index] is TControl control && control.Tag is string id && !present.Contains(id))
+            if (children[index] is TControl control && ControlId(control) is string id && !present.Contains(id))
                 children.RemoveAt(index);
         }
 
         for (var index = 0; index < entries.Length; index++)
         {
             var entry = entries[index];
-            if (index < children.Count && children[index] is TControl current && Equals(current.Tag, entry.Id))
+            if (index < children.Count && children[index] is TControl current && ControlId(current) == entry.Id)
             {
                 update(current, entry.Value);
                 continue;
             }
 
-            var existing = children.OfType<TControl>().FirstOrDefault(control => Equals(control.Tag, entry.Id));
+            var existing = children.OfType<TControl>().FirstOrDefault(control => ControlId(control) == entry.Id);
             if (existing is not null)
                 children.Remove(existing);
             var next = existing ?? create(entry.Id);

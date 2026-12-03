@@ -6,20 +6,25 @@ namespace Yaac.WpfPreview.Views;
 
 public partial class ComposerView
 {
+    private string callAvailabilityHint = "";
+    private bool callOffered;
+
     private void RenderCall(JsonElement call)
     {
         var desktop = Field(call, "desktop");
-        CallButton.Visibility = VisibleWhen(!shellMode && cancelEditAction is null && Field(desktop, "phone").ComposerFlag());
+        callOffered = cancelEditAction is null && Field(desktop, "phone").ComposerFlag();
+        CallButton.Visibility = VisibleWhen(!shellMode && callOffered);
         CallButton.IsEnabled = editingEnabled && Field(desktop, "canStart").ComposerFlag();
 
         var consent = Field(desktop, "consent").String();
         var error = Field(desktop, "error").String();
-        var reason = Field(desktop, "reason").String();
+        callAvailabilityHint = Field(desktop, "reason").String();
+        ShowHint();
         var status = Field(desktop, "status").String();
         var clock = Field(desktop, "clock").String();
         if (clock.Length > 0)
             status += $" · {clock}";
-        var message = new[] { consent, error, reason, status }.FirstOrDefault(text => text.Length > 0) ?? "";
+        var message = new[] { consent, error, status }.FirstOrDefault(text => text.Length > 0) ?? "";
         CallMessage.Foreground = (Brush)FindResource(error.Length > 0 ? "YaacFailure" : "YaacMuted");
         DisplayText(CallMessage, message);
 
