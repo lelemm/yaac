@@ -2,6 +2,7 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Threading;
@@ -20,7 +21,7 @@ public sealed class PullRequestBadgeState
         More = value.Text("more");
         Actions = SidebarAction.ReadList(value.Get("actions"));
         Others = value.Get("others").Items().Select(pr =>
-            new Other(pr.Get("number").GetUInt64(), pr.Text("label"), pr.Flag("enabled"))).ToArray();
+            new Other(pr.Get("number").GetUInt64(), pr.Text("state"), pr.Text("title"), pr.Text("label"), pr.Flag("enabled"))).ToArray();
     }
 
     internal string Signature { get; }
@@ -32,7 +33,7 @@ public sealed class PullRequestBadgeState
     internal IReadOnlyList<SidebarAction> Actions { get; }
     internal IReadOnlyList<Other> Others { get; }
 
-    internal sealed record Other(ulong Number, string Label, bool Enabled);
+    internal sealed record Other(ulong Number, string State, string Title, string Label, bool Enabled);
 
     internal static PullRequestBadgeState? Read(JsonElement value) =>
         value.Get("number").ValueKind == JsonValueKind.Number ? new(value) : null;
@@ -198,6 +199,7 @@ public partial class PullRequestBadge : UserControl
         others?.Close();
         var focus = Part == PrBadgePart.Tail ? More : Primary;
         var opened = new FlatMenu(this, pointer, focus);
+        MenuAnchors.Surface(opened, "pr.context");
         UpdateMenuItems(opened, badge);
         opened.Closed += (_, _) =>
         {
@@ -216,6 +218,7 @@ public partial class PullRequestBadge : UserControl
         if (badge.Others.Count > 0)
         {
             var other = new MenuItem { Header = "Other pull requests" };
+            MenuAnchors.Item(other, "pr.others");
             other.Click += (_, _) =>
             {
                 opened.Close();
@@ -226,6 +229,7 @@ public partial class PullRequestBadge : UserControl
         foreach (var action in badge.Actions)
         {
             var item = new MenuItem { IsEnabled = action.Enabled, ToolTip = action.ToolTip };
+            MenuAnchors.Item(item, "pr." + action.Id);
             SymbolText.SetMenuHeader(item, action.Label);
             ToolTipService.SetShowOnDisabled(item, true);
             item.Click += (_, _) => Invoke(action.Id, badge.Number);
@@ -268,15 +272,33 @@ public partial class PullRequestBadge : UserControl
         var opened = new FlatMenu(anchor)
         {
             FocusOnOpen = focus,
-            MaxWidth = 360,
+            Width = 280,
         };
-        opened.Items.Add(SymbolText.MenuHeading("Also from this branch"));
+        MenuAnchors.Surface(opened, "pr.others");
+        opened.Items.Add(MenuAnchors.Heading("pr.others", "Also from this branch"));
         foreach (var other in badge.Others)
         {
-            var label = SymbolText.Label(other.Label);
+            var label = new TextBlock();
             label.TextTrimming = TextTrimming.CharacterEllipsis;
+            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+            if (other.Title.Length == 0)
+            {
+                label.Text = other.Label;
+            }
+            else
+            {
+                label.Inlines.Add(new Run($"#{other.Number}") { FontWeight = FontWeights.Bold });
+                if (other.State.Length > 0)
+                {
+                    var state = new Run($" · {other.State}");
+                    state.SetResourceReference(TextElement.ForegroundProperty, "YaacMuted");
+                    label.Inlines.Add(state);
+                }
+                label.Inlines.Add(new Run($" · {other.Title}"));
+            }
             var link = new MenuItem { Header = label, IsEnabled = other.Enabled, ToolTip = other.Label };
             AutomationProperties.SetName(link, other.Label);
+            MenuAnchors.Item(link, $"pr.openOther.{other.Number}");
             ToolTipService.SetShowOnDisabled(link, true);
             link.Click += (_, _) => Invoke("openOther", other.Number);
             opened.Items.Add(link);

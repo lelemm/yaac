@@ -24,8 +24,10 @@ internal static class SidebarJson
 }
 
 internal sealed record SidebarAction(string Id, string Label, bool Enabled, bool? Checked,
-    string Detail, IReadOnlyList<SidebarAction> Children, bool Danger = false)
+    string Detail, IReadOnlyList<SidebarAction> Children, bool Danger = false, string Shortcut = "")
 {
+    public static SidebarAction Gap { get; } = new("", "", false, null, "", []);
+
     public bool IsSeparator => Id.Length == 0 && Label.Length == 0;
     public object? ToolTip => Detail.Tip();
 
@@ -40,11 +42,41 @@ internal sealed record SidebarAction(string Id, string Label, bool Enabled, bool
             _ => null,
         };
         return new(value.Text("id"), value.Text("label"), value.Flag("enabled"), @checked,
-            value.Text("detail"), ReadList(value.Get("children")), value.Flag("danger"));
+            value.Text("detail"), ReadList(value.Get("children")), value.Flag("danger"), value.Text("shortcut"));
     }
 
     public static IReadOnlyList<SidebarAction> ReadList(JsonElement value) =>
         value.Items().Select(Read).OfType<SidebarAction>().ToArray();
+}
+
+internal sealed record SidebarSelectorMenu(string Scope, string Heading, IReadOnlyList<SidebarAction> Items)
+{
+    public static SidebarSelectorMenu Empty { get; } = new("", "", []);
+
+    public static SidebarSelectorMenu Read(JsonElement value, JsonElement legacy, string scope, string heading)
+    {
+        if (value.ValueKind != JsonValueKind.Object)
+            return new(scope, heading, SidebarAction.ReadList(legacy));
+
+        var items = new List<SidebarAction>();
+        foreach (var entry in value.Get("entries").Items())
+        {
+            switch (entry.Text("type"))
+            {
+                case "header":
+                    heading = entry.Text("label");
+                    break;
+                case "gap":
+                    items.Add(SidebarAction.Gap);
+                    break;
+                case "item":
+                    items.Add(new SidebarAction(entry.Text("id"), entry.Text("label"), true, entry.Flag("checked"),
+                        entry.Text("detail"), [], Shortcut: entry.Text("trailing")));
+                    break;
+            }
+        }
+        return new(value.Text("scope"), heading, items);
+    }
 }
 
 internal sealed class SidebarActions

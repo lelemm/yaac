@@ -21,7 +21,10 @@ pub(super) fn badge(state: &AppState, key: &ThreadKey) -> Option<Value> {
         .others
         .iter()
         .map(|pr| {
-            json!({ "number": pr.number, "label": format!("{} · {}", pr::describe(pr), pr.title),
+            let description = pr::describe(pr);
+            let state = description.split_once(" · ").map_or("", |(_, state)| state);
+            json!({ "number": pr.number, "label": format!("{description} · {}", pr.title),
+            "state": state, "title": pr.title,
             "enabled": !pr.url.is_empty() })
         })
         .collect();

@@ -578,6 +578,21 @@ public partial class AgentsView : UserControl
 
     internal void OpenCardForCapture() => OpenCard(focus: true);
 
+    internal async Task OpenRowMenuForCapture(bool floating, string threadId)
+    {
+        var list = floating ? CardRows : DockRows;
+        var entries = floating ? _card : _dock;
+        if (!list.IsVisible || entries.FirstOrDefault(item => item.CommandId == threadId && item.Actions.Count > 0) is not { } entry)
+            throw new InvalidOperationException($"The agents row {threadId} has no visible context actions.");
+
+        list.ScrollIntoView(entry);
+        await Dispatcher.InvokeAsync(() => list.UpdateLayout(), DispatcherPriority.Loaded);
+        if (list.ItemContainerGenerator.ContainerFromItem(entry) is not ListBoxItem container ||
+            FindChild<InteractionSurface>(container, element => element.Name == "Row") is not { } row)
+            throw new InvalidOperationException($"The agents context row {threadId} was not realized.");
+        OpenMenu(row, entry);
+    }
+
     private void OpenCard(bool focus = false, bool hidden = false)
     {
         if (!IsLoaded || !IsVisible || IsDocked || _draggingPill || _waitForExit)
@@ -939,6 +954,8 @@ public partial class AgentsView : UserControl
     {
         _menu?.Close();
         var menu = new FlatMenu(anchor, pointer, FindChild<Button>(anchor, button => button.Name == "OpenRow"));
+        MenuAnchors.Surface(menu, "agents.row-context");
+        menu.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
         AddMenuOptions(menu, entry, entry.Actions);
         entry.MenuOpen = true;
         menu.Closed += (_, _) =>
@@ -965,7 +982,7 @@ public partial class AgentsView : UserControl
             }
             if (action.Children.Count > 0)
             {
-                menu.Items.Add(SymbolText.MenuHeading(action.Label));
+                menu.Items.Add(MenuAnchors.Heading("agents.row-context." + action.Id, action.Label));
                 AddMenuOptions(menu, entry, action.Children, enabled && action.Enabled);
                 continue;
             }
@@ -977,6 +994,7 @@ public partial class AgentsView : UserControl
                 ToolTip = action.Detail.Tip()
             };
             SymbolText.SetMenuHeader(option, action.Label);
+            MenuAnchors.Item(option, action.Id);
             ToolTipService.SetShowOnDisabled(option, true);
             option.Click += (_, _) =>
             {
