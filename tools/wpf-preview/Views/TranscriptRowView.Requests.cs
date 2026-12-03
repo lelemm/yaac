@@ -171,7 +171,7 @@ public sealed partial class TranscriptRowView
         var helper = descriptor.Value("placement").Text() == "helper";
         if (helper)
         {
-            button.Style = (Style)FindResource("YaacLinkButton");
+            button.Style = (Style)FindResource("YaacQuietButton");
             button.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
         }
         var face = IconGlyph.ButtonFace(caption, key, primary);
@@ -192,7 +192,7 @@ public sealed partial class TranscriptRowView
         button.FontWeight = primary ? FontWeights.Bold : FontWeights.Normal;
         if (helper)
         {
-            button.Padding = new Thickness(0);
+            button.SetResourceReference(PaddingProperty, "Design.control.padXSmall.horizontal");
             button.Margin = new Thickness(0);
             button.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
         }
