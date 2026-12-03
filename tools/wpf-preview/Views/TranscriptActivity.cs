@@ -299,7 +299,6 @@ internal sealed class TranscriptActivity : StackPanel
                     AddLabel(peers, detail, tone);
             }
         }
-        message.SetTypography(data.Value("disclosureName").Text() == "thought" ? "message" : "ui");
         message.Show(data.Value("message").Text(), "markdown", data.Value("messageBlocks"));
         receipt.Text = data.Value("receipt").OptionalText() ?? compact.Value("receipt").Text();
         receipt.Foreground = tone;
