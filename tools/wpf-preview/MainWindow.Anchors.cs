@@ -120,6 +120,24 @@ public partial class MainWindow
                         if (cell == null && element is Button button && label == null && !id.Contains(".approval:", StringComparison.Ordinal))
                             label = button.Content as TextBlock ?? FindNamedElement<IconGlyph>(button, "");
                         var ink = LabelBounds(label);
+                        var originCaption = element is TextBlock && id.StartsWith("transcript.card.", StringComparison.Ordinal)
+                            && id.EndsWith(".origin", StringComparison.Ordinal);
+                        if (originCaption && label != null)
+                        {
+                            ink.Intersect(visible);
+                            foreach (var link in label.Inlines.OfType<Hyperlink>())
+                            {
+                                var linkId = AutomationProperties.GetAutomationId(link);
+                                if (!linkId.StartsWith("live.", StringComparison.Ordinal)) continue;
+                                var range = link.ContentStart.GetCharacterRect(LogicalDirection.Forward);
+                                range.Union(link.ContentEnd.GetCharacterRect(LogicalDirection.Backward));
+                                var bounds = Bounds(label, range);
+                                bounds.Intersect(visible);
+                                if (bounds.IsEmpty || bounds.Width <= 0 || bounds.Height <= 0) continue;
+                                var linkRect = RectValues(bounds);
+                                anchors[linkId[5..]] = new CaptureAnchor(linkRect, linkRect, linkRect);
+                            }
+                        }
                         if (cell == null && element is Button { Content: DockPanel face } &&
                             (id.StartsWith("composer.controls.", StringComparison.Ordinal) ||
                              id.StartsWith("thread.subtitle.", StringComparison.Ordinal)))
@@ -144,7 +162,7 @@ public partial class MainWindow
                             cell != null || hitArea != element ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             action && (element.IsHitTestVisible || !element.IsEnabled) ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.
-                        bool textAnchor = element == ThreadTitle ||
+                        bool textAnchor = element == ThreadTitle || originCaption ||
                             (id.StartsWith("transcript.card.", StringComparison.Ordinal) && id.EndsWith(".title", StringComparison.Ordinal));
                         var visualBounds = textAnchor && text != null ? text : RectValues(cell == null ? visible : rect);
                         anchors[id] = new CaptureAnchor(visualBounds, hit, text);

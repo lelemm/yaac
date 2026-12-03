@@ -25,9 +25,7 @@ internal sealed class ApprovalCommand : Border
         text.SetTypography("mono");
 
         var copy = TranscriptText.CopyButton(() => Command, "Copy command");
-        copy.Foreground = TranscriptColors.Muted;
         var disclosure = TranscriptText.SmallButton("Show full command");
-        disclosure.Foreground = TranscriptColors.Muted;
         preview = new CommandPreview(text, copy, disclosure, () => state.Expanded.GetValueOrDefault(key));
         preview.Children.Add(text);
         preview.Children.Add(copy);

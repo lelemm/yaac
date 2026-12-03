@@ -132,20 +132,25 @@ public sealed partial class TranscriptRowView
             var bound = row;
             caption.Inlines.Clear();
             caption.Inlines.Add(new Run(origin.Value("before").Text()));
-            caption.Inlines.Add(TranscriptActivity.PeerLink(source, origin, action =>
+            var link = TranscriptActivity.PeerLink(source, origin, action =>
             {
                 if (ReferenceEquals(bound, row)) Submit(action, includeDraft: false);
-            }));
+            });
+            if (requestId is not null)
+            {
+                AutomationProperties.SetAutomationId(caption, $"live.transcript.card.{requestId}.origin");
+                AutomationProperties.SetAutomationId(link, $"live.transcript.card.{requestId}.originLink");
+            }
+            caption.Inlines.Add(link);
             caption.Inlines.Add(new Run(origin.Value("after").Text()));
         }
         caption.Margin = new Thickness(0, 0, InteractionSurface.Metric("space.s"), 0);
         taskHeader.Children.Add(caption);
 
         var open = ActionButton(origin, includeDraft: false);
-        open.Style = (Style)FindResource("YaacQuietButton");
-        open.SetResourceReference(FontSizeProperty, "Design.type.caption.size");
-        open.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
-        open.SetResourceReference(PaddingProperty, "Design.control.padXSmall.horizontal");
+        open.Style = (Style)FindResource("YaacSmallQuietButton");
+        open.ClearValue(MinHeightProperty);
+        open.ClearValue(PaddingProperty);
         open.Margin = new Thickness(0);
         open.UseLayoutRounding = true;
         taskHeader.Children.Add(open);
@@ -168,11 +173,7 @@ public sealed partial class TranscriptRowView
         var key = descriptor.Value("key").Text();
         if (key == "Escape") key = "Esc";
         var helper = descriptor.Value("placement").Text() == "helper";
-        if (helper)
-        {
-            button.Style = (Style)FindResource("YaacQuietButton");
-            button.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
-        }
+        if (helper) button.Style = (Style)FindResource("YaacSmallQuietButton");
         var face = IconGlyph.ButtonFace(caption, key, primary);
         // A long provider-supplied decision remains readable even when it fills its own row.
         var label = (TextBlock)face.Children[0];
@@ -191,9 +192,8 @@ public sealed partial class TranscriptRowView
         button.FontWeight = primary ? FontWeights.Bold : FontWeights.Normal;
         if (helper)
         {
-            button.SetResourceReference(PaddingProperty, "Design.control.padXSmall.horizontal");
+            button.ClearValue(PaddingProperty);
             button.Margin = new Thickness(0);
-            button.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
         }
         else
         {

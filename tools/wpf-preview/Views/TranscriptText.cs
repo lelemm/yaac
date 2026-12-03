@@ -677,12 +677,9 @@ internal sealed class TranscriptText : ContentControl
         var button = new Button
         {
             Content = label,
-            Style = (Style)Application.Current.FindResource("YaacQuietButton"),
+            Style = (Style)Application.Current.FindResource("YaacSmallQuietButton"),
         };
         button.SetResourceReference(Control.FontFamilyProperty, YaacFonts.UiResource);
-        button.SetResourceReference(FontSizeProperty, "Design.type.caption.size");
-        button.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
-        button.SetResourceReference(PaddingProperty, "Design.control.padXSmall.horizontal");
         return button;
     }
 

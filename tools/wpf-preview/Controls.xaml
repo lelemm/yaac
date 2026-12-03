@@ -133,6 +133,23 @@
     <Setter Property="MinHeight" Value="22" />
     <Setter Property="Padding" Value="6,2" />
   </Style>
+  <Style x:Key="YaacSmallQuietButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
+    <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+    <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
+    <Setter Property="MinHeight" Value="{DynamicResource Design.control.heightSmall}" />
+    <Setter Property="Padding" Value="{DynamicResource Design.control.padXSmall.horizontal}" />
+    <Style.Triggers>
+      <Trigger Property="IsMouseOver" Value="True">
+        <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+      </Trigger>
+      <Trigger Property="IsKeyboardFocusWithin" Value="True">
+        <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+      </Trigger>
+      <Trigger Property="IsEnabled" Value="False">
+        <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
   <Style x:Key="YaacTranscriptChevron" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
     <Setter Property="Template">
       <Setter.Value>

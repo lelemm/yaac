@@ -99,6 +99,11 @@ internal sealed class TranscriptActivity : StackPanel
         expanded.Children.Add(peers);
         message = new TranscriptText("call-message", state) { Foreground = TranscriptColors.Text };
         result = new TranscriptText("call-result", state) { Foreground = TranscriptColors.Text };
+        message.SetTypography("ui");
+        result.SetTypography("ui");
+        SetBodyRole(receipt, "caption");
+        SetBodyRole(resultLabel, "caption");
+        resultLabel.FontWeight = FontWeights.Bold;
         expanded.Children.Add(message);
         expanded.Children.Add(receipt);
         expanded.Children.Add(resultLabel);
@@ -284,6 +289,7 @@ internal sealed class TranscriptActivity : StackPanel
                 var name = peer.Value("label").Text();
                 var text = i < lines.Length ? lines[i] : name;
                 var label = Label(text, TranscriptColors.Text);
+                SetBodyRole(label, "ui");
                 label.TextWrapping = TextWrapping.Wrap;
                 if (name.Length > 0 && text.StartsWith(name, StringComparison.Ordinal))
                 {
@@ -300,7 +306,12 @@ internal sealed class TranscriptActivity : StackPanel
                     }
                 }
                 peers.Children.Add(label);
-                AddLabel(peers, peer.Value("detail").Text(), TranscriptColors.Muted);
+                if (peer.Value("detail").OptionalText() is { } detail)
+                {
+                    var metadata = Label(detail, TranscriptColors.Muted);
+                    SetBodyRole(metadata, "caption");
+                    peers.Children.Add(metadata);
+                }
             }
         }
         else if (pills.Length > 0)
@@ -314,8 +325,6 @@ internal sealed class TranscriptActivity : StackPanel
                     AddLabel(peers, detail, tone);
             }
         }
-        if (data.Value("disclosureName").Text() == "thought")
-            message.SetTypography("ui");
         message.Show(data.Value("message").Text(), "markdown", data.Value("messageBlocks"));
         receipt.Text = data.Value("receipt").OptionalText() ?? compact.Value("receipt").Text();
         receipt.Foreground = tone;
@@ -460,6 +469,14 @@ internal sealed class TranscriptActivity : StackPanel
     private static void AddLabel(Panel panel, string text, Brush tone)
     {
         if (text.Length > 0) panel.Children.Add(Label(text, tone));
+    }
+
+    private static void SetBodyRole(TextBlock label, string role)
+    {
+        label.SetResourceReference(TextBlock.FontSizeProperty, $"Design.type.{role}.size");
+        label.SetResourceReference(TextBlock.LineHeightProperty, $"Design.type.{role}.line");
+        label.LineStackingStrategy = LineStackingStrategy.BlockLineHeight;
+        label.Margin = new Thickness(0);
     }
 
     private static TextBlock Label(string text, Brush? tone = null) => new()
