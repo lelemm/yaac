@@ -462,7 +462,7 @@
     <DockPanel x:Name="SidebarFooter" Grid.Row="5" Height="{DynamicResource Design.control.height}" LastChildFill="False"
                SizeChanged="OnFooterSizeChanged">
       <Button x:Name="SettingsButton" DockPanel.Dock="Left" AutomationProperties.Name="Settings"
-              ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}">
+              ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}" Padding="{DynamicResource Design.control.padX.horizontal}">
         <StackPanel Orientation="Horizontal">
           <preview:IconGlyph Symbol="gear" Width="16" Foreground="{DynamicResource YaacMuted}" Margin="0,0,8,0" />
           <TextBlock x:Name="SettingsLabel" Text="Settings" VerticalAlignment="Center" />

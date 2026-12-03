@@ -129,7 +129,8 @@
     </DataTemplate>
     <DataTemplate x:Key="AgentsFold">
       <Button x:Name="FoldButton" Style="{StaticResource AgentsLink}" Content="{Binding FoldLabel}"
-              Click="ToggleFold" HorizontalAlignment="Stretch" FontSize="{DynamicResource Design.type.caption.size}"
+              Click="ToggleFold" HorizontalAlignment="Stretch" Height="{DynamicResource Design.row.one}"
+              FontSize="{DynamicResource Design.type.caption.size}"
               AutomationProperties.ItemStatus="{Binding ExpansionStatus}" />
     </DataTemplate>
 
@@ -278,7 +279,7 @@
         <DockPanel>
           <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.shell.titlebar}" Margin="20,0,8,0">
             <Button x:Name="DockButton" DockPanel.Dock="Right" Click="OnDock" Content="Dock"
-                    ToolTip="Pin to the side" Padding="8,2" />
+                    ToolTip="Pin to the side" VerticalAlignment="Center" Height="{DynamicResource Design.control.height}" />
             <Thumb x:Name="FloatingGrip" DockPanel.Dock="Right" Width="16" Margin="4,0" Cursor="SizeNS"
                    ToolTip="Move Related agents" AutomationProperties.Name="Move Related agents"
                    DragDelta="OnFloatingDrag">
@@ -319,8 +320,8 @@
       <DockPanel>
         <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.shell.titlebar}" Margin="20,0,8,0">
           <Button x:Name="UndockButton" DockPanel.Dock="Right" Click="OnUndock" Content="Undock"
-                  ToolTip="Back to the pill" Padding="8,2" />
-          <TextBlock x:Name="DockTitle" Text="Related agents" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
+                  ToolTip="Back to the pill" VerticalAlignment="Center" Height="{DynamicResource Design.control.height}" />
+          <TextBlock x:Name="DockTitle" Text="Related agents" HorizontalAlignment="Left" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
                      TextTrimming="CharacterEllipsis" AutomationProperties.HeadingLevel="Level1" />
         </DockPanel>
         <DockPanel DockPanel.Dock="Top">
@@ -329,8 +330,8 @@
                   MinHeight="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}"
                   FontSize="{DynamicResource Design.type.caption.size}" />
           <StackPanel x:Name="DockBudget" Margin="20,4,12,0">
-          <TextBlock x:Name="DockBudgetTurns" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextWrapping="Wrap" />
-          <TextBlock x:Name="DockBudgetTime" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextWrapping="Wrap" Focusable="True"
+          <TextBlock x:Name="DockBudgetTurns" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
+          <TextBlock x:Name="DockBudgetTime" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" Focusable="True"
                      Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
           <WrapPanel x:Name="DockBudgetReached">
             <TextBlock x:Name="DockBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
