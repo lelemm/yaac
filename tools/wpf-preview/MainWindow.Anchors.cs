@@ -93,19 +93,17 @@ public partial class MainWindow
                             var first = label.ContentStart.GetCharacterRect(LogicalDirection.Forward);
                             var last = label.ContentEnd.GetCharacterRect(LogicalDirection.Backward);
                             first.Union(last);
-                            if (!first.IsEmpty && label.TextTrimming != TextTrimming.None && label.ActualWidth > 0)
+                            // Carets exclude a generated ellipsis. The glyph runs that WPF drew
+                            // include it and retain fractional advances when the slot rounds down.
+                            if (!first.IsEmpty && label.TextTrimming != TextTrimming.None &&
+                                label.TextWrapping == TextWrapping.NoWrap &&
+                                VisualTreeHelper.GetDrawing(label) is { } drawing)
                             {
-                                // The end caret stops before the generated ellipsis. WPF's formatter
-                                // measures the collapsed line including that visible glyph.
-                                var formatted = new FormattedText(label.Text, label.Language.GetSpecificCulture(),
-                                    label.FlowDirection, new Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch),
-                                    label.FontSize, label.Foreground, VisualTreeHelper.GetDpi(label).PixelsPerDip);
-                                if (formatted.Width > label.ActualWidth)
+                                Rect drawn = GlyphRunBounds(drawing);
+                                if (!drawn.IsEmpty)
                                 {
-                                    formatted.MaxTextWidth = label.ActualWidth;
-                                    formatted.MaxLineCount = 1;
-                                    formatted.Trimming = label.TextTrimming;
-                                    first.Width = formatted.Width;
+                                    first.X = drawn.Left;
+                                    first.Width = drawn.Width;
                                 }
                             }
                             if (!first.IsEmpty)
@@ -142,6 +140,21 @@ public partial class MainWindow
         var output = new { scene = captureScene, theme = captureTheme, viewport = new[] { viewport.Width, viewport.Height }, anchors };
         File.WriteAllText(Path.ChangeExtension(captureFile!, ".anchors.json"), JsonSerializer.Serialize(output,
             new JsonSerializerOptions { DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull, WriteIndented = true }));
+    }
+
+    private static Rect GlyphRunBounds(Drawing drawing)
+    {
+        if (drawing is GlyphRunDrawing { GlyphRun: { } run })
+        {
+            var bounds = run.ComputeAlignmentBox();
+            bounds.Offset(run.BaselineOrigin.X, run.BaselineOrigin.Y);
+            return bounds;
+        }
+        if (drawing is not DrawingGroup group) return Rect.Empty;
+        Rect combined = Rect.Empty;
+        foreach (var child in group.Children) combined.Union(GlyphRunBounds(child));
+        return !combined.IsEmpty && group.Transform is { } transform
+            ? transform.TransformBounds(combined) : combined;
     }
 
     private static T? FindNamedElement<T>(DependencyObject node, string name) where T : FrameworkElement
