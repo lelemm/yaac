@@ -60,7 +60,7 @@ public partial class AgentsView : UserControl
         Pill.RenderTransform = _pillPosition;
         Floating.CustomPopupPlacementCallback = (size, target, _) =>
         [
-            new(new Point(target.Width - size.Width, (target.Height - size.Height) / 2 + CardOffset(size.Height)), PopupPrimaryAxis.Vertical)
+            new(new Point(target.Width - size.Width - InteractionSurface.Metric("space.xs"), (target.Height - size.Height) / 2 + CardOffset(size.Height)), PopupPrimaryAxis.Vertical)
         ];
         FloatingAnchor.MouseMove += (_, _) => { if (_draggingPill) UpdatePillDrag(); };
         FloatingAnchor.MouseLeftButtonUp += (_, _) =>
@@ -494,7 +494,7 @@ public partial class AgentsView : UserControl
         used.Add(key);
         if (!_entries.TryGetValue(key, out AgentsEntry? entry))
         {
-            entry = new AgentsEntry(kind);
+            entry = new AgentsEntry(kind) { IsCard = surface == "card" };
             if (kind == "heading") entry.GroupId = id;
             _entries.Add(key, entry);
         }

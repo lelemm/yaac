@@ -92,10 +92,15 @@
     </DataTemplate>
 
     <DataTemplate x:Key="AgentsHeading">
-      <Grid Margin="0,8,0,0" Height="{DynamicResource Design.row.one}" Tag="Section">
+      <Grid x:Name="Heading" Margin="0,8,0,0" Height="{DynamicResource Design.row.one}" Tag="Section">
         <TextBlock x:Name="Title" Text="{Binding Data.Title}" Margin="12,0"
                    AutomationProperties.HeadingLevel="Level2" Style="{StaticResource AgentsMeta}" />
       </Grid>
+      <DataTemplate.Triggers>
+        <DataTrigger Binding="{Binding IsCard}" Value="True">
+          <Setter TargetName="Heading" Property="Margin" Value="0" />
+        </DataTrigger>
+      </DataTemplate.Triggers>
     </DataTemplate>
     <DataTemplate x:Key="AgentsSpawnedBy">
       <Grid Tag="Section" Margin="0,8,0,0" Height="{DynamicResource Design.row.one}">
@@ -158,8 +163,14 @@
             <preview:IconGlyph Width="16" HorizontalAlignment="Left" Symbol="{Binding Data.MarkIcon}" Foreground="{Binding Data.MarkColor}" VerticalAlignment="Center"/>
             <preview:RunningSpinner HorizontalAlignment="Left" Width="16" Height="16" Foreground="{Binding Data.MarkColor}" Fast="{Binding Data.Fast}" Ultrafast="{Binding Data.Ultrafast}"
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
-            <TextBlock x:Name="Title" Grid.Column="1" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}" FontWeight="Normal"
-                       TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
+            <Grid Grid.Column="1" HorizontalAlignment="Left">
+              <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+              <TextBlock x:Name="Title" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}"
+                         FontWeight="Normal" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+              <preview:IconGlyph Grid.Column="1" Symbol="lock" Margin="4,0,0,0"
+                                 FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
+                                 Visibility="{Binding Data.ReadOnly, Converter={StaticResource AgentsVisible}}" />
+            </Grid>
             <StackPanel Grid.Column="3" Orientation="Horizontal" Margin="0,0,8,0">
               <preview:IconGlyph Symbol="{Binding Data.Flow}" FontSize="{DynamicResource Design.type.caption.size}" Margin="0,0,8,0"
                                  Visibility="{Binding Data.HasFlow, Converter={StaticResource AgentsVisible}}" />
@@ -274,16 +285,17 @@
 
     <Popup x:Name="Floating" PlacementTarget="{Binding ElementName=FloatingAnchor}" Placement="Custom"
            AllowsTransparency="True" StaysOpen="True" Opened="OnFloatingOpened">
-      <Border x:Name="Card" Width="300" Background="{DynamicResource YaacCard}" BorderBrush="{DynamicResource YaacRule}"
-              BorderThickness="1" CornerRadius="{DynamicResource Design.radius.card.corners}"
-              TextElement.Foreground="{DynamicResource YaacText}" TextElement.FontSize="{DynamicResource Design.type.ui.size}"
-              KeyboardNavigation.TabNavigation="Cycle" MouseEnter="OnCardEnter" MouseMove="OnAgentHover" MouseLeave="OnCardLeave"
-              LostKeyboardFocus="OnPillFocusLost" PreviewKeyDown="OnFloatingKeyDown">
-        <DockPanel>
-          <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.shell.titlebar}" Margin="20,0,8,0">
+      <Grid x:Name="Card" Width="300" Background="Transparent" UseLayoutRounding="False"
+            TextElement.Foreground="{DynamicResource YaacText}" TextElement.FontSize="{DynamicResource Design.type.ui.size}"
+            KeyboardNavigation.TabNavigation="Cycle" MouseEnter="OnCardEnter" MouseMove="OnAgentHover" MouseLeave="OnCardLeave"
+            LostKeyboardFocus="OnPillFocusLost" PreviewKeyDown="OnFloatingKeyDown">
+        <Border Background="{DynamicResource YaacCard}" BorderBrush="{DynamicResource YaacRule}" BorderThickness="1"
+                CornerRadius="{DynamicResource Design.radius.card.corners}" IsHitTestVisible="False" />
+        <DockPanel Margin="{DynamicResource Design.menu.pad.thickness}">
+          <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.row.one}" Margin="16,0,4,4">
             <Button x:Name="DockButton" DockPanel.Dock="Right" Click="OnDock" Content="Dock"
                     ToolTip="Pin to the side" VerticalAlignment="Center" Height="{DynamicResource Design.control.height}" />
-            <Thumb x:Name="FloatingGrip" DockPanel.Dock="Right" Width="16" Margin="4,0" Cursor="SizeNS"
+            <Thumb x:Name="FloatingGrip" DockPanel.Dock="Left" Width="{DynamicResource Design.row.slot}" Margin="0,0,8,0" Cursor="SizeNS"
                    ToolTip="Move Related agents" AutomationProperties.Name="Move Related agents"
                    DragDelta="OnFloatingDrag">
               <Thumb.Template>
@@ -294,28 +306,32 @@
                 </ControlTemplate>
               </Thumb.Template>
             </Thumb>
-            <TextBlock x:Name="CardTitle" Text="Related agents" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
-                       AutomationProperties.HeadingLevel="Level1" />
+            <TextBlock x:Name="CardTitle" Text="Related agents" FontSize="{DynamicResource Design.type.rowTitle.size}"
+                       FontWeight="Bold" VerticalAlignment="Center" AutomationProperties.HeadingLevel="Level1" />
           </DockPanel>
-        <DockPanel DockPanel.Dock="Top">
-          <Button x:Name="MarkCard" DockPanel.Dock="Right" Content="Mark all as read" Click="OnMarkRead"
-                  Style="{StaticResource AgentsLink}" Margin="0,0,8,0" VerticalAlignment="Top"
-                  MinHeight="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}"
-                  FontSize="{DynamicResource Design.type.caption.size}" />
-          <StackPanel x:Name="CardBudget" Margin="20,4,12,0">
-            <TextBlock x:Name="CardBudgetTurns" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
-            <TextBlock x:Name="CardBudgetTime" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" Focusable="True"
-                       Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
-            <WrapPanel x:Name="CardBudgetReached">
-              <TextBlock x:Name="CardBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
-              <Button x:Name="ContinueCard" Click="OnContinue" Style="{StaticResource AgentsLink}"
-                      Margin="3,0,0,0" ToolTipService.ShowOnDisabled="True" />
-            </WrapPanel>
-          </StackPanel>
+          <DockPanel DockPanel.Dock="Top">
+            <Button x:Name="MarkCard" DockPanel.Dock="Right" Content="Mark all as read" Click="OnMarkRead"
+                    Style="{StaticResource AgentsLink}" Margin="0,0,4,0" VerticalAlignment="Top"
+                    MinHeight="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}"
+                    FontSize="{DynamicResource Design.type.caption.size}" />
+            <StackPanel x:Name="CardBudget" Margin="16,0,8,4">
+              <TextBlock x:Name="CardBudgetTurns" Margin="0,1" LineHeight="{DynamicResource Design.type.caption.line}"
+                         LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
+              <TextBlock x:Name="CardBudgetTime" Margin="0,1" LineHeight="{DynamicResource Design.type.caption.line}"
+                         LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis"
+                         Focusable="True" Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
+              <WrapPanel x:Name="CardBudgetReached">
+                <TextBlock x:Name="CardBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}"
+                           Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
+                <Button x:Name="ContinueCard" Click="OnContinue" Style="{StaticResource AgentsLink}"
+                        Margin="3,0,0,0" ToolTipService.ShowOnDisabled="True" />
+              </WrapPanel>
+            </StackPanel>
+          </DockPanel>
+          <ListBox x:Name="CardRows" Style="{StaticResource AgentsList}" Margin="{DynamicResource Design.menu.pad.horizontal}"
+                   ScrollViewer.VerticalScrollBarVisibility="Hidden" />
         </DockPanel>
-          <ListBox x:Name="CardRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,8" />
-        </DockPanel>
-      </Border>
+      </Grid>
     </Popup>
 
     <Border x:Name="Docked" Background="{DynamicResource YaacPanel}" Visibility="Collapsed"
@@ -343,7 +359,15 @@
           </WrapPanel>
         </StackPanel>
         </DockPanel>
-        <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,8" />
+        <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,4">
+          <ListBox.Resources>
+            <Style TargetType="ScrollBar" BasedOn="{StaticResource {x:Type ScrollBar}}">
+              <Setter Property="RenderTransform">
+                <Setter.Value><TranslateTransform X="-4" /></Setter.Value>
+              </Setter>
+            </Style>
+          </ListBox.Resources>
+        </ListBox>
       </DockPanel>
     </Border>
   </Grid>
