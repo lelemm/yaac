@@ -350,7 +350,7 @@
     </Grid>
     <Grid x:Name="ModalLayer" Visibility="Collapsed" Panel.ZIndex="8"
           shell:WindowChrome.IsHitTestVisibleInChrome="True">
-      <Border x:Name="ModalScrim" Background="Black" Opacity=".46" />
+      <Border x:Name="ModalScrim" Background="Black" Opacity="{DynamicResource Design.depth.scrim}" />
     </Grid>
   </Grid>
 </Window>

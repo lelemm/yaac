@@ -322,7 +322,12 @@ public partial class MainWindow : Window
         if (!frame.TryGetProperty("views", out var views)) return;
         if (views.TryGetProperty("paneSizing", out var panes)) RenderPaneSizing(panes);
         bool hasShell = views.TryGetProperty("shell", out var shell);
-        if (hasShell) RenderShell(shell);
+        if (hasShell)
+        {
+            DesignResources.Apply(shell.Value("design"));
+            Palette.SetTheme(Text(shell, "theme"), shell.Value("customPalette"));
+            RenderShell(shell);
+        }
         if (views.TryGetProperty("browser", out var browser)) RenderBrowser(browser);
         if (views.TryGetProperty("captionUpdate", out var update)) RenderCaptionUpdate(update);
         if (views.TryGetProperty("shortcuts", out var bindings)) RenderShortcuts(bindings);
@@ -406,7 +411,6 @@ public partial class MainWindow : Window
         RenderStatusNotice();
         if (shell.TryGetProperty("stoppedWsl", out var stoppedWsl)) RenderWslNotifications(stoppedWsl);
         if (shell.TryGetProperty("commander", out var commands)) RenderCommander(commands);
-        Palette.SetTheme(Text(shell, "theme"), shell.Value("customPalette"));
         RenderHistory(SidebarPane.BackButton, shell, "back");
         RenderHistory(SidebarPane.ForwardButton, shell, "forward");
         RenderHistory(RailBack, shell, "back");

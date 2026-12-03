@@ -1,6 +1,7 @@
 using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Documents;
 
 namespace Yaac.WpfPreview;
 
@@ -33,6 +34,11 @@ public partial class MainWindow
 
         public PullRequestForm(MainWindow window, string instance)
         {
+            target.HorizontalAlignment = HorizontalAlignment.Left;
+            target.MinWidth = 120;
+            title.SetResourceReference(StyleProperty, "YaacField");
+            description.SetResourceReference(StyleProperty, "YaacField");
+            draft.SetResourceReference(StyleProperty, "YaacCheckbox");
             var options = new StackPanel { Orientation = Orientation.Horizontal };
             options.Children.Add(draft);
             options.Children.Add(ask);
@@ -107,8 +113,8 @@ public partial class MainWindow
             agentStatus.Foreground = Palette.Brush(Flag(data, "agentFailed") ? "YaacFailure" : "YaacMuted");
             SetStatus(agentStatus, Text(data, "agentStatus"));
             SetStatus(progress, Flag(data, "loading") ? "Reading the branch…" : "");
-            SetStatus(notice, Text(data, "notice"));
-            SetStatus(warning, Text(data, "warning"));
+            SetStatus(notice, Text(data, "notice"), "ⓘ", "YaacMuted");
+            SetStatus(warning, Text(data, "warning"), "⚠", "YaacWarning");
             SetStatus(error, Text(data, "error"));
             rendering = false;
         }
@@ -126,9 +132,15 @@ public partial class MainWindow
             Foreground = Palette.Brush(color),
         };
 
-        private static void SetStatus(TextBlock block, string text)
+        private static void SetStatus(TextBlock block, string text, string? icon = null, string? tone = null)
         {
             block.Text = text;
+            if (icon is not null && text.Length > 0)
+            {
+                block.Inlines.Clear();
+                block.Inlines.Add(new Run(icon + "  ") { Foreground = Palette.Brush(tone!) });
+                block.Inlines.Add(new Run(text) { Foreground = Palette.Brush("YaacText") });
+            }
             block.Visibility = text.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
         }
     }

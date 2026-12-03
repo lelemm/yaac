@@ -5,7 +5,7 @@
              Focusable="False" Visibility="Collapsed" VerticalAlignment="Center">
   <UserControl.Resources>
     <Style x:Key="BadgeButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
-      <Setter Property="FontSize" Value="10.5" />
+      <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
       <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
       <Setter Property="Padding" Value="4,0" />
       <Setter Property="MinHeight" Value="0" />
@@ -14,12 +14,12 @@
   </UserControl.Resources>
   <Grid Background="Transparent">
     <Rectangle x:Name="Outline" RadiusX="3" RadiusY="3" Stroke="{DynamicResource YaacRule}"
-               IsHitTestVisible="False" />
+               Opacity="0" IsHitTestVisible="False" />
     <StackPanel Orientation="Horizontal">
       <Button x:Name="Primary" Style="{StaticResource BadgeButton}" Click="OnPrimary">
         <StackPanel Orientation="Horizontal" IsHitTestVisible="False">
-          <TextBlock Text="PR#" VerticalAlignment="Center" />
-          <TextBlock x:Name="Number" VerticalAlignment="Center" Margin="4,0,0,0" />
+          <TextBlock Text="#" VerticalAlignment="Center" />
+          <TextBlock x:Name="Number" VerticalAlignment="Center" Margin="0" />
           <Path x:Name="Mark" Width="8" Height="8" Stretch="Uniform" VerticalAlignment="Center"
                 Stroke="{DynamicResource YaacMuted}" Margin="3,0,0,0" />
         </StackPanel>

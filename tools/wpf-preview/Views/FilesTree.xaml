@@ -1,6 +1,6 @@
 <UserControl x:Class="Yaac.WpfPreview.Views.FilesTree"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:ux="clr-namespace:Yaac.WpfPreview">
   <TreeView x:Name="Tree" BorderThickness="0" Padding="5"
             AutomationProperties.Name="Worktree files"
             Background="{DynamicResource YaacCanvas}" Foreground="{DynamicResource YaacText}"
@@ -15,9 +15,9 @@
           <Setter.Value>
             <ControlTemplate TargetType="TreeViewItem">
               <StackPanel>
-                <Border x:Name="Row" MouseLeftButtonUp="FolderRowClicked" Height="24" CornerRadius="3" Background="Transparent">
+                <ux:InteractionSurface x:Name="Row" MouseLeftButtonUp="FolderRowClicked" Height="{DynamicResource Design.row.one}" Selected="{TemplateBinding IsSelected}" Focused="{TemplateBinding IsKeyboardFocused}" Background="Transparent">
                   <ContentPresenter ContentSource="Header" VerticalAlignment="Center"/>
-                </Border>
+                </ux:InteractionSurface>
                 <ItemsPresenter x:Name="Children" Margin="16,0,0,0"/>
               </StackPanel>
               <ControlTemplate.Triggers>

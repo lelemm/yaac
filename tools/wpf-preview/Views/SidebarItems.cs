@@ -79,7 +79,7 @@ internal sealed class SidebarItem(SidebarItemKind kind, string id) : INotifyProp
     public string SectionId { get; private set; } = "";
     public bool GappedHeader { get; private set; }
     public double Height => Kind == SidebarItemKind.Header ? (GappedHeader ? 38 : 26)
-        : State.HasLine2 ? 44 : 28;
+        : InteractionSurface.Metric(State.HasLine2 ? "row.two" : "row.one");
     public SidebarItemState State { get; private set; } = new();
     public bool IsMulti => multi;
     public bool IsMenuOpen => menuOpen;
@@ -214,6 +214,7 @@ internal sealed class SidebarItemState
         Workers = Count(line, "workers", "♟ ");
     }
 
+    public string ProviderInitial => string.IsNullOrWhiteSpace(Provider) ? "" : System.Globalization.StringInfo.GetNextTextElement(Provider).ToUpperInvariant();
     public string Title { get; init; } = "";
     public string Detail { get; } = "";
     public string Right { get; } = "";

@@ -223,14 +223,17 @@ public partial class MainWindow
             dialogExtrasSignature = null;
             dialog = Overlay(id == "fork" ? "Fork this thread" : Text(data, "title"), Math.Max(360, ActualHeight - 50));
             AutomationProperties.SetAutomationId(dialog, $"dialog.{id}");
+            dialog.SetResourceReference(MaxWidthProperty, id is "mode" or "ultrafast" or "delete" or "archive" or "quit"
+                ? "Design.depth.dialogConfirm" : "Design.depth.dialogForm");
             var content = new DockPanel();
             
             var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Left };
+            buttons.SetResourceReference(MarginProperty, "Design.depth.dialogActionsGap.top");
             DockPanel.SetDock(buttons, Dock.Bottom);
             dialogSubmit = new Button
             {
                 Style = (Style)FindResource("YaacPrimaryButton"),
-                IsDefault = id is not ("mode" or "ultrafast"), MinWidth = 90, Margin = new Thickness(0, 10, 8, 0),
+                IsDefault = id is not ("mode" or "ultrafast"), MinWidth = 90, Margin = new Thickness(0, 0, 8, 0),
             };
             dialogSubmit.Click += (_, _) => Send("dialog.submit", new
             {
@@ -242,14 +245,24 @@ public partial class MainWindow
             });
             var cancel = new Button { Content = id is "mode" or "ultrafast" or "pullRequest" or "project" or "mute" or "fork" or "quit" ? "Cancel" : "Close",
                 Visibility = id == "updateNotice" ? Visibility.Collapsed : Visibility.Visible,
-                MinWidth = 80, Margin = new Thickness(0, 10, 0, 0) };
+                MinWidth = 80, Margin = new Thickness(0) };
+            if (cancel.Visibility == Visibility.Visible)
+            {
+                var label = new TextBlock();
+                label.Inlines.Add(new System.Windows.Documents.Run((string)cancel.Content));
+                var keyHint = new System.Windows.Documents.Run("  Esc");
+                keyHint.SetResourceReference(System.Windows.Documents.TextElement.FontSizeProperty, "Design.type.caption.size");
+                keyHint.SetResourceReference(System.Windows.Documents.TextElement.ForegroundProperty, "YaacMuted");
+                label.Inlines.Add(keyHint);
+                cancel.Content = label;
+            }
             dialogCancel = cancel;
             cancel.Click += (_, _) => Send("dialog.cancel", new { id, instance });
             bool modeTree = id == "mode" && data.TryGetProperty("workers", out _);
             if (modeTree)
             {
                 dialogSubmit.IsDefault = true;
-                var all = new Button { Content = "Apply to all", Margin = new Thickness(0, 10, 8, 0) };
+                var all = new Button { Content = "Apply to all", Margin = new Thickness(0, 0, 8, 0) };
                 all.Click += (_, _) => Send("dialog.action", new { id, instance, action = "all" });
                 buttons.Children.Add(all);
             }

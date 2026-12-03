@@ -1,0 +1,188 @@
+{
+  "colors": {
+    "dark": {
+      "YaacAccent": 15132908,
+      "YaacCanvas": 1447965,
+      "YaacCard": 2237998,
+      "YaacCodeComment": 8297582,
+      "YaacCodeKeyword": 13012223,
+      "YaacCodeNumber": 15768156,
+      "YaacCodeString": 10407530,
+      "YaacCodeType": 7128319,
+      "YaacDiffAddWord": 2644291,
+      "YaacDiffAdded": 1782316,
+      "YaacDiffDelWord": 6699335,
+      "YaacDiffRemoved": 3745069,
+      "YaacFailure": 16743559,
+      "YaacFast": 16106776,
+      "YaacFocus": 13225686,
+      "YaacHover": 2369584,
+      "YaacInput": 1974568,
+      "YaacLink": 15132908,
+      "YaacMulti": 3159359,
+      "YaacMuted": 10134191,
+      "YaacOnAccent": 1447965,
+      "YaacPanel": 1777188,
+      "YaacPressed": 3159360,
+      "YaacRaised": 2237998,
+      "YaacRule": 3027773,
+      "YaacSelected": 2764343,
+      "YaacShell": 10338170,
+      "YaacSuccess": 5030794,
+      "YaacText": 15132908,
+      "YaacUltrafast": 6007039,
+      "YaacUnread": 6591981,
+      "YaacUnseen": 6591981,
+      "YaacUser": 2962238,
+      "YaacWarning": 15905356,
+      "dark": true
+    },
+    "light": {
+      "YaacAccent": 1711395,
+      "YaacCanvas": 16777215,
+      "YaacCard": 16251130,
+      "YaacCodeComment": 5143098,
+      "YaacCodeKeyword": 9055170,
+      "YaacCodeNumber": 11751424,
+      "YaacCodeString": 3046706,
+      "YaacCodeType": 1728436,
+      "YaacDiffAddWord": 12183496,
+      "YaacDiffAdded": 15201771,
+      "YaacDiffDelWord": 16170693,
+      "YaacDiffRemoved": 16509676,
+      "YaacFailure": 12527158,
+      "YaacFast": 10121216,
+      "YaacFocus": 3817552,
+      "YaacHover": 15527665,
+      "YaacInput": 15987959,
+      "YaacLink": 1711395,
+      "YaacMulti": 15132908,
+      "YaacMuted": 5989490,
+      "YaacOnAccent": 16777215,
+      "YaacPanel": 16119544,
+      "YaacPressed": 14541287,
+      "YaacRaised": 16251130,
+      "YaacRule": 14343651,
+      "YaacSelected": 15132908,
+      "YaacShell": 4877868,
+      "YaacSuccess": 1537357,
+      "YaacText": 1711395,
+      "YaacUltrafast": 1533114,
+      "YaacUnread": 4882400,
+      "YaacUnseen": 4882400,
+      "YaacUser": 14936046,
+      "YaacWarning": 9393664,
+      "dark": false
+    }
+  },
+  "metrics": {
+    "control": {
+      "height": 28.0,
+      "inputPadX": 12.0,
+      "inputPadY": 8.0,
+      "padX": 12.0
+    },
+    "depth": {
+      "dialog": {
+        "blur": 32.0,
+        "dark": 0.2800000011920929,
+        "light": 0.18000000715255737,
+        "y": 12.0
+      },
+      "dialogActionsGap": 24.0,
+      "dialogConfirm": 440.0,
+      "dialogForm": 560.0,
+      "dialogGroupGap": 16.0,
+      "dialogPad": 24.0,
+      "menu": {
+        "blur": 12.0,
+        "dark": 0.20000000298023224,
+        "light": 0.11999999731779099,
+        "y": 4.0
+      },
+      "scrimDark": 0.46000000834465027,
+      "scrimLight": 0.3199999928474426
+    },
+    "line": {
+      "accent": 2.0,
+      "focus": 2.0,
+      "hairline": 1.0,
+      "multi": 3.0
+    },
+    "radius": {
+      "card": 8.0,
+      "control": 6.0,
+      "modal": 12.0
+    },
+    "row": {
+      "gap": 8.0,
+      "icon": 16.0,
+      "iconHit": 32.0,
+      "indent": 16.0,
+      "one": 32.0,
+      "padX": 12.0,
+      "padY": 6.0,
+      "slot": 16.0,
+      "three": 68.0,
+      "two": 48.0
+    },
+    "scroll": {
+      "gutter": 12.0,
+      "restAlpha": 0.550000011920929,
+      "thumbDrag": 8.0,
+      "thumbHover": 6.0,
+      "thumbMin": 28.0,
+      "thumbRest": 4.0
+    },
+    "space": {
+      "chatGutter": 24.0,
+      "hair": 2.0,
+      "l": 16.0,
+      "labelGap": 4.0,
+      "m": 12.0,
+      "panelInset": 16.0,
+      "s": 8.0,
+      "sectionGap": 24.0,
+      "xl": 24.0,
+      "xs": 4.0,
+      "xxl": 32.0
+    },
+    "type": {
+      "caption": {
+        "bold": false,
+        "line": 16.0,
+        "size": 12.0
+      },
+      "message": {
+        "bold": false,
+        "line": 22.0,
+        "size": 15.0
+      },
+      "mono": {
+        "bold": false,
+        "line": 20.0,
+        "size": 13.0
+      },
+      "rowTitle": {
+        "bold": true,
+        "line": 20.0,
+        "size": 14.0
+      },
+      "section": {
+        "bold": true,
+        "line": 24.0,
+        "size": 16.0
+      },
+      "title": {
+        "bold": true,
+        "line": 28.0,
+        "size": 20.0
+      },
+      "ui": {
+        "bold": false,
+        "line": 20.0,
+        "size": 14.0
+      }
+    }
+  }
+}

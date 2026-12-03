@@ -16,7 +16,7 @@
     </Style>
     <Style x:Key="SidebarQuietLabel" TargetType="TextBlock" BasedOn="{StaticResource SidebarLabel}">
       <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
-      <Setter Property="FontSize" Value="11" />
+      <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
     </Style>
     <Style x:Key="SidebarOptionalLabel" TargetType="TextBlock" BasedOn="{StaticResource SidebarQuietLabel}">
       <Setter Property="Margin" Value="0,0,6,0" />
@@ -31,7 +31,7 @@
       <Setter Property="MinWidth" Value="22" />
       <Setter Property="Padding" Value="5,0" />
       <Setter Property="VerticalAlignment" Value="Center" />
-      <Setter Property="FontSize" Value="11" />
+      <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
       <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
     </Style>
 
@@ -107,19 +107,19 @@
     </DataTemplate>
 
     <DataTemplate x:Key="SidebarRowTemplate">
-      <Border x:Name="Plate" CornerRadius="5" BorderThickness="1" Background="Transparent"
-              BorderBrush="Transparent" Margin="1" ToolTip="{Binding State.ToolTip}">
+      <preview:InteractionSurface x:Name="Plate" Background="Transparent" Margin="0"
+            Focused="{Binding IsKeyboardFocused, RelativeSource={RelativeSource AncestorType=ListBoxItem}}"
+            Selected="{Binding State.Selected}" Unread="{Binding State.Unseen}" Multi="{Binding IsMulti}"
+            ToolTip="{Binding State.ToolTip}">
         <Grid>
-          <Border x:Name="MultiBar" Width="3" CornerRadius="1.5" Margin="1,4,0,4"
-                  HorizontalAlignment="Left" Background="{DynamicResource YaacText}" Visibility="Collapsed" />
-          <Grid Margin="7,0,6,0">
+          <Grid Margin="12,6">
             <Grid.RowDefinitions>
-              <RowDefinition Height="24" />
+              <RowDefinition Height="{DynamicResource Design.type.rowTitle.line.grid}" />
               <RowDefinition Height="*" />
             </Grid.RowDefinitions>
             <Grid>
               <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="18" />
+                <ColumnDefinition Width="24" />
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="*" />
                 <ColumnDefinition Width="Auto" />
@@ -136,7 +136,7 @@
               <TextBlock Grid.Column="1" Text="&#xEA75;"
                          Style="{StaticResource SidebarQuietLabel}" Margin="0,0,5,0" ToolTip="Read-only"
                          Visibility="{Binding State.ReadOnly, Converter={StaticResource SidebarBooleanVisibility}}" />
-              <TextBlock x:Name="Title" Grid.Column="2" Text="{Binding State.Title}"
+              <TextBlock x:Name="Title" Grid.Column="2" Text="{Binding State.Title}" FontWeight="Bold" FontSize="{DynamicResource Design.type.rowTitle.size}"
                          Style="{StaticResource SidebarLabel}" />
               <TextBlock Grid.Column="3" Text="&#xEA63;"
                          Style="{StaticResource SidebarQuietLabel}" Margin="4,0,0,0" ToolTip="Forked thread"
@@ -146,7 +146,7 @@
               <TextBlock Grid.Column="5" x:Name="Right" Text="{Binding State.Right}"
                          Style="{StaticResource SidebarOptionalLabel}" Margin="6,0,0,0" />
             </Grid>
-            <DockPanel Grid.Row="1" Margin="18,0,0,1"
+            <DockPanel Grid.Row="1" Margin="24,0,0,0"
                        Visibility="{Binding State.HasLine2, Converter={StaticResource SidebarBooleanVisibility}}">
               <TextBlock DockPanel.Dock="Right" Text="{Binding State.Workers}" ToolTip="Direct workers"
                          Style="{StaticResource SidebarOptionalLabel}" Margin="5,0,0,0" />
@@ -164,8 +164,8 @@
                   </Style>
                 </Path.Style>
               </Path>
-              <TextBlock DockPanel.Dock="Left" Text="{Binding State.Provider}" MaxWidth="68"
-                         ToolTip="{Binding State.Provider}" Style="{StaticResource SidebarOptionalLabel}" />
+              <TextBlock x:Name="ProviderInitial" DockPanel.Dock="Left" Text="{Binding State.ProviderInitial}"
+                           Visibility="Collapsed" ToolTip="{Binding State.Provider}" Style="{StaticResource SidebarOptionalLabel}"/>
               <DockPanel HorizontalAlignment="Left">
                 <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
                   <TextBlock Text="{Binding State.Added}" Foreground="{DynamicResource YaacSuccess}" ToolTip="Files added"
@@ -183,35 +183,20 @@
             </DockPanel>
           </Grid>
         </Grid>
-      </Border>
+      </preview:InteractionSurface>
       <DataTemplate.Triggers>
-        <Trigger SourceName="Plate" Property="IsMouseOver" Value="True">
-          <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacRaised}" />
-        </Trigger>
+        <DataTrigger Binding="{Binding State.ProviderLogo}" Value="{x:Null}">
+          <Setter TargetName="ProviderInitial" Property="Visibility" Value="Visible"/>
+        </DataTrigger>
         <DataTrigger Binding="{Binding IsMenuOpen}" Value="True">
-          <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacRaised}" />
-        </DataTrigger>
-        <DataTrigger Binding="{Binding IsKeyboardFocused, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True">
-          <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacRaised}" />
-        </DataTrigger>
-        <DataTrigger Binding="{Binding State.Unseen}" Value="True">
-          <Setter TargetName="Plate" Property="BorderBrush" Value="{DynamicResource YaacUnread}" />
-        </DataTrigger>
-        <DataTrigger Binding="{Binding State.Selected}" Value="True">
-          <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacSelected}" />
-          <Setter TargetName="Plate" Property="BorderBrush" Value="Transparent" />
-        </DataTrigger>
-        <DataTrigger Binding="{Binding IsMulti}" Value="True">
-          <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacSelected}" />
-          <Setter TargetName="Plate" Property="BorderBrush" Value="Transparent" />
-          <Setter TargetName="MultiBar" Property="Visibility" Value="Visible" />
+          <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacHover}"/>
         </DataTrigger>
         <DataTrigger Binding="{Binding IsDropTarget}" Value="True">
           <Setter TargetName="Plate" Property="BorderBrush" Value="{DynamicResource YaacUnread}" />
         </DataTrigger>
         <!-- The background mark (P439) is the two-character prompt, in the code font. -->
         <DataTrigger Binding="{Binding State.Tone}" Value="background">
-          <Setter TargetName="Mark" Property="FontSize" Value="11" />
+          <Setter TargetName="Mark" Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
           <Setter TargetName="Mark" Property="FontFamily" Value="Consolas" />
         </DataTrigger>
         <DataTrigger Binding="{Binding State.Tone}" Value="done">

@@ -50,15 +50,15 @@
   <Style x:Key="YaacMenuItem" TargetType="MenuItem">
     <Setter Property="OverridesDefaultStyle" Value="True" />
     <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
-    <Setter Property="Padding" Value="7,4" />
-    <Setter Property="MinHeight" Value="25" />
+    <Setter Property="Padding" Value="{DynamicResource Design.row.padX.horizontal}" />
+    <Setter Property="MinHeight" Value="{DynamicResource Design.row.one}" />
     <Setter Property="FocusVisualStyle" Value="{x:Null}" />
     <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
     <Setter Property="Template">
       <Setter.Value>
         <ControlTemplate TargetType="MenuItem">
           <Grid>
-            <Border x:Name="Row" Background="Transparent" CornerRadius="4" Padding="{TemplateBinding Padding}">
+            <local:InteractionSurface x:Name="Row" Background="Transparent" Focused="{TemplateBinding IsKeyboardFocused}" Padding="{TemplateBinding Padding}">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="19" />
@@ -79,7 +79,7 @@
                       VerticalAlignment="Center" Data="M 0,0 L 4,4 L 0,8" StrokeThickness="1.5"
                       Stroke="{TemplateBinding Foreground}" />
               </Grid>
-            </Border>
+            </local:InteractionSurface>
             <Popup x:Name="PART_Popup" AllowsTransparency="True" Focusable="False"
                    IsOpen="{TemplateBinding IsSubmenuOpen}" Placement="Custom"
                    PlacementTarget="{Binding RelativeSource={RelativeSource TemplatedParent}}"
@@ -127,7 +127,7 @@
     <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
     <Setter Property="Background" Value="{DynamicResource YaacInput}" />
     <Setter Property="BorderBrush" Value="{DynamicResource YaacRule}" />
-    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="BorderThickness" Value="0" />
     <Setter Property="Padding" Value="9,4" />
     <Setter Property="MinHeight" Value="29" />
     <Setter Property="MaxDropDownHeight" Value="260" />
@@ -140,8 +140,6 @@
                     BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}"
                     Padding="{TemplateBinding Padding}">
               <DockPanel>
-                <Path DockPanel.Dock="Right" Margin="10,0,0,0" VerticalAlignment="Center"
-                      Data="M 0,0 L 4,4 L 8,0" StrokeThickness="1.5" Stroke="{TemplateBinding Foreground}" />
                 <ContentPresenter VerticalAlignment="Center" IsHitTestVisible="False"
                                   Content="{TemplateBinding SelectionBoxItem}"
                                   ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
@@ -189,7 +187,7 @@
   <Style x:Key="YaacChoiceItem" TargetType="ComboBoxItem">
     <Setter Property="OverridesDefaultStyle" Value="True" />
     <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
-    <Setter Property="Padding" Value="7,4" />
+    <Setter Property="Padding" Value="{DynamicResource Design.row.padX.horizontal}" />
     <Setter Property="FocusVisualStyle" Value="{x:Null}" />
     <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
     <Setter Property="Template">

@@ -10,6 +10,7 @@ namespace Yaac.WpfPreview.Views;
 public sealed class AgentsTemplates : DataTemplateSelector
 {
     public DataTemplate? Row { get; set; }
+    public DataTemplate? DockRow { get; set; }
     public DataTemplate? PillRow { get; set; }
     public DataTemplate? PillLabel { get; set; }
     public DataTemplate? Rule { get; set; }
@@ -21,7 +22,8 @@ public sealed class AgentsTemplates : DataTemplateSelector
 
     public override DataTemplate? SelectTemplate(object item, DependencyObject container) => (item as AgentsEntry)?.Kind switch
     {
-        "cardRow" or "dockRow" => Row,
+        "cardRow" => Row,
+        "dockRow" => DockRow,
         "pillRow" => PillRow,
         "pillLabel" => PillLabel,
         "rule" => Rule,

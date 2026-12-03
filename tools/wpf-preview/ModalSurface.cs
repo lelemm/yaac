@@ -18,12 +18,12 @@ internal sealed class ModalSurface : Border
     internal ModalSurface(MainWindow owner, string title, double maxHeight)
     {
         this.owner = owner;
-        MaxWidth = 560;
+        SetResourceReference(MaxWidthProperty, "Design.depth.dialogForm");
         MaxHeight = maxHeight;
         Width = double.NaN;
         Margin = new Thickness(24);
-        Padding = new Thickness(24);
-        CornerRadius = new CornerRadius(12);
+        SetResourceReference(PaddingProperty, "Design.depth.dialogPad.thickness");
+        SetResourceReference(CornerRadiusProperty, "Design.radius.modal.corners");
         HorizontalAlignment = HorizontalAlignment.Stretch;
         VerticalAlignment = VerticalAlignment.Center;
         SetResourceReference(BackgroundProperty, "YaacRaised");
@@ -32,6 +32,9 @@ internal sealed class ModalSurface : Border
             Text = title, FontSize = 20, FontWeight = FontWeights.Bold, TextWrapping = TextWrapping.Wrap,
             Margin = new Thickness(0, 0, 0, 16)
         };
+        heading.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.title.size");
+        heading.SetResourceReference(TextBlock.LineHeightProperty, "Design.type.title.line");
+        heading.SetResourceReference(MarginProperty, "Design.space.l.bottom");
         DockPanel.SetDock(heading, Dock.Top);
         var stack = new DockPanel();
         stack.Children.Add(heading);

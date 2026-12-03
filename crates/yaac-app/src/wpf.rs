@@ -705,6 +705,12 @@ fn design_view() -> Value {
     })
 }
 
+#[test]
+fn wpf_bootstrap_matches_controller_design() {
+    let startup: Value = serde_json::from_str(include_str!("../../../tools/wpf-preview/Assets/design.json")).unwrap();
+    assert_eq!(startup, design_view(), "regenerate the startup design from the demo controller shell frame");
+}
+
 fn requests_view(feed: &yaac_protocol::attach::RequestFeed) -> Value {
     let items: Vec<Value> = feed.items.iter().map(|i| {
         let address = ThreadKey::new(i.location.target.clone(), i.location.thread_id.clone()).address();
