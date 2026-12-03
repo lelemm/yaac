@@ -17,6 +17,8 @@ public partial class SettingsView
         private readonly Action<ActionControl, bool?, Dictionary<string, object?>> invoke;
         private readonly Dictionary<string, MenuEntry> children = new(StringComparer.Ordinal);
         private JsonElement initialValues;
+        private JsonElement confirmation;
+        private ModalSurface? prompt;
         private ButtonBase control = null!;
         private string? kind;
         private bool enabled;
@@ -43,18 +45,26 @@ public partial class SettingsView
         {
             this.owner = owner;
             this.invoke = invoke;
+            Root.IsVisibleChanged += (_, _) => { if (!Root.IsVisible) prompt?.Close(); };
         }
 
         public void Apply(JsonElement action)
         {
-            Id = Str(action, "id");
+            var nextId = Str(action, "id");
+            var nextConfirmation = Prop(action, "confirm");
+            var nextValues = SnapshotValues(action);
+            if (prompt != null && (nextId != Id || !SameValues(confirmation, nextConfirmation)
+                    || !SameValues(initialValues, nextValues)))
+                prompt.Close();
+            Id = nextId;
+            confirmation = nextConfirmation.ValueKind == JsonValueKind.Object ? nextConfirmation.Clone() : default;
             Default = Flag(action, "default");
             Cancel = Flag(action, "cancel");
             Submit = Flag(action, "submit");
             Clear = Flag(action, "clear");
             enabled = Id.Length > 0 && Flag(action, "enabled");
             checkedValue = Flag(action, "checked");
-            initialValues = SnapshotValues(action);
+            initialValues = nextValues;
             copyText = Str(action, "text");
             CopyField = Str(action, "copyField");
             var label = Str(action, "label", Id);
@@ -116,6 +126,7 @@ public partial class SettingsView
         {
             applicable = valid;
             Root.IsEnabled = enabled && valid;
+            if (!enabled || !valid) prompt?.Close();
         }
 
         public void Invoke()
@@ -151,7 +162,41 @@ public partial class SettingsView
             }
 
             var check = control is ToggleButton toggle ? toggle.IsChecked : null;
-            invoke(this, check, ReadValues(initialValues));
+            var values = ReadValues(initialValues);
+            if (confirmation.ValueKind != JsonValueKind.Object)
+            {
+                invoke(this, check, values);
+                return;
+            }
+            if (prompt != null || Window.GetWindow(owner) is not MainWindow window) return;
+            var requested = confirmation.Clone();
+            var modal = window.Overlay(Str(requested, "title"), Math.Max(200, window.ActualHeight - 48));
+            prompt = modal;
+            AutomationProperties.SetAutomationId(modal, "dialog.confirm." + Id);
+            modal.SetResourceReference(FrameworkElement.MaxWidthProperty, "Design.depth.dialogConfirm");
+            var body = new StackPanel();
+            body.Children.Add(new TextBlock { Text = Str(requested, "text"), TextWrapping = TextWrapping.Wrap });
+            var buttons = new StackPanel { Orientation = Orientation.Horizontal };
+            buttons.SetResourceReference(FrameworkElement.MarginProperty, "Design.depth.dialogActionsGap.top");
+            var accept = new Button { Content = Str(requested, "ok"), Style = (Style)owner.FindResource("YaacPrimaryButton") };
+            var cancel = new Button { Content = IconGlyph.ButtonFace("Cancel", "Esc", false), Margin = new Thickness(8, 0, 0, 0) };
+            accept.Click += (_, _) =>
+            {
+                if (prompt != modal) return;
+                modal.Close();
+                if (!Root.IsVisible || !Root.IsEnabled) return;
+                values["confirmed"] = requested;
+                invoke(this, check, values);
+            };
+            cancel.Click += (_, _) => modal.Close();
+            modal.PreviewKeyDown += (_, e) => { if (e.Key == System.Windows.Input.Key.Enter) e.Handled = true; };
+            modal.Closed += (_, _) => prompt = null;
+            buttons.Children.Add(accept);
+            buttons.Children.Add(cancel);
+            body.Children.Add(buttons);
+            modal.Content = body;
+            modal.Show();
+            cancel.Focus();
         }
     }
 
@@ -194,6 +239,9 @@ public partial class SettingsView
             SyncMenu(Root.Items, children, Items(item, "children"), send);
         }
     }
+
+    private static bool SameValues(JsonElement a, JsonElement b) =>
+        a.ValueKind == b.ValueKind && (a.ValueKind == JsonValueKind.Undefined || JsonElement.DeepEquals(a, b));
 
     private static JsonElement SnapshotValues(JsonElement json)
     {

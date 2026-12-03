@@ -233,7 +233,7 @@ public partial class MainWindow
             dialogSubmit = new Button
             {
                 Style = (Style)FindResource("YaacPrimaryButton"),
-                IsDefault = id is not ("mode" or "ultrafast"), MinWidth = 90, Margin = new Thickness(0, 0, 8, 0),
+                IsDefault = id is not ("mode" or "ultrafast" or "delete"), MinWidth = 90, Margin = new Thickness(0, 0, 8, 0),
             };
             dialogSubmit.Click += (_, _) => Send("dialog.submit", new
             {
@@ -243,7 +243,7 @@ public partial class MainWindow
                     ? new Dictionary<string, object?> { ["draft"] = pullRequest.Draft }
                     : fieldValues.ToDictionary(field => field.Key, field => field.Value()),
             });
-            var cancel = new Button { Content = id is "mode" or "ultrafast" or "pullRequest" or "project" or "mute" or "fork" or "quit" ? "Cancel" : "Close",
+            var cancel = new Button { Content = id is "mode" or "ultrafast" or "delete" or "pullRequest" or "project" or "mute" or "fork" or "quit" ? "Cancel" : "Close",
                 Visibility = id == "updateNotice" ? Visibility.Collapsed : Visibility.Visible,
                 MinWidth = 80, Margin = new Thickness(0) };
             if (cancel.Visibility == Visibility.Visible)
@@ -289,7 +289,7 @@ public partial class MainWindow
             var window = dialog;
             window.PreviewKeyDown += (_, e) =>
             {
-                if (!modeTree && id is ("mode" or "ultrafast") && e.Key == Key.Enter)
+                if (e.Key == Key.Enter && (id == "delete" || !modeTree && id is ("mode" or "ultrafast")))
                     e.Handled = true;
                 if (id == "updateNotice" && e.Key == Key.Escape)
                 {
@@ -313,7 +313,7 @@ public partial class MainWindow
             }
             dialog.Show();
             if (modeTree) dialogSubmit.Focus();
-            else if (id is "mode" or "ultrafast") cancel.Focus();
+            else if (id is "mode" or "ultrafast" or "delete") cancel.Focus();
         }
         dialogBody!.Text = Text(data, "body");
         var submit = Text(data, "submit");

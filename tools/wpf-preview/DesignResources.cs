@@ -1,6 +1,7 @@
 using System.IO;
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Media;
 
 namespace Yaac.WpfPreview;
 
@@ -45,6 +46,15 @@ internal static class DesignResources
             if (property.Value.ValueKind is JsonValueKind.True or JsonValueKind.False)
             {
                 resources[key] = property.Value.GetBoolean() ? FontWeights.Bold : FontWeights.Normal;
+                continue;
+            }
+            if (key == "Design.drawn.bolt.points" && property.Value.ValueKind == JsonValueKind.Array)
+            {
+                var points = new PointCollection();
+                foreach (var xy in property.Value.EnumerateArray())
+                    points.Add(new Point(xy[0].GetDouble(), xy[1].GetDouble()));
+                points.Freeze();
+                resources[key] = points;
                 continue;
             }
             if (prefix == "Design.icons.")
