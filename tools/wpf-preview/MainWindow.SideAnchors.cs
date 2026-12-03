@@ -41,6 +41,9 @@ public partial class MainWindow
         }),
         InteractionSurface { Name: "Header", DataContext: SidebarItem { Kind: SidebarItemKind.Header } group } =>
             "sidebar.group." + group.Id,
+        Button { Name: "HeaderAction", DataContext: SidebarItem group }
+            when group.State.Primary?.Id.StartsWith("target.retry:", StringComparison.Ordinal) == true =>
+            "sidebar.group." + group.Id + ".retry",
         Button { Tag: string id } when id.StartsWith("sidebar.group.", StringComparison.Ordinal) => id,
         Button { Content: SidebarItem { Kind: SidebarItemKind.Row } row } => "sidebar.row." + row.Id,
         _ => SidebarPane.ChromeAnchorId(element),
