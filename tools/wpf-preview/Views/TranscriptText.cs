@@ -22,6 +22,7 @@ internal sealed class TranscriptText : ContentControl
     private TextBox? plain;
     private RichTextBox? rich;
     private readonly List<Piece> pieces = new();
+    private readonly List<MarkdownTable> tables = new();
     private string text = "";
     private string mode = "";
     private bool setting;
@@ -61,6 +62,8 @@ internal sealed class TranscriptText : ContentControl
             if (double.IsFinite(width))
                 constraint.Width = Math.Min(constraint.Width, width);
         }
+        if (tables.Count > 0 && double.IsFinite(constraint.Width))
+            FitTables(constraint.Width);
         return base.MeasureOverride(constraint);
     }
 
@@ -70,7 +73,10 @@ internal sealed class TranscriptText : ContentControl
         if (e.Property == FontFamilyProperty || e.Property == FontSizeProperty)
         {
             naturalWidth = null;
-            if (hugText) InvalidateMeasure();
+            if (tables is { Count: > 0 })
+                foreach (var table in tables)
+                    table.NaturalWidths = null;
+            if (hugText || tables is { Count: > 0 }) InvalidateMeasure();
         }
     }
 
@@ -80,22 +86,27 @@ internal sealed class TranscriptText : ContentControl
         var density = VisualTreeHelper.GetDpi(this).PixelsPerDip;
         foreach (var block in document.Blocks)
         {
-            if (block is not Paragraph paragraph || !CollectRuns(paragraph.Inlines, new StringBuilder(), out var text, out var runs))
-                return double.PositiveInfinity;
-            if (text.Length == 0)
-                continue;
-            var type = new Typeface(paragraph.FontFamily, paragraph.FontStyle, paragraph.FontWeight, paragraph.FontStretch);
-            var measure = new FormattedText(text, CultureInfo.CurrentUICulture, paragraph.FlowDirection,
-                type, paragraph.FontSize, Foreground, density);
-            foreach (var (run, start) in runs)
-            {
-                measure.SetFontTypeface(new Typeface(run.FontFamily, run.FontStyle, run.FontWeight, run.FontStretch),
-                    start, run.Text.Length);
-                measure.SetFontSize(run.FontSize, start, run.Text.Length);
-            }
-            width = Math.Max(width, measure.WidthIncludingTrailingWhitespace + paragraph.Margin.Left + paragraph.Padding.Left);
+            if (block is not Paragraph paragraph) return double.PositiveInfinity;
+            width = Math.Max(width, ParagraphWidth(paragraph, density));
         }
         return Math.Ceiling(width);
+    }
+
+    private double ParagraphWidth(Paragraph paragraph, double density)
+    {
+        if (!CollectRuns(paragraph.Inlines, new StringBuilder(), out var text, out var runs))
+            return double.PositiveInfinity;
+        if (text.Length == 0) return 0;
+        var type = new Typeface(paragraph.FontFamily, paragraph.FontStyle, paragraph.FontWeight, paragraph.FontStretch);
+        var measure = new FormattedText(text, CultureInfo.CurrentUICulture, paragraph.FlowDirection,
+            type, paragraph.FontSize, Foreground, density);
+        foreach (var (run, start) in runs)
+        {
+            measure.SetFontTypeface(new Typeface(run.FontFamily, run.FontStyle, run.FontWeight, run.FontStretch),
+                start, run.Text.Length);
+            measure.SetFontSize(run.FontSize, start, run.Text.Length);
+        }
+        return measure.WidthIncludingTrailingWhitespace + paragraph.Margin.Left + paragraph.Padding.Left;
     }
 
     private static bool CollectRuns(InlineCollection inlines, StringBuilder builder, out string text,
@@ -493,7 +504,9 @@ internal sealed class TranscriptText : ContentControl
             common++;
         while (pieces.Count > common)
         {
-            blocks.Remove(blocks.LastBlock!);
+            var lastBlock = blocks.LastBlock!;
+            if (lastBlock is MarkdownTable table) tables.Remove(table);
+            blocks.Remove(lastBlock);
             pieces.RemoveAt(pieces.Count - 1);
         }
         if (blocks.LastBlock is { } previous && common < next.Count)
@@ -504,6 +517,7 @@ internal sealed class TranscriptText : ContentControl
             var block = BlockFor(piece);
             if (i < next.Count - 1) block.Margin = FollowingGap(block.Margin);
             blocks.Add(block);
+            if (block is MarkdownTable table) tables.Add(table);
             pieces.Add(piece);
         }
         if (blocks.LastBlock is { } last)
@@ -562,18 +576,67 @@ internal sealed class TranscriptText : ContentControl
         return paragraph;
     }
 
+    private sealed class MarkdownTable : Table
+    {
+        internal double[]? NaturalWidths { get; set; }
+        internal double Density { get; set; }
+    }
+
+    private void FitTables(double width)
+    {
+        var density = VisualTreeHelper.GetDpi(this).PixelsPerDip;
+        foreach (var table in tables)
+        {
+            var columns = table.Columns.Count;
+            if (columns == 0) continue;
+            if (table.NaturalWidths is not { } widths || table.Density != density)
+            {
+                widths = new double[columns - 1];
+                foreach (var row in table.RowGroups[0].Rows)
+                {
+                    for (var column = 0; column < widths.Length; column++)
+                    {
+                        var cell = row.Cells[column];
+                        var content = ParagraphWidth((Paragraph)cell.Blocks.FirstBlock!, density);
+                        widths[column] = Math.Max(widths[column], Math.Ceiling(content) + cell.Padding.Left + cell.Padding.Right);
+                    }
+                }
+                table.NaturalWidths = widths;
+                table.Density = density;
+            }
+            var share = width / columns;
+            var remaining = width;
+            for (var column = 0; column < widths.Length; column++)
+            {
+                var fitted = Math.Min(widths[column], share);
+                SetColumnWidth(table.Columns[column], fitted);
+                remaining -= fitted;
+            }
+            // FlowDocument does not reliably distribute star widths alongside absolute columns.
+            SetColumnWidth(table.Columns[columns - 1], remaining);
+        }
+    }
+
+    private static void SetColumnWidth(TableColumn column, double width)
+    {
+        var desired = new GridLength(width);
+        if (column.Width != desired) column.Width = desired;
+    }
+
     private Table TableFor(JsonElement data)
     {
-        var table = new Table { CellSpacing = 0, Margin = new Thickness(0) };
+        var table = new MarkdownTable { CellSpacing = 0, Margin = new Thickness(0) };
         var group = new TableRowGroup();
         table.RowGroups.Add(group);
+        var head = data.Value("head");
+        var hasHeader = head.ValueKind == JsonValueKind.Array && head.GetArrayLength() > 0;
         var rows = data.Value("rows").Elements()
-            .Prepend(data.Value("head")).Where(row => row.ValueKind == JsonValueKind.Array && row.GetArrayLength() > 0)
+            .Prepend(head).Where(row => row.ValueKind == JsonValueKind.Array && row.GetArrayLength() > 0)
             .ToArray();
         if (rows.Length == 0) return table;
         var columns = rows.Max(row => row.GetArrayLength());
         for (var column = 0; column < columns; column++)
-            table.Columns.Add(new TableColumn { Width = GridLength.Auto });
+            table.Columns.Add(new TableColumn { Width = new GridLength(1, GridUnitType.Star) });
         var x = InteractionSurface.Metric("space.m");
         var y = InteractionSurface.Metric("space.s");
         for (var i = 0; i < rows.Length; i++)
@@ -589,8 +652,8 @@ internal sealed class TranscriptText : ContentControl
                 };
                 if (column < rows[i].GetArrayLength())
                     AddSpans(paragraph, rows[i][column]);
-                var cell = new TableCell(paragraph) { Padding = new Thickness(x, y, x, y) };
-                if (i == 0)
+                var cell = new TableCell(paragraph) { Padding = new Thickness(column == 0 ? 0 : x, y, x, y) };
+                if (i == 0 && hasHeader)
                 {
                     cell.FontWeight = FontWeights.Bold;
                     cell.BorderBrush = TranscriptColors.Rule;
