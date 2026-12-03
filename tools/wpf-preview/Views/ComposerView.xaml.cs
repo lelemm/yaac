@@ -44,6 +44,8 @@ public partial class ComposerView : UserControl
     {
         InitializeComponent();
         Editor.MinHeight = 3 * InteractionSurface.Metric("type.message.line");
+        // The native TextBox reserves two units for the insertion caret.
+        Editor.Margin = new Thickness(-InteractionSurface.Metric("space.hair"), 0, 0, 0);
         Markdown.Attach(Editor);
         IsVisibleChanged += (_, _) =>
         {
@@ -210,6 +212,7 @@ public partial class ComposerView : UserControl
         SetButton(CancelEditButton, cancelEditAction, editingEnabled, "Esc");
         RenderVoice(Field(view, "voice"));
         RenderCall(Field(view, "call"));
+        UpdateEditorActionSpacing();
         var ready = Field(view, "submitReady");
         submitReady = ready.ValueKind is JsonValueKind.True or JsonValueKind.False ? ready.GetBoolean() : null;
         submitWithoutText = Field(view, "submitWithoutText").ComposerFlag();

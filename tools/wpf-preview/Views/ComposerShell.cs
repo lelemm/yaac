@@ -81,11 +81,7 @@ public partial class ComposerView
         ShowSubmitButtons();
     }
 
-    private void ShowHint()
-    {
-        var hint = shellMode ? shellHint : normalHint;
-        DisplayText(Hint, hint.Length > 0 || shellMode ? hint : callAvailabilityHint);
-    }
+    private void ShowHint() => DisplayText(Hint, shellMode && shellHint.Length > 0 ? shellHint : normalHint);
 
     /// The buttons beside the field. In `!` mode: Run (or Queue run), no attach, no Send now. The
     /// view carries both sets, so leaving the mode restores the message buttons at once.
@@ -96,10 +92,17 @@ public partial class ComposerView
         SetButton(SendButton, send, editingEnabled, sendKeyLabel, showShortcut: true);
         DecorateRunButton(run ? send?.Label : null, sendKeyLabel);
         SetButton(AttachButton, shellMode ? null : attachAction, editingEnabled, icon: "attach");
-        double gap = InteractionSurface.Metric("space.xs");
-        AttachButton.Margin = new Thickness(0, 0, gap, 0);
         SetButton(SendNowButton, shellMode ? null : sendNowAction, editingEnabled, nowKeyLabel);
         UpdateSendButtons();
+        UpdateEditorActionSpacing();
+    }
+
+    private void UpdateEditorActionSpacing()
+    {
+        var visible = EditorActions.Children.OfType<Button>().Where(button => button.Visibility == Visibility.Visible).ToArray();
+        var gap = new Thickness(0, 0, InteractionSurface.Metric("space.xs"), 0);
+        for (var index = 0; index < visible.Length; index++)
+            visible[index].Margin = index == visible.Length - 1 ? new Thickness(0) : gap;
     }
 
     /// The primary button in `!` mode: the terminal icon and "Run ↵" / "Queue run ↵".

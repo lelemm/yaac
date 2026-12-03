@@ -50,17 +50,9 @@
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="MenuItem">
-            <Grid Margin="{DynamicResource Design.row.padX.horizontal}">
-              <Grid.ColumnDefinitions>
-                <ColumnDefinition Width="Auto" />
-                <ColumnDefinition Width="*" />
-              </Grid.ColumnDefinitions>
-              <TextBlock Text="{TemplateBinding Header}" VerticalAlignment="Center"
-                         FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}" />
-              <TextBlock Grid.Column="1" Text="{TemplateBinding InputGestureText}" TextTrimming="CharacterEllipsis"
-                         TextAlignment="Right" VerticalAlignment="Center" FontSize="{DynamicResource Design.type.caption.size}"
-                         Foreground="{DynamicResource YaacMuted}" />
-            </Grid>
+            <TextBlock Text="{TemplateBinding Header}" TextTrimming="CharacterEllipsis"
+                       Margin="{DynamicResource Design.row.padX.horizontal}" VerticalAlignment="Center"
+                       FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}" />
           </ControlTemplate>
         </Setter.Value>
       </Setter>
@@ -238,9 +230,10 @@
                            FontSize="{Binding FontSize, ElementName=Editor}"
                            IsHitTestVisible="False" TextTrimming="CharacterEllipsis" />
             </Grid>
-            <views:ComposerFooter Margin="{DynamicResource Design.space.xs.top}">
+            <views:ComposerFooter Margin="{DynamicResource Design.space.s.top}">
               <TextBlock x:Name="Hint" Style="{StaticResource ComposerQuietText}" />
-              <WrapPanel x:Name="EditorActions" HorizontalAlignment="Right">
+              <WrapPanel x:Name="EditorActions" HorizontalAlignment="Right"
+                         AutomationProperties.AutomationId="live.composer.actions">
                 <Button x:Name="VoiceButton" Style="{StaticResource ComposerIconButton}" Click="VoiceClicked" Visibility="Collapsed"
                         ToolTipService.ShowsToolTipOnKeyboardFocus="True" />
                 <Button x:Name="CallButton" Style="{StaticResource ComposerIconButton}" Click="CallClicked"
@@ -260,18 +253,29 @@
           </Grid>
         </Border>
         <WrapPanel x:Name="ControlActions" UseLayoutRounding="False" Visibility="Collapsed" Margin="{DynamicResource Design.space.xs.top}">
-          <StackPanel x:Name="ContextMeter" Orientation="Horizontal" VerticalAlignment="Center" AutomationProperties.AutomationId="live.composer.controls.context"
-                      ToolTip="How full the context window is" Visibility="Collapsed">
-            <ProgressBar x:Name="ContextProgress" Width="{DynamicResource Design.control.meterW}" Height="{DynamicResource Design.control.meterH}"
-                         Maximum="100" Foreground="{DynamicResource YaacMuted}" AutomationProperties.Name="Context used">
-              <ProgressBar.Template><ControlTemplate TargetType="ProgressBar">
-                <Grid x:Name="PART_Track"><Border CornerRadius="2" Background="{DynamicResource YaacPressed}"/>
-                  <Border x:Name="PART_Indicator" HorizontalAlignment="Left" Background="{TemplateBinding Foreground}" CornerRadius="2"/>
-                </Grid>
-              </ControlTemplate></ProgressBar.Template>
-            </ProgressBar>
-            <TextBlock x:Name="ContextLabel" Style="{StaticResource ComposerQuietText}" Margin="8,0,0,0" />
-          </StackPanel>
+          <Grid x:Name="ContextSlot" VerticalAlignment="Center" Visibility="Collapsed">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="{DynamicResource Design.control.meterW.grid}" />
+              <ColumnDefinition Width="{DynamicResource Design.space.s.grid}" />
+              <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="2" Text="100%" Visibility="Hidden" FontSize="{DynamicResource Design.type.caption.size}" />
+            <StackPanel x:Name="ContextMeter" Grid.ColumnSpan="3" Orientation="Horizontal"
+                        HorizontalAlignment="Left" VerticalAlignment="Center"
+                        AutomationProperties.AutomationId="live.composer.controls.context"
+                        ToolTip="How full the context window is">
+              <ProgressBar x:Name="ContextProgress" Width="{DynamicResource Design.control.meterW}" Height="{DynamicResource Design.control.meterH}"
+                           Maximum="100" Foreground="{DynamicResource YaacMuted}" AutomationProperties.Name="Context used">
+                <ProgressBar.Template><ControlTemplate TargetType="ProgressBar">
+                  <Grid x:Name="PART_Track"><Border CornerRadius="2" Background="{DynamicResource YaacPressed}"/>
+                    <Border x:Name="PART_Indicator" HorizontalAlignment="Left" Background="{TemplateBinding Foreground}" CornerRadius="2"/>
+                  </Grid>
+                </ControlTemplate></ProgressBar.Template>
+              </ProgressBar>
+              <TextBlock x:Name="ContextLabel" FontSize="{DynamicResource Design.type.caption.size}"
+                         Foreground="{DynamicResource YaacMuted}" Margin="8,0,0,0" />
+            </StackPanel>
+          </Grid>
           <TextBlock x:Name="ControlNote" Style="{StaticResource ComposerQuietText}" VerticalAlignment="Center"
                      Margin="4,0,0,3" Visibility="Collapsed" />
           <WrapPanel x:Name="ForkActions" />

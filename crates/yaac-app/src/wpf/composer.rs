@@ -62,6 +62,7 @@ fn controls(row: &ControlRow, target: Option<&yaac_core::state::TargetRecord>) -
                             m.selected,
                             m.effort_range.as_deref(),
                         );
+                        item["anchorId"] = json!(format!("model:[{},{}]", group.instance, m.id));
                         item["trailing"] = json!(m.effort_range);
                         item["default"] = json!(m.is_default);
                         item["image"] = json!(m.image.is_supported());
@@ -536,11 +537,16 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                     menu(machine.target.as_str(), &machine.name, true, children)
                 })
                 .collect::<Vec<_>>();
-            if d.target.is_some() {
-                options.push(action("createProject", "New project…", true));
+            if let Some(target) = &d.target {
+                let mut entry = action("createProject", "New project…", true);
+                entry["anchorId"] = json!(format!("new-project:{target}"));
+                options.push(entry);
             } else {
                 let targets = state.targets.iter().map(|t| {
-                    action(&format!("createProject:{}", t.entry.id), t.entry.name.as_str(), true)
+                    let target = &t.entry.id;
+                    let mut entry = action(&format!("createProject:{target}"), t.entry.name.as_str(), true);
+                    entry["anchorId"] = json!(format!("new-project:{target}"));
+                    entry
                 }).collect();
                 options.push(menu("createProject", "New project…", !state.targets.is_empty(), targets));
             }
