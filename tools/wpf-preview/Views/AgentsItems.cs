@@ -16,6 +16,7 @@ public sealed class AgentsTemplates : DataTemplateSelector
     public DataTemplate? More { get; set; }
     public DataTemplate? Heading { get; set; }
     public DataTemplate? Info { get; set; }
+    public DataTemplate? SpawnedBy { get; set; }
     public DataTemplate? Root { get; set; }
     public DataTemplate? Fold { get; set; }
 
@@ -27,6 +28,7 @@ public sealed class AgentsTemplates : DataTemplateSelector
         "rule" => Rule,
         "more" => More,
         "heading" => Heading,
+        "spawnedBy" => SpawnedBy,
         "info" => Info,
         "root" => Root,
         "fold" => Fold,

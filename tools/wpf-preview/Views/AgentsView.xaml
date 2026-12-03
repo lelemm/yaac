@@ -97,6 +97,24 @@
                    AutomationProperties.HeadingLevel="Level2" Style="{StaticResource AgentsMeta}" />
       </Grid>
     </DataTemplate>
+    <DataTemplate x:Key="AgentsSpawnedBy">
+      <Grid Tag="Section" Margin="0,8,0,0" Height="{DynamicResource Design.row.one}">
+        <DockPanel Margin="12,0">
+          <TextBlock x:Name="Title" DockPanel.Dock="Left" Text="Spawned by" Style="{StaticResource AgentsMeta}" />
+          <TextBlock x:Name="StaticParent" Text="{Binding Data.Title}" Margin="4,0,0,0" Style="{StaticResource AgentsMeta}" />
+          <Button x:Name="ParentLink" Style="{StaticResource AgentsLink}" IsEnabled="{Binding Data.CanOpen}"
+                  HorizontalAlignment="Left" Padding="4,0" Content="{Binding Data.Title}" Click="OpenAgent"
+                  FontWeight="Bold" FontSize="{DynamicResource Design.type.caption.size}" Visibility="Collapsed"
+                  ToolTip="{Binding Data.Tooltip}" />
+        </DockPanel>
+      </Grid>
+      <DataTemplate.Triggers>
+        <DataTrigger Binding="{Binding Data.CanOpen}" Value="True">
+          <Setter TargetName="ParentLink" Property="Visibility" Value="Visible" />
+          <Setter TargetName="StaticParent" Property="Visibility" Value="Collapsed" />
+        </DataTrigger>
+      </DataTemplate.Triggers>
+    </DataTemplate>
     <DataTemplate x:Key="AgentsInfo">
       <Grid Height="{DynamicResource Design.type.ui.line.grid}">
         <TextBlock Text="{Binding Data.Title}" Margin="12,0" Style="{StaticResource AgentsMeta}" />
@@ -199,7 +217,7 @@
     <local:AgentsTemplates x:Key="AgentsTemplates" DockRow="{StaticResource AgentsDockRow}"
                            PillRow="{StaticResource AgentsPillRow}" PillLabel="{StaticResource AgentsPillLabel}"
                            Rule="{StaticResource AgentsRuleLine}" More="{StaticResource AgentsMore}"
-                           Heading="{StaticResource AgentsHeading}" Info="{StaticResource AgentsInfo}"
+                           Heading="{StaticResource AgentsHeading}" SpawnedBy="{StaticResource AgentsSpawnedBy}" Info="{StaticResource AgentsInfo}"
                            Root="{StaticResource AgentsRoot}" Fold="{StaticResource AgentsFold}" />
 
     <Style x:Key="AgentsList" TargetType="ListBox" BasedOn="{StaticResource YaacVerticalList}">

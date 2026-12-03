@@ -451,12 +451,13 @@ public partial class AgentsView : UserControl
 
     private List<AgentsEntry> BuildDockParent(JsonElement root, List<AgentsGroup> groups, HashSet<string> used)
     {
-        List<AgentsEntry> result = [Entry("dock", "heading", "spawnedBy", new() { Title = "Spawned by" }, used)];
-        AddRoot(result, root, used);
         var parent = groups.FirstOrDefault(group => group.Id == "spawnedBy")?.Rows.FirstOrDefault();
-        result.Add(parent is null
-            ? Entry("dock", "info", "you", new() { Title = "started by you" }, used)
-            : RowEntry("dock", "dockRow", parent, used));
+        var parentEntry = Entry("dock", "spawnedBy", "spawnedBy",
+            parent?.Data ?? new() { Title = "you" }, used);
+        parentEntry.GroupId = "spawnedBy";
+        parentEntry.CommandId = parent?.CommandId ?? "";
+        List<AgentsEntry> result = [parentEntry];
+        AddRoot(result, root, used);
         return result;
     }
 

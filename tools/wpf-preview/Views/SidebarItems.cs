@@ -157,7 +157,6 @@ internal sealed class SidebarItemState
             OlderDaemon = value.Flag("olderDaemon");
             Toggle = SidebarAction.Read(value.Get("toggle"));
             Primary = SidebarAction.Read(value.Get("primary"));
-            HeaderGlyph = Temporary ? "◌" : "";
             if (Toggle is not null && value.Get("count") is { ValueKind: JsonValueKind.Number } count && count.GetInt32() > 0)
             {
                 string n = count.GetInt32().ToString();
@@ -170,7 +169,6 @@ internal sealed class SidebarItemState
                 }
                 else if (collapsed) Title += " · " + n;
             }
-            TemporaryGlyph = Toggle is not null && Temporary ? "◌" : "";
             return;
         }
 
@@ -186,7 +184,7 @@ internal sealed class SidebarItemState
         Selected = value.Flag("selected");
         Unseen = value.Flag("unseen");
         UnreadDot = value.Get("unreadDot").ValueKind != JsonValueKind.False;
-        RowPadding = new Thickness(value.Flag("child") ? 28 : 12, 6, 12, 6);
+        RowPadding = new Thickness(value.Flag("child") || value.Flag("readOnly") ? 28 : 12, 6, 12, 6);
         Muted = value.Flag("muted");
         ReadOnly = value.Flag("readOnly");
         Forked = value.Flag("forked");
@@ -253,8 +251,6 @@ internal sealed class SidebarItemState
     public bool CountButton { get; }
     public string GroupSign { get; } = "";
     public string GroupCount { get; } = "";
-    public string HeaderGlyph { get; } = "";
-    public string TemporaryGlyph { get; } = "";
     public bool HasActions => Actions.Count > 0;
     public bool HasToggle => Toggle is not null;
     public SidebarAction? Toggle { get; }
@@ -280,7 +276,7 @@ internal sealed class SidebarItemState
     public string Behind { get; } = "";
     public string Workers { get; } = "";
 
-    public string MarkIcon => Tone switch
+    public string MarkIcon => ReadOnly ? "lock" : Tone switch
     {
         "needs" or "needs you" or "needsYou" => "needs-you",
         "waiting" or "background" or "paused" or "failed" or "done" => Tone,

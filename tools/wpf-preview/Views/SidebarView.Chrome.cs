@@ -146,21 +146,27 @@ public partial class SidebarView
     private void UpdateStatusIndicators()
     {
         if (StatusIndicators is null || statusData.ValueKind != JsonValueKind.Object) return;
-        var providers = UsageMeter.Providers(usageData).ToArray();
+        var providers = UsageMeter.Providers(usageData)
+            .OrderByDescending(item => UsageMeter.Used(item.Bar)).ToArray();
 
         StatusIndicators.Children.Clear();
         foreach (var (account, bar) in providers)
             StatusIndicators.Children.Add(UsageMeter.StatusBar(account, bar, false));
         AddHubMark();
-        StatusIndicators.Children.Add(ChromeCaption(statusData.Text("counts")));
+        var counts = ChromeCaption(statusData.Text("counts"));
+        StatusIndicators.Children.Add(counts);
 
-        double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton);
-        if (available > 0 && MeasureWidth(StatusIndicators) <= available) return;
-        StatusIndicators.Children.Clear();
-        var tightest = providers.OrderByDescending(item => UsageMeter.Used(item.Bar)).FirstOrDefault();
-        if (tightest.Bar.ValueKind == JsonValueKind.Object)
-            StatusIndicators.Children.Add(UsageMeter.StatusBar(tightest.Account, tightest.Bar, true));
-        AddHubMark();
+        double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton) - InteractionSurface.Metric("space.l");
+        if (MeasureWidth(StatusIndicators) <= available) return;
+        StatusIndicators.Children.Remove(counts);
+        for (int i = providers.Length - 1; i > 0 && MeasureWidth(StatusIndicators) > available; i--)
+            StatusIndicators.Children.RemoveAt(i);
+        if (providers.Length > 0 && MeasureWidth(StatusIndicators) > available)
+        {
+            var tightest = providers[0];
+            StatusIndicators.Children.RemoveAt(0);
+            StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(tightest.Account, tightest.Bar, true));
+        }
     }
 
     private void AddHubMark() => StatusIndicators.Children.Add(new IconGlyph

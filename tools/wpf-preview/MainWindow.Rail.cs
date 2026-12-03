@@ -31,8 +31,8 @@ public partial class MainWindow
         };
         RailHover.CustomPopupPlacementCallback = (popup, target, _) =>
         [
-            new(new Point(target.Width + 7, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
-            new(new Point(-popup.Width - 7, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
+            new(new Point(target.Width + 12, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
+            new(new Point(-popup.Width - 12, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
         ];
         railHoverTimer.Tick += (_, _) =>
         {
@@ -79,13 +79,15 @@ public partial class MainWindow
         railStatus = status.Snapshot();
         railUsage = usage.Snapshot();
         RailIndicators.Children.Clear();
-        RailIndicators.Children.Add(new IconGlyph
+        foreach (var (account, bar) in UsageMeter.Providers(usage))
+            RailIndicators.Children.Add(UsageMeter.RailBar(account, bar));
+        var hub = new Grid { Height = InteractionSurface.Metric("row.one") };
+        hub.Children.Add(new IconGlyph
         {
             Symbol = status.Flag("reachable") ? "connected" : "disconnected",
             Foreground = Palette.Brush("YaacMuted"),
         });
-        foreach (var (account, bar) in UsageMeter.Providers(usage))
-            RailIndicators.Children.Add(UsageMeter.StatusBar(account, bar, true));
+        RailIndicators.Children.Add(hub);
     }
 
     private async Task PrepareSideCaptureScene()

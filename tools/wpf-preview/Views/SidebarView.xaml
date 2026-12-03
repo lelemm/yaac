@@ -59,12 +59,12 @@
           <ColumnDefinition Width="*" />
           <ColumnDefinition Width="Auto" />
         </Grid.ColumnDefinitions>
-        <DockPanel x:Name="StaticHeading" LastChildFill="True" Margin="12,0,8,0">
-          <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
-                     Style="{StaticResource SidebarOptionalLabel}" />
+        <StackPanel x:Name="StaticHeading" Orientation="Horizontal" Margin="12,0,8,0" ClipToBounds="True">
           <TextBlock x:Name="HeaderTitle" Text="{Binding State.Title}" FontWeight="Normal"
                      Style="{StaticResource SidebarQuietLabel}" />
-        </DockPanel>
+          <preview:DashedCircleGlyph Width="12" Height="12" Margin="4,0,0,0" Foreground="{DynamicResource YaacMuted}"
+                                    Visibility="{Binding State.Temporary, Converter={StaticResource SidebarBooleanVisibility}}" />
+        </StackPanel>
         <Button x:Name="Toggle" Background="Transparent" BorderBrush="Transparent"
                 Padding="0" HorizontalContentAlignment="Stretch" VerticalAlignment="Stretch"
                 Style="{StaticResource SidebarSmallButton}" Click="OnHeaderToggle"
@@ -73,14 +73,17 @@
                 Visibility="Collapsed">
           <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent"><ContentPresenter VerticalAlignment="Center"/></Border></ControlTemplate></Button.Template>
           <DockPanel Margin="12,0,8,0">
-            <TextBlock DockPanel.Dock="Left" Text="{Binding State.TemporaryGlyph}" Style="{StaticResource SidebarOptionalLabel}"/>
             <Border DockPanel.Dock="Right" x:Name="GroupCount" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Margin="8,0,0,0" Height="{DynamicResource Design.control.heightSmall}" VerticalAlignment="Center" CornerRadius="{DynamicResource Design.radius.control.corners}"
                     Visibility="{Binding State.CountButton, Converter={StaticResource SidebarBooleanVisibility}}">
               <StackPanel Orientation="Horizontal"><TextBlock Text="{Binding State.GroupCount}" Style="{StaticResource SidebarQuietLabel}"/>
                 <TextBlock Width="8" Margin="4,0,0,0" Text="{Binding State.GroupSign}" TextAlignment="Center" Style="{StaticResource SidebarQuietLabel}"/>
               </StackPanel>
             </Border>
-            <TextBlock x:Name="ToggleTitle" Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}"/>
+            <StackPanel Orientation="Horizontal" ClipToBounds="True">
+              <TextBlock x:Name="ToggleTitle" Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}" />
+              <preview:DashedCircleGlyph Width="12" Height="12" Margin="4,0,0,0" Foreground="{DynamicResource YaacMuted}"
+                                        Visibility="{Binding State.Temporary, Converter={StaticResource SidebarBooleanVisibility}}" />
+            </StackPanel>
           </DockPanel>
         </Button>
         <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="0,0,12,0">
@@ -133,7 +136,6 @@
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto" />
-                <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto"/>
               </Grid.ColumnDefinitions>
               <preview:IconGlyph Width="16" x:Name="Mark" Symbol="{Binding State.MarkIcon}"
@@ -142,20 +144,17 @@
               <preview:RunningSpinner x:Name="RowSpinner" Visibility="Collapsed" Width="16" Height="16"
                                       HorizontalAlignment="Left" VerticalAlignment="Center"
                                       Foreground="{DynamicResource YaacText}" />
-              <TextBlock Grid.Column="2" FontFamily="{DynamicResource YaacIconFont}" Text="{DynamicResource Design.icons.lock}"
-                         Style="{StaticResource SidebarQuietLabel}" Margin="4,0,0,0" ToolTip="Read-only"
-                         Visibility="{Binding State.ReadOnly, Converter={StaticResource SidebarBooleanVisibility}}" />
               <TextBlock x:Name="Title" Grid.Column="1" Text="{Binding State.Title}" FontWeight="Normal" FontSize="{DynamicResource Design.type.rowTitle.size}"
                          Style="{StaticResource SidebarLabel}" />
-              <TextBlock Grid.Column="3" FontFamily="{DynamicResource YaacIconFont}" Text="{DynamicResource Design.icons.fork}"
+              <TextBlock Grid.Column="2" FontFamily="{DynamicResource YaacIconFont}" Text="{DynamicResource Design.icons.fork}"
                          Style="{StaticResource SidebarQuietLabel}" Margin="4,0,0,0" ToolTip="Forked thread"
                          Visibility="{Binding State.Forked, Converter={StaticResource SidebarBooleanVisibility}}" />
-              <local:PullRequestBadge Grid.Column="4" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
+              <local:PullRequestBadge Grid.Column="3" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
                                       Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" Margin="4,0,0,0" />
-              <Ellipse x:Name="UnreadDot" Grid.Column="5" Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}" Margin="8,0,0,0" Fill="{DynamicResource YaacUnseen}" Visibility="Collapsed" IsHitTestVisible="False"/>
-              <TextBlock Grid.Column="6" x:Name="Right" MinWidth="16" TextAlignment="Right" Text="{Binding State.Right}"
+              <Ellipse x:Name="UnreadDot" Grid.Column="4" Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}" Margin="8,0,0,0" Fill="{DynamicResource YaacUnseen}" Visibility="Collapsed" IsHitTestVisible="False"/>
+              <TextBlock Grid.Column="5" x:Name="Right" MinWidth="16" TextAlignment="Right" Text="{Binding State.Right}"
                          Style="{StaticResource SidebarQuietLabel}" Margin="8,0,0,0" />
-              <Button x:Name="RowActions" Grid.Column="6" Click="OnRowActions" Visibility="Collapsed"
+              <Button x:Name="RowActions" Grid.Column="5" Click="OnRowActions" Visibility="Collapsed"
                   HorizontalAlignment="Right" Style="{StaticResource SidebarSmallButton}" Padding="0" Width="16" Height="20" MinWidth="16" MinHeight="0"
                   ToolTip="More actions" AutomationProperties.Name="More actions"><preview:IconGlyph Symbol="more"/></Button>
             </Grid>
@@ -327,7 +326,7 @@
                 AutomationProperties.Name="New thread" ToolTip="New thread" />
         <Button x:Name="CollapseButton" Style="{StaticResource SidebarIconButton}"
                 AutomationProperties.Name="Collapse sidebar" ToolTip="Collapse the sidebar (Ctrl+B)">
-          <preview:IconGlyph Symbol="sidebar-off" />
+          <preview:IconGlyph Symbol="sidebar" />
         </Button>
       </StackPanel>
       <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
@@ -445,9 +444,10 @@
       </Popup>
     </Grid>
 
-    <Border x:Name="SelectionBar" Grid.Row="4" Background="{DynamicResource YaacSelected}" CornerRadius="5"
-            Margin="0,4,0,0" Padding="5,3" Visibility="Collapsed">
-      <DockPanel>
+    <Border x:Name="SelectionBar" Grid.Row="4" Background="{DynamicResource YaacInput}"
+            CornerRadius="{DynamicResource Design.radius.control.corners}" MinHeight="40"
+            Margin="0,0,0,8" Padding="0,4" Visibility="Collapsed">
+      <DockPanel x:Name="SelectionContent">
         <Button x:Name="ClearSelection" DockPanel.Dock="Right" Style="{StaticResource SidebarSmallButton}" AutomationProperties.Name="Clear selection"
                 ToolTip="Clear selection (Esc)" Click="OnClearSelection"><preview:IconGlyph Symbol="close" /></Button>
         <Button x:Name="MoreBulkActions" DockPanel.Dock="Right" Style="{StaticResource SidebarSmallButton}" AutomationProperties.Name="Selection actions"
@@ -461,9 +461,9 @@
     <DockPanel x:Name="SidebarFooter" Grid.Row="5" Height="{DynamicResource Design.control.height}" LastChildFill="False"
                SizeChanged="OnFooterSizeChanged">
       <Button x:Name="SettingsButton" DockPanel.Dock="Left" AutomationProperties.Name="Settings"
-              ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}" Padding="12,0,0,0">
+              ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}">
         <StackPanel Orientation="Horizontal">
-          <preview:IconGlyph Symbol="gear" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0" />
+          <preview:IconGlyph Symbol="gear" Width="16" Foreground="{DynamicResource YaacMuted}" Margin="0,0,8,0" />
           <TextBlock x:Name="SettingsLabel" Text="Settings" VerticalAlignment="Center" />
         </StackPanel>
       </Button>
