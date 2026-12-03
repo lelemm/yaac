@@ -9,7 +9,7 @@ namespace Yaac.WpfPreview.Views;
 
 internal static class UsageMeter
 {
-    internal static FrameworkElement StatusBar(JsonElement account, JsonElement bar, bool compact)
+    internal static FrameworkElement StatusBar(JsonElement account, JsonElement bar, bool compact, bool showText = true)
     {
         string provider = account.Text("label");
         var meter = new StackPanel
@@ -38,7 +38,7 @@ internal static class UsageMeter
                 Opacity = fill == 0 ? .22 : fill,
             });
         }
-        if (!compact && bar.Flag("near"))
+        if (!compact && showText && bar.Flag("near"))
         {
             var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(4, 0, 0, 0) };
             label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
