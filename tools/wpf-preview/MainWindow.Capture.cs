@@ -27,9 +27,6 @@ public partial class MainWindow
         bool sidePane = scene.StartsWith("term-") || scene.StartsWith("pane-") && !scene.StartsWith("pane-docked");
         Width = MinWidth = sidePane || scene == "21" ? 960 : 1280;
         Height = MinHeight = sidePane ? 587 : scene == "21" ? 720 : 800;
-        // Keep the PR overflow menu on the monitor in an oversized capture window.
-        if (scene == "61")
-            Left = Math.Min(Left, SystemParameters.WorkArea.Right - Width);
         ((FrameworkElement)Content).Width = Width;
         ((FrameworkElement)Content).Height = Height;
         ShowActivated = false;

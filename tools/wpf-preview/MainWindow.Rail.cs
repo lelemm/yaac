@@ -17,53 +17,64 @@ public partial class MainWindow
     private JsonElement railSections;
     private ContentControl railPreview = null!;
     private Button? railHoverAnchor;
+    private Grid railHoverCard = null!;
+    private WindowFlyout? railHover;
+    private FlatMenu? railRowMenu;
+    private readonly HashSet<string> railNewSections = new(StringComparer.Ordinal);
+
     private SidebarItem? RailHoverRow => railPreview.Content as SidebarItem;
-    private string? VisibleRailHoverThreadId => RailHover.IsOpen ? RailHoverRow?.Id : null;
+    private bool RailHoverOpen => railHover?.IsOpen == true;
+    private bool RailRowMenuOpen => railRowMenu?.IsOpen == true;
+    private string? VisibleRailHoverThreadId => RailHoverOpen ? RailHoverRow?.Id : null;
 
     private void InitializeRail()
     {
         railPreview = SidebarPane.CreateRailPreview();
-        RailHoverHost.Content = railPreview;
+        railPreview.Margin = new Thickness(InteractionSurface.Metric("menu.pad"));
+        railPreview.SetResourceReference(Control.FontFamilyProperty, YaacFonts.UiResource);
+        railPreview.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
+        railPreview.SetResourceReference(Control.ForegroundProperty, "YaacText");
+
+        var surface = new Border { BorderThickness = new Thickness(1), IsHitTestVisible = false };
+        surface.SetResourceReference(Border.CornerRadiusProperty, "Design.radius.card.corners");
+        surface.SetResourceReference(Border.BackgroundProperty, "YaacRaised");
+        surface.SetResourceReference(Border.BorderBrushProperty, "YaacRule");
+        railHoverCard = new Grid
+        {
+            Width = 300, Background = System.Windows.Media.Brushes.Transparent,
+            Children = { surface, railPreview },
+        };
+        railHoverCard.MouseEnter += (_, _) => railHoverTimer.Stop();
+        railHoverCard.MouseLeave += RailHoverLeave;
         SidebarPane.RailPrFlyoutChanged += () =>
         {
-            if (RailHover.IsOpen && RailPrBadge?.IsFlyoutOpen != true)
+            if (RailHoverOpen && RailPrBadge?.IsFlyoutOpen != true)
                 railHoverTimer.Start();
         };
-        RailHover.CustomPopupPlacementCallback = (popup, target, _) =>
-        [
-            new(new Point(target.Width + 12, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
-            new(new Point(-popup.Width - 12, (target.Height - popup.Height) / 2), PopupPrimaryAxis.Vertical),
-        ];
         railHoverTimer.Tick += (_, _) =>
         {
             railHoverTimer.Stop();
-            if (railHoverAnchor?.IsMouseOver != true && !RailHoverCard.IsMouseOver &&
-                railHoverAnchor?.ContextMenu?.IsOpen != true && RailHoverCard.ContextMenu?.IsOpen != true &&
-                RailPrBadge?.IsFlyoutOpen != true)
+            if (railHoverAnchor?.IsMouseOver != true && !railHoverCard.IsMouseOver &&
+                !RailRowMenuOpen && RailPrBadge?.IsFlyoutOpen != true)
                 CloseRailHover();
         };
-        RailHoverCard.MouseLeftButtonUp += (_, e) =>
+        railHoverCard.MouseLeftButtonUp += (_, e) =>
         {
             if (RailHoverRow is not { } row) return;
             OpenRailThread(row);
             e.Handled = true;
         };
-        RailHoverCard.MouseRightButtonUp += (_, e) =>
+        railHoverCard.MouseRightButtonUp += (_, e) =>
         {
             if (RailHoverRow is not { } row) return;
-            OpenRailRowMenu(row, RailHoverCard, PlacementMode.MousePoint);
+            OpenRailRowMenu(row, railHoverCard, e.GetPosition(railHoverCard));
             e.Handled = true;
         };
         SidebarRail.IsVisibleChanged += (_, _) =>
         {
             if (!SidebarRail.IsVisible) CloseRailHover();
         };
-        Deactivated += (_, _) =>
-        {
-            if (railHoverAnchor?.ContextMenu?.IsOpen != true && RailHoverCard.ContextMenu?.IsOpen != true &&
-                RailPrBadge?.IsFlyoutOpen != true)
-                CloseRailHover();
-        };
+        Deactivated += (_, _) => CloseRailHover();
     }
 
     private JsonElement railStatus;
@@ -126,6 +137,7 @@ public partial class MainWindow
     private void RenderRail()
     {
         var next = new HashSet<(string Kind, string Id)>();
+        railNewSections.Clear();
         int index = 0;
         bool gap = false;
         foreach (var section in railSections.Items())
@@ -148,14 +160,7 @@ public partial class MainWindow
                 heading.IsEnabled = header.Get("toggle").Flag("enabled");
                 bool canStart = header.Get("actions").Items()
                     .Any(action => action.Text("id") == "section.newThread" && action.Flag("enabled"));
-                if (canStart && heading.ContextMenu is null)
-                {
-                    var item = new MenuItem { Header = "New Thread" };
-                    item.Click += (_, _) => Send("sidebar.action", new { action = "section.newThread", sectionId = id });
-                    heading.ContextMenu = new ContextMenu { Items = { item } };
-                }
-                else if (!canStart && heading.ContextMenu is not null)
-                    heading.ClearValue(ContextMenuProperty);
+                if (canStart) railNewSections.Add(id);
             }
             if (collapsed) continue;
 
@@ -221,15 +226,26 @@ public partial class MainWindow
             MinHeight = InteractionSurface.Metric("row.one"),
             Content = pinned ? label : new Border { Child = label, LayoutTransform = new RotateTransform(-90), UseLayoutRounding = false },
         };
+        bool OpenNewThreadMenu(Point? pointer)
+        {
+            if (!railNewSections.Contains(id)) return false;
+            var menu = new FlatMenu(heading, pointer);
+            var create = new MenuItem { Header = "New Thread" };
+            create.Click += (_, _) =>
+            {
+                if (railNewSections.Contains(id))
+                    Send("sidebar.action", new { action = "section.newThread", sectionId = id });
+            };
+            menu.Items.Add(create);
+            menu.Open();
+            return true;
+        }
         heading.PreviewKeyDown += (_, e) =>
         {
-            if (heading.ContextMenu is not { } menu ||
-                (e.Key != Key.Apps && !(e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))) return;
-            menu.PlacementTarget = heading;
-            menu.Placement = PlacementMode.Right;
-            menu.IsOpen = true;
-            e.Handled = true;
+            if (e.Key == Key.Apps || e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift)
+                e.Handled = OpenNewThreadMenu(null);
         };
+        heading.MouseRightButtonUp += (_, e) => e.Handled = OpenNewThreadMenu(e.GetPosition(heading));
         heading.Click += (_, _) => Send("sidebar.railToggle", new { sectionId = id });
         return heading;
     }
@@ -259,18 +275,18 @@ public partial class MainWindow
         button.MouseEnter += (_, _) => ShowRailHover(button, row);
         button.MouseMove += (_, _) =>
         {
-            if (!RailHover.IsOpen && button.ContextMenu?.IsOpen != true) ShowRailHover(button, row);
+            if (!RailHoverOpen && !RailRowMenuOpen) ShowRailHover(button, row);
         };
         button.MouseLeave += RailHoverLeave;
         button.MouseRightButtonUp += (_, e) =>
         {
-            OpenRailRowMenu(row, button, PlacementMode.MousePoint);
+            OpenRailRowMenu(row, button, e.GetPosition(button));
             e.Handled = true;
         };
         button.PreviewKeyDown += (_, e) =>
         {
             if (e.Key != Key.Apps && !(e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift)) return;
-            OpenRailRowMenu(row, button, PlacementMode.Right);
+            OpenRailRowMenu(row, button);
             e.Handled = true;
         };
         return button;
@@ -282,25 +298,50 @@ public partial class MainWindow
         Send("sidebar.open", new { id = row.Id });
     }
 
-    private void OpenRailRowMenu(SidebarItem row, FrameworkElement anchor, PlacementMode placement)
+    private void OpenRailRowMenu(SidebarItem row, FrameworkElement anchor, Point? pointer = null)
     {
-        SidebarPane.OpenRailMenu(row, anchor, placement);
-        if (anchor.ContextMenu is { IsOpen: true } menu)
-            menu.Closed += (_, _) => railHoverTimer.Start();
+        railRowMenu = SidebarPane.OpenRailMenu(row, anchor, pointer);
+        if (railRowMenu is { IsOpen: true } menu)
+        {
+            menu.Closed += (_, _) =>
+            {
+                if (railRowMenu == menu) railRowMenu = null;
+                if (RailHoverOpen) railHoverTimer.Start();
+            };
+        }
     }
 
     private void ShowRailHover(Button anchor, SidebarItem row)
     {
-        if (!SidebarRail.IsVisible || RailHoverCard.ContextMenu?.IsOpen == true ||
-            railHoverAnchor?.ContextMenu?.IsOpen == true)
+        if (!SidebarRail.IsVisible || RailRowMenuOpen || RailPrBadge?.IsFlyoutOpen == true)
             return;
         railHoverTimer.Stop();
-        if (RailHover.IsOpen && railHoverAnchor == anchor) return;
+        if (RailHoverOpen && railHoverAnchor == anchor) return;
+        CloseRailHover();
+
         railHoverAnchor = anchor;
         railPreview.Height = row.Height;
         railPreview.Content = row;
-        RailHover.PlacementTarget = anchor;
-        RailHover.IsOpen = true;
+        var preview = new WindowFlyout(anchor)
+        {
+            Content = railHoverCard,
+            Placement = FlyoutPlacement.Beside,
+            DismissOnOutsidePress = false,
+            DismissOnEscape = false,
+        };
+        railHover = preview;
+        preview.Closed += (_, _) =>
+        {
+            preview.Content = null;
+            if (railHover == preview)
+            {
+                railHover = null;
+                railHoverAnchor = null;
+                railPreview.Content = null;
+                QueueVisiblePrRows();
+            }
+        };
+        preview.Open();
         QueueVisiblePrRows();
     }
 
@@ -309,21 +350,16 @@ public partial class MainWindow
     private void CloseRailHover()
     {
         RailPrBadge?.CloseFlyouts();
-        if (railHoverAnchor?.ContextMenu is { } anchorMenu) anchorMenu.IsOpen = false;
-        railHoverAnchor = null;
-        if (RailHoverCard.ContextMenu is { } menu) menu.IsOpen = false;
-        RailHover.IsOpen = false;
+        railRowMenu?.Close();
+        railHover?.Close();
         railHoverTimer.Stop();
-        railPreview.Content = null;
     }
 
-    private void RailHoverEnter(object sender, MouseEventArgs e) => railHoverTimer.Stop();
     private void RailHoverLeave(object sender, MouseEventArgs e) => railHoverTimer.Start();
-    private void RailHoverChanged(object sender, EventArgs e) => QueueVisiblePrRows();
 
     private void RailScrolled(object sender, ScrollChangedEventArgs e)
     {
-        if (RailHover.IsOpen && e.VerticalChange != 0)
+        if (RailHoverOpen && e.VerticalChange != 0)
             CloseRailHover();
     }
 }
