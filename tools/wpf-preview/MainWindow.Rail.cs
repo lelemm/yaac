@@ -100,6 +100,13 @@ public partial class MainWindow
         }
         else if (SidebarPane.IsVisible)
             await SidebarPane.PrepareCapturePose();
+        if (captureScene == "02h")
+        {
+            SidebarPane.PoseCaptureRow("devbox/t-ci", "hover");
+            SidebarPane.PoseCaptureRow("staging/t-notes", "focus");
+        }
+        if (captureScene == "132h")
+            AgentsPane.PoseCaptureRow("gpu-box/t-search", "hover");
         await AgentsPane.OpenPrListForCapture();
     }
 

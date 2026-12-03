@@ -64,6 +64,14 @@ public partial class SidebarView
             OpenItemMenu(item, anchor, PlacementMode.Right);
     }
 
+    internal void PoseCaptureRow(string threadId, string pose)
+    {
+        var row = rows.FirstOrDefault(item => item.Id == threadId);
+        if (row is not null && Threads.ItemContainerGenerator.ContainerFromItem(row) is ListBoxItem container
+            && FindVisualChild<InteractionSurface>(container) is { } surface)
+            InteractionSurface.SetPose(surface, pose);
+    }
+
     internal void SetAttentionCount(int count)
     {
         if (needsCount == count) return;

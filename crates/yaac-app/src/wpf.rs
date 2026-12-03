@@ -132,6 +132,13 @@ impl Frontend {
 }
 
 pub(super) fn controller_main(scenario: Option<&str>, theme: Option<&str>) -> ExitCode {
+    // The WPF capture host poses the production rows while the controller supplies the
+    // exact base fixture. The normal demo command does not use these aliases.
+    let scenario = scenario.map(|id| match id {
+        "02h" => "02",
+        "132h" => "132",
+        id => id,
+    });
     let scene = scenario.filter(|id| crate::screenshot::SCREENS.iter().any(|(key, _)| key == id)
         || id.strip_prefix("ux-states-").is_some_and(|page| yaac_core::design::sheet::PAGES.contains(&page)));
     let scenario = match scenario {

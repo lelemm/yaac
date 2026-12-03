@@ -554,6 +554,14 @@ public partial class AgentsView : UserControl
             OpenCard();
     }
 
+    internal void PoseCaptureRow(string threadId, string pose)
+    {
+        var row = _dock.FirstOrDefault(entry => entry.CommandId == threadId && entry.Kind == "dockRow");
+        if (row is not null && DockRows.ItemContainerGenerator.ContainerFromItem(row) is ListBoxItem container
+            && FindChild<InteractionSurface>(container) is { } surface)
+            InteractionSurface.SetPose(surface, pose);
+    }
+
     internal async Task OpenPrListForCapture()
     {
         if (!IsDocked || _capturePrMore.Length == 0

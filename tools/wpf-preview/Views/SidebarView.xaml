@@ -218,6 +218,10 @@
           <Condition Binding="{Binding State.HasActions}" Value="True"/>
           <Condition Binding="{Binding Path=(preview:InteractionSurface.Pose), ElementName=Plate}" Value="hover"/>
         </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding State.HasActions}" Value="True"/>
+          <Condition Binding="{Binding Path=(preview:InteractionSurface.Pose), ElementName=Plate}" Value="focus"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
         <DataTrigger Binding="{Binding State.UnreadDot}" Value="True"><Setter TargetName="UnreadDot" Property="Visibility" Value="Hidden"/></DataTrigger>
         <MultiDataTrigger><MultiDataTrigger.Conditions>
           <Condition Binding="{Binding State.UnreadDot}" Value="True"/>
