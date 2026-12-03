@@ -14,7 +14,6 @@ public partial class AgentsView : UserControl
     private readonly ObservableCollection<AgentsEntry> _pill = new();
     private readonly ObservableCollection<AgentsEntry> _card = new();
     private readonly ObservableCollection<AgentsEntry> _dock = new();
-    private readonly ObservableCollection<AgentsEntry> _dockParent = new();
     private readonly Dictionary<string, AgentsEntry> _entries = new(StringComparer.Ordinal);
     private readonly Dictionary<string, AgentsRow> _rows = new(StringComparer.Ordinal);
     private readonly Dictionary<string, bool> _folds = new(StringComparer.Ordinal);
@@ -34,6 +33,7 @@ public partial class AgentsView : UserControl
     private ContextMenu? _menu;
     private bool _suppressPillFocus;
     private bool _focusCard;
+    private string _capturePrMore = "";
     private bool _scrollHidden;
     private bool _keyboardCard;
     private double? _heightLimit;
@@ -49,7 +49,6 @@ public partial class AgentsView : UserControl
         PillItems.ItemsSource = _pill;
         CardRows.ItemsSource = _card;
         DockRows.ItemsSource = _dock;
-        DockParent.ItemsSource = _dockParent;
         Docked.IsVisibleChanged += (_, _) =>
         {
             if (!Docked.IsVisible)
@@ -103,7 +102,6 @@ public partial class AgentsView : UserControl
     internal void ObservePrRows(Action changed)
     {
         VisibleListRows.Observe(DockRows, changed);
-        VisibleListRows.Observe(DockParent, changed);
         VisibleListRows.Observe(CardRows, changed);
         Floating.Opened += (_, _) => changed();
         Floating.Closed += (_, _) => changed();
@@ -114,7 +112,7 @@ public partial class AgentsView : UserControl
         if (!AreRowsVisible)
             return [];
         var visible = IsDocked
-            ? VisibleListRows.Read(DockRows).Concat(VisibleListRows.Read(DockParent))
+            ? VisibleListRows.Read(DockRows)
             : VisibleListRows.Read(CardRows);
         return visible.OfType<AgentsEntry>()
             .Where(entry => entry.Kind is "dockRow" or "cardRow" && entry.Data.CanOpen)
@@ -209,6 +207,7 @@ public partial class AgentsView : UserControl
             ScrollToTop(DockRows);
         }
 
+        _capturePrMore = view.StringField("capturePrMore");
         _mode = view.StringField("mode");
         if (_mode == "")
             _mode = "pill";
@@ -267,12 +266,10 @@ public partial class AgentsView : UserControl
         HashSet<string> used = new(StringComparer.Ordinal);
         var pill = BuildPill(view.Field("pill"), groups, exhausted, hasBudget, used);
         var card = BuildCard(view.Field("cardGroups"), groups, rows, used);
-        var dock = BuildDock(view.Array("siblings").Select(s => s.StringField("id")), groups, rows, used);
-        var dockParent = BuildDockParent(view.Field("root"), groups, used);
+        var dock = BuildDock(view.Field("root"), view.Array("siblings").Select(s => s.StringField("id")), groups, rows, used);
         Synchronize(_pill, pill);
         Synchronize(_card, card, CardRows);
         Synchronize(_dock, dock, DockRows);
-        Synchronize(_dockParent, dockParent, DockParent);
         foreach (string id in _entries.Keys.Except(used).ToArray())
             _entries.Remove(id);
 
@@ -296,9 +293,9 @@ public partial class AgentsView : UserControl
 
             (string heading, string glyph) = id switch
             {
-                "spawnedBy" => ("Spawned by", "↑"),
-                "workers" => ("Workers", "⑂"),
-                "contacts" => ("In contact with", "⇄"),
+                "spawnedBy" => ("Spawned by", "up"),
+                "workers" => ("Workers", "down"),
+                "contacts" => ("In contact with", "mesh-both"),
                 _ => ("", "")
             };
             List<AgentsRow> rows = new();
@@ -332,7 +329,7 @@ public partial class AgentsView : UserControl
     {
         List<AgentsEntry> result = new();
         if (exhausted)
-            result.Add(Entry("pill", "pillLabel", "budget", new() { Title = "Ⅱ", Tooltip = "Agent budget reached · Continue in this card", MarkColor = Palette.Brush("YaacFailure") }, used));
+            result.Add(Entry("pill", "pillLabel", "budget", new() { Title = "paused", Tooltip = "Agent budget reached · Continue in this card", MarkColor = Palette.Brush("YaacFailure") }, used));
 
         var all = groups.SelectMany(group => group.Rows).ToArray();
         var displayed = (view.Field("rowIds").ValueKind == JsonValueKind.Array
@@ -364,14 +361,14 @@ public partial class AgentsView : UserControl
                 result.Add(Entry("pill", "rule", "more", new(), used));
             var data = new AgentsData
             {
-                Title = alive > 0 ? $"more\n({hidden})\n{alive} alive" : $"more\n({hidden})",
+                Title = $"+{hidden}",
                 Tooltip = alive > 0 ? $"more ({hidden} · {alive} alive)" : $"more ({hidden})",
                 Attention = view.Number("needsYou") > 0
             };
             result.Add(Entry("pill", "more", "", data, used));
         }
         if (result.Count == 0 && hasBudget)
-            result.Add(Entry("pill", "pillLabel", "budget", new() { Title = "⇄", Tooltip = "Related agents" }, used));
+            result.Add(Entry("pill", "pillLabel", "budget", new() { Title = "mesh-both", Tooltip = "Related agents" }, used));
         return result;
     }
 
@@ -405,10 +402,10 @@ public partial class AgentsView : UserControl
         }
     }
 
-    private List<AgentsEntry> BuildDock(IEnumerable<string> siblingIds, List<AgentsGroup> groups, Dictionary<string, AgentsRow> rows,
+    private List<AgentsEntry> BuildDock(JsonElement root, IEnumerable<string> siblingIds, List<AgentsGroup> groups, Dictionary<string, AgentsRow> rows,
         HashSet<string> used)
     {
-        List<AgentsEntry> result = new();
+        var result = BuildDockParent(root, groups, used);
         var siblings = siblingIds.Where(rows.ContainsKey).Select(id => rows[id]).ToArray();
         if (siblings.Length > 0)
         {
@@ -423,7 +420,7 @@ public partial class AgentsView : UserControl
                 continue;
 
             string heading = (group.Docked.OptionalNumber("count") ?? group.Count) is int count
-                ? $"{group.Label} ({count})"
+                ? $"{group.Label} {count}"
                 : group.Label;
             result.Add(Entry("dock", "heading", group.Id, new() { Title = heading }, used));
 
@@ -492,6 +489,7 @@ public partial class AgentsView : UserControl
         if (!_entries.TryGetValue(key, out AgentsEntry? entry))
         {
             entry = new AgentsEntry(kind);
+            if (kind == "heading") entry.GroupId = id;
             _entries.Add(key, entry);
         }
         entry.Data = data;
@@ -548,6 +546,18 @@ public partial class AgentsView : UserControl
             CloseCard(force: true);
         else if (_mode == "card" && IsLoaded)
             OpenCard();
+    }
+
+    internal async Task OpenPrListForCapture()
+    {
+        if (!IsDocked || _capturePrMore.Length == 0
+            || _dock.FirstOrDefault(entry => entry.CommandId == _capturePrMore && entry.Kind == "dockRow") is not { } row)
+            return;
+
+        DockRows.ScrollIntoView(row);
+        await Dispatcher.InvokeAsync(() => DockRows.UpdateLayout(), DispatcherPriority.Loaded);
+        if (DockRows.ItemContainerGenerator.ContainerFromItem(row) is ListBoxItem container)
+            FindChild<PullRequestBadge>(container)?.OpenOthers();
     }
 
     internal void OpenCardForCapture() => OpenCard(focus: true);
@@ -714,7 +724,7 @@ public partial class AgentsView : UserControl
             return;
         ListBox list;
         if (Docked.IsVisible && Docked.IsMouseOver)
-            list = DockParent.IsMouseOver ? DockParent : DockRows;
+            list = DockRows;
         else if (Floating.IsOpen && Card.IsMouseOver)
             list = CardRows;
         else

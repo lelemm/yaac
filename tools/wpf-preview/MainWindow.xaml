@@ -12,7 +12,7 @@
         UseLayoutRounding="True" SnapsToDevicePixels="True"
         PreviewKeyDown="WindowKey" PreviewMouseDown="WindowMouse">
   <shell:WindowChrome.WindowChrome>
-    <shell:WindowChrome CaptionHeight="42" ResizeBorderThickness="5" GlassFrameThickness="0"
+    <shell:WindowChrome CaptionHeight="40" ResizeBorderThickness="5" GlassFrameThickness="0"
                         CornerRadius="0" UseAeroCaptionButtons="False" />
   </shell:WindowChrome.WindowChrome>
   <Window.Template>
@@ -26,10 +26,9 @@
   </Window.Template>
   <Window.Resources>
     <Style x:Key="CaptionButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
-      <Setter Property="Width" Value="44" />
-      <Setter Property="Height" Value="42" />
+      <Setter Property="Width" Value="{DynamicResource Design.control.height}" />
+      <Setter Property="Height" Value="{DynamicResource Design.control.height}" />
       <Setter Property="Padding" Value="0" />
-      <Setter Property="FontSize" Value="12" />
       <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
       <Setter Property="shell:WindowChrome.IsHitTestVisibleInChrome" Value="True" />
     </Style>
@@ -58,8 +57,8 @@
       </Setter>
     </Style>
     <Style x:Key="RailButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
-      <Setter Property="Width" Value="40" />
-      <Setter Property="MinHeight" Value="28" />
+      <Setter Property="Width" Value="{DynamicResource Design.control.height}" />
+      <Setter Property="MinHeight" Value="{DynamicResource Design.control.height}" />
       <Setter Property="Padding" Value="0" />
     </Style>
     <BooleanToVisibilityConverter x:Key="RailVisible" />
@@ -72,15 +71,15 @@
         </Border>
         <Path x:Name="Logo" Data="{Binding State.HarnessLogo}" Fill="{Binding State.HarnessColor}"
               Margin="0,0,3,3" Width="18" Height="18" Stretch="Uniform" />
-        <Border Width="24" Height="24" CornerRadius="12" Margin="0,0,3,3"
-                BorderThickness="1.5" BorderBrush="{DynamicResource YaacUnread}"
-                Visibility="{Binding State.Unseen, Converter={StaticResource RailVisible}}" />
+        <Ellipse Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}"
+                 Fill="{DynamicResource YaacUnseen}" HorizontalAlignment="Right" VerticalAlignment="Top"
+                 Visibility="{Binding State.Unseen, Converter={StaticResource RailVisible}}" />
         <Border x:Name="Badge" Width="12" Height="12" CornerRadius="6" VerticalAlignment="Bottom"
                 HorizontalAlignment="Right" Background="{DynamicResource YaacPanel}">
           <Grid>
-            <TextBlock x:Name="BadgeText" Text="{Binding State.Mark}" FontSize="11" FontWeight="Bold"
-                       Foreground="{DynamicResource YaacMuted}" HorizontalAlignment="Center"
-                       VerticalAlignment="Center" />
+            <preview:IconGlyph x:Name="BadgeText" Symbol="{Binding State.MarkIcon}"
+                             FontSize="{DynamicResource Design.type.caption.size}"
+                             Foreground="{DynamicResource YaacMuted}" />
             <preview:RunningSpinner x:Name="BadgeSpinner" Width="10" Height="10" Visibility="Collapsed"
                                     Foreground="{DynamicResource YaacText}"
                                     Fast="{Binding State.Fast}" Ultrafast="{Binding State.Ultrafast}" />
@@ -103,11 +102,6 @@
         </DataTrigger>
         <DataTrigger Binding="{Binding State.Mark}" Value="">
           <Setter TargetName="Badge" Property="Visibility" Value="Collapsed" />
-        </DataTrigger>
-        <!-- The background mark (P439) is the two-character prompt: smaller, in the code font. -->
-        <DataTrigger Binding="{Binding State.Tone}" Value="background">
-          <Setter TargetName="BadgeText" Property="FontSize" Value="7" />
-          <Setter TargetName="BadgeText" Property="FontFamily" Value="Consolas" />
         </DataTrigger>
         <DataTrigger Binding="{Binding State.Tone}" Value="running">
           <Setter TargetName="Badge" Property="Visibility" Value="Visible" />
@@ -146,25 +140,46 @@
             <RowDefinition Height="Auto" />
           </Grid.RowDefinitions>
           <StackPanel>
-            <TextBlock Text="Y" Height="42" HorizontalAlignment="Center" Padding="0,9,0,0" FontWeight="Bold" FontSize="18" />
-            <Button x:Name="RailExpand" Style="{StaticResource RailButton}" Content="◫" Click="SidebarClicked"
-                    AutomationProperties.Name="Expand sidebar" ToolTip="Expand the sidebar (Ctrl+B)" />
-            <Button Style="{StaticResource RailButton}" Content="+" Click="RailNewClicked"
-                    AutomationProperties.Name="New thread" ToolTip="New thread (Ctrl+N)" />
-            <UniformGrid Rows="1">
-              <Button x:Name="RailBack" Padding="0" Content="‹" Click="BackClicked" AutomationProperties.Name="Back" />
-              <Button x:Name="RailForward" Padding="0" Content="›" Click="ForwardClicked" AutomationProperties.Name="Forward" />
+            <Grid Height="{DynamicResource Design.shell.titlebar}">
+              <Button x:Name="RailExpand" Style="{StaticResource RailButton}" Click="SidebarClicked"
+                      VerticalAlignment="Center" AutomationProperties.Name="Expand sidebar"
+                      ToolTip="Expand the sidebar (Ctrl+B)" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+                <preview:IconGlyph Symbol="sidebar" />
+              </Button>
+            </Grid>
+            <Button x:Name="RailNew" Style="{StaticResource RailButton}" Click="RailNewClicked"
+                    AutomationProperties.Name="New thread" ToolTip="New thread (Ctrl+N)">
+              <preview:IconGlyph Symbol="add" />
+            </Button>
+            <UniformGrid Rows="1" Margin="4,0">
+              <Button x:Name="RailBack" Padding="0" Click="BackClicked" AutomationProperties.Name="Back">
+                <preview:IconGlyph Symbol="back" />
+              </Button>
+              <Button x:Name="RailForward" Padding="0" Click="ForwardClicked" AutomationProperties.Name="Forward">
+                <preview:IconGlyph Symbol="forward" />
+              </Button>
             </UniformGrid>
-            <Button x:Name="RailNeeds" Style="{StaticResource RailButton}" Click="NeedsClicked" AutomationProperties.Name="Needs you" />
           </StackPanel>
           <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled"
                         ScrollChanged="RailScrolled">
             <StackPanel x:Name="RailItems" />
           </ScrollViewer>
-          <StackPanel Grid.Row="2">
-            <views:UsageMeter x:Name="RailUsage" Compact="True" Visibility="Collapsed" />
-            <Button Style="{StaticResource RailButton}" Content="⚙" Click="SettingsClicked"
-                    AutomationProperties.Name="Settings" ToolTip="Settings (Ctrl+,)" />
+          <StackPanel Grid.Row="2" Margin="0,0,0,8">
+            <Button x:Name="RailSettings" Style="{StaticResource RailButton}" Click="SettingsClicked"
+                    AutomationProperties.Name="Settings" ToolTip="Settings (Ctrl+,)">
+              <preview:IconGlyph Symbol="gear" />
+            </Button>
+            <Button x:Name="RailStatus" Style="{StaticResource RailButton}" Click="RailStatusClicked"
+                    AutomationProperties.Name="Usage and hub" ToolTip="Usage and hub">
+              <StackPanel x:Name="RailIndicators" Margin="0,4" />
+            </Button>
+            <Button x:Name="RailNeeds" Style="{StaticResource RailButton}" Click="NeedsClicked" Visibility="Collapsed"
+                    Foreground="{DynamicResource YaacFailure}" AutomationProperties.Name="Needs you" ToolTip="Needs you (Ctrl+J)">
+              <StackPanel Orientation="Horizontal">
+                <preview:IconGlyph Symbol="needs-you" Margin="0,0,4,0" />
+                <TextBlock x:Name="RailNeedsCount" FontWeight="Bold" FontSize="{DynamicResource Design.type.caption.size}" />
+              </StackPanel>
+            </Button>
           </StackPanel>
           <Popup x:Name="RailHover" Placement="Custom" AllowsTransparency="True" Focusable="False"
                  Opened="RailHoverChanged" Closed="RailHoverChanged">
@@ -291,22 +306,33 @@
     </Grid>
 
     <views:SettingsView x:Name="SettingsPane" Visibility="Collapsed" />
-    <StackPanel Panel.ZIndex="4" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top">
-      <Grid x:Name="CaptionUpdate" Width="44" Height="42" Visibility="Collapsed" Background="Transparent"
-            shell:WindowChrome.IsHitTestVisibleInChrome="True">
-        <Button x:Name="CaptionUpdateButton" Style="{StaticResource CaptionButton}" Click="CaptionUpdateClicked" />
-        <ProgressBar x:Name="CaptionUpdateProgress" Minimum="0" Maximum="1" Width="28" Height="4"
+    <StackPanel x:Name="CaptionButtons" Panel.ZIndex="4" Orientation="Horizontal" HorizontalAlignment="Right"
+                VerticalAlignment="Top" Height="{DynamicResource Design.shell.titlebar}">
+      <Grid x:Name="CaptionUpdate" Width="{DynamicResource Design.control.height}" Visibility="Collapsed" VerticalAlignment="Center">
+        <Button x:Name="CaptionUpdateButton" Style="{StaticResource CaptionButton}" Click="CaptionUpdateClicked">
+          <preview:IconGlyph x:Name="CaptionUpdateGlyph" Symbol="download" />
+        </Button>
+        <ProgressBar x:Name="CaptionUpdateProgress" Minimum="0" Maximum="1" Width="24" Height="4"
+                     shell:WindowChrome.IsHitTestVisibleInChrome="True"
                      VerticalAlignment="Center" HorizontalAlignment="Center" Visibility="Collapsed"
                      Foreground="{DynamicResource YaacMuted}" Background="{DynamicResource YaacRule}" />
       </Grid>
-      <Button x:Name="CaptionAddPane" Style="{StaticResource CaptionButton}" Content="+"
-              Click="CaptionAddClicked" AutomationProperties.Name="Add pane" ToolTip="Add pane" />
-      <Button Style="{StaticResource CaptionButton}" Content="&#xEABA;" Click="MinimizeClicked"
-              AutomationProperties.Name="Minimize" ToolTip="Minimize" />
-      <Button x:Name="MaximizeButton" Style="{StaticResource CaptionButton}" Content="&#xEAB9;" Click="MaximizeClicked"
-              AutomationProperties.Name="Maximize" ToolTip="Maximize" />
-      <Button Style="{StaticResource CaptionButton}" Content="&#xEAB8;" Click="CloseClicked"
-              AutomationProperties.Name="Close" ToolTip="Close" />
+      <Button x:Name="CaptionAddPane" Style="{StaticResource CaptionButton}" Click="CaptionAddClicked"
+              AutomationProperties.Name="Add pane" ToolTip="Add pane">
+        <preview:IconGlyph Symbol="add"/>
+      </Button>
+      <Button x:Name="MinimizeButton" Style="{StaticResource CaptionButton}" Click="MinimizeClicked"
+              AutomationProperties.Name="Minimize" ToolTip="Minimize">
+        <preview:IconGlyph Symbol="minimize" />
+      </Button>
+      <Button x:Name="MaximizeButton" Style="{StaticResource CaptionButton}" Click="MaximizeClicked"
+              AutomationProperties.Name="Maximize" ToolTip="Maximize">
+        <preview:IconGlyph x:Name="MaximizeGlyph" Symbol="maximize" />
+      </Button>
+      <Button x:Name="CloseButton" Style="{StaticResource CaptionButton}" Click="CloseClicked"
+              AutomationProperties.Name="Close" ToolTip="Close">
+        <preview:IconGlyph Symbol="close" />
+      </Button>
     </StackPanel>
     <DockPanel x:Name="StatusNotice" Panel.ZIndex="4" VerticalAlignment="Bottom" HorizontalAlignment="Center"
                Background="{DynamicResource YaacCanvas}" Margin="5" MaxWidth="640" Visibility="Collapsed">

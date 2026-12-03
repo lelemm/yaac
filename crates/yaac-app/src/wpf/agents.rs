@@ -17,10 +17,10 @@ fn row_id(row: &AgentRow) -> String {
 
 fn row(app: &YaacApp, row: &AgentRow, now: i64) -> Value {
     let git = row.git.as_ref().map(|git| {
-        let changes = [
-            (git.added, "+"), (git.modified, "~"), (git.deleted, "−"),
-        ].into_iter().filter(|(n, _)| *n > 0).map(|(n, icon)| format!("{icon}{n}")).collect::<Vec<_>>().join(" ");
-        json!({ "branch": git.branch, "changes": changes, "ahead": git.ahead, "behind": git.behind })
+        json!({
+            "branch": git.branch, "added": git.added, "modified": git.modified, "deleted": git.deleted,
+            "ahead": git.ahead, "behind": git.behind,
+        })
     });
     let logo = row.kind.as_deref().and_then(crate::logos::for_kind);
     let logo_color = logo
@@ -51,7 +51,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
         return json!({ "visible": false, "threadId": thread.address() });
     };
     let now = app.now();
-    let docked = app.ui.panel == PanelMode::Docked;
+    let docked = app.ui.panel == PanelMode::Docked || app.ui.pr_more_force.is_some();
     let card_groups = agents::card_groups(&panel);
     if let Some(ctx) = ctx {
         if docked {
@@ -65,9 +65,9 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
         .iter()
         .map(|cluster| {
             let (id, count, glyph) = match cluster.relation {
-                Relation::SpawnedBy => ("spawnedBy", cluster.rows.len(), "↑"),
-                Relation::Workers => ("workers", panel.direct_workers, "↓"),
-                Relation::InContact => ("contacts", cluster.rows.len(), "↔"),
+                Relation::SpawnedBy => ("spawnedBy", cluster.rows.len(), "up"),
+                Relation::Workers => ("workers", panel.direct_workers, "down"),
+                Relation::InContact => ("contacts", cluster.rows.len(), "mesh-both"),
             };
             let mut rows = Vec::new();
             let mut folded = Vec::new();
@@ -134,6 +134,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
         "canDock": !docked, "canUndock": docked, "canMarkRead": panel.all().chain(&panel.siblings).any(|r| r.display.unseen && r.key.is_some()),
         "groups": groups, "budget": budget, "root": root,
         "cardGroups": card_groups, "canMarkReadCard": can_mark_read_card,
+        "capturePrMore": app.ui.pr_more_force.as_ref().map(ThreadKey::address),
         "siblings": agents::sibling_rows(&panel).into_iter().map(|r| row(app, r, now)).collect::<Vec<_>>(),
         "pill": { "rowIds": pill_rows, "hidden": pill.more.hidden, "alive": pill.more.alive,
             "needsYou": pill.more.needs_you, "firstHiddenId": first_hidden },

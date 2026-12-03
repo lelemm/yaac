@@ -7,28 +7,25 @@
     <Style x:Key="BadgeButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
       <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
       <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
-      <Setter Property="Padding" Value="4,0" />
+      <Setter Property="Padding" Value="0" />
       <Setter Property="MinHeight" Value="0" />
       <Setter Property="Height" Value="17" />
     </Style>
   </UserControl.Resources>
   <Grid Background="Transparent">
-    <Rectangle x:Name="Outline" RadiusX="3" RadiusY="3" Stroke="{DynamicResource YaacRule}"
-               Opacity="0" IsHitTestVisible="False" />
-    <StackPanel Orientation="Horizontal">
+    <StackPanel x:Name="BadgeLine" Orientation="Horizontal">
       <Button x:Name="Primary" Style="{StaticResource BadgeButton}" Click="OnPrimary">
         <StackPanel Orientation="Horizontal" IsHitTestVisible="False">
           <TextBlock Text="#" VerticalAlignment="Center" />
           <TextBlock x:Name="Number" VerticalAlignment="Center" Margin="0" />
-          <Path x:Name="Mark" Width="8" Height="8" Stretch="Uniform" VerticalAlignment="Center"
-                Stroke="{DynamicResource YaacMuted}" Margin="3,0,0,0" />
+          <preview:IconGlyph x:Name="Mark" FontSize="{DynamicResource Design.type.caption.size}"
+                             Foreground="{DynamicResource YaacMuted}" Margin="4,0,0,0" />
         </StackPanel>
       </Button>
-      <Border x:Name="MoreRule" Width="1" Margin="0,3" Background="{DynamicResource YaacRule}" />
-      <Button x:Name="More" Style="{StaticResource BadgeButton}" Click="OnMoreClick"
+      <Button x:Name="More" Style="{StaticResource BadgeButton}" Click="OnMoreClick" Margin="4,0,0,0" FontWeight="Normal"
               MouseEnter="OnMoreEnter" MouseLeave="OnMoreLeave" />
     </StackPanel>
-    <Popup x:Name="Others" PlacementTarget="{Binding ElementName=Outline}" Placement="Bottom"
+    <Popup x:Name="Others" PlacementTarget="{Binding ElementName=BadgeLine}" Placement="Bottom"
            AllowsTransparency="True" Opened="OnPopupChanged" Closed="OnPopupChanged">
       <Border x:Name="OtherPanel" Background="{DynamicResource YaacRaised}"
               BorderBrush="{DynamicResource YaacRule}" BorderThickness="1" CornerRadius="5"

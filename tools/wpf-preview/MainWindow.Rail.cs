@@ -66,6 +66,41 @@ public partial class MainWindow
         };
     }
 
+    private JsonElement railStatus;
+    private JsonElement railUsage;
+
+    private void RailStatusClicked(object sender, RoutedEventArgs e) => SidebarPane.OnStatus(sender, e);
+
+    private void RenderRailStatus(JsonElement sidebar)
+    {
+        var status = sidebar.Get("footer");
+        var usage = sidebar.Get("usage");
+        if (TranscriptJson.Same(railStatus, status) && TranscriptJson.Same(railUsage, usage)) return;
+        railStatus = status.Snapshot();
+        railUsage = usage.Snapshot();
+        RailIndicators.Children.Clear();
+        RailIndicators.Children.Add(new IconGlyph
+        {
+            Symbol = status.Flag("reachable") ? "connected" : "disconnected",
+            Foreground = Palette.Brush("YaacMuted"),
+        });
+        foreach (var (account, bar) in UsageMeter.Providers(usage))
+            RailIndicators.Children.Add(UsageMeter.StatusBar(account, bar, true));
+    }
+
+    private async Task PrepareSideCaptureScene()
+    {
+        if (SidebarRail.IsVisible)
+        {
+            string hover = SidebarPane.CapturePose.Text("railHover");
+            if (railControls.GetValueOrDefault(("row", hover)) is Button { Content: SidebarItem row } anchor)
+                ShowRailHover(anchor, row);
+        }
+        else if (SidebarPane.IsVisible)
+            await SidebarPane.PrepareCapturePose();
+        await AgentsPane.OpenPrListForCapture();
+    }
+
     private void SetRailData(JsonElement sidebar)
     {
         RailExpand.IsEnabled = SidebarPane.SearchEnabled;
@@ -83,20 +118,10 @@ public partial class MainWindow
     {
         var next = new HashSet<(string Kind, string Id)>();
         int index = 0;
-        bool rule = false;
+        bool gap = false;
         foreach (var section in railSections.Items())
         {
             var id = section.Text("id");
-            if (rule)
-            {
-                Place("rule", id, () => new Border
-                {
-                    Width = 24, Height = 1, Margin = new Thickness(0, 4, 0, 4),
-                    Background = Palette.Brush("YaacRule"),
-                });
-                rule = false;
-            }
-
             var header = section.Get("header");
             bool collapsed = section.Flag("collapsed");
             if (header.ValueKind == JsonValueKind.Object)
@@ -104,7 +129,11 @@ public partial class MainWindow
                 var heading = (Button)Place("header", id, () => CreateRailHeading(id));
                 var text = header.Text("label").Split(" · ", 2)[0];
                 var label = (TextBlock)heading.Content;
-                label.Text = id == "pinned" ? (collapsed ? "\uF435  ▸" : "\uF435") : (collapsed ? "▸  " : "") + text;
+                var count = header.Get("count");
+                label.Text = collapsed && count.ValueKind == JsonValueKind.Number && count.GetInt32() > 0
+                    ? $"{text} · {count.GetInt32()}" : text;
+                heading.Margin = gap ? new Thickness(0, 8, 0, 0) : new Thickness();
+                gap = true;
                 heading.ToolTip = collapsed ? $"{text} (collapsed)" : text;
                 AutomationProperties.SetName(heading, $"{(collapsed ? "Expand" : "Collapse")} {text}");
                 heading.IsEnabled = header.Get("toggle").Flag("enabled");
@@ -132,7 +161,7 @@ public partial class MainWindow
                 AutomationProperties.SetItemStatus(button, row.State.AccessibilityStatus);
                 if (row.State.Selected) button.SetResourceReference(Control.BackgroundProperty, "YaacSelected");
                 else button.ClearValue(Control.BackgroundProperty);
-                rule = true;
+                gap = true;
             }
         }
 
@@ -166,15 +195,16 @@ public partial class MainWindow
 
     private Button CreateRailHeading(string id)
     {
-        var label = new TextBlock { FontSize = 10.5, MaxWidth = 110, TextTrimming = TextTrimming.CharacterEllipsis };
+        var label = new TextBlock { MaxWidth = 110, TextTrimming = TextTrimming.CharacterEllipsis };
         label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
-        if (id == "pinned") label.FontSize = 14;
-        else label.LayoutTransform = new RotateTransform(-90);
+        label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        label.LayoutTransform = new RotateTransform(-90);
         var heading = new Button
         {
+            Tag = "sidebar.group." + id,
             Style = (Style)FindResource("RailButton"),
             Padding = new Thickness(0, 5, 0, 5),
-            MinHeight = 22,
+            MinHeight = InteractionSurface.Metric("row.one"),
             Content = label,
         };
         heading.Click += (_, _) => Send("sidebar.railToggle", new { sectionId = id });
@@ -186,7 +216,7 @@ public partial class MainWindow
         var button = new Button
         {
             Style = (Style)FindResource("RailButton"),
-            Height = 30,
+            Height = InteractionSurface.Metric("row.one"),
             ContentTemplate = (DataTemplate)FindResource("RailThreadMark"),
             Content = row,
         };

@@ -49,7 +49,6 @@ public partial class MainWindow : Window
         SidebarPane.NeedsButton.Click += NeedsClicked;
         SidebarPane.CollapseButton.Click += SidebarClicked;
         SidebarPane.SettingsButton.Click += SettingsClicked;
-        SidebarPane.ScenesButton.Click += ScenesClicked;
         TranscriptPane.Command += Send;
         TranscriptPane.ObserveVisibleRequests(QueueVisiblePrRows);
         TranscriptPreviewPane.ObserveVisibleRequests(QueueVisiblePrRows);
@@ -128,7 +127,7 @@ public partial class MainWindow : Window
 
         fontScale = scale;
         Application.Current.Resources["YaacUiScale"] = new ScaleTransform(scale, scale);
-        WindowChrome.GetWindowChrome(this).CaptionHeight = 42 * scale;
+        WindowChrome.GetWindowChrome(this).CaptionHeight = InteractionSurface.Metric("shell.titlebar") * scale;
 
 
         // In-tree popups copy the accumulated layout transform when they open.
@@ -334,7 +333,7 @@ public partial class MainWindow : Window
         if (views.TryGetProperty("sidebar", out var sidebar))
         {
             SidebarPane.Render(sidebar);
-            RailUsage.Render(sidebar.TryGetProperty("usage", out var usage) ? usage : default);
+            RenderRailStatus(sidebar);
             SetRailData(sidebar);
         }
         if (views.TryGetProperty("transcript", out var transcript)) TranscriptPane.Render(transcript);
@@ -404,8 +403,9 @@ public partial class MainWindow : Window
         var count = shell.TryGetProperty("needs", out var needs) ? needs.GetInt32() : 0;
         trayOnClose = Flag(shell, "trayOnClose");
         tray?.Update(count, Text(shell, "trayTooltip"));
-        SidebarPane.NeedsButton.Content = RailNeeds.Content = $"!  {count}";
-        SidebarPane.NeedsButton.Visibility = RailNeeds.Visibility = count > 0 ? Visibility.Visible : Visibility.Collapsed;
+        SidebarPane.SetAttentionCount(count);
+        RailNeedsCount.Text = count.ToString();
+        RailNeeds.Visibility = count > 0 ? Visibility.Visible : Visibility.Collapsed;
         var status = shell.Value("status");
         var id = status.Value("id");
         statusId = id.ValueKind == JsonValueKind.Number ? id.GetUInt64() : null;
@@ -602,7 +602,7 @@ public partial class MainWindow : Window
     {
         var visible = update.ValueKind == JsonValueKind.Object;
         CaptionUpdate.Visibility = visible ? Visibility.Visible : Visibility.Collapsed;
-        CaptionThreadHeader.Margin = new Thickness(28, 0, 176 + (visible ? CaptionUpdate.Width : 0), 0);
+        CaptionThreadHeader.Margin = new Thickness(28, 0, InteractionSurface.Metric("control.height") * (visible ? 5 : 4), 0);
         if (!visible) return;
 
         var action = Text(update, "action");
@@ -610,7 +610,7 @@ public partial class MainWindow : Window
         var downloading = action.Length == 0;
         CaptionUpdate.ToolTip = tooltip;
         CaptionUpdateButton.Tag = action;
-        CaptionUpdateButton.Content = action == "install" ? "\uEB37" : "\uEA78";
+        CaptionUpdateGlyph.Symbol = action == "install" ? "refresh" : "download";
         CaptionUpdateButton.Visibility = downloading ? Visibility.Collapsed : Visibility.Visible;
         System.Windows.Automation.AutomationProperties.SetName(CaptionUpdateButton, tooltip);
         CaptionUpdateProgress.Visibility = downloading ? Visibility.Visible : Visibility.Collapsed;
@@ -628,17 +628,15 @@ public partial class MainWindow : Window
     private void UpdateCaption()
     {
         var restore = WindowState == WindowState.Maximized;
-        MaximizeButton.Content = restore ? "\uEABB" : "\uEAB9";
+        MaximizeGlyph.Symbol = restore ? "restore" : "maximize";
         MaximizeButton.ToolTip = restore ? "Restore" : "Maximize";
         System.Windows.Automation.AutomationProperties.SetName(MaximizeButton, (string)MaximizeButton.ToolTip);
     }
 
     private void RenderScenes(JsonElement shell)
     {
-        SidebarPane.ScenesButton.Visibility = Flag(shell, "demo") ? Visibility.Visible : Visibility.Collapsed;
-        if (SidebarPane.ScenesButton.Visibility != Visibility.Visible) return;
-        if (SidebarPane.ScenesButton.ContextMenu != null || !shell.TryGetProperty("scenes", out var scenes)) return;
-        var menu = new ContextMenu { PlacementTarget = SidebarPane.ScenesButton, Placement = PlacementMode.Bottom };
+        if (!Flag(shell, "demo") || SidebarPane.ScenesMenu is not null || !shell.TryGetProperty("scenes", out var scenes)) return;
+        var menu = new ContextMenu();
         foreach (var scene in scenes.EnumerateArray())
         {
             var id = scene.GetProperty("id").GetInt32();
@@ -656,12 +654,7 @@ public partial class MainWindow : Window
         var reset = new MenuItem { Header = "Reset demo" };
         reset.Click += (_, _) => Send("shell.reset");
         menu.Items.Add(reset);
-        SidebarPane.ScenesButton.ContextMenu = menu;
-    }
-
-    private void ScenesClicked(object sender, RoutedEventArgs args)
-    {
-        if (SidebarPane.ScenesButton.ContextMenu != null) SidebarPane.ScenesButton.ContextMenu.IsOpen = true;
+        SidebarPane.ScenesMenu = menu;
     }
 
     private void RenderShortcuts(JsonElement bindings)
