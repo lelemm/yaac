@@ -59,6 +59,7 @@
         <Grid.ColumnDefinitions>
           <ColumnDefinition Width="*" />
           <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="Auto" />
         </Grid.ColumnDefinitions>
         <StackPanel x:Name="StaticHeading" Orientation="Horizontal" Margin="12,0,8,0" ClipToBounds="True">
           <TextBlock x:Name="HeaderTitle" Text="{Binding State.Title}" FontWeight="Normal"
@@ -73,19 +74,17 @@
                 AutomationProperties.Name="{Binding State.Toggle.Label}"
                 Visibility="Collapsed">
           <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent"><ContentPresenter VerticalAlignment="Center"/></Border></ControlTemplate></Button.Template>
-          <DockPanel Margin="12,0,8,0">
-            <Border DockPanel.Dock="Right" x:Name="GroupCount" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Margin="8,0,0,0" Height="{DynamicResource Design.control.heightSmall}" VerticalAlignment="Center" CornerRadius="{DynamicResource Design.radius.control.corners}"
+          <StackPanel Orientation="Horizontal" Margin="12,0,8,0" ClipToBounds="True">
+            <TextBlock x:Name="ToggleTitle" Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}" />
+            <preview:DashedCircleGlyph Width="12" Height="12" Margin="4,0,0,0" Foreground="{DynamicResource YaacMuted}"
+                                      Visibility="{Binding State.Temporary, Converter={StaticResource SidebarBooleanVisibility}}" />
+            <Border x:Name="GroupCount" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Margin="8,0,0,0" Height="{DynamicResource Design.control.heightSmall}" VerticalAlignment="Center" CornerRadius="{DynamicResource Design.radius.control.corners}"
                     Visibility="{Binding State.CountButton, Converter={StaticResource SidebarBooleanVisibility}}">
               <StackPanel Orientation="Horizontal"><TextBlock Text="{Binding State.GroupCount}" Style="{StaticResource SidebarQuietLabel}"/>
                 <TextBlock Width="8" Margin="4,0,0,0" Text="{Binding State.GroupSign}" TextAlignment="Center" Style="{StaticResource SidebarQuietLabel}"/>
               </StackPanel>
             </Border>
-            <StackPanel Orientation="Horizontal" ClipToBounds="True">
-              <TextBlock x:Name="ToggleTitle" Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}" />
-              <preview:DashedCircleGlyph Width="12" Height="12" Margin="4,0,0,0" Foreground="{DynamicResource YaacMuted}"
-                                        Visibility="{Binding State.Temporary, Converter={StaticResource SidebarBooleanVisibility}}" />
-            </StackPanel>
-          </DockPanel>
+          </StackPanel>
         </Button>
         <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="0,0,12,0">
           <preview:IconGlyph Symbol="warning" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"
@@ -100,10 +99,11 @@
               <preview:IconGlyph Symbol="more" />
             </Button>
           </Grid>
-          <Button x:Name="HeaderAction" Height="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Style="{StaticResource SidebarSmallButton}"
-                  Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
-                  ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
         </StackPanel>
+        <Button x:Name="HeaderAction" Grid.Column="2" Margin="0,0,4,0"
+                Height="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Style="{StaticResource SidebarSmallButton}"
+                Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
+                ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
         </Grid>
       </preview:InteractionSurface>
       <DataTemplate.Triggers>
