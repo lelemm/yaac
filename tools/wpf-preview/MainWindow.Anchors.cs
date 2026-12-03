@@ -110,8 +110,9 @@ public partial class MainWindow
                         bool listRow = cell == null && (id.StartsWith("agents.row.", StringComparison.Ordinal)
                             || id.StartsWith("sidebar.row.", StringComparison.Ordinal));
                         if (element == ComposerPane.ContextMeter) label = ComposerPane.ContextLabel;
-                        if (cell == null && label == null && (id.StartsWith("menu.item.", StringComparison.Ordinal)
-                            || id.StartsWith("menu.header.", StringComparison.Ordinal)))
+                        bool menuCaption = id.StartsWith("menu.header.", StringComparison.Ordinal)
+                            || id.StartsWith("menu.footer.", StringComparison.Ordinal);
+                        if (cell == null && label == null && (id.StartsWith("menu.item.", StringComparison.Ordinal) || menuCaption))
                             label = FindSideLabel(element);
                         if (cell == null && id.StartsWith("transcript.card.", StringComparison.Ordinal) &&
                             element is Button && !id.Contains(".approval:", StringComparison.Ordinal))
@@ -136,7 +137,7 @@ public partial class MainWindow
                             id.StartsWith("menu.", StringComparison.Ordinal)) ink.Intersect(visible);
                         var text = ink.IsEmpty ? null : RectValues(ink);
                         bool action = element is ButtonBase or TextBoxBase or ListBoxItem
-                            || element is MenuItem && !id.StartsWith("menu.header.", StringComparison.Ordinal)
+                            || element is MenuItem && !menuCaption
                             || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
                             || element == railPreview;
                         var hit = cell == null && hitArea == visual && hitArea != element ? RectValues(visible) :

@@ -382,7 +382,9 @@ public partial class ComposerView
         }
         var actions = Flatten(trigger.Children);
         if (trigger.Footer.Length > 0)
-            actions = actions.Append(new ComposerAction("source", trigger.Footer, false, false, "", false, [], Section: true));
+            // Projected actions always have a nonempty ID. Keep the passive footer
+            // distinct even when a provider instance is named "source".
+            actions = actions.Append(new ComposerAction("", trigger.Footer, false, false, "", false, [], Section: true));
 
         Reconcile<OptionMenuItem, ComposerAction>(
             owner.Items, actions, action => action.Id, CreateMenuItem,
@@ -410,8 +412,8 @@ public partial class ComposerView
                 AutomationProperties.SetItemStatus(item, action.Checked ? "Current" : "");
                 AutomationProperties.SetHelpText(item, detail);
                 var anchor = action.AnchorId.Length > 0 ? action.AnchorId : action.Id;
-                var id = action.Section
-                    ? $"live.menu.header.composer.{trigger.Id}.{action.Id}"
+                var id = action.Id.Length == 0 ? $"live.menu.footer.composer.{trigger.Id}.source"
+                    : action.Section ? $"live.menu.header.composer.{trigger.Id}.{action.Id}"
                     : "live.menu.item." + anchor;
                 AutomationProperties.SetAutomationId(item, id);
             });
