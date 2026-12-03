@@ -15,6 +15,13 @@ public partial class ComposerView
         CallButton.Visibility = VisibleWhen(!shellMode && callOffered);
         CallButton.IsEnabled = editingEnabled && Field(desktop, "canStart").ComposerFlag();
 
+        if (voiceAction is { Id: "composer.voiceStart", Enabled: true } &&
+            Field(desktop, "reason").String() is { Length: > 0 } reason)
+        {
+            var tip = $"{VoiceButton.ToolTip}\n{reason}";
+            VoiceButton.ToolTip = tip;
+            System.Windows.Automation.AutomationProperties.SetHelpText(VoiceButton, tip);
+        }
         var consent = Field(desktop, "consent").String();
         var error = Field(desktop, "error").String();
         var status = Field(desktop, "status").String();

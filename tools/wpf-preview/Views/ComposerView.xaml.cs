@@ -43,7 +43,7 @@ public partial class ComposerView : UserControl
     public ComposerView()
     {
         InitializeComponent();
-        Editor.MinHeight = 3 * InteractionSurface.Metric("type.message.line");
+        Editor.MinHeight = InteractionSurface.Metric("compose.minRows") * InteractionSurface.Metric("type.message.line");
         // The native TextBox reserves two units for the insertion caret.
         Editor.Margin = new Thickness(-InteractionSurface.Metric("space.hair"), 0, 0, 0);
         Markdown.Attach(Editor);

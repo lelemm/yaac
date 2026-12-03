@@ -93,7 +93,7 @@ public partial class ComposerView
 
         if (icon is not null)
             button.Content = new IconGlyph { Symbol = icon };
-        else if (action.Prefix.Length > 0)
+        else if (action.Value.Length > 0)
             button.Content = SelectorFace(action.Prefix, action.Value, action.Warn);
         else if (action.Children.Length > 0)
             button.Content = SelectorFace(action.Label, action.Warn);

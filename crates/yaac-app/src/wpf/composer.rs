@@ -21,7 +21,7 @@ fn menu(id: &str, label: &str, enabled: bool, children: Vec<Value>) -> Value {
 }
 
 fn choices<T: PartialEq>(id: &str, value: &Choice<T>, to_id: impl Fn(&T) -> String) -> Value {
-    menu(
+    let mut selector = menu(
         id,
         &value.label,
         !value.options.is_empty(),
@@ -41,7 +41,11 @@ fn choices<T: PartialEq>(id: &str, value: &Choice<T>, to_id: impl Fn(&T) -> Stri
                 item
             })
             .collect(),
-    )
+    );
+    let (prefix, selected) = value.parts();
+    selector["prefix"] = json!(prefix);
+    selector["value"] = json!(selected);
+    selector
 }
 
 fn controls(row: &ControlRow, target: Option<&yaac_core::state::TargetRecord>) -> Vec<Value> {
@@ -542,13 +546,12 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                 entry["anchorId"] = json!(format!("new-project:{target}"));
                 options.push(entry);
             } else {
-                let targets = state.targets.iter().map(|t| {
+                options.extend(state.targets.iter().map(|t| {
                     let target = &t.entry.id;
-                    let mut entry = action(&format!("createProject:{target}"), t.entry.name.as_str(), true);
+                    let mut entry = action(&format!("createProject:{target}"), &format!("New project on {}…", t.entry.name), true);
                     entry["anchorId"] = json!(format!("new-project:{target}"));
                     entry
-                }).collect();
-                options.push(menu("createProject", "New project…", !state.targets.is_empty(), targets));
+                }));
             }
             v["project"] = menu("project", label, true, options);
             let worktrees = yaac_core::moving::draft_worktrees(state, d);

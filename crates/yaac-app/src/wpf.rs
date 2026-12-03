@@ -744,6 +744,7 @@ fn view(
 /// the two built-in themes (a custom theme's roles travel in `customPalette`).
 fn design_view() -> Value {
     let mut metrics = yaac_core::design::metrics();
+    metrics["compose"] = json!({ "minRows": yaac_core::compose::MIN_ROWS });
     metrics["timeline"] = json!({
         "margin": yaac_core::timeline::MARGIN,
         "itemMargin": yaac_core::timeline::ITEM_MARGIN,

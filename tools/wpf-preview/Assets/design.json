@@ -84,6 +84,9 @@
     }
   },
   "metrics": {
+    "compose": {
+      "minRows": 3
+    },
     "control": {
       "check": 16.0,
       "checkRadius": 4.0,
