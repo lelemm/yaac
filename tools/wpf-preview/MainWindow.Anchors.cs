@@ -80,7 +80,9 @@ public partial class MainWindow
                     if (element is ScrollGrip)
                         for (DependencyObject? p = element; p is Visual; p = VisualTreeHelper.GetParent(p))
                             if (p is ScrollBar bar) { hitArea = bar; break; }
-                    var rect = Bounds(visual, visual is ScrollGrip grip ? grip.InkBounds : new Rect(visual.RenderSize));
+                    var local = visual == ComposerPane.ControlActions ? ComposerPane.OccupiedControlBounds()
+                        : visual is ScrollGrip grip ? grip.InkBounds : new Rect(visual.RenderSize);
+                    var rect = Bounds(visual, local);
                     Rect visible = rect;
                     for (DependencyObject? parent = element; parent is Visual current; parent = VisualTreeHelper.GetParent(current))
                         if (parent is FrameworkElement clip && (clip.ClipToBounds || clip is ScrollContentPresenter))
@@ -91,7 +93,11 @@ public partial class MainWindow
                         var label = (cell == null ? SideCaptureText(element, id) : null) ?? element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
                         bool listRow = cell == null && (id.StartsWith("agents.row.", StringComparison.Ordinal)
                             || id.StartsWith("sidebar.row.", StringComparison.Ordinal));
-                        if (cell == null && element is Button button && label == null)
+                        if (element == ComposerPane.ContextMeter) label = ComposerPane.ContextLabel;
+                        if (cell == null && id.StartsWith("transcript.card.", StringComparison.Ordinal) &&
+                            element is Button && !id.Contains(".approval:", StringComparison.Ordinal))
+                            label = FindSideLabel(element);
+                        if (cell == null && element is Button button && label == null && !id.Contains(".approval:", StringComparison.Ordinal))
                             label = button.Content as IconGlyph ?? FindNamedElement<IconGlyph>(button, "");
                         double[]? text = null;
                         if (label is not null && label.Text.Length > 0)
@@ -131,7 +137,9 @@ public partial class MainWindow
                         var hit = cell != null || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             action && (element.IsHitTestVisible || !element.IsEnabled) ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.
-                        var visualBounds = element == ThreadTitle && text != null ? text : RectValues(cell == null ? visible : rect);
+                        bool textAnchor = element == ThreadTitle ||
+                            (id.StartsWith("transcript.card.", StringComparison.Ordinal) && id.EndsWith(".title", StringComparison.Ordinal));
+                        var visualBounds = textAnchor && text != null ? text : RectValues(cell == null ? visible : rect);
                         anchors[id] = new CaptureAnchor(visualBounds, hit, text);
                     }
                 }

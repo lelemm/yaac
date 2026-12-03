@@ -48,6 +48,8 @@ public partial class MainWindow
             var root = (FrameworkElement)Content;
             root.UpdateLayout();
             await PrepareSideCaptureScene();
+            if (captureScene == "02f" && !TranscriptPane.PoseApprovalFocusForCapture("r-index"))
+                throw new InvalidOperationException("The approval decision for scene 02f was not realized.");
             if (captureScene == "102h")
             {
                 TranscriptPane.PoseActivityForCapture("pl30-t1", "hover");

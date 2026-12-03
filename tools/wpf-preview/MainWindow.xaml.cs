@@ -555,7 +555,7 @@ public partial class MainWindow : Window
 
     private void PositionFirstRun()
     {
-        SettingsPane.Margin = new Thickness(firstRun ? SidebarColumn.Width.Value + SidebarGap.Width.Value : 0, 0, 0, 0);
+        SettingsPane.Margin = new Thickness(firstRun ? SidebarColumn.Width.Value : 0, 0, 0, 0);
     }
 
     private void RailNewClicked(object sender, RoutedEventArgs args) => Send("shell.new");
