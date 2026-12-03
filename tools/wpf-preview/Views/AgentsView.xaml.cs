@@ -446,6 +446,7 @@ public partial class AgentsView : UserControl
             if (expanded)
                 result.AddRange(folded);
         }
+        result.Add(Entry("dock", "bottomInset", "bottom", new(), used));
         return result;
     }
 

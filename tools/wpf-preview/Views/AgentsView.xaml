@@ -139,6 +139,10 @@
               AutomationProperties.ItemStatus="{Binding ExpansionStatus}" />
     </DataTemplate>
 
+    <DataTemplate x:Key="AgentsBottomInset">
+      <Border Height="{DynamicResource Design.row.inset}" />
+    </DataTemplate>
+
     <DataTemplate x:Key="AgentsDockRow">
       <preview:InteractionSurface x:Name="Row" Height="{DynamicResource Design.row.three}" Background="Transparent"
           Selected="{Binding Data.IsSelf}" Focused="{Binding IsKeyboardFocusWithin, ElementName=Row}"
@@ -167,19 +171,21 @@
               <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
               <TextBlock x:Name="Title" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}"
                          FontWeight="Normal" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
-              <preview:IconGlyph Grid.Column="1" Symbol="lock" Margin="4,0,0,0"
+              <preview:IconGlyph Grid.Column="1" Symbol="lock" Width="{DynamicResource Design.type.caption.size}" Margin="4,0,0,0"
                                  FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
                                  Visibility="{Binding Data.ReadOnly, Converter={StaticResource AgentsVisible}}" />
             </Grid>
-            <StackPanel Grid.Column="3" Orientation="Horizontal" Margin="0,0,8,0">
-              <preview:IconGlyph Symbol="{Binding Data.Flow}" FontSize="{DynamicResource Design.type.caption.size}" Margin="0,0,8,0"
+            <StackPanel Grid.Column="3" Orientation="Horizontal"
+                        Visibility="{Binding Data.HasStateCluster, Converter={StaticResource AgentsVisible}}">
+              <preview:IconGlyph x:Name="FlowMark" Symbol="{Binding Data.Flow}" Width="{DynamicResource Design.type.caption.size}"
+                                 FontSize="{DynamicResource Design.type.caption.size}"
                                  Visibility="{Binding Data.HasFlow, Converter={StaticResource AgentsVisible}}" />
               <TextBlock x:Name="MarkWord" Text="{Binding Data.MarkLabel}" Style="{StaticResource AgentsMeta}" />
             </StackPanel>
             <Ellipse Grid.Column="2" x:Name="UnreadDot" Width="{DynamicResource Design.row.unreadDot}"
-                     Height="{DynamicResource Design.row.unreadDot}" Fill="{DynamicResource YaacUnseen}" Margin="8,0,8,0"
-                     Visibility="{Binding Data.Unseen, Converter={StaticResource AgentsVisible}}"/>
-            <TextBlock Grid.Column="4" x:Name="Age" MinWidth="16" TextAlignment="Right" Text="{Binding Data.Age}" Foreground="{DynamicResource YaacMuted}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
+                     Height="{DynamicResource Design.row.unreadDot}" Fill="{DynamicResource YaacUnseen}" Margin="8,0,0,0"
+                     Visibility="Hidden" />
+            <TextBlock Grid.Column="4" x:Name="Age" Margin="8,0,0,0" TextAlignment="Right" Text="{Binding Data.Age}" Foreground="{DynamicResource YaacMuted}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
           </Grid>
           <Button x:Name="OptionsButton" HorizontalAlignment="Right" Width="16" Height="20" MinHeight="0" Visibility="Hidden"
                Style="{StaticResource AgentsLink}" Click="OnOptions" Padding="0"
@@ -216,7 +222,26 @@
         </Grid>
       </preview:InteractionSurface>
       <DataTemplate.Triggers>
-        <DataTrigger Binding="{Binding Data.Unseen}" Value="True"><Setter TargetName="Title" Property="FontWeight" Value="Bold"/></DataTrigger>
+        <DataTrigger Binding="{Binding Data.Unseen}" Value="True">
+          <Setter TargetName="Title" Property="FontWeight" Value="Bold" />
+          <Setter TargetName="UnreadDot" Property="Visibility" Value="Visible" />
+        </DataTrigger>
+        <DataTrigger Binding="{Binding Data.HasStateCluster}" Value="True">
+          <Setter TargetName="UnreadDot" Property="Margin" Value="8,0,8,0" />
+        </DataTrigger>
+        <DataTrigger Binding="{Binding Data.HasState}" Value="True">
+          <Setter TargetName="FlowMark" Property="Margin" Value="0,0,4,0" />
+        </DataTrigger>
+        <DataTrigger Binding="{Binding Data.HasActions}" Value="True">
+          <Setter TargetName="Age" Property="MinWidth" Value="{DynamicResource Design.row.icon}" />
+        </DataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding Data.HasActions}" Value="False" />
+            <Condition Binding="{Binding Data.HasAge}" Value="False" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="Age" Property="Margin" Value="0" />
+        </MultiDataTrigger>
         <DataTrigger Binding="{Binding Data.AttentionWord}" Value="True"><Setter TargetName="MarkWord" Property="Foreground" Value="{DynamicResource YaacFailure}"/></DataTrigger>
         <DataTrigger Binding="{Binding Data.Finished}" Value="True"><Setter TargetName="Title" Property="Foreground" Value="{DynamicResource YaacMuted}"/></DataTrigger>
         <DataTrigger Binding="{Binding Data.HasLogo}" Value="True"><Setter TargetName="FallbackProvider" Property="Visibility" Value="Collapsed"/></DataTrigger>
@@ -237,7 +262,7 @@
                            PillRow="{StaticResource AgentsPillRow}" PillLabel="{StaticResource AgentsPillLabel}"
                            Rule="{StaticResource AgentsRuleLine}" More="{StaticResource AgentsMore}"
                            Heading="{StaticResource AgentsHeading}" SpawnedBy="{StaticResource AgentsSpawnedBy}" Info="{StaticResource AgentsInfo}"
-                           Root="{StaticResource AgentsRoot}" Fold="{StaticResource AgentsFold}" />
+                           Root="{StaticResource AgentsRoot}" Fold="{StaticResource AgentsFold}" BottomInset="{StaticResource AgentsBottomInset}" />
 
     <Style x:Key="AgentsList" TargetType="ListBox" BasedOn="{StaticResource YaacVerticalList}">
       <Setter Property="Focusable" Value="False" />
@@ -359,7 +384,8 @@
           </WrapPanel>
         </StackPanel>
         </DockPanel>
-        <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,4">
+        <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,0"
+                 VirtualizingPanel.CacheLength="0,4" VirtualizingPanel.CacheLengthUnit="Item">
           <ListBox.Resources>
             <Style TargetType="ScrollBar" BasedOn="{StaticResource {x:Type ScrollBar}}">
               <Setter Property="RenderTransform">

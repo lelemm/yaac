@@ -153,10 +153,10 @@ public partial class SidebarView
             .OrderByDescending(item => UsageMeter.Used(item.Bar)).ToArray();
 
         double pad = UsageMeter.Metric("pad", "space.xs");
-        StatusIndicators.Margin = new Thickness(pad, 0, InteractionSurface.Metric("row.padX"), 0);
+        StatusIndicators.Margin = new Thickness(pad, 0, pad, 0);
         StatusIndicators.Children.Clear();
         AddHubMark();
-        double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton);
+        double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton) - StatusButton.Margin.Right;
 
         for (int i = 0; i < providers.Length; i++)
         {

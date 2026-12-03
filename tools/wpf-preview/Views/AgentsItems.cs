@@ -19,6 +19,7 @@ public sealed class AgentsTemplates : DataTemplateSelector
     public DataTemplate? SpawnedBy { get; set; }
     public DataTemplate? Root { get; set; }
     public DataTemplate? Fold { get; set; }
+    public DataTemplate? BottomInset { get; set; }
 
     public override DataTemplate? SelectTemplate(object item, DependencyObject container) => (item as AgentsEntry)?.Kind switch
     {
@@ -32,6 +33,7 @@ public sealed class AgentsTemplates : DataTemplateSelector
         "info" => Info,
         "root" => Root,
         "fold" => Fold,
+        "bottomInset" => BottomInset,
         _ => base.SelectTemplate(item, container)
     };
 }
@@ -112,6 +114,8 @@ internal sealed record AgentsData
     public int ModelPriority { get; init; }
     public int TargetPriority { get; init; }
     public bool HasFlow => Flow.Length > 0;
+    public bool HasState => MarkLabel.Length > 0;
+    public bool HasStateCluster => HasState || HasFlow;
     public bool AttentionWord { get; init; }
     public bool HasWorkers => Workers > 0;
     public bool HasBranch => Branch.Length > 0;
