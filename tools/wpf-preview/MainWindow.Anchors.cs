@@ -5,6 +5,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Documents;
+using System.Windows.Controls.Primitives;
 using System.Windows.Interop;
 using System.Windows.Media;
 using Yaac.WpfPreview.Views;
@@ -30,7 +31,7 @@ public partial class MainWindow
         }
 
         static double[] RectValues(Rect r) => [r.X, r.Y, r.Width, r.Height];
-        void Walk(DependencyObject node)
+        void Walk(DependencyObject node, string? cell = null)
         {
             if (node is FrameworkElement element)
             {
@@ -52,10 +53,27 @@ public partial class MainWindow
                     _ => null
                 };
                 var automation = AutomationProperties.GetAutomationId(element);
-                if (automation.StartsWith("sheet.", StringComparison.Ordinal)) id = automation;
+                if (automation.StartsWith("sheet.", StringComparison.Ordinal)) id = cell = automation;
+                if (cell != null)
+                {
+                    if (automation.StartsWith("part.", StringComparison.Ordinal)) id = cell + automation[4..];
+                    else if (element is ScrollGrip) id = cell + ".thumb";
+                    else if (element.Name == "HeaderAction") id = cell + ".retry";
+                    else if (element.Name == "GroupCount" && cell.Contains(".g2.") && element.DataContext is SidebarItem { State.HasToggle: true })
+                        id = cell + ".count";
+                }
                 if (!string.IsNullOrEmpty(id) && element.RenderSize.Width > 0 && element.RenderSize.Height > 0)
                 {
-                    var rect = Bounds(element, new Rect(element.RenderSize));
+                    FrameworkElement visual = element;
+                    FrameworkElement hitArea = element is TranscriptActivity activity ? activity.LineHitArea : element;
+                    if (cell != null && cell.StartsWith("sheet.icons.", StringComparison.Ordinal) && element is Grid)
+                        visual = FindNamedElement<IconGlyph>(element, "SampleGlyph") ?? visual;
+                    if (cell != null && element is CheckBox check)
+                        visual = (check.Template.FindName("Box", check) ?? check.Template.FindName("Track", check)) as FrameworkElement ?? check;
+                    if (cell != null && element is ScrollGrip)
+                        for (DependencyObject? p = element; p is Visual; p = VisualTreeHelper.GetParent(p))
+                            if (p is ScrollBar bar) { hitArea = bar; break; }
+                    var rect = Bounds(visual, visual is ScrollGrip grip ? grip.InkBounds : new Rect(visual.RenderSize));
                     Rect visible = rect;
                     for (DependencyObject? parent = element; parent is Visual current; parent = VisualTreeHelper.GetParent(current))
                         if (parent is FrameworkElement clip && (clip.ClipToBounds || clip is ScrollContentPresenter))
@@ -63,22 +81,38 @@ public partial class MainWindow
                     visible.Intersect(viewport);
                     if (!visible.IsEmpty && visible.Width > 0 && visible.Height > 0)
                     {
-                        var label = element as TextBlock ?? (element is ListBoxItem ? NamedTitle(element) : null);
+                        var label = element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
                         double[]? text = null;
                         if (label is not null && label.Text.Length > 0)
                         {
                             var first = label.ContentStart.GetCharacterRect(LogicalDirection.Forward);
                             var last = label.ContentEnd.GetCharacterRect(LogicalDirection.Backward);
                             first.Union(last);
+                            if (!first.IsEmpty && label.TextTrimming != TextTrimming.None && label.ActualWidth > 0)
+                            {
+                                // The end caret stops before the generated ellipsis. WPF's formatter
+                                // measures the collapsed line including that visible glyph.
+                                var formatted = new FormattedText(label.Text, label.Language.GetSpecificCulture(),
+                                    label.FlowDirection, new Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch),
+                                    label.FontSize, label.Foreground, VisualTreeHelper.GetDpi(label).PixelsPerDip);
+                                if (formatted.Width > label.ActualWidth)
+                                {
+                                    formatted.MaxTextWidth = label.ActualWidth;
+                                    formatted.MaxLineCount = 1;
+                                    formatted.Trimming = label.TextTrimming;
+                                    first.Width = formatted.Width;
+                                }
+                            }
                             if (!first.IsEmpty) text = RectValues(Bounds(label, first));
                         }
-                        var hit = element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
+                        var hit = cell != null ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
+                            element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
                         anchors[id] = new CaptureAnchor(RectValues(rect), hit, text);
                     }
                 }
             }
             for (int i = 0; i < VisualTreeHelper.GetChildrenCount(node); ++i)
-                Walk(VisualTreeHelper.GetChild(node, i));
+                Walk(VisualTreeHelper.GetChild(node, i), cell);
         }
 
         Walk(root);
@@ -89,13 +123,13 @@ public partial class MainWindow
             new JsonSerializerOptions { DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull, WriteIndented = true }));
     }
 
-    private static TextBlock? NamedTitle(DependencyObject node)
+    private static T? FindNamedElement<T>(DependencyObject node, string name) where T : FrameworkElement
     {
         for (int i = 0; i < VisualTreeHelper.GetChildrenCount(node); ++i)
         {
             var child = VisualTreeHelper.GetChild(node, i);
-            if (child is TextBlock { Name: "Title" } title) return title;
-            if (NamedTitle(child) is { } nested) return nested;
+            if (child is T target && target.Name == name) return target;
+            if (FindNamedElement<T>(child, name) is { } nested) return nested;
         }
         return null;
     }

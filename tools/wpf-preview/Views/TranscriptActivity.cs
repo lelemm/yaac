@@ -10,8 +10,9 @@ namespace Yaac.WpfPreview.Views;
 internal sealed class TranscriptActivity : StackPanel
 {
     private readonly DockPanel line = new() { MinHeight = 28, ClipToBounds = true, LastChildFill = false };
+    internal FrameworkElement LineHitArea => linePlate;
     private readonly InteractionSurface linePlate = new() { Background = Brushes.Transparent };
-    private readonly DockPanel expandedArea = new() { Margin = new Thickness(0, 2, 8, 6) };
+    private readonly DockPanel expandedArea = new() { Margin = new Thickness(8, 8, 8, 8) };
     private readonly StackPanel expanded = new();
     private readonly WrapPanel peers = new();
     private readonly TextBlock receipt = Label("");
@@ -27,7 +28,7 @@ internal sealed class TranscriptActivity : StackPanel
     private readonly Action<JsonElement> open;
     private readonly Button disclosure;
     private readonly Button rest;
-    private readonly TextBlock staticMark = Label("");
+    private readonly IconGlyph staticMark = new();
     private readonly bool call;
     private readonly Action showDetails;
     private JsonElement current;
@@ -43,6 +44,8 @@ internal sealed class TranscriptActivity : StackPanel
         this.call = call;
         this.open = open;
         this.showDetails = showDetails;
+        linePlate.MinHeight = InteractionSurface.Metric("row.activity");
+        linePlate.Padding = new Thickness(8, 0, 8, 0);
         linePlate.Child = line;
         linePlate.KeyDown += (_, e) =>
         {
@@ -58,7 +61,7 @@ internal sealed class TranscriptActivity : StackPanel
         line.Background = Brushes.Transparent;
         line.MouseEnter += (_, _) => UpdateMark();
         line.MouseLeave += (_, _) => UpdateMark();
-        line.MouseLeftButtonUp += (_, _) => Toggle();
+        linePlate.MouseLeftButtonUp += (_, _) => Toggle();
         disclosure = new Button
         {
             Style = (Style)FindResource("YaacQuietButton"), Padding = new Thickness(0),
@@ -69,7 +72,7 @@ internal sealed class TranscriptActivity : StackPanel
         staticMark.Width = 24;
         staticMark.Margin = new Thickness(0);
         staticMark.TextAlignment = TextAlignment.Center;
-        staticMark.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.UiResource);
+
         var rule = new Border
         {
             Width = 1, Margin = new Thickness(0, 1, 0, 2),
@@ -77,7 +80,7 @@ internal sealed class TranscriptActivity : StackPanel
         };
         var guide = new Border
         {
-            Width = 18, Margin = new Thickness(0, 0, 4, 0), Background = Brushes.Transparent,
+            Width = 24, Margin = new Thickness(0), Background = Brushes.Transparent,
             Child = rule, Cursor = Cursors.Hand, ToolTip = "Collapse",
         };
         guide.MouseEnter += (_, _) => rule.Background = TranscriptColors.Muted;
@@ -123,12 +126,18 @@ internal sealed class TranscriptActivity : StackPanel
             || new[] { "detail", "message", "result", "receipt" }.Any(field => data.Value(field).OptionalText() is not null);
         disclosure.Foreground = markerTone;
         staticMark.Foreground = markerTone;
-        staticMark.Text = mark is "•" or "›" or "▾" or "⌄" ? "" : mark;
+        staticMark.Symbol = mark switch
+        {
+            "×" => "failed", "↗" => "mesh-out", "↙" => "mesh-in", "↔" => "mesh-both",
+            "✓" => "done", "↻" => "refresh", "⑂" => "fork", "⌛" => "waiting",
+            "▪" => "stop", "ⓘ" => "info", _ => "",
+        };
         line.Cursor = canExpand ? Cursors.Hand : null;
+        if (disclosure.Parent is OptionalMetadata oldInline) oldInline.Children.Clear();
         line.Children.Clear();
         bool worked = data.Value("kind").Text() == "worked";
-        bool step = data.Value("step").Flag() || data.Value("run").OptionalText() != null;
-        if (step || staticMark.Text.Length > 0) line.Children.Add(staticMark);
+        bool step = data.Value("step").Flag() || data.Value("foldRun").OptionalText() != null;
+        if (step || staticMark.Symbol.Length > 0) line.Children.Add(staticMark);
         var tail = data.Value("tail").OptionalText();
         if (tail is not null)
         {
@@ -140,7 +149,25 @@ internal sealed class TranscriptActivity : StackPanel
         }
         string lead = data.Value("lead").Text();
         if (worked && data.Value("stepsLabel").OptionalText() is { } steps) lead += " · " + steps;
-        AddLabel(line, lead, tone);
+        bool inlineDisclosure = canExpand && !worked && pills.Length == 0 && !call
+            && data.Value("after").OptionalText() == null && data.Value("added").OptionalText() == null
+            && data.Value("removed").OptionalText() == null;
+        if (inlineDisclosure)
+        {
+            var labels = new OptionalMetadata { TrimIndex = 0, Gap = InteractionSurface.Metric("space.m"), ClipToBounds = true };
+            var title = Label(lead, tone);
+            title.Name = "Title";
+            title.Margin = new Thickness();
+            labels.Children.Add(title);
+            disclosure.Margin = new Thickness();
+            labels.Children.Add(disclosure);
+            line.Children.Add(labels);
+        }
+        else
+        {
+            disclosure.Margin = new Thickness(6, 0, 0, 0);
+            AddLabel(line, lead, tone);
+        }
         foreach (var pill in pills.Take(3))
             line.Children.Add(Pill(pill));
         if (pills.Length > 3)
@@ -162,7 +189,7 @@ internal sealed class TranscriptActivity : StackPanel
         bool textToggle = worked && data.Value("stepsLabel").OptionalText() != null;
         linePlate.Focusable = canExpand && textToggle;
         if (linePlate.Focusable) AutomationProperties.SetName(linePlate, lead);
-        if (canExpand && !textToggle) line.Children.Add(disclosure);
+        if (canExpand && !textToggle && !inlineDisclosure) line.Children.Add(disclosure);
         if (groupToggle.Value("enabled").Flag())
         {
             expandedArea.Visibility = Visibility.Collapsed;
@@ -253,7 +280,7 @@ internal sealed class TranscriptActivity : StackPanel
     {
         bool opened = groupToggle.Value("enabled").Flag() ? groupOpen : IsExpanded;
         linePlate.Selected = current.Value("highlighted").Flag();
-        line.Background = opened ? Palette.Brush("YaacInput") : Brushes.Transparent;
+        line.Background = Brushes.Transparent;
         var holds = current.Value("holds").OptionalText() ?? current.Value("disclosureName").Text() switch
         {
             "thought" => "reasoning", "file diff" => "diff", _ => "Details",

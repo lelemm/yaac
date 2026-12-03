@@ -14,7 +14,7 @@ public partial class BrowserView
 
     internal static InteractionSurface TabSurface(bool selected) => new()
     {
-        Selected = selected, Background = Brushes.Transparent, ClipToBounds = true,
+        Tab = true, Selected = selected, Background = Brushes.Transparent, ClipToBounds = true,
         Height = InteractionSurface.Metric("row.one"), VerticalAlignment = VerticalAlignment.Center,
     };
 
@@ -70,7 +70,7 @@ public partial class BrowserView
             var close = new Button { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 2,0) };
             close.Tag = (id, true);
             PaneIcon.Set(close, "Close");
-            close.Content = PaneIcon.Draw("Close", 12);
+            close.Content = new IconGlyph { Symbol = "close" };
             close.Width = close.Height = 20;
             AutomationProperties.SetName(close, $"Close {title}");
             close.ToolTip = $"Close {title} (middle-click tab)";
@@ -133,6 +133,7 @@ public partial class BrowserView
             label.Children.Add(icon);
             var caption = new TextBlock { Text = title, TextTrimming = TextTrimming.CharacterEllipsis,
                 Foreground = Palette.Brush(selected ? "YaacText" : "YaacMuted"), VerticalAlignment = VerticalAlignment.Center };
+            caption.FontWeight = selected ? FontWeights.Bold : FontWeights.Normal;
             label.Children.Add(caption);
             var pick = QuietButton(label, id is null ? $"Chat · {title}" : title);
             pick.Tag = (id, false);
@@ -197,7 +198,7 @@ public partial class BrowserView
             void Update()
             {
                 close.Visibility = selected || row.IsMouseOver || row.IsKeyboardFocusWithin
-                    ? Visibility.Visible : Visibility.Collapsed;
+                    ? Visibility.Visible : Visibility.Hidden;
 
             }
             row.MouseEnter += (_, _) => Update();

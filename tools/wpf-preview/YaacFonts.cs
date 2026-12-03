@@ -9,6 +9,7 @@ public static class YaacFonts
     private static readonly Uri AppResources = new("pack://application:,,,/Yaac.WpfPreview;component/");
     private static readonly FontFamily DefaultUi = new(AppResources, "./Assets/Fonts/#UbuntuSans Nerd Font Propo, Segoe UI");
     private static readonly FontFamily DefaultCode = new(AppResources, "./Assets/Fonts/#CaskaydiaCove Nerd Font Mono, Consolas, Segoe UI Emoji, Segoe UI Symbol");
+    internal const string IconResource = "YaacIconFont";
     internal const string UiResource = "YaacUiFont";
     internal const string CodeResource = "YaacCodeFont";
     internal const string TerminalResource = "YaacTerminalFont";
@@ -19,6 +20,7 @@ public static class YaacFonts
 
     internal static void Initialize()
     {
+        Application.Current.Resources[IconResource] = new FontFamily(AppResources, "./Assets/Fonts/#UbuntuSans Nerd Font Propo");
         Application.Current.Resources[UiResource] = DefaultUi;
         Application.Current.Resources[CodeResource] = DefaultCode;
         Application.Current.Resources[TerminalResource] = DefaultCode;

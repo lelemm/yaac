@@ -7,6 +7,13 @@ namespace Yaac.WpfPreview;
 
 public partial class App : Application
 {
+    static App()
+    {
+        // A disconnected Windows session has no display device. Capture still needs a MIL render target.
+        if (Environment.GetCommandLineArgs().Contains("--capture-ui"))
+            AppContext.SetSwitch("Switch.System.Windows.Media.ShouldRenderEvenWhenNoDisplayDevicesAreAvailable", true);
+    }
+
     protected override void OnStartup(StartupEventArgs args)
     {
         RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;

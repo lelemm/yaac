@@ -31,6 +31,7 @@ fn row(app: &YaacApp, row: &AgentRow, now: i64) -> Value {
     let actions = link.map_or_else(Vec::new, |key| sidebar_view::menu(app, key));
     json!({
         "id": row_id(row), "title": row.title, "canOpen": link.is_some(), "self": row.is_self, "provider": row.provider,
+        "workers": row.key.as_ref().and_then(|key| app.client.state.summary(key)).map_or(0, |s| s.children),
         "model": row.model, "target": row.target, "origin": row.origin, "subagent": row.subagent,
         "lastAction": row.last_action, "activity": row.activity, "age": row.activity_age(now), "mark": sidebar_view::tone(row.display.mark),
         "markLabel": row.display.mark.word(), "attention": row.display.attention.map(|a| a.word()),

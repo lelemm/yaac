@@ -79,7 +79,7 @@ public partial class ComposerView
 
         if (button is not OptionButton { SpeedBolt: not null })
             button.Content = showShortcut
-                ? $"{action.Label}  {(shortcut == "Enter" ? "↵" : shortcut)}"
+                ? IconGlyph.ButtonFace(action.Label, shortcut ?? "", InteractionSurface.GetFilledButton(button))
                 : action.Children.Length > 0 ? SelectorFace(action.Label) : action.Label;
         AutomationProperties.SetName(button, action.Label);
         AutomationProperties.SetAcceleratorKey(button, shortcut ?? "");
@@ -179,19 +179,23 @@ public partial class ComposerView
             });
     }
 
-    internal static TextBlock SelectorFace(string fullLabel)
+    internal static StackPanel SelectorFace(string fullLabel)
     {
         var split = fullLabel.Split([" · ", ": "], 2, StringSplitOptions.None);
         return SelectorFace(split.Length == 2 ? split[0] : "", split[^1]);
     }
 
-    internal static TextBlock SelectorFace(string label, string value)
+    internal static StackPanel SelectorFace(string label, string value)
     {
-        var text = new TextBlock { VerticalAlignment = VerticalAlignment.Center, Foreground = Palette.Brush("YaacText") };
+        var face = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
         if (label.Length > 0)
-            text.Inlines.Add(new System.Windows.Documents.Run(label + " ") { Foreground = Palette.Brush("YaacMuted") });
-        text.Inlines.Add(new System.Windows.Documents.Run(value));
-        return text;
+        {
+            var prefix = new TextBlock { Text = label, Margin = new Thickness(0, 0, InteractionSurface.Metric("space.xs"), 0) };
+            prefix.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+            face.Children.Add(prefix);
+        }
+        face.Children.Add(new TextBlock { Text = value });
+        return face;
     }
 
     private void SetSpeedIcon(OptionButton button, bool menu)

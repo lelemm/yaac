@@ -47,17 +47,15 @@
                   HorizontalContentAlignment="Left" Padding="0" ToolTip="{Binding Path}"
                   IsEnabled="{Binding CanOpen}" Click="OpenName" PreviewMouseDown="MiddleName">
             <StackPanel Orientation="Horizontal">
-              <Path Width="16" Height="16" Margin="0,0,8,0" Stroke="{DynamicResource YaacMuted}" StrokeThickness="1.35" StrokeLineJoin="Round">
-                <Path.Style>
-                  <Style TargetType="Path">
-                    <Setter Property="Data" Value="M3 1 H9 L13 5 V15 H3 Z M9 1 V5 H13"/>
-                    <Style.Triggers>
-                      <DataTrigger Binding="{Binding Directory}" Value="True"><Setter Property="Data" Value="M1 4 Q1 3 2 3 H6 L8 5 H14 Q15 5 15 6 V13 H1 Z"/></DataTrigger>
-                      <DataTrigger Binding="{Binding Expanded}" Value="True"><Setter Property="Data" Value="M1 13 V3 H6 L8 5 H13 V7 M1 13 L3 7 H15 L13 13 Z"/></DataTrigger>
-                    </Style.Triggers>
-                  </Style>
-                </Path.Style>
-              </Path>
+              <ux:IconGlyph Width="16" Margin="0,0,8,0">
+                <ux:IconGlyph.Style><Style TargetType="ux:IconGlyph">
+                  <Setter Property="Symbol" Value="file"/><Setter Property="Foreground" Value="{DynamicResource YaacMuted}"/>
+                  <Style.Triggers>
+                    <DataTrigger Binding="{Binding Directory}" Value="True"><Setter Property="Symbol" Value="folder"/></DataTrigger>
+                    <DataTrigger Binding="{Binding Expanded}" Value="True"><Setter Property="Symbol" Value="folder-open"/><Setter Property="Foreground" Value="{DynamicResource YaacText}"/></DataTrigger>
+                  </Style.Triggers>
+                </Style></ux:IconGlyph.Style>
+              </ux:IconGlyph>
               <TextBlock Text="{Binding Name}" VerticalAlignment="Center"/>
             </StackPanel>
           </Button>

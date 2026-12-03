@@ -68,19 +68,22 @@
           <StackPanel Orientation="Horizontal" Margin="12,0,4,0">
             <TextBlock Text="{Binding State.TemporaryGlyph}" Style="{StaticResource SidebarOptionalLabel}"/>
             <TextBlock Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}"/>
-            <TextBlock Text="{Binding State.GroupCount}" MinWidth="32" Margin="8,0,0,0" Style="{StaticResource SidebarQuietLabel}"/>
+            <Border x:Name="GroupCount" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Margin="8,0,0,0" Height="{DynamicResource Design.control.heightSmall}" VerticalAlignment="Center" CornerRadius="{DynamicResource Design.radius.control.corners}"
+                    Visibility="{Binding State.CountButton, Converter={StaticResource SidebarBooleanVisibility}}">
+              <StackPanel Orientation="Horizontal"><TextBlock Text="{Binding State.GroupCount}" Style="{StaticResource SidebarQuietLabel}"/>
+                <TextBlock Width="8" Margin="4,0,0,0" Text="{Binding State.GroupSign}" TextAlignment="Center" Style="{StaticResource SidebarQuietLabel}"/>
+              </StackPanel>
+            </Border>
           </StackPanel>
         </Button>
         <StackPanel Grid.Column="1" Orientation="Horizontal">
           <TextBlock Text="⚠" Style="{StaticResource SidebarQuietLabel}" Margin="0,0,5,0"
                      Visibility="{Binding State.OlderDaemon, Converter={StaticResource SidebarBooleanVisibility}}"
                      ToolTip="The daemon on this machine is older" />
-          <TextBlock IsHitTestVisible="False" Text="{Binding State.Machine}" MaxWidth="84" ToolTip="{Binding State.Machine}"
+          <TextBlock IsHitTestVisible="False" Text="{Binding State.GroupTarget}" MaxWidth="190" ToolTip="{Binding State.GroupTarget}"
                      Style="{StaticResource SidebarOptionalLabel}" />
           <TextBlock Text="{Binding State.Mark}" Style="{StaticResource SidebarOptionalLabel}" />
-          <TextBlock IsHitTestVisible="False" Text="{Binding State.Connection}" MaxWidth="108" ToolTip="{Binding State.Connection}"
-                     Style="{StaticResource SidebarOptionalLabel}" />
-          <Button x:Name="HeaderAction" Style="{StaticResource SidebarSmallButton}"
+          <Button x:Name="HeaderAction" Margin="0,0,4,0" Height="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Style="{StaticResource SidebarSmallButton}"
                   Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
                   ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
         </StackPanel>
@@ -109,7 +112,7 @@
     <DataTemplate x:Key="SidebarRowTemplate">
       <preview:InteractionSurface x:Name="Plate" Background="Transparent" Margin="0"
             Focused="{Binding IsKeyboardFocused, RelativeSource={RelativeSource AncestorType=ListBoxItem}}"
-            Selected="{Binding State.Selected}" Unread="{Binding State.Unseen}" Multi="{Binding IsMulti}"
+            Selected="{Binding State.Selected}" Unread="{Binding State.Unseen}" UnreadDot="{Binding State.UnreadDot}" Multi="{Binding IsMulti}"
             ToolTip="{Binding State.ToolTip}">
         <Grid>
           <Grid Margin="12,6">
@@ -125,35 +128,34 @@
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto"/>
               </Grid.ColumnDefinitions>
-              <TextBlock x:Name="Mark" Text="{Binding State.Mark}"
-                         FontSize="12" FontWeight="SemiBold"
+              <preview:IconGlyph Width="16" x:Name="Mark" Symbol="{Binding State.MarkIcon}"
                          Foreground="{DynamicResource YaacMuted}"
                          VerticalAlignment="Center" HorizontalAlignment="Left" />
               <preview:RunningSpinner x:Name="RowSpinner" Visibility="Collapsed" Width="14" Height="14"
                                       HorizontalAlignment="Left" VerticalAlignment="Center"
                                       Foreground="{DynamicResource YaacText}" />
-              <TextBlock Grid.Column="1" Text="&#xEA75;"
+              <TextBlock Grid.Column="1" FontFamily="{DynamicResource YaacIconFont}" Text="{DynamicResource Design.icons.lock}"
                          Style="{StaticResource SidebarQuietLabel}" Margin="0,0,5,0" ToolTip="Read-only"
                          Visibility="{Binding State.ReadOnly, Converter={StaticResource SidebarBooleanVisibility}}" />
               <TextBlock x:Name="Title" Grid.Column="2" Text="{Binding State.Title}" FontWeight="Normal" FontSize="{DynamicResource Design.type.rowTitle.size}"
                          Style="{StaticResource SidebarLabel}" />
-              <TextBlock Grid.Column="3" Text="&#xEA63;"
+              <TextBlock Grid.Column="3" FontFamily="{DynamicResource YaacIconFont}" Text="{DynamicResource Design.icons.fork}"
                          Style="{StaticResource SidebarQuietLabel}" Margin="4,0,0,0" ToolTip="Forked thread"
                          Visibility="{Binding State.Forked, Converter={StaticResource SidebarBooleanVisibility}}" />
               <local:PullRequestBadge Grid.Column="4" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
                                       Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" Margin="4,0,0,0" />
-              <TextBlock Grid.Column="5" x:Name="Right" Text="{Binding State.Right}"
-                         Style="{StaticResource SidebarOptionalLabel}" Margin="6,0,0,0" />
-              <Button x:Name="RowActions" Grid.Column="5" Click="OnRowActions" Visibility="Collapsed"
+              <Ellipse x:Name="UnreadDot" Grid.Column="5" Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}" Margin="8,0,0,0" Fill="{DynamicResource YaacUnseen}" Visibility="Collapsed" IsHitTestVisible="False"/>
+              <TextBlock Grid.Column="6" x:Name="Right" Text="{Binding State.Right}"
+                         Style="{StaticResource SidebarOptionalLabel}" Margin="8,0,0,0" />
+              <Button x:Name="RowActions" Grid.Column="6" Click="OnRowActions" Visibility="Collapsed"
                   HorizontalAlignment="Right" Style="{StaticResource SidebarSmallButton}" Padding="0" MinWidth="16" MinHeight="0"
-                  Content="⋯" ToolTip="More actions" AutomationProperties.Name="More actions"/>
+                  Content="{DynamicResource Design.icons.more}" FontFamily="{DynamicResource YaacIconFont}" FontSize="16" ToolTip="More actions" AutomationProperties.Name="More actions"/>
             </Grid>
             <DockPanel Grid.Row="1" Margin="24,0,0,0"
                        Visibility="{Binding State.HasLine2, Converter={StaticResource SidebarBooleanVisibility}}">
-              <TextBlock DockPanel.Dock="Right" Text="{Binding State.Workers}" ToolTip="Direct workers"
-                         Style="{StaticResource SidebarOptionalLabel}" Margin="5,0,0,0" />
-              <Path DockPanel.Dock="Left" Width="13" Height="13" Stretch="Uniform" Margin="0,0,4,0"
+              <Path DockPanel.Dock="Left" Width="12" Height="12" Stretch="Uniform" Margin="0,0,8,0"
                     VerticalAlignment="Center" Data="{Binding State.ProviderLogo}"
                     Fill="{Binding State.ProviderLogoColor}" ToolTip="{Binding State.Provider}"
                     AutomationProperties.Name="{Binding State.Provider}">
@@ -170,9 +172,11 @@
               <TextBlock x:Name="ProviderInitial" DockPanel.Dock="Left" Text="{Binding State.ProviderInitial}"
                            Visibility="Collapsed" ToolTip="{Binding State.Provider}" Style="{StaticResource SidebarOptionalLabel}"/>
               <preview:OptionalMetadata TrimFirst="True" ClipToBounds="True">
-                <TextBlock Text="{Binding State.BranchLabel}" ToolTip="{Binding State.Branch}"
-                           Style="{StaticResource SidebarOptionalLabel}" />
-                <StackPanel Orientation="Horizontal">
+                <DockPanel ClipToBounds="True" Visibility="{Binding State.HasBranch, Converter={StaticResource SidebarBooleanVisibility}}" Margin="0,0,6,0">
+                  <preview:IconGlyph DockPanel.Dock="Left" Symbol="branch" Width="12" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"/>
+                  <TextBlock Text="{Binding State.Branch}" ToolTip="{Binding State.Branch}" Style="{StaticResource SidebarQuietLabel}"/>
+                </DockPanel>
+                <StackPanel preview:OptionalMetadata.DropPriority="1" Orientation="Horizontal">
                   <TextBlock Text="{Binding State.Added}" Foreground="{DynamicResource YaacSuccess}" ToolTip="Files added"
                              Style="{StaticResource SidebarOptionalLabel}" />
                   <TextBlock Text="{Binding State.Modified}" Foreground="{DynamicResource YaacWarning}" ToolTip="Files modified"
@@ -182,6 +186,10 @@
                   <TextBlock Text="{Binding State.Ahead}" ToolTip="Commits ahead" Style="{StaticResource SidebarOptionalLabel}" />
                   <TextBlock Text="{Binding State.Behind}" ToolTip="Commits behind" Style="{StaticResource SidebarOptionalLabel}" />
                 </StackPanel>
+              <StackPanel Orientation="Horizontal" ToolTip="Direct workers" Margin="0" Visibility="{Binding State.HasWorkers, Converter={StaticResource SidebarBooleanVisibility}}">
+                <preview:IconGlyph Symbol="people" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"/>
+                <TextBlock Text="{Binding State.Workers}" Style="{StaticResource SidebarQuietLabel}"/>
+              </StackPanel>
               </preview:OptionalMetadata>
             </DockPanel>
           </Grid>
@@ -200,6 +208,12 @@
           <Condition Binding="{Binding State.HasActions}" Value="True"/>
           <Condition Binding="{Binding Path=(preview:InteractionSurface.Pose), ElementName=Plate}" Value="hover"/>
         </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
+        <DataTrigger Binding="{Binding State.UnreadDot}" Value="True"><Setter TargetName="UnreadDot" Property="Visibility" Value="Hidden"/></DataTrigger>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding State.UnreadDot}" Value="True"/>
+          <Condition Binding="{Binding State.Unseen}" Value="True"/>
+          <Condition Binding="{Binding IsEnabled, ElementName=Plate}" Value="True"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="UnreadDot" Property="Visibility" Value="Visible"/></MultiDataTrigger>
         <DataTrigger Binding="{Binding State.Unseen}" Value="True"><Setter TargetName="Title" Property="FontWeight" Value="Bold"/></DataTrigger>
         <DataTrigger Binding="{Binding State.ProviderLogo}" Value="{x:Null}">
           <Setter TargetName="ProviderInitial" Property="Visibility" Value="Visible"/>
@@ -210,15 +224,8 @@
         <DataTrigger Binding="{Binding IsDropTarget}" Value="True">
           <Setter TargetName="Plate" Property="BorderBrush" Value="{DynamicResource YaacUnread}" />
         </DataTrigger>
-        <!-- The background mark (P439) is the two-character prompt, in the code font. -->
-        <DataTrigger Binding="{Binding State.Tone}" Value="background">
-          <Setter TargetName="Mark" Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
-          <Setter TargetName="Mark" Property="FontFamily" Value="Consolas" />
-        </DataTrigger>
         <DataTrigger Binding="{Binding State.Tone}" Value="done">
-          <Setter TargetName="Mark" Property="Foreground" Value="{DynamicResource YaacSuccess}" />
-          <Setter TargetName="Mark" Property="FontSize" Value="17" />
-          <Setter TargetName="Mark" Property="FontWeight" Value="Bold" />
+          <Setter TargetName="Mark" Property="Foreground" Value="{DynamicResource YaacSuccess}"/>
         </DataTrigger>
         <DataTrigger Binding="{Binding State.MarkDanger}" Value="True">
           <Setter TargetName="Mark" Property="Foreground" Value="{DynamicResource YaacFailure}" />
@@ -308,7 +315,7 @@
     <DockPanel>
       <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center"
                   shell:WindowChrome.IsHitTestVisibleInChrome="True">
-        <Button x:Name="NewButton" Click="OnNew" Padding="10,3" Visibility="Collapsed"
+        <Button x:Name="NewButton" Click="OnNew" Padding="{DynamicResource Design.control.padX.horizontal}" Visibility="Collapsed"
                 AutomationProperties.Name="New thread" ToolTip="New thread" />
         <Button x:Name="CollapseButton" Content="◫" Width="26" Padding="0"
                 Foreground="{DynamicResource YaacMuted}" AutomationProperties.Name="Collapse sidebar"
@@ -329,7 +336,7 @@
                 shell:WindowChrome.IsHitTestVisibleInChrome="True" />
       </StackPanel>
     </DockPanel>
-    <Border x:Name="SearchPlate" Grid.Row="1" Background="{DynamicResource YaacInput}" CornerRadius="6" Padding="5,1" Margin="0,6,0,8">
+    <Border x:Name="SearchPlate" Grid.Row="1" Background="{DynamicResource YaacInput}" CornerRadius="{DynamicResource Design.radius.control.corners}" Padding="0" Margin="0,6,0,8">
     <Grid>
       <Grid.ColumnDefinitions>
         <ColumnDefinition Width="*" />
@@ -337,13 +344,13 @@
         <ColumnDefinition Width="Auto" />
         <ColumnDefinition Width="Auto" />
       </Grid.ColumnDefinitions>
-      <TextBlock Grid.Column="0" Text="⌕" FontSize="19" Foreground="{DynamicResource YaacMuted}"
-                 Margin="4,0,0,0" VerticalAlignment="Center" IsHitTestVisible="False" Panel.ZIndex="1" />
-      <TextBox Style="{StaticResource YaacField}" x:Name="SearchBox" MinHeight="32" Padding="25,3,3,3" Background="Transparent"
+      <preview:IconGlyph Grid.Column="0" Symbol="search" Width="16" HorizontalAlignment="Left" Foreground="{DynamicResource YaacMuted}"
+                 Margin="12,0,0,0" VerticalAlignment="Center" IsHitTestVisible="False" Panel.ZIndex="1" />
+      <TextBox Style="{StaticResource YaacField}" x:Name="SearchBox" MinHeight="32" Padding="36,0,4,0" Background="Transparent"
                BorderThickness="0"
                VerticalContentAlignment="Center" AutomationProperties.Name="Search threads"
                TextChanged="OnSearchChanged" PreviewKeyDown="OnSearchKeyDown" />
-      <TextBlock x:Name="SearchPlaceholder" Text="Search…" IsHitTestVisible="False" Margin="27,0,0,0">
+      <TextBlock FontSize="{DynamicResource Design.type.ui.size}" x:Name="SearchPlaceholder" Text="Search…" IsHitTestVisible="False" Margin="36,0,0,0">
         <TextBlock.Style>
           <Style TargetType="TextBlock" BasedOn="{StaticResource SidebarQuietLabel}">
             <Setter Property="Visibility" Value="Collapsed" />
@@ -370,11 +377,11 @@
           </Style>
         </Button.Style>
       </Button>
-      <Button x:Name="OrderButton" Grid.Column="2" Content="⇅" Style="{StaticResource SidebarSmallButton}"
-              AutomationProperties.Name="Order threads" ToolTip="Order" Margin="3,0,0,0"
+      <Button Width="{DynamicResource Design.control.height}" x:Name="OrderButton" Grid.Column="2" Content="{DynamicResource Design.icons.order}" FontFamily="{DynamicResource YaacIconFont}" FontSize="16" Padding="0" Height="{DynamicResource Design.control.height}" Style="{StaticResource SidebarSmallButton}"
+              AutomationProperties.Name="Order threads" ToolTip="Order"
               Visibility="Collapsed" Click="OnOrder" />
-      <Button x:Name="GroupButton" Grid.Column="3" Content="☰" Style="{StaticResource SidebarSmallButton}"
-              AutomationProperties.Name="Group threads" ToolTip="Grouping" Margin="3,0,0,0"
+      <Button Width="{DynamicResource Design.control.height}" x:Name="GroupButton" Grid.Column="3" Content="{DynamicResource Design.icons.group}" FontFamily="{DynamicResource YaacIconFont}" FontSize="16" Padding="0" Height="{DynamicResource Design.control.height}" Style="{StaticResource SidebarSmallButton}"
+              AutomationProperties.Name="Group threads" ToolTip="Grouping"
               Visibility="Collapsed" Click="OnGroup" />
     </Grid>
     </Border>

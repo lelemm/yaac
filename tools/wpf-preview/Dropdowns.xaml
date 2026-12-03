@@ -5,8 +5,8 @@
     <Setter Property="Background" Value="{DynamicResource YaacRaised}" />
     <Setter Property="BorderBrush" Value="{DynamicResource YaacRule}" />
     <Setter Property="BorderThickness" Value="1" />
-    <Setter Property="CornerRadius" Value="6" />
-    <Setter Property="Padding" Value="3" />
+    <Setter Property="CornerRadius" Value="{DynamicResource Design.radius.card.corners}" />
+    <Setter Property="Padding" Value="{DynamicResource Design.menu.innerPadding}" />
     <Setter Property="SnapsToDevicePixels" Value="True" />
   </Style>
 
@@ -61,19 +61,17 @@
             <local:InteractionSurface x:Name="Row" Background="Transparent" Focused="{TemplateBinding IsKeyboardFocused}" Padding="{TemplateBinding Padding}">
               <Grid>
                 <Grid.ColumnDefinitions>
-                  <ColumnDefinition Width="19" />
+                  <ColumnDefinition Width="24" />
                   <ColumnDefinition Width="Auto" />
                   <ColumnDefinition Width="*" />
                   <ColumnDefinition Width="Auto" />
                   <ColumnDefinition Width="Auto" />
                 </Grid.ColumnDefinitions>
-                <Path x:Name="Check" Visibility="Collapsed" VerticalAlignment="Center"
-                      Data="M 0,4 L 3,7 L 9,0" StrokeThickness="1.5"
-                      Stroke="{TemplateBinding Foreground}" />
+                <local:IconGlyph x:Name="Check" Symbol="check" Visibility="Collapsed" HorizontalAlignment="Left" Width="{DynamicResource Design.row.slot}" Foreground="{TemplateBinding Foreground}"/>
                 <ContentPresenter Grid.Column="1" Content="{TemplateBinding Icon}" VerticalAlignment="Center" />
                 <ContentPresenter Grid.Column="2" ContentSource="Header" VerticalAlignment="Center"
                                   RecognizesAccessKey="True" TextElement.Foreground="{TemplateBinding Foreground}" />
-                <TextBlock x:Name="Gesture" Grid.Column="3" Text="{TemplateBinding InputGestureText}"
+                <TextBlock FontSize="{DynamicResource Design.type.caption.size}" x:Name="Gesture" Grid.Column="3" Text="{TemplateBinding InputGestureText}"
                            Margin="12,0,0,0" VerticalAlignment="Center" Foreground="{DynamicResource YaacMuted}" />
                 <Path x:Name="Arrow" Grid.Column="4" Visibility="Collapsed" Margin="12,0,1,0"
                       VerticalAlignment="Center" Data="M 0,0 L 4,4 L 0,8" StrokeThickness="1.5"
@@ -107,13 +105,13 @@
               <Setter TargetName="Check" Property="Visibility" Value="Visible" />
             </Trigger>
             <Trigger Property="IsHighlighted" Value="True">
-              <Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacSelected}" />
+              <Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacHover}" />
             </Trigger>
             <Trigger Property="IsSubmenuOpen" Value="True">
               <Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacSelected}" />
             </Trigger>
             <Trigger Property="IsEnabled" Value="False">
-              <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+              <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
               <Setter TargetName="Row" Property="Background" Value="Transparent" />
             </Trigger>
           </ControlTemplate.Triggers>
@@ -175,7 +173,7 @@
               <Setter TargetName="Field" Property="BorderBrush" Value="{DynamicResource YaacAccent}" />
             </Trigger>
             <Trigger Property="IsEnabled" Value="False">
-              <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+              <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
               <Setter TargetName="Field" Property="Background" Value="{DynamicResource YaacInput}" />
             </Trigger>
           </ControlTemplate.Triggers>
@@ -213,7 +211,7 @@
               <Setter TargetName="Row" Property="BorderBrush" Value="{DynamicResource YaacAccent}" />
             </Trigger>
             <Trigger Property="IsEnabled" Value="False">
-              <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+              <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
               <Setter TargetName="Row" Property="Background" Value="Transparent" />
             </Trigger>
           </ControlTemplate.Triggers>

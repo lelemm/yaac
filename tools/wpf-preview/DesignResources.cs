@@ -26,6 +26,9 @@ internal static class DesignResources
         signature = raw;
         Colors = colors.Clone();
         Install(metrics, "Design.");
+        if (metrics.TryGetProperty("menu", out var menu) && metrics.TryGetProperty("line", out var line))
+            Application.Current.Resources["Design.menu.innerPadding"] = new Thickness(
+                Math.Max(0, menu.GetProperty("pad").GetDouble() - line.GetProperty("hairline").GetDouble()));
     }
 
     private static void Install(JsonElement obj, string prefix)
@@ -44,7 +47,12 @@ internal static class DesignResources
                 resources[key] = property.Value.GetBoolean() ? FontWeights.Bold : FontWeights.Normal;
                 continue;
             }
-            if (!property.Value.TryGetDouble(out var value)) continue;
+            if (prefix == "Design.icons.")
+            {
+                resources[key] = char.ConvertFromUtf32(property.Value.GetInt32());
+                continue;
+            }
+            if (property.Value.ValueKind != JsonValueKind.Number || !property.Value.TryGetDouble(out var value)) continue;
             resources[key] = value;
             resources[key + ".thickness"] = new Thickness(value);
             resources[key + ".corners"] = new CornerRadius(value);

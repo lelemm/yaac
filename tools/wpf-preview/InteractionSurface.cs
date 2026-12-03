@@ -14,13 +14,24 @@ public sealed class InteractionSurface : Border
     public static void SetPose(DependencyObject target, string? value) => target.SetValue(PoseProperty, value);
     public static string? GetPose(DependencyObject target) => (string?)target.GetValue(PoseProperty);
 
+    public static readonly DependencyProperty FilledButtonProperty = DependencyProperty.RegisterAttached(
+        "FilledButton", typeof(bool), typeof(InteractionSurface), new PropertyMetadata(false));
+    public static bool GetFilledButton(DependencyObject target) => (bool)target.GetValue(FilledButtonProperty);
+    public static void SetFilledButton(DependencyObject target, bool value) => target.SetValue(FilledButtonProperty, value);
+
     public static readonly DependencyProperty SelectedProperty = State(nameof(Selected));
     public static readonly DependencyProperty MultiProperty = State(nameof(Multi));
     public static readonly DependencyProperty UnreadProperty = State(nameof(Unread));
+    public static readonly DependencyProperty PreserveInkProperty = State(nameof(PreserveInk));
+    public bool PreserveInk { get => (bool)GetValue(PreserveInkProperty); set => SetValue(PreserveInkProperty, value); }
+    public static readonly DependencyProperty UnreadDotProperty = State(nameof(UnreadDot));
+    public bool UnreadDot { get => (bool)GetValue(UnreadDotProperty); set => SetValue(UnreadDotProperty, value); }
     public static readonly DependencyProperty InvalidProperty = State(nameof(Invalid));
     public static readonly DependencyProperty FocusedProperty = State(nameof(Focused));
     public static readonly DependencyProperty DownProperty = State(nameof(Down));
     public static readonly DependencyProperty EmphasisProperty = State(nameof(Emphasis));
+    public static readonly DependencyProperty TabProperty = State(nameof(Tab));
+    public bool Tab { get => (bool)GetValue(TabProperty); set => SetValue(TabProperty, value); }
     public bool Selected { get => (bool)GetValue(SelectedProperty); set => SetValue(SelectedProperty, value); }
     public bool Multi { get => (bool)GetValue(MultiProperty); set => SetValue(MultiProperty, value); }
     public bool Unread { get => (bool)GetValue(UnreadProperty); set => SetValue(UnreadProperty, value); }
@@ -32,6 +43,11 @@ public sealed class InteractionSurface : Border
     private static DependencyProperty State(string name) => DependencyProperty.Register(name, typeof(bool),
         typeof(InteractionSurface), new FrameworkPropertyMetadata(false, FrameworkPropertyMetadataOptions.AffectsRender));
 
+    // Resolve the subtree's foreground roles through one disabled ink. Keep backgrounds,
+    // focus treatments and toggle opacity independent of text contrast.
+    private static readonly string[] InkRoles = ["YaacText", "YaacMuted", "YaacLink", "YaacFailure",
+        "YaacWarning", "YaacSuccess", "YaacFast", "YaacUltrafast", "YaacOnAccent"];
+
     public InteractionSurface()
     {
         SetResourceReference(CornerRadiusProperty, "Design.radius.control.corners");
@@ -41,7 +57,14 @@ public sealed class InteractionSurface : Border
         IsKeyboardFocusWithinChanged += (_, _) => InvalidateVisual();
         IsEnabledChanged += (_, _) =>
         {
-            SetCurrentValue(OpacityProperty, IsEnabled ? 1d : .58d);
+            if (PreserveInk) { InvalidateVisual(); return; }
+            foreach (var role in InkRoles)
+            {
+                if (IsEnabled) Resources.Remove(role);
+                else Resources[role] = Palette.Brush("YaacUnavailable");
+            }
+            if (IsEnabled) ClearValue(TextBlock.ForegroundProperty);
+            else SetResourceReference(TextBlock.ForegroundProperty, "YaacUnavailable");
             InvalidateVisual();
         };
         AddHandler(Mouse.PreviewMouseDownEvent, new MouseButtonEventHandler((_, _) => InvalidateVisual()), true);
@@ -64,31 +87,30 @@ public sealed class InteractionSurface : Border
         bool hover = enabled && StateIs("hover", IsMouseOver);
         bool pressed = enabled && StateIs("pressed", Down || IsMouseOver && Mouse.LeftButton == MouseButtonState.Pressed);
         bool selected = StateIs("selected", Selected) || StateIs("current", false);
-        bool multi = StateIs("multi", Multi);
+        bool multi = enabled && StateIs("multi", Multi);
         bool focused = enabled && StateIs("focus", Focused || IsKeyboardFocusWithin);
         double r = CornerRadius.TopLeft;
         Rect rect = new(RenderSize);
-        Brush? fill = multi ? Palette.Brush("YaacMulti") : pressed ? Palette.Brush("YaacPressed")
-            : selected ? Palette.Brush("YaacSelected") : hover ? Palette.Brush("YaacHover") : null;
-        if (fill != null)
-        {
-            if (Emphasis && !selected && !multi)
-            {
-                dc.PushOpacity(pressed ? .25 : .12);
-                dc.DrawRoundedRectangle(Palette.Brush("YaacOnAccent"), null, rect, r, r);
-                dc.Pop();
-            }
-            else dc.DrawRoundedRectangle(fill, null, rect, r, r);
-        }
+        string? role = (multi || selected) && hover ? "YaacSelectedHover" : multi ? "YaacMulti" :
+            pressed ? (Emphasis ? "YaacAccentPressed" : "YaacPressed") :
+            selected ? (Tab ? "YaacCanvas" : "YaacSelected") :
+            hover ? (Emphasis ? "YaacAccentHover" : "YaacHover") : null;
+        if (role != null) dc.DrawRoundedRectangle(Palette.Brush(role), null, rect, r, r);
+        bool unread = enabled && !UnreadDot && StateIs("unread", Unread);
+        bool invalid = StateIs("invalid", Invalid);
+        double focus = Metric("line.focus");
+        double hairline = Metric("line.hairline");
+        if (focused || invalid)
+            Ring(invalid ? "YaacFailure" : Emphasis ? "YaacOnAccent" : "YaacFocus", focused ? focus : hairline,
+                focused && Emphasis ? focus : 0);
+        if (unread) Ring("YaacUnseen", hairline, focused ? focus : 0);
         if (multi)
         {
             var width = Metric("line.multi");
+            double left = (focused ? focus : 0) + (unread ? hairline : 0);
             dc.DrawRoundedRectangle(Palette.Brush("YaacText"), null,
-                new Rect(0, 4, width, Math.Max(0, ActualHeight - 8)), width / 2, width / 2);
+                new Rect(left, 4, width, Math.Max(0, ActualHeight - 8)), width / 2, width / 2);
         }
-        bool outline = StateIs("unread", Unread) || StateIs("invalid", Invalid);
-        if (outline) Ring(StateIs("invalid", Invalid) ? "YaacFailure" : "YaacUnseen", Metric("line.hairline"), 0);
-        if (focused) Ring("YaacFocus", Metric("line.focus"), outline ? Metric("line.focus") : 0);
 
         void Ring(string color, double width, double inset)
         {

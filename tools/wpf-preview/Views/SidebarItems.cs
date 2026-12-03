@@ -161,7 +161,13 @@ internal sealed class SidebarItemState
             {
                 string n = count.GetInt32().ToString();
                 if (Title.EndsWith(" · " + n, StringComparison.Ordinal)) Title = Title[..^(3 + n.Length)];
-                GroupCount = value.Text("style") == "G2" ? $"{n} {(collapsed ? "+" : "−")}" : collapsed ? $"· {n}" : "";
+                CountButton = value.Text("style") == "G2";
+                if (CountButton)
+                {
+                    GroupCount = n;
+                    GroupSign = collapsed ? "+" : "−";
+                }
+                else if (collapsed) Title += " · " + n;
             }
             TemporaryGlyph = Toggle is not null && Temporary ? "◌" : "";
             return;
@@ -178,6 +184,7 @@ internal sealed class SidebarItemState
         Detail = value.Text("detail");
         Selected = value.Flag("selected");
         Unseen = value.Flag("unseen");
+        UnreadDot = value.Flag("unreadDot");
         Muted = value.Flag("muted");
         ReadOnly = value.Flag("readOnly");
         Forked = value.Flag("forked");
@@ -217,7 +224,7 @@ internal sealed class SidebarItemState
         Deleted = Count(line, "deleted", "−");
         Ahead = Count(line, "ahead", "↑");
         Behind = Count(line, "behind", "↓");
-        Workers = Count(line, "workers", "♟ ");
+        Workers = Count(line, "workers", "");
     }
 
     public string ProviderInitial => string.IsNullOrWhiteSpace(Provider) ? "" : System.Globalization.StringInfo.GetNextTextElement(Provider).ToUpperInvariant();
@@ -230,6 +237,7 @@ internal sealed class SidebarItemState
     public string Glyph { get; } = "";
     public bool Selected { get; }
     public bool Unseen { get; }
+    public bool UnreadDot { get; }
     public bool Muted { get; }
     public bool ReadOnly { get; }
     public bool Forked { get; }
@@ -238,6 +246,9 @@ internal sealed class SidebarItemState
     public string Connection { get; } = "";
     public bool Temporary { get; }
     public bool OlderDaemon { get; }
+    public string GroupTarget => Machine.Length > 0 && Connection.Length > 0 ? $"{Machine} · {Connection}" : Machine + Connection;
+    public bool CountButton { get; }
+    public string GroupSign { get; } = "";
     public string GroupCount { get; } = "";
     public string HeaderGlyph { get; } = "";
     public string TemporaryGlyph { get; } = "";
@@ -257,7 +268,8 @@ internal sealed class SidebarItemState
     public Geometry? ProviderLogo { get; }
     public Brush? ProviderLogoColor { get; }
     public string Branch { get; } = "";
-    public string BranchLabel => Branch.Length == 0 ? "" : $"⑂ {Branch}";
+    public bool HasBranch => Branch.Length > 0;
+    public bool HasWorkers => Workers.Length > 0;
     public string Added { get; } = "";
     public string Modified { get; } = "";
     public string Deleted { get; } = "";
@@ -265,6 +277,12 @@ internal sealed class SidebarItemState
     public string Behind { get; } = "";
     public string Workers { get; } = "";
 
+    public string MarkIcon => Tone switch
+    {
+        "needs" or "needs you" or "needsYou" => "needs-you",
+        "waiting" or "background" or "paused" or "failed" or "done" => Tone,
+        _ => "",
+    };
     public string Mark => Glyph.Length > 0 ? Glyph : Tone switch
     {
         "waiting" => "⌛",

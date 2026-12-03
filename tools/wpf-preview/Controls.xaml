@@ -46,10 +46,10 @@
       <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
       <ScrollContentPresenter x:Name="PART_ScrollContentPresenter" Margin="{TemplateBinding Padding}"
          CanContentScroll="{TemplateBinding CanContentScroll}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"/>
-      <ScrollBar x:Name="PART_VerticalScrollBar" Grid.Column="1" Orientation="Vertical" Maximum="{TemplateBinding ScrollableHeight}"
+      <ScrollBar Width="{DynamicResource Design.scroll.gutter}" MinWidth="0" x:Name="PART_VerticalScrollBar" Grid.Column="1" Orientation="Vertical" Maximum="{TemplateBinding ScrollableHeight}"
          ViewportSize="{TemplateBinding ViewportHeight}" Value="{Binding VerticalOffset, Mode=OneWay, RelativeSource={RelativeSource TemplatedParent}}"
          Visibility="{TemplateBinding ComputedVerticalScrollBarVisibility}"/>
-      <ScrollBar x:Name="PART_HorizontalScrollBar" Grid.Row="1" Orientation="Horizontal" Maximum="{TemplateBinding ScrollableWidth}"
+      <ScrollBar Height="{DynamicResource Design.scroll.gutter}" MinHeight="0" x:Name="PART_HorizontalScrollBar" Grid.Row="1" Orientation="Horizontal" Maximum="{TemplateBinding ScrollableWidth}"
          ViewportSize="{TemplateBinding ViewportWidth}" Value="{Binding HorizontalOffset, Mode=OneWay, RelativeSource={RelativeSource TemplatedParent}}"
          Visibility="{TemplateBinding ComputedHorizontalScrollBarVisibility}"/>
     </Grid>
@@ -82,13 +82,13 @@
     </ux:InteractionSurface>
     <ControlTemplate.Triggers>
       <Trigger Property="IsEnabled" Value="False">
-        <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+        <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
         <Setter TargetName="Plate" Property="Background" Value="Transparent" />
       </Trigger>
-      <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsEnabled" Value="False"/><Condition Property="FontWeight" Value="Bold"/></MultiTrigger.Conditions>
-        <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}"/>
+      <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsEnabled" Value="False"/><Condition Property="ux:InteractionSurface.FilledButton" Value="True"/></MultiTrigger.Conditions>
+        <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacPressed}"/>
       </MultiTrigger>
-      <Trigger Property="FontWeight" Value="Bold">
+      <Trigger Property="ux:InteractionSurface.FilledButton" Value="True">
         <Setter TargetName="Plate" Property="Emphasis" Value="True" />
       </Trigger>
     </ControlTemplate.Triggers>
@@ -102,7 +102,8 @@
     <Setter Property="HorizontalContentAlignment" Value="Center" />
     <Setter Property="VerticalContentAlignment" Value="Center" />
     <Setter Property="Padding" Value="{DynamicResource Design.control.padX.horizontal}" />
-    <Setter Property="MinHeight" Value="28" />
+    <Setter Property="MinHeight" Value="{DynamicResource Design.control.height}" />
+    <Setter Property="FontSize" Value="{DynamicResource Design.type.ui.size}"/>
     <Setter Property="FocusVisualStyle" Value="{x:Null}" />
     <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
     <Setter Property="Template" Value="{StaticResource YaacButtonTemplate}" />
@@ -123,6 +124,7 @@
     <Setter Property="Background" Value="{DynamicResource YaacAccent}" />
     <Setter Property="Foreground" Value="{DynamicResource YaacOnAccent}" />
     <Setter Property="FontWeight" Value="Bold" />
+    <Setter Property="ux:InteractionSurface.FilledButton" Value="True"/>
   </Style>
 
   <Style x:Key="YaacQuietButton" TargetType="Button" BasedOn="{StaticResource YaacButtonBase}">
@@ -188,15 +190,15 @@
     </Setter.Value></Setter>
   </Style>
   <Style x:Key="YaacCheckbox" TargetType="CheckBox">
+    <Setter Property="FontSize" Value="{DynamicResource Design.type.ui.size}"/>
     <Setter Property="Foreground" Value="{DynamicResource YaacText}"/>
     <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
     <Setter Property="Template"><Setter.Value>
       <ControlTemplate TargetType="CheckBox">
-        <ux:InteractionSurface Background="Transparent" Padding="0,4" Focused="{TemplateBinding IsKeyboardFocused}">
+        <ux:InteractionSurface x:Name="CheckSurface" Background="Transparent" Height="24" Padding="4,0" Focused="{TemplateBinding IsKeyboardFocused}">
           <DockPanel><Border x:Name="Box" DockPanel.Dock="Left" CornerRadius="{DynamicResource Design.control.checkRadius.corners}" Width="{DynamicResource Design.control.check}" Height="{DynamicResource Design.control.check}" Margin="0,0,8,0"
-                 Background="{DynamicResource YaacSelected}">
-              <Path x:Name="Check" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed"
-                    Data="M0,4 L3,7 L10,0" Stroke="{DynamicResource YaacOnAccent}" StrokeThickness="2"/>
+                 Background="{DynamicResource YaacPressed}">
+              <ux:IconGlyph x:Name="Check" Symbol="check" FontSize="{DynamicResource Design.type.caption.size}" Visibility="Collapsed" Foreground="{DynamicResource YaacOnAccent}"/>
             </Border>
             <ContentPresenter VerticalAlignment="Center" RecognizesAccessKey="True"/>
           </DockPanel>
@@ -204,26 +206,35 @@
         <ControlTemplate.Triggers><Trigger Property="IsChecked" Value="True">
             <Setter TargetName="Box" Property="Background" Value="{DynamicResource YaacAccent}"/>
             <Setter TargetName="Check" Property="Visibility" Value="Visible"/>
-        </Trigger></ControlTemplate.Triggers>
+        </Trigger>
+          <Trigger Property="IsEnabled" Value="False">
+            <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}"/>
+            <Setter TargetName="Box" Property="Background" Value="{DynamicResource YaacHover}"/>
+          </Trigger>
+          <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsEnabled" Value="False"/><Condition Property="IsChecked" Value="True"/></MultiTrigger.Conditions>
+            <Setter TargetName="Box" Property="Background" Value="{DynamicResource YaacUnavailable}"/>
+            <Setter TargetName="Check" Property="Foreground" Value="{DynamicResource YaacCanvas}"/>
+          </MultiTrigger>
+        </ControlTemplate.Triggers>
       </ControlTemplate>
     </Setter.Value></Setter>
   </Style>
   <Style x:Key="YaacSwitch" TargetType="CheckBox">
     <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
-    <Setter Property="MinHeight" Value="28" />
+    <Setter Property="MinHeight" Value="0" />
     <Setter Property="FocusVisualStyle" Value="{x:Null}" />
     <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
     <Setter Property="Template">
       <Setter.Value>
         <ControlTemplate TargetType="CheckBox">
-          <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Background="Transparent">
-            <Border x:Name="Track" Width="{DynamicResource Design.control.toggleW}" Height="{DynamicResource Design.control.toggleH}" CornerRadius="9" Padding="2"
-                    Background="{DynamicResource YaacSelected}">
+          <ux:InteractionSurface Background="Transparent" Focused="{TemplateBinding IsKeyboardFocused}" PreserveInk="True"><StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+            <Border x:Name="Track" Margin="4" Width="{DynamicResource Design.control.toggleW}" Height="{DynamicResource Design.control.toggleH}" CornerRadius="9" Padding="2"
+                    Background="{DynamicResource YaacPressed}">
               <Ellipse x:Name="Thumb" Fill="{DynamicResource YaacMuted}" Width="14" Height="14"
                        HorizontalAlignment="Left" />
             </Border>
-            <ContentPresenter Margin="7,0,0,0" VerticalAlignment="Center" RecognizesAccessKey="True" />
-          </StackPanel>
+            <ContentPresenter VerticalAlignment="Center" RecognizesAccessKey="True" />
+          </StackPanel></ux:InteractionSurface>
           <ControlTemplate.Triggers>
             <Trigger Property="IsChecked" Value="True">
               <Setter TargetName="Track" Property="Background" Value="{DynamicResource YaacAccent}" />
@@ -231,14 +242,14 @@
               <Setter TargetName="Thumb" Property="Fill" Value="{DynamicResource YaacOnAccent}" />
               <Setter TargetName="Thumb" Property="HorizontalAlignment" Value="Right" />
             </Trigger>
-            <Trigger Property="IsMouseOver" Value="True">
-              <Setter TargetName="Track" Property="Opacity" Value=".85" />
-            </Trigger>
-            <Trigger Property="IsKeyboardFocused" Value="True">
-              <Setter TargetName="Track" Property="BorderBrush" Value="{DynamicResource YaacText}" />
-            </Trigger>
+            <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsMouseOver" Value="True"/><Condition Property="IsEnabled" Value="True"/><Condition Property="IsChecked" Value="False"/></MultiTrigger.Conditions>
+              <Setter TargetName="Track" Property="Background" Value="{DynamicResource YaacSelectedHover}"/>
+            </MultiTrigger>
+            <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsMouseOver" Value="True"/><Condition Property="IsEnabled" Value="True"/><Condition Property="IsChecked" Value="True"/></MultiTrigger.Conditions>
+              <Setter TargetName="Track" Property="Background" Value="{DynamicResource YaacAccentHover}"/>
+            </MultiTrigger>
             <Trigger Property="IsEnabled" Value="False">
-              <Setter Property="Opacity" Value=".52" />
+              <Setter Property="Opacity" Value="{DynamicResource Design.control.disabledOpacity}" />
             </Trigger>
           </ControlTemplate.Triggers>
         </ControlTemplate>

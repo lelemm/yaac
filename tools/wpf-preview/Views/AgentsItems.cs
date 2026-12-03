@@ -95,13 +95,16 @@ internal sealed record AgentsData
     public string Metadata { get; init; } = "";
     public string Model { get; init; } = "";
     public string Target { get; init; } = "";
-    public string DockTarget => Target.Length > 0 && Model.Length > 0 ? " · " + Target : Target;
+    public int Workers { get; init; }
+    public bool HasWorkers => Workers > 0;
+    public bool HasBranch => Branch.Length > 0;
     public string Activity { get; init; } = "";
     public string Age { get; init; } = "";
     public string Flow { get; init; } = "";
     public string Initial { get; init; } = "?";
     public Geometry? Logo { get; init; }
     public Brush LogoColor { get; init; } = Palette.Brush("YaacText");
+    public string MarkIcon { get; init; } = "";
     public string Mark { get; init; } = "";
     public string MarkLabel { get; init; } = "";
     public Brush MarkColor { get; init; } = Palette.Brush("YaacMuted");
@@ -191,7 +194,7 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Tooltip = Joined("\n", title, info, row.StringField("markTip"), metadata, row.StringField("activity", last)),
             LastAction = last,
             Metadata = metadata,
-            Model = row.StringField("model"), Target = row.StringField("target"),
+            Model = row.StringField("model"), Target = row.StringField("target"), Workers = row.Number("workers"),
             Activity = row.StringField("activity"),
             Age = row.StringField("age"),
             Running = row.StringField("mark") == "running",
@@ -204,6 +207,12 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Initial = provider.Length > 0 ? StringInfo.GetNextTextElement(provider).ToUpperInvariant() : "?",
             Logo = ReadLogo(row.StringField("logo")),
             LogoColor = ReadColor(row.StringField("logoColor")),
+            MarkIcon = row.StringField("mark") switch
+            {
+                "needsYou" => "needs-you",
+                "paused" or "waiting" or "background" or "done" or "failed" => row.StringField("mark"),
+                _ => "",
+            },
             Mark = symbol,
             MarkLabel = label,
             MarkColor = brush,

@@ -16,17 +16,26 @@ public sealed class ScrollGrip : FrameworkElement
     private static DependencyProperty Flag(string name) => DependencyProperty.Register(name, typeof(bool),
         typeof(ScrollGrip), new FrameworkPropertyMetadata(false, FrameworkPropertyMetadataOptions.AffectsRender));
 
+    private bool IsDragging => InteractionSurface.GetPose(this)?.Contains("pressed") ?? Dragging;
+    private bool IsHot => InteractionSurface.GetPose(this)?.Contains("hover") ?? Hot;
+
+    internal Rect InkBounds
+    {
+        get
+        {
+            var width = InteractionSurface.Metric(IsDragging ? "scroll.thumbDrag" : IsHot ? "scroll.thumbHover" : "scroll.thumbRest");
+            return Axis == Orientation.Vertical ? new Rect((ActualWidth - width) / 2, 0, width, ActualHeight)
+                : new Rect(0, (ActualHeight - width) / 2, ActualWidth, width);
+        }
+    }
+
     protected override void OnRender(DrawingContext dc)
     {
         dc.DrawRectangle(Brushes.Transparent, null, new Rect(RenderSize));
-        var pose = InteractionSurface.GetPose(this);
-        bool drag = pose == null ? Dragging : pose.Contains("pressed");
-        bool hot = pose == null ? Hot : pose.Contains("hover");
-        var thickness = InteractionSurface.Metric(drag ? "scroll.thumbDrag" : hot ? "scroll.thumbHover" : "scroll.thumbRest");
-        var r = Axis == Orientation.Vertical ? new Rect((ActualWidth - thickness) / 2, 0, thickness, ActualHeight)
-            : new Rect(0, (ActualHeight - thickness) / 2, ActualWidth, thickness);
-        dc.PushOpacity(drag || hot ? 1 : InteractionSurface.Metric("scroll.restAlpha"));
-        dc.DrawRoundedRectangle(Palette.Brush("YaacMuted"), null, r, thickness / 2, thickness / 2);
+        Rect ink = InkBounds;
+        var radius = Math.Min(ink.Width, ink.Height) / 2;
+        dc.PushOpacity(IsDragging || IsHot ? 1 : InteractionSurface.Metric("scroll.restAlpha"));
+        dc.DrawRoundedRectangle(Palette.Brush("YaacMuted"), null, ink, radius, radius);
         dc.Pop();
     }
 }

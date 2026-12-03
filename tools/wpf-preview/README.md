@@ -53,10 +53,11 @@ virtualized lists, popups and asynchronous file/terminal frames. Application dia
 is constrained by the actual monitor.
 The older `--capture-ui` invocation without a scene retains its offscreen path.
 
-The capture-only scenes in `design::sheet::PAGES` (currently rows, dock, controls and disclosure)
+The capture-only scenes in `design::sheet::PAGES`
 use the prefix `ux-states-`. They
 read their cell rectangles, copy and forced interaction states from the controller.
 Each scene PNG has a sibling `.anchors.json` with measured element bounds in logical units.
+Capture mode enables WPF software rendering even in a disconnected Windows session and checks the output for visible content.
 Capture each scene with both `--theme dark` and `--theme light`.
 
 The WPF process reads its initial metrics and built-in palettes from `Assets/design.json`.

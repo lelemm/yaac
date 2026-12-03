@@ -247,15 +247,7 @@ public partial class MainWindow
                 Visibility = id == "updateNotice" ? Visibility.Collapsed : Visibility.Visible,
                 MinWidth = 80, Margin = new Thickness(0) };
             if (cancel.Visibility == Visibility.Visible)
-            {
-                var label = new TextBlock();
-                label.Inlines.Add(new System.Windows.Documents.Run((string)cancel.Content));
-                var keyHint = new System.Windows.Documents.Run("  Esc");
-                keyHint.SetResourceReference(System.Windows.Documents.TextElement.FontSizeProperty, "Design.type.caption.size");
-                keyHint.SetResourceReference(System.Windows.Documents.TextElement.ForegroundProperty, "YaacMuted");
-                label.Inlines.Add(keyHint);
-                cancel.Content = label;
-            }
+                cancel.Content = IconGlyph.ButtonFace((string)cancel.Content, "Esc", primary: false);
             dialogCancel = cancel;
             cancel.Click += (_, _) => Send("dialog.cancel", new { id, instance });
             bool modeTree = id == "mode" && data.TryGetProperty("workers", out _);

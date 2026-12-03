@@ -65,7 +65,7 @@ public partial class MainWindow
                 }
             }
             WriteCaptureAnchors(root);
-            SaveVisual(drawing, size, captureFile!);
+            SaveVisual(StateSheet.IsVisible ? StateSheet : drawing, size, captureFile!);
             // This one-shot process owns no hub or tray. Native menu shutdown can wait
             // indefinitely for the dispatcher on headless Windows desktops.
             Environment.Exit(0);
@@ -78,6 +78,12 @@ public partial class MainWindow
         var image = new RenderTargetBitmap((int)Math.Ceiling(size.Width), (int)Math.Ceiling(size.Height),
             96, 96, PixelFormats.Pbgra32);
         image.Render(visual);
+        var pixels = new byte[image.PixelWidth * image.PixelHeight * 4];
+        image.CopyPixels(pixels, image.PixelWidth * 4, 0);
+        bool hasForeground = false;
+        for (int i = 4; i < pixels.Length && !hasForeground; i += 4)
+            hasForeground = pixels[i + 3] != 0 && (pixels[i] != pixels[0] || pixels[i + 1] != pixels[1] || pixels[i + 2] != pixels[2]);
+        if (!hasForeground) throw new InvalidOperationException("WPF returned an empty capture surface.");
         var png = new PngBitmapEncoder();
         png.Frames.Add(BitmapFrame.Create(image));
         using var file = System.IO.File.Create(path);

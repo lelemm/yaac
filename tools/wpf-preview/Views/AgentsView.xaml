@@ -241,38 +241,50 @@
             <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent"/></ControlTemplate></Button.Template>
           </Button>
           <Grid IsHitTestVisible="False">
-            <Grid.ColumnDefinitions><ColumnDefinition Width="24"/><ColumnDefinition/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="20"/></Grid.ColumnDefinitions>
-            <TextBlock Text="{Binding Data.Mark}" Foreground="{Binding Data.MarkColor}" VerticalAlignment="Center"/>
+            <Grid.ColumnDefinitions><ColumnDefinition Width="24"/><ColumnDefinition/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+            <preview:IconGlyph Width="16" HorizontalAlignment="Left" Symbol="{Binding Data.MarkIcon}" Foreground="{Binding Data.MarkColor}" VerticalAlignment="Center"/>
             <preview:RunningSpinner HorizontalAlignment="Left" Width="14" Height="14" Foreground="{Binding Data.MarkColor}"
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
             <TextBlock x:Name="Title" Grid.Column="1" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}" FontWeight="Normal"
                        TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/>
-            <TextBlock Grid.Column="2" Margin="4,0" Text="{Binding Data.MarkLabel}" Foreground="{Binding Data.MarkColor}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
-            <TextBlock Grid.Column="3" x:Name="Age" Text="{Binding Data.Age}" Foreground="{DynamicResource YaacMuted}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
+            <TextBlock Grid.Column="2" Margin="8,0" Text="{Binding Data.MarkLabel}" Foreground="{DynamicResource YaacMuted}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
+            <TextBlock Grid.Column="3" x:Name="Age" MinWidth="16" TextAlignment="Right" Text="{Binding Data.Age}" Foreground="{DynamicResource YaacMuted}" FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"/>
           </Grid>
-          <Button x:Name="OptionsButton" HorizontalAlignment="Right" Width="20" Height="20" MinHeight="0" Opacity="0"
-               Style="{StaticResource AgentsLink}" Content="⋯" Click="OnOptions" Padding="0" AutomationProperties.Name="Agent actions"
+          <Button x:Name="OptionsButton" HorizontalAlignment="Right" Width="16" Height="20" MinHeight="0" Opacity="0"
+               Style="{StaticResource AgentsLink}" Content="{DynamicResource Design.icons.more}" FontSize="16" FontFamily="{DynamicResource YaacIconFont}" Click="OnOptions" Padding="0" AutomationProperties.Name="Agent actions"
                Visibility="{Binding Data.HasActions, Converter={StaticResource AgentsVisible}}"/>
           <TextBlock Grid.Row="1" Margin="24,0,0,0" Text="{Binding Data.LastAction}" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"
                      FontSize="{DynamicResource Design.type.ui.size}" VerticalAlignment="Center"/>
-          <Grid Grid.Row="2" Margin="24,0,0,0" ClipToBounds="True">
-            <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
-            <Viewbox Width="16" Height="16" IsHitTestVisible="False"><ContentControl Content="{Binding Data}" ContentTemplate="{StaticResource AgentsHarness}"/></Viewbox>
-            <TextBlock Grid.Column="1" Margin="4,0" MaxWidth="110" IsHitTestVisible="False" Text="{Binding Data.Branch}" TextTrimming="CharacterEllipsis" FontSize="{DynamicResource Design.type.caption.size}"/>
-            <TextBlock Grid.Column="2" IsHitTestVisible="False" FontSize="{DynamicResource Design.type.caption.size}"><Run Text="{Binding Data.Changes,Mode=OneWay}"/><Run Text="{Binding Data.Ahead,Mode=OneWay}"/><Run Text="{Binding Data.Behind,Mode=OneWay}"/></TextBlock>
-            <local:PullRequestBadge Grid.Column="3" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}" Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"/>
-            <preview:OptionalMetadata Grid.Column="4" Margin="4,0,0,0" ClipToBounds="True" IsHitTestVisible="False"
-                 TextElement.FontSize="{DynamicResource Design.type.caption.size}" TextElement.Foreground="{DynamicResource YaacMuted}">
-              <TextBlock Text="{Binding Data.Model}"/><TextBlock Text="{Binding Data.DockTarget}"/>
-            </preview:OptionalMetadata>
-          </Grid>
+          <preview:OptionalMetadata Grid.Row="2" Margin="24,0,0,0" Gap="8" TrimIndex="1" ClipToBounds="True"
+                  TextElement.FontSize="{DynamicResource Design.type.caption.size}" TextElement.Foreground="{DynamicResource YaacMuted}">
+            <Viewbox Width="12" Height="12" IsHitTestVisible="False"><ContentControl Content="{Binding Data}" ContentTemplate="{StaticResource AgentsHarness}"/></Viewbox>
+            <DockPanel ClipToBounds="True" Visibility="{Binding Data.HasBranch, Converter={StaticResource AgentsVisible}}">
+              <TextBlock DockPanel.Dock="Left" Text="{DynamicResource Design.icons.branch}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
+              <TextBlock Text="{Binding Data.Branch}" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"/>
+            </DockPanel>
+            <TextBlock IsHitTestVisible="False"><Run Foreground="{DynamicResource YaacWarning}" Text="{Binding Data.Changes,Mode=OneWay}"/><Run Text="{Binding Data.Ahead,Mode=OneWay}"/><Run Text="{Binding Data.Behind,Mode=OneWay}"/></TextBlock>
+            <StackPanel Orientation="Horizontal" preview:OptionalMetadata.DropPriority="1" Visibility="{Binding Data.HasWorkers, Converter={StaticResource AgentsVisible}}">
+              <TextBlock Text="{DynamicResource Design.icons.people}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
+              <TextBlock Text="{Binding Data.Workers}"/>
+            </StackPanel>
+            <local:PullRequestBadge FontWeight="Bold" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}" Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"/>
+            <TextBlock preview:OptionalMetadata.DropPriority="2" Text="{Binding Data.Model}"/>
+            <TextBlock preview:OptionalMetadata.DropPriority="3" Text="{Binding Data.Target}"/>
+          </preview:OptionalMetadata>
         </Grid>
       </preview:InteractionSurface>
       <DataTemplate.Triggers>
         <DataTrigger Binding="{Binding Data.Unseen}" Value="True"><Setter TargetName="Title" Property="FontWeight" Value="Bold"/></DataTrigger>
-        <Trigger SourceName="Row" Property="IsMouseOver" Value="True"><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></Trigger>
-        <Trigger SourceName="Row" Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></Trigger>
-        <Trigger SourceName="Row" Property="preview:InteractionSurface.Pose" Value="hover"><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></Trigger>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding Data.HasActions}" Value="True"/>
+          <Condition Binding="{Binding IsMouseOver, ElementName=Row}" Value="True"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="Age" Property="Visibility" Value="Hidden"/><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></MultiDataTrigger>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding Data.HasActions}" Value="True"/>
+          <Condition Binding="{Binding IsKeyboardFocusWithin, ElementName=Row}" Value="True"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="Age" Property="Visibility" Value="Hidden"/><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></MultiDataTrigger>
+        <Trigger SourceName="Row" Property="preview:InteractionSurface.Pose" Value="hover"><Setter TargetName="Age" Property="Visibility" Value="Hidden"/><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></Trigger>
+        <Trigger SourceName="Row" Property="preview:InteractionSurface.Pose" Value="focus"><Setter TargetName="Age" Property="Visibility" Value="Hidden"/><Setter TargetName="OptionsButton" Property="Opacity" Value="1"/></Trigger>
       </DataTemplate.Triggers>
     </DataTemplate>
     <local:AgentsTemplates x:Key="AgentsTemplates" Row="{StaticResource AgentsFullRow}" DockRow="{StaticResource AgentsDockRow}"

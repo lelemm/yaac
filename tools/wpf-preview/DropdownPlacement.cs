@@ -6,12 +6,21 @@ namespace Yaac.WpfPreview;
 
 public static class DropdownPlacement
 {
-    internal static ContextMenu CreateMenu(FrameworkElement anchor, bool preferAbove = false) => new()
+    internal static ContextMenu CreateMenu(FrameworkElement anchor, bool preferAbove = false)
     {
-        PlacementTarget = anchor,
-        Placement = PlacementMode.Custom,
-        CustomPopupPlacementCallback = preferAbove ? Above : Below,
-    };
+        var menu = new ContextMenu
+        {
+            PlacementTarget = anchor,
+            Placement = PlacementMode.Custom,
+            CustomPopupPlacementCallback = preferAbove ? Above : Below,
+        };
+        menu.Opened += (_, _) =>
+        {
+            var selected = menu.Items.OfType<MenuItem>().FirstOrDefault(i => i.IsChecked && i.IsEnabled);
+            selected?.Focus();
+        };
+        return menu;
+    }
 
     public static CustomPopupPlacementCallback Above { get; } = (popup, target, _) =>
     [

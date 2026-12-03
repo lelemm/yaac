@@ -49,7 +49,9 @@ public partial class MainWindow
             var element = SheetComponent(cell.Get("component"), state);
             InteractionSurface.SetPose(element, Pose(state));
             element.IsEnabled = !state.Flag("disabled");
-            AutomationProperties.SetAutomationId(element, $"sheet.{page.Text("id")}.{cell.Text("id")}");
+            var measured = element is StackPanel && cell.Get("component").Text("kind") == "input"
+                ? ((StackPanel)element).Children.OfType<TextBox>().Single() : element;
+            AutomationProperties.SetAutomationId(measured, $"sheet.{page.Text("id")}.{cell.Text("id")}");
             Place(element, cell.Get("rect"));
         }
 
@@ -64,11 +66,30 @@ public partial class MainWindow
         }
     }
 
+    private static T Part<T>(T element, string id) where T : FrameworkElement
+    {
+        AutomationProperties.SetAutomationId(element, "part." + id);
+        return element;
+    }
+
     private FrameworkElement SheetComponent(JsonElement c, JsonElement state)
     {
         bool open = state.Flag("open");
         switch (c.Text("kind"))
         {
+            case "icon":
+                var icons = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(Metric("row.padX"), 0, 0, 0) };
+                foreach (double size in new[] { Metric("row.icon"), Metric("type.caption.size") })
+                {
+                    var slot = new Grid { Width = Metric("row.slot"), Margin = new Thickness(0, 0, Metric("row.gap"), 0) };
+                    slot.Children.Add(new IconGlyph { Name = icons.Children.Count == 0 ? "SampleGlyph" : "SmallGlyph",
+                        Symbol = c.Text("name"), FontSize = size, HorizontalAlignment = HorizontalAlignment.Center });
+                    icons.Children.Add(slot);
+                }
+                var caption = SheetText($"{c.Text("name")}  {c.Get("code").GetInt32():X4}", "caption", "YaacMuted");
+                caption.Name = "Title";
+                icons.Children.Add(caption);
+                return new Grid { Children = { icons } };
             case "sidebarRow":
                 return SheetSidebarRow(c, state);
             case "dockRow":
@@ -92,23 +113,28 @@ public partial class MainWindow
                 var button = SheetButton(c.Text("label"), c.Text("variant") == "primary");
                 if (c.Text("variant") == "danger" && !state.Flag("disabled")) button.Foreground = Palette.Brush("YaacFailure");
                 if (c.Text("hint") is { Length: > 0 } hint)
-                {
-                    var text = new TextBlock();
-                    text.Inlines.Add(new Run(c.Text("label")));
-                    text.Inlines.Add(new Run("  " + (hint == "Enter" ? "↵" : hint)) { FontSize = Metric("type.caption.size"), FontWeight = FontWeights.Normal });
-                    button.Content = text;
-                }
+                    button.Content = IconGlyph.ButtonFace(c.Text("label"), hint, c.Text("variant") == "primary");
                 return button;
             case "input":
                 return SheetField(c);
             case "tab":
                 var tab = BrowserView.TabSurface(state.Flag("selected"));
                 var tabBody = new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(12, 0, 12, 0) };
-                tabBody.Children.Add(SheetText(c.Text("title")));
+                var tabText = SheetText(c.Text("title"), "ui", state.Flag("selected") ? "YaacText" : "YaacMuted");
+                var reserved = SheetText(c.Text("title"));
+                reserved.FontWeight = FontWeights.Bold;
+                reserved.Visibility = Visibility.Hidden;
+                var textSlot = new Grid();
+                textSlot.Children.Add(reserved);
+                textSlot.Children.Add(tabText);
+                tabText.FontWeight = state.Flag("selected") ? FontWeights.Bold : FontWeights.Normal;
+                tabBody.Children.Add(textSlot);
                 if (c.Flag("closable"))
                 {
-                    var close = SheetButton("×");
+                    var close = SheetButton("");
+                    close.Content = new IconGlyph { Symbol = "close" };
                     close.Width = Metric("row.slot");
+                    close.Margin = new Thickness(Metric("row.gap"), 0, 0, 0);
                     close.Padding = new Thickness(0);
                     close.Visibility = state.Flag("selected") || state.Flag("hovered") || state.Flag("focused") ? Visibility.Visible : Visibility.Hidden;
                     tabBody.Children.Add(close);
@@ -120,7 +146,7 @@ public partial class MainWindow
             case "checkbox":
                 bool toggle = c.Text("kind") == "toggle";
                 var check = new CheckBox { Style = SheetStyle(toggle ? "YaacSwitch" : "YaacCheckbox"),
-                    Content = c.Text("label"), IsChecked = c.Flag(toggle ? "on" : "checked"), HorizontalAlignment = HorizontalAlignment.Left,
+                    Content = toggle ? null : c.Text("label"), IsChecked = c.Flag(toggle ? "on" : "checked"), HorizontalAlignment = HorizontalAlignment.Left,
                     VerticalAlignment = VerticalAlignment.Center };
                 AutomationProperties.SetName(check, toggle ? c.Text("name") : c.Text("label"));
                 return check;
@@ -135,18 +161,28 @@ public partial class MainWindow
                 return SheetControlRow(c);
             case "menu":
                 var entries = new StackPanel();
+                int menuIndex = 0;
                 foreach (var group in c.Get("groups").Items())
                 {
                     var heading = SheetText(group.Text("title"), "caption", "YaacMuted");
                     heading.Height = Metric("menu.header");
                     heading.Margin = new Thickness(12, 0, 0, 0);
                     entries.Children.Add(heading);
-                    foreach (var choice in group.Get("items").Items()) entries.Children.Add(SheetMenuItem(choice));
+                    foreach (var choice in group.Get("items").Items())
+                    {
+                        var option = SheetMenuItem(choice);
+                        if (option.IsChecked) InteractionSurface.SetPose(option, "hover");
+                        entries.Children.Add(Part(option, $"item-{++menuIndex}"));
+                    }
                 }
-                return new Border { Style = SheetStyle("YaacDropdownSurface"), Padding = new Thickness(Metric("menu.pad")), Child = entries };
+                return new Border { Style = SheetStyle("YaacDropdownSurface"), Child = entries };
             case "showMore":
             case "sectionToggle":
-                return SheetButton(c.Text(open ? "open" : "closed"));
+                var reveal = SheetButton(c.Text(open ? "open" : "closed"));
+                reveal.HorizontalContentAlignment = HorizontalAlignment.Left;
+                reveal.HorizontalAlignment = HorizontalAlignment.Stretch;
+                reveal.Foreground = Palette.Brush("YaacMuted");
+                return reveal;
             default:
                 throw new InvalidDataException($"Unknown design-sheet component '{c.Text("kind")}'");
         }
@@ -167,7 +203,7 @@ public partial class MainWindow
         item.Update(SheetData(new
         {
             title = c.Text("title"), right = c.Text("age"), tone = c.Text("mark"),
-            unseen = state.Flag("unread"), selected = state.Flag("selected"),
+            unreadDot = c.Text("unreadStyle") == "U2", unseen = state.Flag("unread"), selected = state.Flag("selected"),
             actions = c.Flag("action") ? new[] { new { id = "sheet", label = "More actions", enabled = true } } : [],
             line2 = new { provider = meta.Text("provider"), logo = meta.Text("logo"), logoColor = meta.Text("logoColor"), branch = meta.Text("branch"), workers = meta.Get("workers"),
                 added = git.Get("added"), modified = git.Get("modified"), deleted = git.Get("deleted"), ahead = git.Get("ahead"), behind = git.Get("behind") },
@@ -186,7 +222,7 @@ public partial class MainWindow
         var badge = ulong.TryParse(c.Text("pr").TrimStart('#'), out var number) ? new { number, enabled = true } : null;
         var data = SheetData(new { title = c.Text("title"), mark = c.Text("mark"), markLabel = c.Text("status"),
             age = c.Text("age"), lastAction = c.Text("doing"), model = c.Text("model"), target = c.Text("target"),
-            provider = meta.Text("provider"), logo = meta.Text("logo"), logoColor = meta.Text("logoColor"), unseen = state.Flag("unread"), canOpen = true, badge,
+            provider = meta.Text("provider"), workers = meta.Get("workers"), logo = meta.Text("logo"), logoColor = meta.Text("logoColor"), unseen = state.Flag("unread"), canOpen = true, badge,
             git = new { branch = meta.Text("branch"), changes, ahead = git.Get("ahead"), behind = git.Get("behind") }, actions = new[] { new { id = "sheet", label = "More actions", enabled = true } } });
         var row = AgentsRow.Read("sheet", "sheet", data.GetRawText(), data);
         return Present(AgentsPane, "AgentsDockRow", new AgentsEntry("dockRow") { Data = row.Data, RowId = row.Id });
@@ -202,7 +238,7 @@ public partial class MainWindow
     {
         Content = label, Style = SheetStyle(primary ? "YaacPrimaryButton" : "YaacQuietButton"),
         HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Center,
-        Height = Metric("control.height"), Padding = new Thickness(Metric("control.padX"), 0, Metric("control.padX"), 0),
+        FontSize = Metric("type.ui.size"), Height = Metric("control.height"), Padding = new Thickness(Metric("control.padX"), 0, Metric("control.padX"), 0),
     };
 
     private static FrameworkElement SheetField(JsonElement c)
@@ -247,7 +283,7 @@ public partial class MainWindow
         button.Content = c.Text("new");
         button.Visibility = Visibility.Visible;
         DockPanel.SetDock(button, Dock.Right);
-        top.Children.Add(button);
+        top.Children.Add(Part(button, "new"));
         var search = sidebar.SearchPlate;
         ((Panel)search.Parent).Children.Remove(search);
         search.Margin = new Thickness(0, 0, Metric("space.s"), 0);
@@ -255,7 +291,9 @@ public partial class MainWindow
         sidebar.OrderButton.ToolTip = c.Text("order");
         sidebar.GroupButton.ToolTip = c.Text("group");
         sidebar.OrderButton.Visibility = sidebar.GroupButton.Visibility = Visibility.Visible;
-        top.Children.Add(search);
+        Part(sidebar.OrderButton, "order");
+        Part(sidebar.GroupButton, "group");
+        top.Children.Add(Part(search, "search"));
         return top;
     }
 
@@ -269,34 +307,35 @@ public partial class MainWindow
         activity.Render(SheetData(new { kind = worked ? "worked" : "tool", lead = c.Text("text"), step = !worked,
             stepsLabel = c.Text("steps"), holds = c.Text("holds"), hide = c.Text("hide"), mark = c.Text("mark") switch
             { "failed" => "×", "out" => "↗", "in" => "↙", _ => "" },
-            activityOpen = open, activityToggle = new { enabled = true } }));
+            activityOpen = open && !worked, activityToggle = new { enabled = true } }));
         return activity;
     }
 
     private static FrameworkElement SheetControlRow(JsonElement c)
     {
-        var row = new StackPanel { Orientation = Orientation.Horizontal };
+        var row = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Left, UseLayoutRounding = false };
         foreach (var selector in c.Get("selectors").Items())
         {
             var button = SheetButton(selector.Text("value"));
             button.Content = ComposerView.SelectorFace(selector.Text("label"), selector.Text("value"));
-            button.Padding = new Thickness(6, 0, 6, 0);
+            button.Padding = new Thickness(8, 0, 8, 0);
             button.Margin = new Thickness(0, 0, Metric("space.s"), 0);
             var state = selector.Get("state");
-            if (state.Flag("open") || c.Text("style") == "S2") button.Background = Palette.Brush("YaacInput");
+            if (state.Flag("open")) button.Background = Palette.Brush("YaacSelected");
+            else if (c.Text("style") == "S2") button.Background = Palette.Brush("YaacInput");
             InteractionSurface.SetPose(button, Pose(state));
-            row.Children.Add(button);
+            row.Children.Add(Part(button, selector.Text("id")));
         }
         var composer = new ComposerView();
         var meter = composer.ContextMeter;
         ((Panel)meter.Parent).Children.Remove(meter);
         int percent = c.Get("context").GetInt32();
-        composer.ContextLabel.Text = $"{percent} %";
+        composer.ContextLabel.Text = $"{percent}%";
         composer.ContextProgress.Value = percent;
-        meter.Margin = new Thickness(12, 0, 8, 0);
+        meter.Margin = new Thickness(8, 0, 8, 0);
         meter.Visibility = Visibility.Visible;
-        row.Children.Add(meter);
-        row.Children.Add(SheetButton(c.Text("fork")));
+        row.Children.Add(Part(meter, "meter"));
+        row.Children.Add(Part(SheetButton(c.Text("fork")), "fork"));
         return row;
     }
 }
