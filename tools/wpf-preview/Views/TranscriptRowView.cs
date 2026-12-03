@@ -559,7 +559,7 @@ public sealed partial class TranscriptRowView : UserControl
         var label = part.Value("label").OptionalText();
         slot.Value = value;
         slot.Blocks = part.Value("blocks");
-        slot.Format = kind switch { "markdown" or "diff" or "code" or "command" => kind, _ => "text" };
+        slot.Format = kind switch { "markdown" or "diff" or "code" or "command" or "terminal" => kind, _ => "text" };
         if (kind == "pasted")
         {
             var lines = value.Count(c => c == '\n') + 1;
@@ -574,6 +574,7 @@ public sealed partial class TranscriptRowView : UserControl
 
         var text = slot.Text ??= CreateText("part:" + slot.Id);
         if (row?.Kind == "user" && kind == "markdown") text.SetTypography("message", hug: true);
+        if (row?.Kind == "tool" && kind != "terminal") text.SetTypography("caption");
         text.Foreground = TranscriptColors.Tone(part.Value("tone").Text(),
             kind == "detail" ? TranscriptColors.Muted : TranscriptColors.Text);
         void Show() => text.Show(slot.Value, slot.Format, slot.Blocks);

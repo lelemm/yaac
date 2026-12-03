@@ -289,6 +289,11 @@ fn plain(s: &str) -> String {
     s.replace('`', "")
 }
 
+/// Keep the original tool title when it adds information to the displayed activity line.
+pub fn tool_title_detail<'a>(title: &'a str, lead: &str) -> Option<&'a str> {
+    (!title.trim().is_empty() && plain(title).trim() != plain(lead).trim()).then_some(title)
+}
+
 /// The short receipt of a sent message: "delivered", "queued, staging is offline",
 /// "failed — that thread was deleted on staging".
 pub fn short_receipt(sent: &yaac_protocol::MeshSentItem) -> String {

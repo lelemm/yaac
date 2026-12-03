@@ -1619,8 +1619,8 @@ fn activity_line(ui: &mut egui::Ui, v: &mut View<'_>, key: &ThreadKey, t: &Trans
         match &item.body {
             ItemBody::ToolCall(tc) => {
                 // The line above already says it; repeat the title only when it says more.
-                if tc.title.replace('`', "").trim() != l.text.replace('`', "").trim() {
-                    sc.job(ui, markdown::inline_job(&tc.title, &small, p.text2, &p, ui.available_width()), p.text2);
+                if let Some(title) = yaac_core::activity::tool_title_detail(&tc.title, &l.text) {
+                    sc.job(ui, markdown::inline_job(title, &small, p.text2, &p, ui.available_width()), p.text2);
                 }
                 if let Some(cwd) = &tc.cwd {
                     sc.text(ui, cwd.as_str(), small.clone(), p.text2);
