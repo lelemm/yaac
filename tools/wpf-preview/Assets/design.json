@@ -263,6 +263,10 @@
       "hairline": 1.0,
       "multi": 3.0
     },
+    "mark": {
+      "header": 16.0,
+      "row": 12.0
+    },
     "menu": {
       "header": 24.0,
       "pad": 4.0,

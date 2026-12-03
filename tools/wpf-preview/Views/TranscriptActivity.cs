@@ -47,6 +47,7 @@ internal sealed class TranscriptActivity : StackPanel
         this.call = call;
         this.open = open;
         this.showDetails = showDetails;
+        spinner.SetResourceReference(RunningSpinner.DrawingSizeProperty, "Design.mark.row");
         double inset = InteractionSurface.Metric("space.s");
         expandedArea.Margin = new Thickness(inset, InteractionSurface.Metric("space.xs"), inset, inset);
         linePlate.ToggleRequested += Toggle;

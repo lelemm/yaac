@@ -30,9 +30,12 @@ public sealed class RunningSpinner : ContentControl
         nameof(Fast), typeof(bool), typeof(RunningSpinner), new PropertyMetadata(false));
     public static readonly DependencyProperty UltrafastProperty = DependencyProperty.Register(
         nameof(Ultrafast), typeof(bool), typeof(RunningSpinner), new PropertyMetadata(false));
+    public static readonly DependencyProperty DrawingSizeProperty = DependencyProperty.Register(
+        nameof(DrawingSize), typeof(double), typeof(RunningSpinner), new PropertyMetadata(double.NaN));
 
     public bool Fast { get => (bool)GetValue(FastProperty); set => SetValue(FastProperty, value); }
     public bool Ultrafast { get => (bool)GetValue(UltrafastProperty); set => SetValue(UltrafastProperty, value); }
+    public double DrawingSize { get => (double)GetValue(DrawingSizeProperty); set => SetValue(DrawingSizeProperty, value); }
 
     internal static Brush Ink(bool fast, bool ultrafast) =>
         Palette.Brush(ultrafast ? "YaacUltrafast" : fast ? "YaacFast" : "YaacText");
@@ -45,6 +48,8 @@ public sealed class RunningSpinner : ContentControl
         VerticalContentAlignment = VerticalAlignment.Stretch;
         var path = new Path { Stretch = Stretch.None };
         var face = new Canvas { RenderTransform = rotation, RenderTransformOrigin = new Point(.5, .5) };
+        face.SetBinding(WidthProperty, new Binding(nameof(DrawingSize)) { Source = this });
+        face.SetBinding(HeightProperty, new Binding(nameof(DrawingSize)) { Source = this });
         face.Children.Add(path);
         face.SizeChanged += (_, _) =>
         {

@@ -197,7 +197,8 @@
           <Grid x:Name="ThreadMarkSlot" DockPanel.Dock="Left" Width="{DynamicResource Design.row.slot}"
                 Margin="0,0,8,0" VerticalAlignment="Center">
             <preview:IconGlyph x:Name="ThreadMark" />
-            <preview:RunningSpinner x:Name="ThreadSpinner" Width="16" Height="16" Visibility="Collapsed" />
+            <preview:RunningSpinner x:Name="ThreadSpinner" DrawingSize="{DynamicResource Design.mark.header}"
+                                    Width="{DynamicResource Design.row.slot}" Height="{DynamicResource Design.row.slot}" Visibility="Collapsed" />
           </Grid>
           <TextBlock x:Name="ThreadTitle" VerticalAlignment="Center"
                      FontSize="{DynamicResource Design.type.title.size}" FontWeight="Bold" TextTrimming="CharacterEllipsis" />

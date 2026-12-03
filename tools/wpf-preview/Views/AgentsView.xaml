@@ -171,6 +171,7 @@
             </Grid.ColumnDefinitions>
             <preview:IconGlyph Width="16" HorizontalAlignment="Left" Symbol="{Binding Data.MarkIcon}" Foreground="{Binding Data.MarkColor}" VerticalAlignment="Center"/>
             <preview:RunningSpinner HorizontalAlignment="Left" Width="16" Height="16" Foreground="{Binding Data.MarkColor}" Fast="{Binding Data.Fast}" Ultrafast="{Binding Data.Ultrafast}"
+                  DrawingSize="{DynamicResource Design.mark.row}"
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
             <preview:OptionalMetadata Grid.Column="1" TrimFirst="True" Gap="4" ClipToBounds="True">
               <preview:ElidedTitle x:Name="Title" FullText="{Binding Data.Title}" TextElement.FontSize="{DynamicResource Design.type.rowTitle.size}"

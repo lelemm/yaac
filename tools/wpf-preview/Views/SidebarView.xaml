@@ -191,6 +191,7 @@
                          Foreground="{DynamicResource YaacMuted}"
                          VerticalAlignment="Center" HorizontalAlignment="Left" />
               <preview:RunningSpinner x:Name="RowSpinner" Visibility="Collapsed" Width="16" Height="16"
+                                      DrawingSize="{DynamicResource Design.mark.row}"
                                       HorizontalAlignment="Left" VerticalAlignment="Center"
                                       Foreground="{DynamicResource YaacText}" />
               <Grid Grid.Column="1" HorizontalAlignment="Left">

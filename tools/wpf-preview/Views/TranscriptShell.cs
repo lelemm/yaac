@@ -22,7 +22,7 @@ internal sealed class TranscriptShell : StackPanel
     };
     private readonly TextBlock mark = new() { FontSize = 13, Margin = new Thickness(0, 0, 4, 0), VerticalAlignment = VerticalAlignment.Center };
     private readonly TextBlock badge = new() { FontSize = 12, VerticalAlignment = VerticalAlignment.Center };
-    private readonly RunningSpinner spinner = new() { Width = 12, Height = 12, Margin = new Thickness(0, 0, 6, 0), VerticalAlignment = VerticalAlignment.Center };
+    private readonly RunningSpinner spinner = new() { Margin = new Thickness(0, 0, 6, 0), VerticalAlignment = VerticalAlignment.Center };
     private readonly Button stop = new() { Content = "Stop", Padding = new Thickness(8, 1, 8, 1), Margin = new Thickness(8, 0, 0, 0) };
     private readonly Button showAll = new() { HorizontalAlignment = HorizontalAlignment.Left, Padding = new Thickness(6, 1, 6, 1), Margin = new Thickness(0, 4, 0, 0) };
     private readonly TextBlock status = new() { FontSize = 12, Margin = new Thickness(0, 3, 0, 0) };
@@ -34,6 +34,8 @@ internal sealed class TranscriptShell : StackPanel
         this.state = state;
         this.output = output;
         this.submit = submit;
+        spinner.SetResourceReference(WidthProperty, "Design.mark.row");
+        spinner.SetResourceReference(HeightProperty, "Design.mark.row");
         command.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.CodeResource);
         Focusable = false;
 
