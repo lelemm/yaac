@@ -44,6 +44,12 @@ internal static class FlatMenuNavigation
                 }));
             return;
         }
+        NavigateItems(menu, e);
+    }
+
+    internal static void NavigateItems(ItemsControl menu, KeyEventArgs e)
+    {
+        if (e.Handled || Keyboard.Modifiers != ModifierKeys.None) return;
         if (e.Key is not (Key.Up or Key.Down or Key.Home or Key.End or Key.Enter or Key.Space))
             return;
 
@@ -56,14 +62,8 @@ internal static class FlatMenuNavigation
         if (e.Key is Key.Enter or Key.Space)
         {
             var choice = index >= 0 ? items[index] : InitialItem(items);
-            if (new MenuItemAutomationPeer(choice).GetPattern(PatternInterface.Invoke) is IInvokeProvider invoke)
-            {
-                e.Handled = true;
-                // Use WPF's own invocation path, including commands, check state and
-                // StaysOpenOnClick. Raising Click directly skips those steps.
-                if (!e.IsRepeat)
-                    invoke.Invoke();
-            }
+            if (!e.IsRepeat) Invoke(choice);
+            e.Handled = true;
             return;
         }
 
@@ -78,7 +78,14 @@ internal static class FlatMenuNavigation
         Focus(items[next]);
     }
 
-    private static FrameworkElement? EscapeTarget(FrameworkElement? anchor)
+    internal static void Invoke(MenuItem item)
+    {
+        // Use WPF invocation so check state, Click and ICommand stay in their native order.
+        if (new MenuItemAutomationPeer(item).GetPattern(PatternInterface.Invoke) is IInvokeProvider invoke)
+            invoke.Invoke();
+    }
+
+    internal static FrameworkElement? EscapeTarget(FrameworkElement? anchor)
     {
         if (anchor is null || CanFocus(anchor))
             return anchor;
@@ -114,7 +121,7 @@ internal static class FlatMenuNavigation
         return null;
     }
 
-    internal static MenuItem? InitialItem(ContextMenu menu)
+    internal static MenuItem? InitialItem(ItemsControl menu)
     {
         var items = Choices(menu);
         return items.Length == 0 ? null : InitialItem(items);
@@ -123,11 +130,11 @@ internal static class FlatMenuNavigation
     private static MenuItem InitialItem(MenuItem[] items) =>
         items.FirstOrDefault(item => item.IsChecked) ?? items[0];
 
-    private static MenuItem[] Choices(ContextMenu menu) => menu.Items.OfType<MenuItem>()
+    private static MenuItem[] Choices(ItemsControl menu) => menu.Items.OfType<MenuItem>()
         .Where(item => item.IsEnabled && item.Focusable && item.Visibility == Visibility.Visible && !item.HasItems)
         .ToArray();
 
-    private static void Focus(MenuItem item)
+    internal static void Focus(MenuItem item)
     {
         item.Focus();
         item.BringIntoView();

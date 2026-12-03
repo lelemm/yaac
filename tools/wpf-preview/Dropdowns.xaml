@@ -36,6 +36,27 @@
     </Setter>
   </Style>
 
+  <Style x:Key="YaacFlatMenu" TargetType="local:FlatMenu">
+    <Setter Property="FontFamily" Value="{DynamicResource YaacUiFont}" />
+    <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+    <Setter Property="MinWidth" Value="140" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="local:FlatMenu">
+          <Border Style="{StaticResource YaacDropdownSurface}">
+            <Border.Effect>
+              <DropShadowEffect Color="Black" Direction="270" BlurRadius="{DynamicResource Design.depth.menu.blur}"
+                                ShadowDepth="{DynamicResource Design.depth.menu.y}" Opacity="{DynamicResource Design.depth.menu.opacity}" />
+            </Border.Effect>
+            <ScrollViewer Style="{StaticResource YaacDropdownScroll}">
+              <ItemsPresenter />
+            </ScrollViewer>
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+
   <Style x:Key="{x:Static MenuItem.SeparatorStyleKey}" TargetType="Separator">
     <Setter Property="OverridesDefaultStyle" Value="True" />
     <Setter Property="Template">
@@ -103,6 +124,9 @@
             </Trigger>
             <Trigger Property="IsChecked" Value="True">
               <Setter TargetName="Check" Property="Visibility" Value="Visible" />
+            </Trigger>
+            <Trigger Property="IsKeyboardFocused" Value="True">
+              <Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacHover}" />
             </Trigger>
             <Trigger Property="IsHighlighted" Value="True">
               <Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacHover}" />
