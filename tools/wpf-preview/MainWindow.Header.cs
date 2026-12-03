@@ -42,6 +42,8 @@ public partial class MainWindow
         if (word.Length > 0)
             ThreadLocation.Inlines.Add(new Run(word) { Foreground = MarkColor(stateLine.Value("tone").Text()) });
         ThreadLocation.Inlines.Add(new Run(rest));
+        if (shell.Value("draftTarget").OptionalText() is { Length: > 0 })
+            ThreadLocation.Inlines.Add(new Run(" ·"));
         AutomationProperties.SetName(ThreadLocation, word + rest);
         var mark = Text(shell, "mark");
         var glyph = MarkGlyph(mark);

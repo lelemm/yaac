@@ -127,7 +127,7 @@ public partial class ComposerView
         ProjectActions.Margin = new Thickness(0);
         draftSelectorsInHeader = true;
         host.Children.Add(ProjectActions);
-        foreach (var button in ProjectActions.Children.OfType<OptionButton>())
+        foreach (var button in DraftSelectorButtons())
         {
             button.Menu?.Close();
             if (button.Option is { } action)
@@ -138,16 +138,10 @@ public partial class ComposerView
     private void FormatDraftSelector(OptionButton button, ComposerAction action)
     {
         button.Style = (Style)FindResource("ComposerDraftSelector");
-        button.Padding = new Thickness(0, 0, InteractionSurface.Metric("control.padXSmall"), 0);
-        var face = new DockPanel { IsHitTestVisible = false };
-        var separator = new TextBlock { Text = " · " };
-        separator.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
-        face.Children.Add(separator);
         var caption = action.Id == "worktree"
             ? action.Children.FirstOrDefault(option => option.Checked)?.Label ?? "Choose a worktree"
             : action.Label;
-        face.Children.Add(new TextBlock { Text = caption, TextTrimming = TextTrimming.CharacterEllipsis });
-        button.Content = face;
+        button.Content = new TextBlock { Text = caption, TextTrimming = TextTrimming.CharacterEllipsis };
         AutomationProperties.SetAutomationId(button, "live.thread.subtitle." + action.Id);
     }
 
@@ -155,8 +149,10 @@ public partial class ComposerView
     {
         var project = ReadAction(Field(view, "project"));
         var worktree = ReadAction(Field(view, "worktree"));
-        RenderActions(ProjectActions, project is null ? [] : worktree is null ? [project] : [project, worktree]);
-        ProjectActions.Visibility = VisibleWhen(ProjectActions.Children.Count > 0);
+        RenderActions(ProjectSelector, project is null ? [] : [project]);
+        RenderActions(WorktreeSelector, project is null || worktree is null ? [] : [worktree]);
+        WorktreeSeparator.Visibility = VisibleWhen(draftSelectorsInHeader && project is not null && worktree is not null);
+        ProjectActions.Visibility = VisibleWhen(project is not null);
     }
 
     private void RenderControls(JsonElement view)
@@ -227,7 +223,7 @@ public partial class ComposerView
                     AutomationProperties.SetAutomationId(button, "live.composer.controls." + (speed ? "speed" : action.Id));
                 }
 
-                if (draftSelectorsInHeader && panel == ProjectActions)
+                if (draftSelectorsInHeader && (panel == ProjectSelector || panel == WorktreeSelector))
                     FormatDraftSelector(button, action);
 
                 if (button.Menu is { } menu)
@@ -293,15 +289,18 @@ public partial class ComposerView
         return bolt;
     }
 
+    private IEnumerable<OptionButton> DraftSelectorButtons() =>
+        ProjectSelector.Children.OfType<OptionButton>().Concat(WorktreeSelector.Children.OfType<OptionButton>());
+
     private void CloseOptionMenus()
     {
-        foreach (var button in ControlActions.Children.OfType<OptionButton>().Concat(ProjectActions.Children.OfType<OptionButton>()))
+        foreach (var button in ControlActions.Children.OfType<OptionButton>().Concat(DraftSelectorButtons()))
             button.Menu?.Close();
     }
 
     internal FlatMenu OpenMenuForCapture(string id)
     {
-        var button = ControlActions.Children.OfType<OptionButton>().Concat(ProjectActions.Children.OfType<OptionButton>())
+        var button = ControlActions.Children.OfType<OptionButton>().Concat(DraftSelectorButtons())
             .FirstOrDefault(option => option.Option?.Id == id && option.IsEnabled && option.IsVisible);
         button?.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
         if (button?.Menu is not { IsOpen: true } menu)

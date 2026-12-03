@@ -118,7 +118,7 @@ public partial class MainWindow
                             element is Button && !id.Contains(".approval:", StringComparison.Ordinal))
                             label = FindSideLabel(element);
                         if (cell == null && element is Button button && label == null && !id.Contains(".approval:", StringComparison.Ordinal))
-                            label = button.Content as IconGlyph ?? FindNamedElement<IconGlyph>(button, "");
+                            label = button.Content as TextBlock ?? FindNamedElement<IconGlyph>(button, "");
                         var ink = LabelBounds(label);
                         if (cell == null && element is Button { Content: DockPanel face } &&
                             (id.StartsWith("composer.controls.", StringComparison.Ordinal) ||

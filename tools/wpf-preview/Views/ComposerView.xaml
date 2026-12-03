@@ -30,7 +30,7 @@
       <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
       <Setter Property="MinHeight" Value="{DynamicResource Design.control.heightSmall}" />
       <Setter Property="Margin" Value="0" />
-      <Setter Property="Padding" Value="0" />
+      <Setter Property="Padding" Value="{DynamicResource Design.control.padXSmall.horizontal}" />
     </Style>
     <Style x:Key="ComposerIconButton" TargetType="Button" BasedOn="{StaticResource ComposerButton}">
       <Setter Property="Width" Value="{DynamicResource Design.row.iconHit}" />
@@ -126,7 +126,12 @@
           </ScrollViewer>
         </StackPanel>
 
-        <WrapPanel x:Name="ProjectActions" Visibility="Collapsed" Margin="0,0,0,4" />
+        <StackPanel x:Name="ProjectActions" Orientation="Horizontal" Visibility="Collapsed" Margin="0,0,0,4">
+          <StackPanel x:Name="ProjectSelector" Orientation="Horizontal" />
+          <TextBlock x:Name="WorktreeSeparator" Text=" ·" Visibility="Collapsed" VerticalAlignment="Center"
+                     FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}" />
+          <StackPanel x:Name="WorktreeSelector" Orientation="Horizontal" />
+        </StackPanel>
         <TextBlock x:Name="UltrafastWarning" Visibility="Collapsed" TextWrapping="Wrap" FontSize="{DynamicResource Design.type.caption.size}"
                    Foreground="{DynamicResource YaacWarning}" Margin="0,0,0,5" />
         <Border x:Name="EditorPlate" Visibility="Collapsed" Background="{DynamicResource YaacInput}"
