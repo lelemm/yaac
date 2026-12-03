@@ -384,7 +384,8 @@
           </WrapPanel>
         </StackPanel>
         </DockPanel>
-        <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,0">
+        <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" Margin="8,0,-4,0"
+                 VirtualizingPanel.CacheLength="0,4" VirtualizingPanel.CacheLengthUnit="Item">
           <ListBox.Resources>
             <Style TargetType="ScrollBar" BasedOn="{StaticResource {x:Type ScrollBar}}">
               <Setter Property="RenderTransform">
