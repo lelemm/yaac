@@ -35,6 +35,7 @@ internal sealed class TranscriptActivity : StackPanel
     private readonly Action showDetails;
     private JsonElement current;
     private bool canExpand;
+    private Run? workedHint;
     private JsonElement groupToggle;
     private bool groupOpen;
     private string mark = "";
@@ -61,8 +62,10 @@ internal sealed class TranscriptActivity : StackPanel
         Children.Add(groupError);
         Children.Add(expandedArea);
         line.Background = Brushes.Transparent;
-        line.MouseEnter += (_, _) => UpdateMark();
-        line.MouseLeave += (_, _) => UpdateMark();
+        linePlate.MouseEnter += (_, _) => UpdateMark();
+        linePlate.MouseLeave += (_, _) => UpdateMark();
+        linePlate.IsKeyboardFocusWithinChanged += (_, _) => UpdateMark();
+        Loaded += (_, _) => UpdateMark();
         linePlate.MouseLeftButtonUp += (_, _) => Toggle();
         disclosure = new Button
         {
@@ -166,6 +169,7 @@ internal sealed class TranscriptActivity : StackPanel
             DockPanel.SetDock(status, Dock.Right);
             line.Children.Add(status);
         }
+        workedHint = null;
         string lead = oneLine ? compact.Value("text").Text() : data.Value("lead").Text();
         if (worked && data.Value("stepsLabel").OptionalText() is { } steps) lead += " · " + steps;
         bool inlineDisclosure = canExpand && !worked && (oneLine ||
@@ -194,7 +198,16 @@ internal sealed class TranscriptActivity : StackPanel
         else
         {
             disclosure.Margin = new Thickness(6, 0, 0, 0);
-            AddLabel(line, lead, tone);
+            var resting = data.Value("leadAtRest").OptionalText();
+            if (worked && resting != null && resting.Length < lead.Length && lead.StartsWith(resting, StringComparison.Ordinal))
+            {
+                var label = Label("", tone);
+                label.Inlines.Add(resting);
+                workedHint = new Run(lead[resting.Length..]);
+                label.Inlines.Add(workedHint);
+                line.Children.Add(label);
+            }
+            else AddLabel(line, lead, tone);
         }
         if (!oneLine)
         {
@@ -218,7 +231,8 @@ internal sealed class TranscriptActivity : StackPanel
         }
 
         bool textToggle = worked && (data.Value("workedLabel").Flag() || data.Value("stepsLabel").OptionalText() != null);
-        linePlate.Focusable = canExpand && textToggle;
+        linePlate.Focusable = canExpand;
+        disclosure.Focusable = false;
         if (linePlate.Focusable) AutomationProperties.SetName(linePlate, lead);
         if (canExpand && !textToggle && !inlineDisclosure) line.Children.Add(disclosure);
         if (groupToggle.Value("enabled").Flag())
@@ -342,14 +356,29 @@ internal sealed class TranscriptActivity : StackPanel
         bool worked = current.Value("kind").Text() == "worked";
         disclosure.Content = worked && current.Value("stepsLabel").OptionalText() is { } steps
             ? "· " + steps : current.Value("stepLabel").OptionalText() ?? (opened ? (current.Value("hide").OptionalText() ?? "Hide") : holds);
-        disclosure.Foreground = line.IsMouseOver || disclosure.IsKeyboardFocusWithin ? TranscriptColors.Text : TranscriptColors.Muted;
+        var pose = InteractionSurface.GetPose(linePlate)?.Split('+');
+        bool active = pose is null ? linePlate.IsMouseOver || linePlate.IsKeyboardFocusWithin :
+            pose.Contains("hover") || pose.Contains("focus") || pose.Contains("pressed");
+        if (workedHint != null)
+            workedHint.Foreground = active ? TranscriptColors.Muted : Brushes.Transparent;
+        bool generic = !worked && !opened && (current.TryGetProperty("stepLabelAtRest", out var resting)
+            ? resting.ValueKind == JsonValueKind.Null : holds == "Details");
+        disclosure.Opacity = generic && !active ? 0 : 1;
+        disclosure.Foreground = active ? TranscriptColors.Text : TranscriptColors.Muted;
+        if (linePlate.Focusable)
+            AutomationProperties.SetHelpText(linePlate, opened ? "Hide details" : $"Show {holds}");
 
     }
 
     private Inline PeerLink(string name, JsonElement action)
     {
         if (!action.Value("enabled").Flag()) return new Run(name);
-        var link = new Hyperlink(new Run(name)) { Foreground = TranscriptColors.Link, TextDecorations = null };
+        var link = new Hyperlink(new Run(name)) { Foreground = TranscriptColors.Text };
+        void Decorate() => link.TextDecorations = link.IsMouseOver || link.IsKeyboardFocusWithin ? TextDecorations.Underline : null;
+        Decorate();
+        link.MouseEnter += (_, _) => Decorate();
+        link.MouseLeave += (_, _) => Decorate();
+        link.IsKeyboardFocusWithinChanged += (_, _) => Decorate();
         link.Click += (_, e) => { open(action); e.Handled = true; };
         AutomationProperties.SetName(link, name);
         return link;

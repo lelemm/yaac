@@ -601,7 +601,8 @@ impl Projection<'_> {
             row["step"] = json!(true);
             row["expandable"] = json!(holds.is_some());
             if let Some(holds) = holds {
-                row["stepLabel"] = json!(activity::step_label(&holds, line.expanded));
+                row["stepLabel"] = json!(activity::step_label_at(&holds, line.expanded, true));
+                row["stepLabelAtRest"] = json!(activity::step_label_at(&holds, line.expanded, false));
                 row["holds"] = json!(holds);
                 if line.diff.is_none() {
                     row["activityOpen"] = json!(line.expanded);
@@ -667,7 +668,8 @@ impl Projection<'_> {
             Block::Worked { turn, text, steps, failed, error, expanded } => {
                 if let Some(first) = items.iter().find(|item| item.turn_id == turn) {
                     self.push(json!({ "id": format!("~worked:{turn}"), "actionId": first.id, "kind": "worked",
-                        "mark": "›", "tone": if failed { "error" } else { "muted" }, "lead": turns::worked_label(&text, steps),
+                        "mark": "›", "tone": if failed { "error" } else { "muted" }, "lead": turns::worked_label_at(&text, steps, true),
+                        "leadAtRest": turns::worked_label_at(&text, steps, false),
                         "workedLabel": true, "groupError": error, "groupOpen": expanded, "disclosureName": "turn work",
                         "groupToggle": sidebar_view::action("toggleWorked", "Toggle turn work", true) }), &turn);
                 }
