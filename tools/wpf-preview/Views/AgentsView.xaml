@@ -16,6 +16,11 @@
       <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
       <Setter Property="VerticalAlignment" Value="Center" />
     </Style>
+    <Style x:Key="AgentsGitPart" TargetType="TextBlock" BasedOn="{StaticResource AgentsMeta}">
+      <Style.Triggers>
+        <Trigger Property="Text" Value=""><Setter Property="Visibility" Value="Collapsed" /></Trigger>
+      </Style.Triggers>
+    </Style>
     <Style x:Key="AgentsLink" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
       <Setter Property="Padding" Value="{DynamicResource Design.control.padX.horizontal}" />
       <Setter Property="HorizontalContentAlignment" Value="Left" />
@@ -167,14 +172,13 @@
             <preview:IconGlyph Width="16" HorizontalAlignment="Left" Symbol="{Binding Data.MarkIcon}" Foreground="{Binding Data.MarkColor}" VerticalAlignment="Center"/>
             <preview:RunningSpinner HorizontalAlignment="Left" Width="16" Height="16" Foreground="{Binding Data.MarkColor}" Fast="{Binding Data.Fast}" Ultrafast="{Binding Data.Ultrafast}"
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
-            <Grid Grid.Column="1" HorizontalAlignment="Left">
-              <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+            <preview:OptionalMetadata Grid.Column="1" TrimFirst="True" Gap="4" ClipToBounds="True">
               <TextBlock x:Name="Title" Text="{Binding Data.Title}" FontSize="{DynamicResource Design.type.rowTitle.size}"
                          FontWeight="Normal" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
-              <preview:IconGlyph Grid.Column="1" Symbol="lock" Width="{DynamicResource Design.type.caption.size}" Margin="4,0,0,0"
+              <preview:IconGlyph Symbol="lock" Width="{DynamicResource Design.type.caption.size}"
                                  FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
                                  Visibility="{Binding Data.ReadOnly, Converter={StaticResource AgentsVisible}}" />
-            </Grid>
+            </preview:OptionalMetadata>
             <StackPanel Grid.Column="3" Orientation="Horizontal"
                         Visibility="{Binding Data.HasStateCluster, Converter={StaticResource AgentsVisible}}">
               <preview:IconGlyph x:Name="FlowMark" Symbol="{Binding Data.Flow}" Width="{DynamicResource Design.type.caption.size}"
@@ -204,9 +208,13 @@
               <TextBlock DockPanel.Dock="Left" Text="{DynamicResource Design.icons.branch}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
               <TextBlock Text="{Binding Data.Branch}" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"/>
             </DockPanel>
-            <TextBlock IsHitTestVisible="False" preview:OptionalMetadata.DropPriority="{Binding Data.GitPriority}">
-              <Run Foreground="{DynamicResource YaacSuccess}" Text="{Binding Data.Added,Mode=OneWay}"/><Run Foreground="{DynamicResource YaacWarning}" Text="{Binding Data.Modified,Mode=OneWay}"/><Run Foreground="{DynamicResource YaacFailure}" Text="{Binding Data.Deleted,Mode=OneWay}"/><Run Text="{Binding Data.Ahead,Mode=OneWay}"/><Run Text="{Binding Data.Behind,Mode=OneWay}"/>
-            </TextBlock>
+            <preview:OptionalMetadata preview:OptionalMetadata.DropPriority="{Binding Data.GitPriority}" Gap="4">
+              <TextBlock Text="{Binding Data.Added}" Foreground="{DynamicResource YaacSuccess}" Style="{StaticResource AgentsGitPart}" />
+              <TextBlock Text="{Binding Data.Modified}" Foreground="{DynamicResource YaacWarning}" Style="{StaticResource AgentsGitPart}" />
+              <TextBlock Text="{Binding Data.Deleted}" Foreground="{DynamicResource YaacFailure}" Style="{StaticResource AgentsGitPart}" />
+              <preview:DirectionCount Count="{Binding Data.Ahead}" ToolTip="Commits ahead" />
+              <preview:DirectionCount Count="{Binding Data.Behind}" ToolTip="Commits behind" />
+            </preview:OptionalMetadata>
             <StackPanel Orientation="Horizontal" preview:OptionalMetadata.DropPriority="{Binding Data.WorkersPriority}" Visibility="{Binding Data.HasWorkers, Converter={StaticResource AgentsVisible}}">
               <TextBlock Text="{DynamicResource Design.icons.people}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
               <TextBlock Text="{Binding Data.Workers}"/>
