@@ -52,7 +52,9 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         tops = new double[rows.Length + 1];
         var anchor = requestedRow ?? (requestedOffset is null ? firstVisible : null);
         var anchorIndex = anchor is null ? -1 : Array.IndexOf(rows, anchor);
-        var anchorTop = requestedRow is null ? firstTop : requestedTop;
+        // Measured item slots include their leading margin. The navigation target
+        // and the saved reading position refer to the painted row below that margin.
+        var anchorTop = requestedRow is null ? firstTop : requestedTop - requestedRow.Before.Top;
         var offset = requestedOffset ?? VerticalOffset;
         requestedOffset = null;
 

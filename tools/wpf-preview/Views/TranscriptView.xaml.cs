@@ -57,7 +57,7 @@ public partial class TranscriptView : UserControl
     private string? anchorToken;
     private ScrollPin? requestedPin;
     private ScrollPin? navigationPin;
-    private double timelineInset = 10;
+    private double timelineInset = 16;
     private bool focusApplied;
     private JsonElement page;
     private bool historyAway;
@@ -493,6 +493,7 @@ public partial class TranscriptView : UserControl
 
     private void SetPin(ScrollPin pin, bool report = false)
     {
+        if (pin.Bottom) navigationPin = null;
         pendingPin = pin;
         follow = pin.Bottom;
         reportAfterPin |= report;
