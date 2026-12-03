@@ -201,15 +201,15 @@
                 </Grid.ColumnDefinitions>
                 <TextBlock x:Name="Title" Text="{Binding State.Title}" FontWeight="Normal"
                            FontSize="{DynamicResource Design.type.rowTitle.size}" Style="{StaticResource SidebarLabel}" />
-                <preview:IconGlyph Grid.Column="1" Symbol="lock" Margin="4,0,0,0"
+                <preview:IconGlyph Grid.Column="1" Symbol="lock" Width="{DynamicResource Design.type.caption.size}" Margin="4,0,0,0"
                                    FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
                                    Visibility="{Binding State.ReadOnly, Converter={StaticResource SidebarBooleanVisibility}}" />
-                <preview:IconGlyph Grid.Column="2" Symbol="fork" Margin="4,0,0,0"
+                <preview:IconGlyph Grid.Column="2" Symbol="fork" Width="{DynamicResource Design.type.caption.size}" Margin="4,0,0,0"
                                    FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
                                    Visibility="{Binding State.Forked, Converter={StaticResource SidebarBooleanVisibility}}" />
               </Grid>
               <Ellipse x:Name="UnreadDot" Grid.Column="2" Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}" Margin="8,0,0,0" Fill="{DynamicResource YaacUnseen}" Visibility="Collapsed" IsHitTestVisible="False"/>
-              <TextBlock Grid.Column="3" x:Name="Right" MinWidth="16" TextAlignment="Right" Text="{Binding State.Right}"
+              <TextBlock Grid.Column="3" x:Name="Right" TextAlignment="Right" Text="{Binding State.Right}"
                          Style="{StaticResource SidebarQuietLabel}" Margin="8,0,0,0" />
               <Button x:Name="RowActions" Grid.Column="3" Click="OnRowActions" Visibility="Collapsed"
                   HorizontalAlignment="Right" Style="{StaticResource SidebarSmallButton}" Padding="0" Width="16" Height="20" MinWidth="16" MinHeight="0"
@@ -281,6 +281,16 @@
           <Condition Binding="{Binding State.HasActions}" Value="True"/>
           <Condition Binding="{Binding Path=(preview:InteractionSurface.Pose), ElementName=Plate}" Value="focus"/>
         </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
+        <DataTrigger Binding="{Binding State.HasActions}" Value="True">
+          <Setter TargetName="Right" Property="MinWidth" Value="{DynamicResource Design.row.icon}" />
+        </DataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasActions}" Value="False" />
+            <Condition Binding="{Binding State.Right}" Value="" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="Right" Property="Margin" Value="0" />
+        </MultiDataTrigger>
         <DataTrigger Binding="{Binding State.UnreadDot}" Value="True"><Setter TargetName="UnreadDot" Property="Visibility" Value="Hidden"/></DataTrigger>
         <MultiDataTrigger><MultiDataTrigger.Conditions>
           <Condition Binding="{Binding State.UnreadDot}" Value="True"/>
@@ -539,7 +549,7 @@
         </StackPanel>
       </Button>
       <Button x:Name="StatusButton" DockPanel.Dock="Right" AutomationProperties.Name="Usage and hub"
-              ToolTip="Usage and hub" Style="{StaticResource YaacQuietButton}" Padding="0" Click="OnStatus">
+              ToolTip="Usage and hub" Style="{StaticResource YaacQuietButton}" Margin="0,0,8,0" Padding="0" Click="OnStatus">
         <StackPanel x:Name="StatusIndicators" Orientation="Horizontal" />
       </Button>
     </DockPanel>
