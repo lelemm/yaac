@@ -136,7 +136,7 @@ public partial class TranscriptView : UserControl
             scrollbar.Opacity = scroll!.ScrollableHeight > 0 ? 1 : 0;
             rightPadding -= Math.Min(scrollbar.Width, chatGutter);
         }
-        Rows.Padding = new Thickness(0, 0, rightPadding, InteractionSurface.Metric("space.panelInset"));
+        Rows.Padding = new Thickness(0, 0, rightPadding, 0);
     }
 
     private string jumpKey = "";
@@ -222,7 +222,6 @@ public partial class TranscriptView : UserControl
             {
                 dataChanged |= item.Update(data);
             }
-            dataChanged |= item.SpaceAfter(next.Count == 0 ? null : next[^1]);
             item.Index = next.Count;
             next.Add(item);
         }
@@ -240,6 +239,7 @@ public partial class TranscriptView : UserControl
         for (var i = 0; i < next.Count; i++)
         {
             var item = next[i];
+            dataChanged |= item.SetSpacing(i == 0 ? null : next[i - 1], i == next.Count - 1);
             if (i < items.Count && ReferenceEquals(items[i], item))
                 continue;
             if (added.Contains(item))

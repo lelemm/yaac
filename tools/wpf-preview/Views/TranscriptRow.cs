@@ -110,17 +110,18 @@ internal sealed class TranscriptRow : INotifyPropertyChanged
     public string Prompt { get; private set; } = "";
     public TranscriptRowState State => state();
     public event PropertyChangedEventHandler? PropertyChanged;
-    public Thickness Before { get; private set; }
+    public Thickness Spacing { get; private set; }
     public bool IsActivity => Kind is "activity" or "worked" or "changes" or "call" or "tool";
 
-    public bool SpaceAfter(TranscriptRow? prior)
+    public bool SetSpacing(TranscriptRow? prior, bool last)
     {
         var gap = prior is null || (IsActivity && prior.IsActivity && Data.Value("turnId").Text() == prior.Data.Value("turnId").Text()) ? 0 :
             InteractionSurface.Metric(Kind == "user" || prior.Kind == "user" ? "space.sectionGap" : "space.panelInset");
-        if (Before.Top == gap) return false;
-        Before = new Thickness(0, gap, 0, 0);
+        var tail = last ? InteractionSurface.Metric(Kind == "user" ? "space.sectionGap" : "space.panelInset") : 0;
+        if (Spacing.Top == gap && Spacing.Bottom == tail) return false;
+        Spacing = new Thickness(0, gap, 0, tail);
         Revision++;
-        PropertyChanged?.Invoke(this, new(nameof(Before)));
+        PropertyChanged?.Invoke(this, new(nameof(Spacing)));
         return true;
     }
 

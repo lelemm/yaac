@@ -7,7 +7,7 @@
     <Style x:Key="TranscriptContainer" TargetType="ListBoxItem">
       <Setter Property="HorizontalContentAlignment" Value="Stretch" />
       <Setter Property="Focusable" Value="False" />
-      <Setter Property="Margin" Value="{Binding Before}" />
+      <Setter Property="Margin" Value="{Binding Spacing}" />
       <Setter Property="Padding" Value="{DynamicResource Design.row.gap.horizontal}" />
       <Setter Property="Template">
         <Setter.Value>
@@ -36,7 +36,7 @@
             SizeChanged="TimelineSizeChanged" AutomationProperties.Name="Message timeline" />
     <ListBox x:Name="Rows" Grid.Column="1" IsTabStop="False" FocusVisualStyle="{x:Null}"
              Style="{StaticResource YaacVerticalList}"
-             Background="Transparent" BorderThickness="0" Padding="0,10,28,16"
+             Background="Transparent" BorderThickness="0" Padding="0"
              ItemContainerStyle="{StaticResource TranscriptContainer}"
              ScrollViewer.HorizontalScrollBarVisibility="Disabled"
              ScrollViewer.VerticalScrollBarVisibility="Visible"
