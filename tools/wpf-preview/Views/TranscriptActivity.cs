@@ -268,8 +268,16 @@ internal sealed class TranscriptActivity : StackPanel
                 if (name.Length > 0 && text.StartsWith(name, StringComparison.Ordinal))
                 {
                     label.Inlines.Clear();
+                    if (lines.Length == 0 && i == 0 && data.Value("heading").OptionalText() is { } heading)
+                        label.Inlines.Add(new Run(heading + " ") { Foreground = TranscriptColors.Muted });
                     label.Inlines.Add(PeerLink(name, peer));
                     label.Inlines.Add(new Run(text[name.Length..]));
+                    if (lines.Length == 0)
+                    {
+                        var metadata = new[] { peer.Value("provider").OptionalText(), peer.Value("machine").OptionalText() };
+                        foreach (var value in metadata.OfType<string>())
+                            label.Inlines.Add(new Run(" · " + value) { Foreground = TranscriptColors.Muted });
+                    }
                 }
                 peers.Children.Add(label);
                 AddLabel(peers, peer.Value("detail").Text(), TranscriptColors.Muted);
@@ -287,7 +295,7 @@ internal sealed class TranscriptActivity : StackPanel
             }
         }
         message.Show(data.Value("message").Text(), "markdown", data.Value("messageBlocks"));
-        receipt.Text = compact.Value("receipt").OptionalText() ?? data.Value("receipt").Text();
+        receipt.Text = data.Value("receipt").OptionalText() ?? compact.Value("receipt").Text();
         receipt.Foreground = tone;
         receipt.Visibility = receipt.Text.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
         var resultText = data.Value("result").Text();

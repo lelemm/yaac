@@ -53,6 +53,9 @@ public partial class MainWindow
                 if (automation.StartsWith("sheet.", StringComparison.Ordinal)) id = cell = automation;
                 if (cell != null)
                 {
+                    // Production templates also have live ids. Only fixture ids belong
+                    // to a sheet, including the named parts below each fixture cell.
+                    if (!automation.StartsWith("sheet.", StringComparison.Ordinal)) id = null;
                     if (automation.StartsWith("part.", StringComparison.Ordinal)) id = cell + automation[4..];
                     else if (element is ScrollGrip) id = cell + ".thumb";
                     else if (element.Name == "HeaderAction") id = cell + ".retry";

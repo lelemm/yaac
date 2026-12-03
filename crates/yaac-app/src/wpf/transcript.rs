@@ -23,6 +23,7 @@ fn peer_action(app: &YaacApp, peer_data: &MeshPeer, gone: bool) -> Value {
         peer_key.is_some() && !gone,
     );
     action["machine"] = json!(peer_data.target_name);
+    action["provider"] = json!(peer_data.provider);
     action["logo"] = json!(peer_key.as_ref().and_then(|key| app.client.state.provider_of(key))
         .and_then(|p| crate::logos::for_kind(p.kind.as_str())).map(|(logo, _)| crate::logos::source(logo).0));
     action
@@ -428,7 +429,7 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
         _ => json!({ "kind": "activity", "mark": "•", "lead": item.kind() }),
     };
     if row["kind"] == "call" && let Some(mesh) = activity::mesh_line(&app.client.state, map, item) {
-        let glyph = if mesh.failed { "failed" } else { match mesh.mark {
+        let glyph = if mesh.failed { "failed" } else if item.status == ItemStatus::InProgress { "spinner" } else { match mesh.mark {
             activity::LineMark::Sent => "mesh-out", activity::LineMark::Received => "mesh-in", _ => "",
         }};
         row["compactLine"] = compact_line(mesh.text, mesh.link, glyph, Vec::new(), mesh.receipt, &row["pills"][0]);
