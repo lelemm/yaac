@@ -32,9 +32,7 @@ internal static class FlatMenuNavigation
         if (e.Handled || Keyboard.Modifiers != ModifierKeys.None || !Flat(menu)) return;
         if (e.Key == Key.Escape)
         {
-            var target = menu.PlacementTarget as FrameworkElement;
-            while (target is { Focusable: false })
-                target = VisualTreeHelper.GetParent(target) as FrameworkElement;
+            var target = EscapeTarget(menu.PlacementTarget as FrameworkElement);
             e.Handled = true;
             menu.IsOpen = false;
             // WPF restores the previous keyboard focus during close. A pointer-opened
@@ -42,7 +40,7 @@ internal static class FlatMenuNavigation
             if (target != null)
                 target.Dispatcher.BeginInvoke(DispatcherPriority.Input, new Action(() =>
                 {
-                    if (!menu.IsOpen && target.IsVisible && target.IsEnabled) target.Focus();
+                    if (!menu.IsOpen && CanFocus(target)) target.Focus();
                 }));
             return;
         }
@@ -78,6 +76,42 @@ internal static class FlatMenuNavigation
             _ => (index + 1) % items.Length,
         };
         Focus(items[next]);
+    }
+
+    private static FrameworkElement? EscapeTarget(FrameworkElement? anchor)
+    {
+        if (anchor is null || CanFocus(anchor))
+            return anchor;
+
+        // Dock rows place the popup on their outer surface. The row's native
+        // keyboard target is the action inside that surface.
+        if (FirstTabStop(anchor) is { } child)
+            return child;
+        for (var parent = VisualTreeHelper.GetParent(anchor); parent is not null; parent = VisualTreeHelper.GetParent(parent))
+            if (parent is FrameworkElement element && CanFocus(element))
+                return element;
+        return null;
+    }
+
+    private static bool CanFocus(FrameworkElement element) =>
+        element.IsVisible && element.IsEnabled && element.Focusable;
+
+    private static FrameworkElement? FirstTabStop(DependencyObject parent)
+    {
+        for (var index = 0; index < VisualTreeHelper.GetChildrenCount(parent); index++)
+        {
+            var child = VisualTreeHelper.GetChild(parent, index);
+            if (child is FrameworkElement element)
+            {
+                if (!element.IsVisible || !element.IsEnabled)
+                    continue;
+                if (element.Focusable && KeyboardNavigation.GetIsTabStop(element))
+                    return element;
+            }
+            if (FirstTabStop(child) is { } nested)
+                return nested;
+        }
+        return null;
     }
 
     internal static MenuItem? InitialItem(ContextMenu menu)
