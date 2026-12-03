@@ -157,39 +157,50 @@ public partial class SidebarView
         var providers = UsageMeter.Providers(usageData)
             .OrderByDescending(item => UsageMeter.Used(item.Bar)).ToArray();
 
+        double pad = UsageMeter.Metric("pad", "space.xs");
+        StatusIndicators.Margin = new Thickness(pad, 0, pad, 0);
         StatusIndicators.Children.Clear();
-        foreach (var (account, bar) in providers)
-            StatusIndicators.Children.Add(UsageMeter.StatusBar(account, bar, false));
         AddHubMark();
-        var counts = ChromeCaption(statusData.Text("counts"));
-        StatusIndicators.Children.Add(counts);
+        double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton);
 
-        double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton) - InteractionSurface.Metric("space.l");
-        if (MeasureWidth(StatusIndicators) <= available) return;
-        StatusIndicators.Children.Remove(counts);
-        for (int i = providers.Length - 1; i > 0 && MeasureWidth(StatusIndicators) > available; i--)
-            StatusIndicators.Children.RemoveAt(i);
-        if (providers.Length > 0 && MeasureWidth(StatusIndicators) > available)
+        for (int i = 0; i < providers.Length; i++)
         {
-            var tightest = providers[0];
-            StatusIndicators.Children.RemoveAt(0);
-            StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(tightest.Account, tightest.Bar, compact: false, showText: false));
-            if (MeasureWidth(StatusIndicators) > available)
+            var (account, bar) = providers[i];
+            StatusIndicators.Children.Insert(i, UsageMeter.StatusBar(account, bar, false, showText: i == 0));
+            if (MeasureWidth(StatusIndicators) <= available) continue;
+            StatusIndicators.Children.RemoveAt(i);
+            if (i == 0 && bar.Flag("near"))
             {
-                StatusIndicators.Children.RemoveAt(0);
-                StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(tightest.Account, tightest.Bar, compact: true));
+                StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(account, bar, false, showText: false));
+                if (MeasureWidth(StatusIndicators) > available) StatusIndicators.Children.RemoveAt(0);
             }
+            return;
         }
+
+        var counts = new StackPanel { Orientation = Orientation.Horizontal };
+        foreach (string count in statusData.Text("counts").Split(' ', StringSplitOptions.RemoveEmptyEntries))
+        {
+            var label = ChromeCaption(count);
+            label.Margin = new Thickness(UsageMeter.Metric("glyphGap", "space.xs"), 0, 0, 0);
+            counts.Children.Add(label);
+        }
+        StatusIndicators.Children.Add(counts);
+        if (MeasureWidth(StatusIndicators) > available)
+            StatusIndicators.Children.Remove(counts);
     }
 
-    private void AddHubMark() => StatusIndicators.Children.Add(new IconGlyph
+    private void AddHubMark()
     {
-        Symbol = statusData.Flag("reachable") ? "connected" : "disconnected",
-        Foreground = Palette.Brush("YaacMuted"),
-        FontSize = InteractionSurface.Metric("type.caption.size"),
-        Width = InteractionSurface.Metric("type.caption.size"),
-        Margin = new Thickness(0, 0, 4, 0),
-    });
+        bool reachable = statusData.Flag("reachable");
+        double size = UsageMeter.Metric("glyph", "type.caption.size");
+        StatusIndicators.Children.Add(new IconGlyph
+        {
+            Symbol = reachable ? "connected" : "disconnected",
+            Foreground = Palette.Brush(reachable ? "YaacMuted" : "YaacFailure"),
+            FontSize = size,
+            Width = size,
+        });
+    }
 
     internal void OnStatus(object sender, RoutedEventArgs e)
     {

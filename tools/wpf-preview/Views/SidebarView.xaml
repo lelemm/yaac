@@ -477,7 +477,7 @@
       </Button>
       <Button x:Name="StatusButton" DockPanel.Dock="Right" AutomationProperties.Name="Usage and hub"
               ToolTip="Usage and hub" Style="{StaticResource YaacQuietButton}" Padding="0" Click="OnStatus">
-        <StackPanel x:Name="StatusIndicators" Orientation="Horizontal" Margin="0,0,12,0" />
+        <StackPanel x:Name="StatusIndicators" Orientation="Horizontal" />
       </Button>
     </DockPanel>
   </Grid>
