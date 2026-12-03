@@ -389,12 +389,7 @@ internal sealed class TranscriptActivity : StackPanel
     private Inline PeerLink(string name, JsonElement action)
     {
         if (!action.Value("enabled").Flag()) return new Run(name);
-        var link = new Hyperlink(new Run(name)) { Foreground = TranscriptColors.Text };
-        void Decorate() => link.TextDecorations = link.IsMouseOver || link.IsKeyboardFocusWithin ? TextDecorations.Underline : null;
-        Decorate();
-        link.MouseEnter += (_, _) => Decorate();
-        link.MouseLeave += (_, _) => Decorate();
-        link.IsKeyboardFocusWithinChanged += (_, _) => Decorate();
+        var link = new Hyperlink(new Run(name)) { Style = (Style)FindResource("YaacInlineLink") };
         link.Click += (_, e) => { open(action); e.Handled = true; };
         AutomationProperties.SetName(link, name);
         return link;

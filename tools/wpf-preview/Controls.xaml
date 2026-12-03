@@ -154,6 +154,19 @@
     <Setter Property="Foreground" Value="{DynamicResource YaacLink}" />
   </Style>
 
+  <Style x:Key="YaacInlineLink" TargetType="Hyperlink">
+    <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+    <Setter Property="TextDecorations" Value="{x:Null}" />
+    <Style.Triggers>
+      <Trigger Property="IsMouseOver" Value="True">
+        <Setter Property="TextDecorations" Value="Underline" />
+      </Trigger>
+      <Trigger Property="IsKeyboardFocusWithin" Value="True">
+        <Setter Property="TextDecorations" Value="Underline" />
+      </Trigger>
+    </Style.Triggers>
+  </Style>
+
   <Style x:Key="YaacNavigationItem" TargetType="ListBoxItem">
     <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
     <Setter Property="Background" Value="Transparent" />

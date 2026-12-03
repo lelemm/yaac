@@ -66,20 +66,23 @@ public partial class MainWindow
             {
                 var id = Text(entry, "id");
                 var label = Text(entry, "label");
-                if (id.Length == 0)
+                var part = new TextBlock
                 {
-                    HeaderLinks.Children.Add(new TextBlock
-                    {
-                        Text = label, FontSize = Metric("type.caption.size"), Margin = new Thickness(0, 0, Metric("space.xs"), 0),
-                        VerticalAlignment = VerticalAlignment.Center, Foreground = Palette.Brush("YaacMuted"),
-                    });
-                }
+                    LineStackingStrategy = LineStackingStrategy.BlockLineHeight,
+                    Margin = new Thickness(HeaderLinks.Children.Count == 0 ? 0 : Metric("space.xs"), 0, 0, 0),
+                };
+                part.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+                part.SetResourceReference(TextBlock.LineHeightProperty, "Design.type.caption.line");
+                part.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+                if (id.Length == 0) part.Text = label;
                 else
                 {
-                    var link = new Button { Content = label, Padding = new Thickness(3, 1, 3, 1), MinHeight = 21 };
+                    var link = new Hyperlink(new Run(label)) { Style = (Style)FindResource("YaacInlineLink") };
+                    AutomationProperties.SetName(link, label);
                     link.Click += (_, _) => Send("sidebar.open", new { id });
-                    HeaderLinks.Children.Add(link);
+                    part.Inlines.Add(link);
                 }
+                HeaderLinks.Children.Add(part);
             }
         }
         if (shell.TryGetProperty("banners", out var banners) && headerBanners != banners.GetRawText())
