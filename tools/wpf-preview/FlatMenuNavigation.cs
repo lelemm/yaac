@@ -4,79 +4,80 @@ using System.Windows.Automation.Provider;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Threading;
+using System.Windows.Media;
 
 namespace Yaac.WpfPreview;
 
 /// Keyboard navigation for a native ContextMenu whose actions are all on one level.
 internal static class FlatMenuNavigation
 {
-    internal static void Attach(ContextMenu menu, FrameworkElement trigger)
+    internal static void Register()
     {
-        var restoreTrigger = false;
-        menu.Opened += (_, _) =>
-        {
-            restoreTrigger = false;
-            if (InitialItem(menu) is { } initial)
-                Focus(initial);
-        };
-        menu.Closed += (_, _) =>
-        {
-            if (!restoreTrigger)
-                return;
-
-            restoreTrigger = false;
-            // ContextMenu restores its previous focus as it closes. Escape specifically
-            // returns to the trigger, which may differ after a pointer-opened menu.
-            trigger.Dispatcher.BeginInvoke(DispatcherPriority.Input, new Action(() =>
+        EventManager.RegisterClassHandler(typeof(ContextMenu), ContextMenu.OpenedEvent,
+            new RoutedEventHandler((sender, _) =>
             {
-                if (!menu.IsOpen && trigger.IsVisible && trigger.IsEnabled && trigger.Focusable)
-                    trigger.Focus();
+                var menu = (ContextMenu)sender;
+                if (Flat(menu) && InitialItem(menu) is { } initial) Focus(initial);
             }));
-        };
-        menu.PreviewKeyDown += (_, e) =>
+        EventManager.RegisterClassHandler(typeof(ContextMenu), Keyboard.PreviewKeyDownEvent,
+            new KeyEventHandler(Navigate));
+    }
+
+    private static bool Flat(ContextMenu menu) =>
+        !menu.Items.OfType<MenuItem>().Any(item => item.IsVisible && item.HasItems);
+
+    private static void Navigate(object sender, KeyEventArgs e)
+    {
+        var menu = (ContextMenu)sender;
+        if (e.Handled || Keyboard.Modifiers != ModifierKeys.None || !Flat(menu)) return;
+        if (e.Key == Key.Escape)
         {
-            if (Keyboard.Modifiers != ModifierKeys.None)
-                return;
-            if (e.Key == Key.Escape)
+            var target = menu.PlacementTarget as FrameworkElement;
+            while (target is { Focusable: false })
+                target = VisualTreeHelper.GetParent(target) as FrameworkElement;
+            e.Handled = true;
+            menu.IsOpen = false;
+            // WPF restores the previous keyboard focus during close. A pointer-opened
+            // menu may have a different opener, so finish restoration after that pass.
+            if (target != null)
+                target.Dispatcher.BeginInvoke(DispatcherPriority.Input, new Action(() =>
+                {
+                    if (!menu.IsOpen && target.IsVisible && target.IsEnabled) target.Focus();
+                }));
+            return;
+        }
+        if (e.Key is not (Key.Up or Key.Down or Key.Home or Key.End or Key.Enter or Key.Space))
+            return;
+
+        var items = Choices(menu);
+        if (items.Length == 0)
+            return;
+        var index = Array.FindIndex(items, item => item.IsKeyboardFocusWithin);
+        if (index < 0 && FocusManager.GetFocusedElement(menu) is MenuItem focused)
+            index = Array.IndexOf(items, focused);
+        if (e.Key is Key.Enter or Key.Space)
+        {
+            var choice = index >= 0 ? items[index] : InitialItem(items);
+            if (new MenuItemAutomationPeer(choice).GetPattern(PatternInterface.Invoke) is IInvokeProvider invoke)
             {
                 e.Handled = true;
-                restoreTrigger = true;
-                menu.IsOpen = false;
-                return;
+                // Use WPF's own invocation path, including commands, check state and
+                // StaysOpenOnClick. Raising Click directly skips those steps.
+                if (!e.IsRepeat)
+                    invoke.Invoke();
             }
-            if (e.Key is not (Key.Up or Key.Down or Key.Home or Key.End or Key.Enter or Key.Space))
-                return;
+            return;
+        }
 
-            var items = Choices(menu);
-            if (items.Length == 0)
-                return;
-            var index = Array.FindIndex(items, item => item.IsKeyboardFocusWithin);
-            if (index < 0 && FocusManager.GetFocusedElement(menu) is MenuItem focused)
-                index = Array.IndexOf(items, focused);
-            if (e.Key is Key.Enter or Key.Space)
-            {
-                var choice = index >= 0 ? items[index] : InitialItem(items);
-                if (new MenuItemAutomationPeer(choice).GetPattern(PatternInterface.Invoke) is IInvokeProvider invoke)
-                {
-                    e.Handled = true;
-                    // Use WPF's own invocation path, including commands, check state and
-                    // StaysOpenOnClick. Raising Click directly skips those steps.
-                    if (!e.IsRepeat)
-                        invoke.Invoke();
-                }
-                return;
-            }
-
-            e.Handled = true;
-            var next = e.Key switch
-            {
-                Key.Home => 0,
-                Key.End => items.Length - 1,
-                Key.Up => index < 0 ? items.Length - 1 : (index + items.Length - 1) % items.Length,
-                _ => (index + 1) % items.Length,
-            };
-            Focus(items[next]);
+        e.Handled = true;
+        var next = e.Key switch
+        {
+            Key.Home => 0,
+            Key.End => items.Length - 1,
+            Key.Up => index < 0 ? items.Length - 1 : (index + items.Length - 1) % items.Length,
+            _ => (index + 1) % items.Length,
         };
+        Focus(items[next]);
     }
 
     internal static MenuItem? InitialItem(ContextMenu menu)

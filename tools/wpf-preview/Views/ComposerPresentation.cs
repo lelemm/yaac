@@ -357,8 +357,7 @@ public partial class ComposerView
         if (menu is null)
         {
             var inDraftHeader = draftSelectorsInHeader && button.Parent == ProjectActions;
-            button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: !inDraftHeader,
-                flatKeyboardNavigation: true);
+            button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: !inDraftHeader);
             if (button.Option?.Id == "model")
             {
                 menu.SetResourceReference(WidthProperty, "Design.menu.width");

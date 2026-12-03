@@ -19,6 +19,7 @@ public partial class App : Application
         RenderOptions.ProcessRenderMode = RenderMode.SoftwareOnly;
         base.OnStartup(args);
         DesignResources.Initialize();
+        FlatMenuNavigation.Register();
         YaacFonts.Initialize();
 
         string? Option(string name)
