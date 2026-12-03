@@ -135,6 +135,8 @@ public partial class TranscriptView : UserControl
         Rows.Padding = new Thickness(0, 0, rightPadding, InteractionSurface.Metric("space.panelInset"));
     }
 
+    private string jumpKey = "";
+
     public void Render(JsonElement view)
     {
         var nextId = view.Value("threadId").Text();
@@ -170,6 +172,7 @@ public partial class TranscriptView : UserControl
             follow = pin.Bottom;
         }
 
+        jumpKey = view.Value("jumpKey").Text();
         historyAway = view.Value("historyAway").Flag();
         var pageData = view.Value("page");
         var pageChanged = !TranscriptJson.Same(page, pageData);
@@ -682,7 +685,8 @@ public partial class TranscriptView : UserControl
     private void UpdateLatest()
     {
         var fresh = Math.Max(0, messages - seen);
-        Latest.Content = historyAway ? "Latest messages" : fresh switch { 0 => "Jump to bottom", 1 => "1 new message", _ => $"{fresh} new messages" };
+        var jumpLabel = historyAway ? "Latest messages" : fresh switch { 0 => "Jump to bottom", 1 => "1 new message", _ => $"{fresh} new messages" };
+        Latest.Content = jumpKey.Length == 0 ? jumpLabel : $"{jumpLabel} ({jumpKey})";
         Latest.Visibility = historyAway || !follow && items.Count > 0 && !AtBottom() ? Visibility.Visible : Visibility.Collapsed;
     }
 

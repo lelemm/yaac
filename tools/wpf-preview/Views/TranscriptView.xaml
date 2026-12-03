@@ -1,7 +1,7 @@
 <UserControl x:Class="Yaac.WpfPreview.Views.TranscriptView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:local="clr-namespace:Yaac.WpfPreview.Views"
+             xmlns:local="clr-namespace:Yaac.WpfPreview.Views" xmlns:ux="clr-namespace:Yaac.WpfPreview"
              Focusable="False" UseLayoutRounding="True">
   <UserControl.Resources>
     <Style x:Key="TranscriptContainer" TargetType="ListBoxItem">
@@ -61,8 +61,24 @@
     <TextBlock x:Name="Empty" Grid.Column="1" Margin="16,24,44,0"
                HorizontalAlignment="Center" VerticalAlignment="Top" TextWrapping="Wrap"
                Foreground="{DynamicResource YaacMuted}" IsHitTestVisible="False" />
-    <Button x:Name="Latest" Grid.Column="1" Content="Jump to bottom"
-            HorizontalAlignment="Center" VerticalAlignment="Bottom" Padding="12,5"
-            Margin="0,0,28,9" Visibility="Collapsed" Click="LatestClicked" />
+    <Button x:Name="Latest" Grid.ColumnSpan="2" Content="Jump to bottom" Style="{StaticResource YaacQuietButton}"
+            Background="{DynamicResource YaacRaised}" HorizontalAlignment="Center" VerticalAlignment="Bottom"
+            Padding="{DynamicResource Design.control.padX.horizontal}" FontSize="{DynamicResource Design.type.caption.size}"
+            Height="{DynamicResource Design.control.heightSmall}" Margin="{DynamicResource Design.space.m.bottom}"
+            Visibility="Collapsed" Click="LatestClicked">
+      <Button.Template>
+        <ControlTemplate TargetType="Button">
+          <ux:InteractionSurface Background="{TemplateBinding Background}" CornerRadius="{DynamicResource Design.radius.modal.corners}"
+                                 Down="{TemplateBinding IsPressed}" Focused="{TemplateBinding IsKeyboardFocused}"
+                                 Padding="{TemplateBinding Padding}">
+            <ux:InteractionSurface.Effect>
+              <DropShadowEffect Color="Black" Direction="270" BlurRadius="{DynamicResource Design.depth.menu.blur}"
+                                ShadowDepth="{DynamicResource Design.depth.menu.y}" Opacity="{DynamicResource Design.depth.menu.opacity}"/>
+            </ux:InteractionSurface.Effect>
+            <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/>
+          </ux:InteractionSurface>
+        </ControlTemplate>
+      </Button.Template>
+    </Button>
   </Grid>
 </UserControl>

@@ -811,6 +811,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
         json!({ "id": p.item_id, "title": p.title, "stamp": stamp })
     }).collect::<Vec<_>>());
     json!({ "threadId": key.address(), "rows": rows, "loading": transcript.is_some_and(|t| !t.is_loaded()),
+        "jumpKey": app.ui.bindings.label(yaac_core::commands::Cmd::JumpToBottom),
         "page": page, "prompts": prompts, "historyAway": transcript.is_some_and(|t| t.history_away),
         "emptyText": "No messages yet", "focusId": focus, "focusToken": focus,
         "anchor": anchor, "anchorToken": anchor_token })
