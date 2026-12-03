@@ -3,6 +3,7 @@ using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Media3D;
+using System.Windows.Threading;
 
 namespace Yaac.WpfPreview;
 
@@ -96,6 +97,13 @@ public sealed class WindowFlyoutLayer : Panel
 
     private void OwnerDeactivated(object? sender, EventArgs e)
     {
-        while (Top is { } top) Hide(top, false);
+        // Let WPF finish the window's focus transfer before removing a focused
+        // menu item. Removing it inside Deactivated can restore this HWND's focus.
+        Dispatcher.BeginInvoke(DispatcherPriority.Input, new Action(() =>
+        {
+            if (!ReferenceEquals(owner, sender)) return;
+            if (IsKeyboardFocusWithin) Keyboard.ClearFocus();
+            while (Top is { } top) Hide(top, false);
+        }));
     }
 }
