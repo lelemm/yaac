@@ -243,7 +243,7 @@ public partial class MainWindow
         // Measure the text before rotating it. The available width of the rail is only 48 DIP,
         // but after rotation it limits the text's line height, not the length of the name.
         label.Width = Math.Min(label.MaxWidth, measured.Width);
-        heading.Height = Math.Max(heading.MinHeight, label.Width + heading.Padding.Top + heading.Padding.Bottom);
+        heading.Height = Math.Max(heading.MinHeight, Math.Ceiling(label.Width + heading.Padding.Top + heading.Padding.Bottom));
     }
 
     private Button CreateRailButton(SidebarItem row)
