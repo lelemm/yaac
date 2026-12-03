@@ -12,6 +12,15 @@ namespace Yaac.WpfPreview;
 public partial class MainWindow
 {
     private UIElement? commanderPreviousFocus;
+    private sealed record CommanderPick(ulong Request, string Id, UIElement? Source, string ThreadId, string ComposerKey);
+    private CommanderPick? commanderPendingPick;
+    private ulong commanderRequest;
+    private bool commanderOpening;
+    private bool commanderChangingPage;
+    private string renderedTranscriptThread = "";
+    private string renderedComposerKey = "";
+    private string commanderSourceThread = "";
+    private string commanderSourceComposer = "";
     private bool renderingCommander;
     private string? commanderStep;
     private string commanderRenderedQuery = "";
@@ -62,11 +71,22 @@ public partial class MainWindow
     {
         if (CommanderOverlay.IsVisible)
         {
-            Send("commander.close");
+            ChangeCommanderPage("commander.close");
             return;
         }
+        if (commanderOpening || commanderPendingPick is not null)
+            return;
+        commanderOpening = true;
+        CaptureCommanderSource();
         var approval = TranscriptPane.FocusedApproval;
         Send("commander.open", new { card = approval?.ActionId, threadId = approval?.ThreadId });
+    }
+
+    private void CaptureCommanderSource()
+    {
+        commanderPreviousFocus = Keyboard.FocusedElement as UIElement;
+        commanderSourceThread = renderedTranscriptThread;
+        commanderSourceComposer = renderedComposerKey;
     }
 
     private void RenderCommander(JsonElement data)
@@ -76,6 +96,7 @@ public partial class MainWindow
             if (CommanderOverlay.IsVisible)
             {
                 CommanderOverlay.Visibility = Visibility.Collapsed;
+                commanderChangingPage = false;
                 if (commanderPreviousFocus is { IsVisible: true, IsEnabled: true } previousFocus)
                     previousFocus.Focus();
                 commanderPreviousFocus = null;
@@ -90,12 +111,15 @@ public partial class MainWindow
         {
             if (opening)
             {
-                commanderPreviousFocus = Keyboard.FocusedElement as UIElement;
+                if (!commanderOpening)
+                    CaptureCommanderSource();
+                commanderOpening = false;
                 AgentsPane.DismissFloatingCard();
                 CommanderOverlay.Visibility = Visibility.Visible;
             }
             if (opening || commanderStep != step)
             {
+                commanderChangingPage = false;
                 commanderStep = step;
                 CommanderQuery.Text = query;
                 CommanderQuery.CaretIndex = query.Length;
@@ -142,22 +166,27 @@ public partial class MainWindow
 
     private void CommanderOutsideClicked(object sender, MouseButtonEventArgs e)
     {
-        Send("commander.close");
+        ChangeCommanderPage("commander.close");
         e.Handled = true;
     }
 
     private void CommanderKeyDown(object sender, KeyEventArgs e)
     {
+        if (e.IsRepeat && e.Key is Key.Escape or Key.Enter)
+        {
+            e.Handled = true;
+            return;
+        }
         switch (e.Key)
         {
             case Key.Escape:
-                Send("commander.close");
+                ChangeCommanderPage(string.IsNullOrEmpty(commanderStep) ? "commander.close" : "commander.back");
                 break;
             case Key.Enter:
                 PickCommand();
                 break;
             case Key.Back when CommanderQuery.Text.Length == 0 && !string.IsNullOrEmpty(commanderStep):
-                Send("commander.back");
+                ChangeCommanderPage("commander.back");
                 break;
             case Key.Down:
             case Key.Up:
@@ -193,11 +222,52 @@ public partial class MainWindow
         }
     }
 
+    private void ChangeCommanderPage(string command)
+    {
+        if (commanderChangingPage || commanderPendingPick is not null)
+            return;
+        commanderChangingPage = true;
+        Send(command);
+    }
+
     private void PickCommand()
     {
-        if (CommanderRows.SelectedItem is ListBoxItem { IsEnabled: true, Tag: string id }
-            && CommanderQuery.Text == commanderRenderedQuery)
-            Send("commander.pick", new { id, query = commanderRenderedQuery });
+        if (commanderChangingPage || commanderPendingPick is not null
+            || CommanderRows.SelectedItem is not ListBoxItem { IsEnabled: true, Tag: string id }
+            || CommanderQuery.Text != commanderRenderedQuery)
+            return;
+        var pick = new CommanderPick(++commanderRequest, id, commanderPreviousFocus, commanderSourceThread, commanderSourceComposer);
+        commanderPendingPick = pick;
+        Send("commander.pick", new { id, request = pick.Request, query = commanderRenderedQuery,
+            step = commanderStep ?? "", threadId = pick.ThreadId });
+    }
+
+    private void ApplyCommanderReply(JsonElement reply)
+    {
+        var serial = reply.Value("request");
+        if (commanderPendingPick is not { } pick || serial.ValueKind != JsonValueKind.Number
+            || !serial.TryGetUInt64(out var request) || request != pick.Request)
+            return;
+        commanderPendingPick = null;
+        if (CommanderOverlay.IsVisible || Text(reply, "action") != pick.Id
+            || renderedTranscriptThread != pick.ThreadId || renderedComposerKey != pick.ComposerKey)
+            return;
+
+        switch (pick.Id)
+        {
+            case "prev-message" when !settingsOpen:
+                TranscriptPane.NavigatePrompt(-1);
+                break;
+            case "next-message" when !settingsOpen:
+                TranscriptPane.NavigatePrompt(1);
+                break;
+            case "copy-selection" when pick.Source is { IsVisible: true, IsEnabled: true } source:
+                // Route Copy as Ctrl+C would, through the original text element and its
+                // transcript selection handler, even after the overlay took keyboard focus.
+                if (ApplicationCommands.Copy.CanExecute(null, source))
+                    ApplicationCommands.Copy.Execute(null, source);
+                break;
+        }
     }
 
     private void RenderDialog(JsonElement data)
