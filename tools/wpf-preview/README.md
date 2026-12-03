@@ -51,8 +51,9 @@ With a matching Windows controller next to the preview, for example:
 ```
 
 Use `light` for the paired capture. Scene 08 opens the model selector, 28 and 131 open the
-related-agents card. To open another available composer selector pass `--capture-menu effort`,
-`--capture-menu mode` or `--capture-menu agents`. In pipe mode the launching process supplies the
+related-agents card. Scenes 02h and 132h show hovered and focused rows in the live templates.
+Use `--capture-menu effort`, `mode` or `agents` to open an available composer selector.
+In a draft, `--capture-menu project` opens the project selector in the header caption. In pipe mode the launching process supplies the
 same scene to `yaac --wpf-controller <id> <theme>`. Capture mode realizes the window for text,
 virtualized lists, popups and asynchronous file/terminal frames. Application dialogs are rendered on the scrim inside the main window. Native popup placement
 is constrained by the actual monitor.

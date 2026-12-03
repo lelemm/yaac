@@ -226,7 +226,7 @@ public partial class MainWindow
             dialog.SetResourceReference(MaxWidthProperty, id is "mode" or "ultrafast" or "delete" or "archive" or "quit"
                 ? "Design.depth.dialogConfirm" : "Design.depth.dialogForm");
             var content = new DockPanel();
-            
+
             var buttons = new StackPanel { Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Left };
             buttons.SetResourceReference(MarginProperty, "Design.depth.dialogActionsGap.top");
             DockPanel.SetDock(buttons, Dock.Bottom);
