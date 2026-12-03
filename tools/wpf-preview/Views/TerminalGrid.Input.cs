@@ -49,7 +49,8 @@ internal sealed partial class TerminalGrid
             var mods = Modifiers();
             if (preedit.Length > 0 || key == Key.ImeProcessed) return;
             RestartBlink();
-            if (mods == 5 && key == Key.F) Find?.Invoke();
+            if ((mods == 0 && key == Key.Apps) || (mods == 1 && key == Key.F10)) OpenGridMenu(null);
+            else if (mods == 5 && key == Key.F) Find?.Invoke();
             else
             {
                 bool special = key is Key.Tab or Key.Return or Key.Escape or Key.Back or Key.Delete
@@ -77,24 +78,7 @@ internal sealed partial class TerminalGrid
             Focus();
             if (e.ChangedButton == MouseButton.Right && (!MouseReporting || (Modifiers() & 1) != 0))
             {
-                var menu = new ContextMenu();
-                if (Selection)
-                {
-                    Item("Copy", () => Command?.Invoke("copy", null));
-                    Item("Add to composer", () => Command?.Invoke("add", null));
-                    Item("Search for this", () => Command?.Invoke("searchSelection", null));
-                }
-                else Item("Paste", Paste);
-                Item("Clear", () => Command?.Invoke("clear", null));
-                Item("Search", () => Find?.Invoke());
-                if (Exited) Item("Restart", () => Command?.Invoke("restart", null));
-                menu.IsOpen = true;
-                void Item(string title, Action click)
-                {
-                    var item = new MenuItem { Header = title };
-                    item.Click += (_, _) => click();
-                    menu.Items.Add(item);
-                }
+                OpenGridMenu(e.GetPosition(this));
             }
             else
             {
@@ -123,6 +107,32 @@ internal sealed partial class TerminalGrid
             MouseAction("wheel", e.GetPosition(this), e.Delta > 0 ? "Up" : "Down", 0);
             e.Handled = true;
         };
+    }
+
+    private void OpenGridMenu(Point? pointer)
+    {
+        var menu = new FlatMenu(this, pointer) { MinWidth = 208 };
+        MenuAnchors.Surface(menu, "terminal.grid");
+        void Item(string id, string title, Action action, string shortcut = "")
+        {
+            var item = new MenuItem { Header = title, InputGestureText = shortcut };
+            MenuAnchors.Item(item, "terminal." + id);
+            item.Click += (_, _) => action();
+            menu.Items.Add(item);
+        }
+        if (Selection)
+        {
+            Item("copy", "Copy", () => Command?.Invoke("copy", null), "Ctrl+Shift+C");
+            Item("add", "Add to composer", () => Command?.Invoke("add", null));
+            Item("searchSelection", "Search for this", () => Command?.Invoke("searchSelection", null));
+        }
+        else Item("paste", "Paste", Paste, "Ctrl+Shift+V");
+        menu.Items.Add(new Separator());
+        Item("select.all", "Select all", () => Command?.Invoke("selectAll", null));
+        Item("search", "Search", () => Find?.Invoke(), "Ctrl+Shift+F");
+        Item("clear", "Clear", () => Command?.Invoke("clear", null));
+        if (Exited) Item("restart", "Restart", () => Command?.Invoke("restart", null));
+        menu.Open();
     }
 
     private (int Col, int Row, bool Right, string Button, int Mods)? lastMotion;

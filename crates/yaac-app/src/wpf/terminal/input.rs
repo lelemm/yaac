@@ -79,6 +79,10 @@ pub(super) fn handle(
             }
         }
         "terminal.focus" => term.focus(data["focused"] == true),
+        "terminal.selectAll" => {
+            term.select_all();
+            None
+        }
         "terminal.clear" => {
             term.clear();
             None
@@ -152,5 +156,25 @@ pub(super) fn handle(
             None
         }
         _ => None,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use serde_json::json;
+
+    #[test]
+    fn select_all_includes_scrollback_without_sending_input_to_the_pty() {
+        let term = yaac_term::Terminal::new(20, 2, || {});
+        term.feed(b"history line\r\nfirst visible\r\nlast visible");
+        let mut frame = yaac_term::Frame::default();
+        term.snapshot(&mut frame);
+        assert!(frame.selection.is_none());
+        assert_eq!(handle(&term, &frame, "terminal.selectAll", &Value::Null), None);
+        term.snapshot(&mut frame);
+        assert!(frame.selection.is_some());
+        assert_eq!(term.selection_text().unwrap().trim_end(), "history line\nfirst visible\nlast visible");
+        assert_eq!(handle(&term, &frame, "terminal.key", &json!({"key":"a","mods":4})), Some(vec![1]));
     }
 }

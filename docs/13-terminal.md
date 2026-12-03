@@ -273,7 +273,8 @@ identical in egui and WPF:
 - What is copied is clean: rows the terminal soft-wrapped are joined without a false newline,
   trailing spaces at line ends are trimmed, wide characters (CJK, emoji) are not doubled.
 - **Selecting**: drag; double click selects a word, triple click a line; Shift+click extends;
-  **Alt+drag** selects a block (columns).
+  **Alt+drag** selects a block (columns). **Select all** in the grid menu includes scrollback.
+  In WPF, the Apps key or Shift+F10 opens this menu from the grid. Ctrl+A stays with the shell.
 - **Programs that capture the mouse** (vim, tmux, htop): **Shift+drag** always selects in the
   terminal instead of sending the mouse to the program.
 
