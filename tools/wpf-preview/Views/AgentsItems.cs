@@ -103,6 +103,11 @@ internal sealed record AgentsData
     public string Target { get; init; } = "";
     public int Workers { get; init; }
     public int WorkersPriority { get; init; }
+    public int GitPriority { get; init; }
+    public int PrTailPriority { get; init; }
+    public string PrTail { get; init; } = "";
+    public int BranchMinChars { get; init; }
+    public string RelationLabel { get; init; } = "";
     public int ModelPriority { get; init; }
     public int TargetPriority { get; init; }
     public bool HasFlow => Flow.Length > 0;
@@ -220,6 +225,10 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Target = projection.Available ? projection.Meta("target").Text("name") : row.StringField("target"),
             Workers = projection.Available ? projection.Meta("workers").Number("count") : row.Number("workers"),
             WorkersPriority = projection.DropPriority("workers", 1),
+            GitPriority = projection.DropPriority("git", 0),
+            PrTailPriority = projection.DropPriority("prState", 0),
+            PrTail = projection.Meta("prState").Text("text"),
+            BranchMinChars = row.Number("branchMinChars"),
             ModelPriority = projection.DropPriority("model", 2),
             TargetPriority = projection.DropPriority("target", 3),
             Activity = row.StringField("activity"),

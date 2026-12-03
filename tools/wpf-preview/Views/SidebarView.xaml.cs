@@ -226,7 +226,8 @@ public partial class SidebarView : UserControl
     public void FocusSearch() => SearchBox.Focus();
 
     internal event Action? RailPrFlyoutChanged;
-    internal PullRequestBadge? RailPrBadge(ContentControl preview) => FindVisualChild<PullRequestBadge>(preview);
+    internal PullRequestBadge? RailPrBadge(ContentControl preview) =>
+        FindVisualChild<PullRequestBadge>(preview, badge => badge.IsFlyoutOpen);
 
     internal ContentControl CreateRailPreview()
     {
@@ -479,14 +480,14 @@ public partial class SidebarView : UserControl
             ApplyLayout(false);
     }
 
-    private static T? FindVisualChild<T>(DependencyObject parent) where T : DependencyObject
+    private static T? FindVisualChild<T>(DependencyObject parent, Predicate<T>? match = null) where T : DependencyObject
     {
         for (int i = 0; i < VisualTreeHelper.GetChildrenCount(parent); i++)
         {
             var child = VisualTreeHelper.GetChild(parent, i);
-            if (child is T match)
-                return match;
-            if (FindVisualChild<T>(child) is { } descendant)
+            if (child is T value && (match is null || match(value)))
+                return value;
+            if (FindVisualChild<T>(child, match) is { } descendant)
                 return descendant;
         }
         return null;

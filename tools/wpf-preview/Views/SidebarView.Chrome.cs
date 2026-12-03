@@ -165,7 +165,12 @@ public partial class SidebarView
         {
             var tightest = providers[0];
             StatusIndicators.Children.RemoveAt(0);
-            StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(tightest.Account, tightest.Bar, true));
+            StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(tightest.Account, tightest.Bar, compact: false, showText: false));
+            if (MeasureWidth(StatusIndicators) > available)
+            {
+                StatusIndicators.Children.RemoveAt(0);
+                StatusIndicators.Children.Insert(0, UsageMeter.StatusBar(tightest.Account, tightest.Bar, compact: true));
+            }
         }
     }
 

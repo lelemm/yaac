@@ -179,7 +179,7 @@
                 <preview:IconGlyph Symbol="people" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"/>
                 <TextBlock Text="{Binding State.Workers}" Style="{StaticResource SidebarQuietLabel}"/>
               </StackPanel>
-              <preview:OptionalMetadata TrimFirst="True" Gap="8" ClipToBounds="True">
+              <preview:OptionalMetadata TrimFirst="True" BranchMinChars="{Binding State.BranchMinChars}" Gap="8" ClipToBounds="True">
                 <DockPanel ClipToBounds="True" Visibility="{Binding State.HasBranch, Converter={StaticResource SidebarBooleanVisibility}}">
                   <preview:IconGlyph DockPanel.Dock="Left" Symbol="branch" Width="12" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"/>
                   <TextBlock Text="{Binding State.Branch}" ToolTip="{Binding State.Branch}" Style="{StaticResource SidebarQuietLabel}"/>
@@ -194,8 +194,11 @@
                   <TextBlock Text="{Binding State.Ahead}" ToolTip="Commits ahead" Style="{StaticResource SidebarOptionalLabel}" />
                   <TextBlock Text="{Binding State.Behind}" ToolTip="Commits behind" Style="{StaticResource SidebarOptionalLabel}" />
                 </StackPanel>
-                <local:PullRequestBadge FontWeight="Bold" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
+                <local:PullRequestBadge Part="Number" FontWeight="Bold" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
                                         preview:OptionalMetadata.DropPriority="{Binding State.PrPriority}"
+                                        Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" />
+                <local:PullRequestBadge Part="Tail" Tail="{Binding State.PrTail}" Badge="{Binding State.Badge}" ThreadId="{Binding Id}"
+                                        preview:OptionalMetadata.DropPriority="{Binding State.PrTailPriority}"
                                         Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" />
               </preview:OptionalMetadata>
             </DockPanel>
@@ -462,7 +465,7 @@
     <DockPanel x:Name="SidebarFooter" Grid.Row="5" Height="{DynamicResource Design.control.height}" LastChildFill="False"
                SizeChanged="OnFooterSizeChanged">
       <Button x:Name="SettingsButton" DockPanel.Dock="Left" AutomationProperties.Name="Settings"
-              ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}">
+              ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}" Padding="{DynamicResource Design.control.padX.horizontal}">
         <StackPanel Orientation="Horizontal">
           <preview:IconGlyph Symbol="gear" Width="16" Foreground="{DynamicResource YaacMuted}" Margin="0,0,8,0" />
           <TextBlock x:Name="SettingsLabel" Text="Settings" VerticalAlignment="Center" />

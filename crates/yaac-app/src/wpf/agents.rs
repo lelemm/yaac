@@ -31,7 +31,7 @@ fn row(app: &YaacApp, row: &AgentRow, now: i64) -> Value {
     let badge = link.and_then(|key| pull_requests::badge(&app.client.state, key));
     let actions = link.map_or_else(Vec::new, |key| sidebar_view::menu(app, key));
     json!({
-        "id": row_id(row), "projection": projection, "title": row.title, "canOpen": link.is_some(), "self": row.is_self, "provider": row.provider,
+        "id": row_id(row), "projection": projection, "branchMinChars": yaac_core::row_view::BRANCH_MIN_CHARS, "title": row.title, "canOpen": link.is_some(), "self": row.is_self, "provider": row.provider,
         "workers": row.key.as_ref().and_then(|key| app.client.state.summary(key)).map_or(0, |s| s.children),
         "model": row.model, "target": row.target, "origin": row.origin, "subagent": row.subagent,
         "lastAction": row.last_action, "activity": row.activity, "age": row.activity_age(now), "mark": sidebar_view::tone(row.display.mark),
@@ -123,6 +123,8 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
             },
         })
     });
+    let spawned_by = yaac_core::row_view::spawned_by(&panel);
+    let parent_id = spawned_by.key.as_ref().map(ThreadKey::address);
     let root = panel.root.as_ref().map(|(title, key)| json!({ "id": key.as_ref().map(ThreadKey::address), "title": title, "canOpen": key.is_some() }));
     let can_mark_read_card = card_groups.iter().flat_map(|(_, rows)| rows).any(|r| r.display.unseen && r.key.is_some());
     let card_groups: Vec<_> = card_groups.into_iter().map(|(label, rows)| {
@@ -134,6 +136,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
         "pillPosition": app.ui.pill_position,
         "canDock": !docked, "canUndock": docked, "canMarkRead": panel.all().chain(&panel.siblings).any(|r| r.display.unseen && r.key.is_some()),
         "groups": groups, "budget": budget, "root": root,
+        "spawnedBy": { "copy": spawned_by, "threadId": parent_id },
         "cardGroups": card_groups, "canMarkReadCard": can_mark_read_card,
         "capturePrMore": app.ui.pr_more_force.as_ref().map(ThreadKey::address),
         "siblings": agents::sibling_rows(&panel).into_iter().map(|r| row(app, r, now)).collect::<Vec<_>>(),

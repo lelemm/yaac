@@ -1,5 +1,7 @@
+using System.Globalization;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Media;
 
 namespace Yaac.WpfPreview;
 
@@ -18,8 +20,12 @@ public sealed class OptionalMetadata : Panel
     public static int GetDropPriority(DependencyObject item) => (int)item.GetValue(DropPriorityProperty);
     public int TrimIndex { get; set; } = -1;
     public double Gap { get; set; }
+    public static readonly DependencyProperty BranchMinCharsProperty = DependencyProperty.Register(nameof(BranchMinChars),
+        typeof(int), typeof(OptionalMetadata), new FrameworkPropertyMetadata(0, FrameworkPropertyMetadataOptions.AffectsMeasure));
+    public int BranchMinChars { get => (int)GetValue(BranchMinCharsProperty); set => SetValue(BranchMinCharsProperty, value); }
 
     private double[] measuredWidths = [];
+    private double branchMinWidth;
 
     protected override Size MeasureOverride(Size available)
     {
@@ -33,8 +39,9 @@ public sealed class OptionalMetadata : Panel
             if (child.DesiredSize.Width > 0) width += (width > 0 ? Gap : 0) + child.DesiredSize.Width;
             height = Math.Max(height, child.DesiredSize.Height);
         }
-        var fitted = Fit(available.Width);
         int trim = TrimFirst ? 0 : TrimIndex;
+        branchMinWidth = MeasureBranchMinimum(trim);
+        var fitted = Fit(available.Width);
         if (trim >= 0 && trim < fitted.Length && fitted[trim] < measuredWidths[trim])
             InternalChildren[trim].Measure(new Size(fitted[trim], available.Height));
         return new Size(Math.Min(width, available.Width), height);
@@ -43,18 +50,39 @@ public sealed class OptionalMetadata : Panel
     private double[] Fit(double available)
     {
         var widths = (double[])measuredWidths.Clone();
-        double total = widths.Sum() + Math.Max(0, widths.Count(w => w > 0) - 1) * Gap;
+        double total = TotalWidth(widths);
         foreach (int i in Enumerable.Range(0, widths.Length).Where(i => widths[i] > 0 && GetDropPriority(InternalChildren[i]) > 0)
                      .OrderByDescending(i => GetDropPriority(InternalChildren[i])))
         {
             if (total <= available) break;
-            total -= widths[i] + Gap;
             widths[i] = 0;
+            total = TotalWidth(widths);
         }
         int trim = TrimFirst ? 0 : TrimIndex;
         if (total > available && trim >= 0 && trim < widths.Length)
-            widths[trim] = Math.Max(0, widths[trim] - (total - available));
+        {
+            double remaining = widths[trim] - (total - available);
+            widths[trim] = remaining >= branchMinWidth ? remaining : 0;
+        }
         return widths;
+    }
+
+    private double TotalWidth(double[] widths) => widths.Sum() + Math.Max(0, widths.Count(w => w > 0) - 1) * Gap;
+
+    private double MeasureBranchMinimum(int index)
+    {
+        if (BranchMinChars <= 0 || index < 0 || index >= InternalChildren.Count || measuredWidths[index] <= 0 ||
+            InternalChildren[index] is not DockPanel branch ||
+            branch.Children.OfType<TextBlock>().LastOrDefault() is not { Text.Length: > 0 } label)
+            return 0;
+
+        var text = new StringInfo(label.Text);
+        if (text.LengthInTextElements <= BranchMinChars) return measuredWidths[index];
+        var prefix = text.SubstringByTextElements(0, BranchMinChars) + "…";
+        var typeface = new Typeface(label.FontFamily, label.FontStyle, label.FontWeight, label.FontStretch);
+        var formatted = new FormattedText(prefix, label.Language.GetSpecificCulture(), label.FlowDirection,
+            typeface, label.FontSize, label.Foreground, VisualTreeHelper.GetDpi(label).PixelsPerDip);
+        return Math.Min(measuredWidths[index], measuredWidths[index] - label.DesiredSize.Width + formatted.Width);
     }
 
     protected override Size ArrangeOverride(Size finalSize)
