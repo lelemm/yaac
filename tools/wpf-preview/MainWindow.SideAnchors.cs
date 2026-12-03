@@ -48,7 +48,7 @@ public partial class MainWindow
     private static TextBlock? SideCaptureText(FrameworkElement element, string id) => id switch
     {
         "sidebar.search" => FindNamedElement<TextBlock>(element, "SearchPlaceholder"),
-        "sidebar.bar.needs" => FindNamedElement<TextBlock>(element, "NeedsCount"),
+        "sidebar.bar.needs" => FindNamedElement<TextBlock>(element, "NeedsCount") ?? FindNamedElement<TextBlock>(element, "RailNeedsCount"),
         "sidebar.footer.settings" => FindNamedElement<TextBlock>(element, "SettingsLabel"),
         "sidebar.bar.new" or "agents.undock" or "agents.dock-button" => FindSideLabel(element),
         _ when id.StartsWith("sidebar.group.", StringComparison.Ordinal) =>

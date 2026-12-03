@@ -111,17 +111,23 @@ public partial class MainWindow
                             if (!first.IsEmpty)
                             {
                                 var ink = Bounds(label, first);
+                                if (id == "sidebar.bar.needs" && FindNamedElement<IconGlyph>(element, "") is { } mark)
+                                {
+                                    var symbol = mark.ContentStart.GetCharacterRect(LogicalDirection.Forward);
+                                    symbol.Union(mark.ContentEnd.GetCharacterRect(LogicalDirection.Backward));
+                                    if (!symbol.IsEmpty) ink.Union(Bounds(mark, symbol));
+                                }
                                 if (listRow) ink.Intersect(visible);
                                 if (!ink.IsEmpty) text = RectValues(ink);
                             }
                         }
                         bool action = element is ButtonBase or MenuItem or TextBoxBase or ListBoxItem
                             || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
-                            || id == "composer";
+                            || element == railPreview || id == "composer";
                         var hit = cell != null || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
-                            action && element.IsHitTestVisible ? RectValues(visible) : null;
+                            action && (element.IsHitTestVisible || !element.IsEnabled) ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.
-                        var visualBounds = element == ThreadTitle && text != null ? text : RectValues(listRow ? visible : rect);
+                        var visualBounds = element == ThreadTitle && text != null ? text : RectValues(cell == null ? visible : rect);
                         anchors[id] = new CaptureAnchor(visualBounds, hit, text);
                     }
                 }
