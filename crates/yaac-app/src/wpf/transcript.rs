@@ -215,8 +215,10 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
     let label = yaac_core::copies::answered_where(state, key, request, viewing)
         .map_or_else(|| label.clone(), |place| format!("{label}\n{place}"));
     let origin = (viewing != key).then(|| {
-        let header = yaac_core::copies::header(state, key);
-        json!({ "title": header.title, "detail": header.rest,
+        let origin = yaac_core::copies::origin(state, key);
+        let (span, _) = origin.link;
+        json!({ "heading": origin.text, "before": &origin.text[..span.start],
+            "title": &origin.text[span.clone()], "after": &origin.text[span.end..], "detail": "Open worker thread",
             "id": "openWorker", "label": "Open", "enabled": true })
     });
     json!({ "requestId": request.request_id,
@@ -649,12 +651,11 @@ impl Projection<'_> {
                 let Some(i) = t.item(&item) else { return };
                 let ItemBody::Request(request) = &i.body else { return };
                 let mut row = card(self.app, self.key, &worker, t, i, request);
-                let header = yaac_core::copies::header(state, &worker);
                 let id = yaac_core::copies::copy_id(&worker, &item);
                 row["id"] = json!(id);
                 row["actionId"] = json!(id);
                 row["taskPeer"] = sidebar_view::action("openWorker", "Open", true);
-                row["taskPeer"]["heading"] = json!(header.text());
+                row["taskPeer"]["heading"] = row["origin"]["heading"].clone();
                 self.rows.push(row);
             }
             Block::User { index } => match yaac_core::shell_block::block(self.transcript, index) {
@@ -1332,6 +1333,8 @@ mod tests {
         assert_eq!(row["taskPeer"]["label"], "Open");
         assert_eq!(row["requestId"], "r-index");
         assert_eq!(row["origin"]["title"], "index-rebuild");
+        assert_eq!(row["origin"]["before"], "From ");
+        assert_eq!(row["origin"]["after"], " · Claude on gpu-box");
         assert_eq!(row["origin"]["id"], "openWorker");
         assert_eq!(row["approvalMeta"]["cwd"], "/srv/search");
         assert_eq!(row["actions"][0]["id"], "approval:allow");

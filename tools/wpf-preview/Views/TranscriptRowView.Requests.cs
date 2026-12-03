@@ -3,6 +3,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Automation.Peers;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using System.Windows.Media;
 
 namespace Yaac.WpfPreview.Views;
@@ -125,20 +126,28 @@ public sealed partial class TranscriptRowView
     {
         taskHeader.Children.Clear();
         taskHeader.SetResourceReference(MarginProperty, "Design.space.xs.bottom");
+        var caption = Caption(origin.Value("heading").Text());
         if (origin.Value("title").OptionalText() is { } source)
         {
-            taskHeader.Children.Add(Caption("From"));
-            var name = ActionButton(origin, source, includeDraft: false);
-            StyleOriginLink(name, bold: true);
-            // Both labels open the same worker, with the automation id on the explicit action.
-            AutomationProperties.SetAutomationId(name, "");
-            taskHeader.Children.Add(name);
-            taskHeader.Children.Add(Caption($"· {origin.Value("detail").Text()}"));
+            var bound = row;
+            caption.Inlines.Clear();
+            caption.Inlines.Add(new Run(origin.Value("before").Text()));
+            caption.Inlines.Add(TranscriptActivity.PeerLink(source, origin, action =>
+            {
+                if (ReferenceEquals(bound, row)) Submit(action, includeDraft: false);
+            }));
+            caption.Inlines.Add(new Run(origin.Value("after").Text()));
         }
-        else
-            taskHeader.Children.Add(Caption(origin.Value("heading").Text()));
+        caption.Margin = new Thickness(0, 0, InteractionSurface.Metric("space.s"), 0);
+        taskHeader.Children.Add(caption);
+
         var open = ActionButton(origin, includeDraft: false);
-        StyleOriginLink(open);
+        open.Style = (Style)FindResource("YaacQuietButton");
+        open.SetResourceReference(FontSizeProperty, "Design.type.caption.size");
+        open.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
+        open.SetResourceReference(PaddingProperty, "Design.control.padXSmall.horizontal");
+        open.Margin = new Thickness(0);
+        open.UseLayoutRounding = true;
         taskHeader.Children.Add(open);
     }
 
@@ -150,16 +159,6 @@ public sealed partial class TranscriptRowView
         label.LineStackingStrategy = LineStackingStrategy.BlockLineHeight;
         label.VerticalAlignment = VerticalAlignment.Center;
         return label;
-    }
-
-    private void StyleOriginLink(Button button, bool bold = false)
-    {
-        button.Style = (Style)FindResource(bold ? "YaacLinkButton" : "YaacQuietButton");
-        button.FontWeight = bold ? FontWeights.Bold : FontWeights.Normal;
-        button.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
-        button.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
-        button.SetResourceReference(PaddingProperty, bold ? "Design.space.xs.horizontal" : "Design.control.padXSmall.horizontal");
-        button.Margin = new Thickness(0);
     }
 
     private void StyleRequestAction(Button button, JsonElement descriptor, string caption, bool primary)

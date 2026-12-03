@@ -186,7 +186,7 @@ internal sealed class TranscriptActivity : StackPanel
             {
                 title.Inlines.Clear();
                 title.Inlines.Add(new Run(compact.Value("before").Text()));
-                title.Inlines.Add(PeerLink(name, compact.Value("action")));
+                title.Inlines.Add(PeerLink(name, compact.Value("action"), open));
                 title.Inlines.Add(new Run(compact.Value("after").Text()));
             }
             title.Name = "Title";
@@ -290,7 +290,7 @@ internal sealed class TranscriptActivity : StackPanel
                     label.Inlines.Clear();
                     if (i == 0 && data.Value("heading").OptionalText() is { } heading)
                         label.Inlines.Add(new Run(heading + " ") { Foreground = TranscriptColors.Muted });
-                    label.Inlines.Add(PeerLink(name, peer));
+                    label.Inlines.Add(PeerLink(name, peer, open));
                     label.Inlines.Add(new Run(text[name.Length..]));
                     if (lines.Length == 0)
                     {
@@ -408,10 +408,10 @@ internal sealed class TranscriptActivity : StackPanel
 
     }
 
-    private Inline PeerLink(string name, JsonElement action)
+    internal static Inline PeerLink(string name, JsonElement action, Action<JsonElement> open)
     {
         if (!action.Value("enabled").Flag()) return new Run(name);
-        var link = new Hyperlink(new Run(name)) { Style = (Style)FindResource("YaacInlineLink") };
+        var link = new Hyperlink(new Run(name)) { Style = (Style)Application.Current.FindResource("YaacInlineLink") };
         link.Click += (_, e) => { open(action); e.Handled = true; };
         AutomationProperties.SetName(link, name);
         return link;

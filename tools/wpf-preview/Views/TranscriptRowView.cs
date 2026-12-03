@@ -20,7 +20,7 @@ public sealed partial class TranscriptRowView : UserControl
     private readonly TextBlock cursor = Label("▌", color: TranscriptColors.Muted);
     private readonly TextBlock status = Label(color: TranscriptColors.Muted);
     private readonly TextBlock stamp = Label(color: TranscriptColors.Muted);
-    private readonly WrapPanel taskHeader = new() { Margin = new Thickness(0, 0, 0, 5) };
+    private readonly WrapPanel taskHeader = new() { UseLayoutRounding = false, Margin = new Thickness(0, 0, 0, 5) };
     private readonly TextBlock handoffDivider = Label(color: TranscriptColors.Muted);
     private readonly Grid handoffRule = new() { Margin = new Thickness(0, 10, 0, 3) };
     private readonly WrapPanel attachments = new();
