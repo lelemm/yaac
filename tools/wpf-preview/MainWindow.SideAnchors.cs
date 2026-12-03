@@ -10,7 +10,13 @@ public partial class MainWindow
     {
         _ when element == SidebarPane || element == SidebarRail => "shell.sidebar",
         _ when element == AgentsPane.Docked => "agents.dock",
-        _ when element == CaptionAddPane => "titlebar.add",
+        _ when element == AgentsPane.DockTitle => "agents.title",
+        _ when element == AgentsPane.UndockButton => "agents.undock",
+        _ when element == AgentsPane.Pill => "agents.pill",
+        _ when element == AgentsPane.Card => "agents.card",
+        _ when element == AgentsPane.CardTitle => "agents.title",
+        _ when element == AgentsPane.DockButton => "agents.dock-button",
+        _ when element == CaptionAddPane => "titlebar.add-pane",
         _ when element == MinimizeButton => "titlebar.minimize",
         _ when element == MaximizeButton => "titlebar.maximize",
         _ when element == CloseButton => "titlebar.close",
@@ -24,13 +30,45 @@ public partial class MainWindow
         _ when element == RailStatus => "sidebar.footer.status",
         ListBoxItem { Content: SidebarItem { Kind: SidebarItemKind.Row } row } => "sidebar.row." + row.Id,
         ListBoxItem { Content: AgentsEntry { RowId.Length: > 0 } agent } => "agents.row." + agent.RowId,
-        Grid { Tag: "Section", DataContext: AgentsEntry section } => "agents.section." + section.GroupId,
-        ListBoxItem { Content: SidebarItem { Kind: SidebarItemKind.Header, GappedHeader: false } group } =>
-            "sidebar.group." + group.Id,
-        InteractionSurface { Name: "Header", DataContext: SidebarItem { Kind: SidebarItemKind.Header, GappedHeader: true } group } =>
+        Grid { Tag: "Section", DataContext: AgentsEntry section } => "agents.section." + (section.GroupId switch
+        {
+            "contacts" or "In contact with" => "in-contact",
+            "spawnedBy" or "Spawned by" => "spawned-by",
+            _ => section.GroupId.ToLowerInvariant(),
+        }),
+        InteractionSurface { Name: "Header", DataContext: SidebarItem { Kind: SidebarItemKind.Header } group } =>
             "sidebar.group." + group.Id,
         Button { Tag: string id } when id.StartsWith("sidebar.group.", StringComparison.Ordinal) => id,
         Button { Content: SidebarItem { Kind: SidebarItemKind.Row } row } => "sidebar.row." + row.Id,
         _ => SidebarPane.ChromeAnchorId(element),
     };
+
+    private static FrameworkElement SideCaptureVisual(FrameworkElement element) =>
+        element is Button { Content: IconGlyph glyph } ? glyph : element;
+
+    private static TextBlock? SideCaptureText(FrameworkElement element, string id) => id switch
+    {
+        "sidebar.search" => FindNamedElement<TextBlock>(element, "SearchPlaceholder"),
+        "sidebar.bar.needs" => FindNamedElement<TextBlock>(element, "NeedsCount"),
+        "sidebar.footer.settings" => FindNamedElement<TextBlock>(element, "SettingsLabel"),
+        "sidebar.bar.new" or "agents.undock" or "agents.dock-button" => FindSideLabel(element),
+        _ when id.StartsWith("sidebar.group.", StringComparison.Ordinal) =>
+            FindNamedElement<TextBlock>(element, "ToggleTitle") is { IsVisible: true } toggle ? toggle :
+            FindNamedElement<TextBlock>(element, "HeaderTitle") ?? FindSideLabel(element),
+        _ when id.StartsWith("agents.section.", StringComparison.Ordinal) => FindNamedElement<TextBlock>(element, "Title"),
+        _ => null,
+    };
+
+    private static TextBlock? FindSideLabel(DependencyObject element)
+    {
+        for (int i = 0; i < System.Windows.Media.VisualTreeHelper.GetChildrenCount(element); i++)
+        {
+            var child = System.Windows.Media.VisualTreeHelper.GetChild(element, i);
+            if (child is TextBlock { IsVisible: true } text && child is not IconGlyph)
+                return text;
+            if (FindSideLabel(child) is { } nested)
+                return nested;
+        }
+        return null;
+    }
 }

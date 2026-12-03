@@ -98,8 +98,9 @@
       </Grid>
     </DataTemplate>
     <DataTemplate x:Key="AgentsInfo">
-      <TextBlock Text="{Binding Data.Title}" Margin="12,0" Height="{DynamicResource Design.row.one}"
-                 Style="{StaticResource AgentsMeta}" />
+      <Grid Height="{DynamicResource Design.type.ui.line.grid}">
+        <TextBlock Text="{Binding Data.Title}" Margin="12,0" Style="{StaticResource AgentsMeta}" />
+      </Grid>
     </DataTemplate>
     <DataTemplate x:Key="AgentsRoot">
       <Button x:Name="OpenRoot" Style="{StaticResource AgentsLink}" Click="OpenAgent"
@@ -267,7 +268,7 @@
                 </ControlTemplate>
               </Thumb.Template>
             </Thumb>
-            <TextBlock Text="Related agents" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
+            <TextBlock x:Name="CardTitle" Text="Related agents" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
                        AutomationProperties.HeadingLevel="Level1" />
           </DockPanel>
         <DockPanel DockPanel.Dock="Top">
@@ -275,9 +276,9 @@
                   Style="{StaticResource AgentsLink}" Margin="0,0,8,0" VerticalAlignment="Top"
                   MinHeight="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}"
                   FontSize="{DynamicResource Design.type.caption.size}" />
-          <StackPanel x:Name="CardBudget" Margin="20,0,12,0">
-            <TextBlock x:Name="CardBudgetTurns" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
-            <TextBlock x:Name="CardBudgetTime" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" Focusable="True"
+          <StackPanel x:Name="CardBudget" Margin="20,4,12,0">
+            <TextBlock x:Name="CardBudgetTurns" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
+            <TextBlock x:Name="CardBudgetTime" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" Focusable="True"
                        Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
             <WrapPanel x:Name="CardBudgetReached">
               <TextBlock x:Name="CardBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
@@ -297,7 +298,7 @@
         <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.shell.titlebar}" Margin="20,0,8,0">
           <Button x:Name="UndockButton" DockPanel.Dock="Right" Click="OnUndock" Content="Undock"
                   ToolTip="Back to the pill" Padding="8,2" />
-          <TextBlock Text="Related agents" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
+          <TextBlock x:Name="DockTitle" Text="Related agents" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold" VerticalAlignment="Center"
                      TextTrimming="CharacterEllipsis" AutomationProperties.HeadingLevel="Level1" />
         </DockPanel>
         <DockPanel DockPanel.Dock="Top">
@@ -305,9 +306,9 @@
                   Style="{StaticResource AgentsLink}" Margin="0,0,8,0" VerticalAlignment="Top"
                   MinHeight="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}"
                   FontSize="{DynamicResource Design.type.caption.size}" />
-          <StackPanel x:Name="DockBudget" Margin="20,0,12,0">
-          <TextBlock x:Name="DockBudgetTurns" FontSize="{DynamicResource Design.type.caption.size}" TextWrapping="Wrap" />
-          <TextBlock x:Name="DockBudgetTime" FontSize="{DynamicResource Design.type.caption.size}" TextWrapping="Wrap" Focusable="True"
+          <StackPanel x:Name="DockBudget" Margin="20,4,12,0">
+          <TextBlock x:Name="DockBudgetTurns" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextWrapping="Wrap" />
+          <TextBlock x:Name="DockBudgetTime" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextWrapping="Wrap" Focusable="True"
                      Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
           <WrapPanel x:Name="DockBudgetReached">
             <TextBlock x:Name="DockBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />

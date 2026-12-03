@@ -307,7 +307,7 @@
 
     <views:SettingsView x:Name="SettingsPane" Visibility="Collapsed" />
     <StackPanel x:Name="CaptionButtons" Panel.ZIndex="4" Orientation="Horizontal" HorizontalAlignment="Right"
-                VerticalAlignment="Top" Height="{DynamicResource Design.shell.titlebar}">
+                VerticalAlignment="Top" Height="{DynamicResource Design.shell.titlebar}" Margin="0,0,8,0">
       <Grid x:Name="CaptionUpdate" Width="{DynamicResource Design.control.height}" Visibility="Collapsed" VerticalAlignment="Center">
         <Button x:Name="CaptionUpdateButton" Style="{StaticResource CaptionButton}" Click="CaptionUpdateClicked">
           <preview:IconGlyph x:Name="CaptionUpdateGlyph" Symbol="download" />
