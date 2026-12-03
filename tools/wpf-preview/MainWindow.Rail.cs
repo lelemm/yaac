@@ -129,11 +129,14 @@ public partial class MainWindow
             if (header.ValueKind == JsonValueKind.Object)
             {
                 var heading = (Button)Place("header", id, () => CreateRailHeading(id));
-                var text = header.Text("label").Split(" · ", 2)[0];
-                var label = (TextBlock)heading.Content;
-                var count = header.Get("count");
-                label.Text = collapsed && count.ValueKind == JsonValueKind.Number && count.GetInt32() > 0
-                    ? $"{text} · {count.GetInt32()}" : text;
+                var projection = header.Get("projection");
+                var text = projection.ValueKind == JsonValueKind.Object
+                    ? projection.Text("name") : header.Text("label").Split(" · ", 2)[0];
+                var count = projection.ValueKind == JsonValueKind.Object ? projection.Get("count") : header.Get("count");
+                bool folded = projection.ValueKind == JsonValueKind.Object ? projection.Flag("folded") : collapsed;
+                if (heading.Content is TextBlock label && label is not IconGlyph)
+                    label.Text = folded && count.ValueKind == JsonValueKind.Number && count.GetInt32() > 0
+                        ? $"{text} · {count.GetInt32()}" : text;
                 heading.Margin = gap ? new Thickness(0, 8, 0, 0) : new Thickness();
                 gap = true;
                 heading.ToolTip = collapsed ? $"{text} (collapsed)" : text;
@@ -197,10 +200,20 @@ public partial class MainWindow
 
     private Button CreateRailHeading(string id)
     {
-        var label = new TextBlock { MaxWidth = 110, TextTrimming = TextTrimming.CharacterEllipsis };
+        TextBlock label;
+        if (id == "pinned")
+            label = new IconGlyph { Symbol = "pin" };
+        else
+        {
+            label = new TextBlock
+            {
+                MaxWidth = 110,
+                TextTrimming = TextTrimming.CharacterEllipsis,
+                LayoutTransform = new RotateTransform(-90),
+            };
+            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        }
         label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
-        label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
-        label.LayoutTransform = new RotateTransform(-90);
         var heading = new Button
         {
             Tag = "sidebar.group." + id,

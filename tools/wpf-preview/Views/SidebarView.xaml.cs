@@ -946,6 +946,15 @@ public partial class SidebarView : UserControl
             OpenItemMenu(row, button, PlacementMode.Bottom);
     }
 
+    private void OnHeaderSurfaceClick(object sender, MouseButtonEventArgs e)
+    {
+        if (sender is not FrameworkElement { DataContext: SidebarItem { State.Toggle.Enabled: true } item }
+            || e.OriginalSource is not DependencyObject source || Ancestor<Button>(source) is not null)
+            return;
+        InvokeAction(item.State.Toggle, [], item.SectionId);
+        e.Handled = true;
+    }
+
     private void OnHeaderToggle(object sender, RoutedEventArgs e)
     {
         if (sender is FrameworkElement { DataContext: SidebarItem item })

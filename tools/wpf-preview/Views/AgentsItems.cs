@@ -102,6 +102,11 @@ internal sealed record AgentsData
     public string Model { get; init; } = "";
     public string Target { get; init; } = "";
     public int Workers { get; init; }
+    public int WorkersPriority { get; init; }
+    public int ModelPriority { get; init; }
+    public int TargetPriority { get; init; }
+    public bool HasFlow => Flow.Length > 0;
+    public bool AttentionWord { get; init; }
     public bool HasWorkers => Workers > 0;
     public bool HasBranch => Branch.Length > 0;
     public string Activity { get; init; } = "";
@@ -154,20 +159,27 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
 
     public static AgentsRow Read(string identity, string id, string raw, JsonElement row)
     {
-        string title = row.StringField("title", id != "" ? id : "Agent");
-        string provider = row.StringField("provider");
+        var projection = new ListRowProjection(row.Field("projection"));
+        var display = projection.View;
+        var lead = projection.Lead;
+        var state = display.Get("state");
+        string title = projection.Available ? display.Text("title") : row.StringField("title", id != "" ? id : "Agent");
+        string provider = projection.Available ? projection.Meta("provider").Text("name") : row.StringField("provider");
         string origin = row.StringField("origin");
         bool subagent = row.BoolField("subagent");
         string metadata = Joined(" · ", origin, subagent ? "" : provider, row.StringField("model"), row.StringField("target"));
         string last = row.StringField("lastAction", row.StringField("activity"));
-        if (subagent)
+        if (projection.Available)
+            last = display.Text("doing");
+        else if (subagent)
             last = Joined(" · ", origin, last);
 
-        bool fast = row.BoolField("fast");
-        bool ultrafast = row.BoolField("ultrafast");
-        bool readOnly = row.BoolField("readOnly");
-        bool isSelf = row.BoolField("self");
-        var (symbol, label, brush) = row.StringField("mark") switch
+        bool fast = projection.Available ? lead.Flag("fast") : row.BoolField("fast");
+        bool ultrafast = projection.Available ? lead.Flag("ultrafast") : row.BoolField("ultrafast");
+        bool readOnly = projection.Available ? display.Flag("locked") : row.BoolField("readOnly");
+        bool isSelf = projection.Available ? display.Flag("isSelf") : row.BoolField("self");
+        string mark = projection.Available ? lead.Text("mark") : row.StringField("mark");
+        var (symbol, label, brush) = mark switch
         {
             "needsYou" => ("!", "needs you", Red),
             "running" => ("", "running", RunningSpinner.Ink(fast, ultrafast)),
@@ -180,17 +192,18 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             "off" => ("", "off", Muted),
             _ => ("", "", Muted)
         };
-        label = row.StringField("markLabel", label);
-        var (flow, transfer) = row.StringField("flow") switch
+        label = projection.Available ? state.Text("text") : row.StringField("markLabel", label);
+        var flowDirection = projection.Available ? display.Text("flow") : row.StringField("flow");
+        var (flow, transfer) = flowDirection switch
         {
-            "sending" => ("mesh-out", "sending"),
-            "receiving" => ("mesh-in", "receiving"),
+            "out" or "sending" => ("mesh-out", "sending"),
+            "in" or "receiving" => ("mesh-in", "receiving"),
             _ => ("", "")
         };
 
         var actions = row.Array("actions").Select(AgentsAction.Read).OfType<AgentsAction>().ToArray();
         var git = row.Field("git");
-        bool unseen = row.BoolField("unseen");
+        bool unseen = projection.Available ? display.Flag("unread") : row.BoolField("unseen");
         string attention = row.StringField("attention");
         string info = Joined(" · ", isSelf ? "self" : "", label, transfer, attention, unseen ? "unread" : "",
             readOnly ? "read-only" : "", ultrafast ? "Ultrafast" : fast ? "Fast" : "");
@@ -202,23 +215,30 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Tooltip = Joined("\n", title, info, row.StringField("markTip"), metadata, row.StringField("activity", last)),
             LastAction = last,
             Metadata = metadata,
-            Provider = provider, Model = row.StringField("model"), Target = row.StringField("target"), Workers = row.Number("workers"),
+            Provider = provider,
+            Model = projection.Available ? projection.Meta("model").Text("name") : row.StringField("model"),
+            Target = projection.Available ? projection.Meta("target").Text("name") : row.StringField("target"),
+            Workers = projection.Available ? projection.Meta("workers").Number("count") : row.Number("workers"),
+            WorkersPriority = projection.DropPriority("workers", 1),
+            ModelPriority = projection.DropPriority("model", 2),
+            TargetPriority = projection.DropPriority("target", 3),
             Activity = row.StringField("activity"),
-            Age = row.StringField("age"),
-            Running = row.StringField("mark") == "running",
+            Age = projection.Available ? display.Text("trailing") : row.StringField("age"),
+            Running = mark == "running",
             // The corner badge: the hourglass, or the prompt of the background mark (P439).
-            Waiting = row.StringField("mark") is "waiting" or "background",
-            Finished = row.BoolField("finished"),
-            Attention = row.BoolField("attention") || attention != "" || row.StringField("mark") == "needsYou",
+            Waiting = mark is "waiting" or "background",
+            Finished = projection.Available ? display.Flag("quiet") : row.BoolField("finished"),
+            Attention = row.BoolField("attention") || attention != "" || mark == "needsYou",
+            AttentionWord = projection.Available ? state.Text("tone") is "needsYou" or "failed" : mark is "needsYou" or "failed",
             Unseen = unseen,
-            HasActions = actions.Length > 0,
+            HasActions = actions.Length > 0 && (!projection.Available || display.Flag("menu")),
             Initial = provider.Length > 0 ? StringInfo.GetNextTextElement(provider).ToUpperInvariant() : "?",
             Logo = ReadLogo(row.StringField("logo")),
             LogoColor = ReadColor(row.StringField("logoColor")),
-            MarkIcon = row.StringField("mark") switch
+            MarkIcon = readOnly ? "lock" : mark switch
             {
                 "needsYou" => "needs-you",
-                "paused" or "waiting" or "background" or "done" or "failed" => row.StringField("mark"),
+                "paused" or "waiting" or "background" or "done" or "failed" => mark,
                 _ => "",
             },
             Mark = symbol,
@@ -228,15 +248,21 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Ultrafast = ultrafast,
             ReadOnly = readOnly,
             Flow = flow,
-            Branch = git.StringField("branch"),
-            Added = WithArrow(git.CountText("added"), '+').TrimStart(),
-            Modified = WithArrow(git.CountText("modified"), '~'),
-            Deleted = WithArrow(git.CountText("deleted"), '−'),
-            Ahead = WithArrow(git.CountText("ahead"), '↑'),
-            Behind = WithArrow(git.CountText("behind"), '↓'),
-            Badge = PullRequestBadgeState.Read(row.Field("badge"))
+            Branch = projection.Available ? projection.Meta("branch").Text("name") : git.StringField("branch"),
+            Added = Part("added", '+'),
+            Modified = Part("modified", '~'),
+            Deleted = Part("deleted", '−'),
+            Ahead = Part("ahead", '↑'),
+            Behind = Part("behind", '↓'),
+            Badge = !projection.Available || projection.Meta("pr").ValueKind == JsonValueKind.Object
+                ? PullRequestBadgeState.Read(row.Field("badge")) : null
         };
         return new(identity, id, raw, data, actions);
+
+        string Part(string kind, char sign) => projection.Available ?
+            PrefixSpace(projection.GitPart(kind)) : WithArrow(git.CountText(kind), sign);
+
+        static string PrefixSpace(string text) => text.Length == 0 ? "" : " " + text;
     }
 
     private static string Joined(string delimiter, params string[] values) =>
