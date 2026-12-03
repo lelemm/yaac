@@ -8,6 +8,16 @@ namespace Yaac.WpfPreview;
 /// Native menu-item commands and selection in a window-hosted, one-level menu.
 public sealed class FlatMenu : ItemsControl
 {
+    public static readonly DependencyProperty ReservesCheckSlotProperty = DependencyProperty.RegisterAttached(
+        "ReservesCheckSlot", typeof(bool), typeof(FlatMenu),
+        new FrameworkPropertyMetadata(true, FrameworkPropertyMetadataOptions.Inherits));
+
+    public static bool GetReservesCheckSlot(DependencyObject element) =>
+        (bool)element.GetValue(ReservesCheckSlotProperty);
+
+    private static readonly DependencyProperty IsSelectionChoiceProperty = DependencyProperty.RegisterAttached(
+        "IsSelectionChoice", typeof(bool), typeof(FlatMenu), new PropertyMetadata(false));
+
     private readonly WindowFlyout flyout;
 
     internal FlatMenu(FrameworkElement anchor, Point? pointer = null, FrameworkElement? focusTarget = null)
@@ -35,7 +45,14 @@ public sealed class FlatMenu : ItemsControl
     }
     internal event EventHandler? Opened;
     internal event EventHandler? Closed;
-    internal void Open() => flyout.Open();
+    internal static void SetIsSelectionChoice(MenuItem item, bool value) => item.SetValue(IsSelectionChoiceProperty, value);
+    internal void Open()
+    {
+        SetValue(ReservesCheckSlotProperty, Items.OfType<MenuItem>().Any(item =>
+            item.Visibility == Visibility.Visible &&
+            (item.IsCheckable || item.IsChecked || (bool)item.GetValue(IsSelectionChoiceProperty))));
+        flyout.Open();
+    }
     internal void Close(bool restoreFocus = false) => flyout.Close(restoreFocus);
 
     protected override void OnPreviewKeyDown(KeyEventArgs e)
