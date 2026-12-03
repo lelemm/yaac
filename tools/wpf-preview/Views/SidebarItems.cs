@@ -1,7 +1,6 @@
 using System.ComponentModel;
 using System.Globalization;
 using System.Text.Json;
-using System.Windows;
 using System.Windows.Media;
 
 namespace Yaac.WpfPreview.Views;
@@ -193,7 +192,6 @@ internal sealed class SidebarItemState
         Unseen = projection.Available ? display.Flag("unread") : value.Flag("unseen");
         UnreadDot = value.Get("unreadDot").ValueKind != JsonValueKind.False;
         ReadOnly = projection.Available ? display.Flag("locked") : value.Flag("readOnly");
-        RowPadding = new Thickness(value.Flag("child") || ReadOnly ? 28 : 12, 6, 12, 6);
         Muted = projection.Available ? display.Flag("quiet") : value.Flag("muted");
         Forked = projection.Available ? display.Flag("forked") : value.Flag("forked");
         Draggable = value.Flag("draggable");
@@ -253,7 +251,6 @@ internal sealed class SidebarItemState
     public bool Selected { get; }
     public bool Unseen { get; }
     public bool UnreadDot { get; }
-    public Thickness RowPadding { get; } = new(12, 6, 12, 6);
     public bool Muted { get; }
     public bool ReadOnly { get; }
     public bool Forked { get; }
@@ -296,7 +293,7 @@ internal sealed class SidebarItemState
     public string Behind { get; } = "";
     public string Workers { get; } = "";
 
-    public string MarkIcon => ReadOnly ? "lock" : Tone switch
+    public string MarkIcon => Tone switch
     {
         "needs" or "needs you" or "needsYou" => "needs-you",
         "waiting" or "background" or "paused" or "failed" or "done" => Tone,

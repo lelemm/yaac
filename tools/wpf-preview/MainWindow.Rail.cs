@@ -138,12 +138,9 @@ public partial class MainWindow
                 var heading = (Button)Place("header", id, () => CreateRailHeading(id));
                 var projection = header.Get("projection");
                 var text = projection.ValueKind == JsonValueKind.Object
-                    ? projection.Text("name") : header.Text("label").Split(" · ", 2)[0];
-                var count = projection.ValueKind == JsonValueKind.Object ? projection.Get("count") : header.Get("count");
-                bool folded = projection.ValueKind == JsonValueKind.Object ? projection.Flag("folded") : collapsed;
-                if (heading.Content is TextBlock label && label is not IconGlyph)
-                    label.Text = folded && count.ValueKind == JsonValueKind.Number && count.GetInt32() > 0
-                        ? $"{text} · {count.GetInt32()}" : text;
+                    ? projection.Text("name") : header.Text("label");
+                if (heading.Content is Border { Child: TextBlock label })
+                    SetRailHeadingText(heading, label, text);
                 heading.Margin = gap ? new Thickness(0, 8, 0, 0) : new Thickness();
                 gap = true;
                 heading.ToolTip = collapsed ? $"{text} (collapsed)" : text;
@@ -207,30 +204,46 @@ public partial class MainWindow
 
     private Button CreateRailHeading(string id)
     {
-        TextBlock label;
-        if (id == "pinned")
-            label = new IconGlyph { Symbol = "pin" };
-        else
+        bool pinned = id == "pinned";
+        TextBlock label = pinned ? new IconGlyph { Symbol = "pinned" } : new TextBlock
         {
-            label = new TextBlock
-            {
-                MaxWidth = 110,
-                TextTrimming = TextTrimming.CharacterEllipsis,
-                LayoutTransform = new RotateTransform(-90),
-            };
-            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
-        }
+            MaxWidth = 110,
+            TextTrimming = TextTrimming.CharacterEllipsis,
+        };
+        if (!pinned) label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
         label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+        var padding = InteractionSurface.Metric("space.s");
         var heading = new Button
         {
             Tag = "sidebar.group." + id,
             Style = (Style)FindResource("RailButton"),
-            Padding = new Thickness(0, 5, 0, 5),
+            Padding = pinned ? new Thickness() : new Thickness(0, padding, 0, padding),
             MinHeight = InteractionSurface.Metric("row.one"),
-            Content = label,
+            Content = pinned ? label : new Border { Child = label, LayoutTransform = new RotateTransform(-90) },
+        };
+        heading.PreviewKeyDown += (_, e) =>
+        {
+            if (heading.ContextMenu is not { } menu ||
+                (e.Key != Key.Apps && !(e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))) return;
+            menu.PlacementTarget = heading;
+            menu.Placement = PlacementMode.Right;
+            menu.IsOpen = true;
+            e.Handled = true;
         };
         heading.Click += (_, _) => Send("sidebar.railToggle", new { sectionId = id });
         return heading;
+    }
+
+    private static void SetRailHeadingText(Button heading, TextBlock label, string text)
+    {
+        label.Text = text;
+        var typeface = new Typeface(YaacFonts.Ui, label.FontStyle, label.FontWeight, label.FontStretch);
+        var measured = new FormattedText(text, label.Language.GetSpecificCulture(), label.FlowDirection,
+            typeface, label.FontSize, Palette.Brush("YaacMuted"), VisualTreeHelper.GetDpi(heading).PixelsPerDip);
+        // Measure the text before rotating it. The available width of the rail is only 48 DIP,
+        // but after rotation it limits the text's line height, not the length of the name.
+        label.Width = Math.Min(label.MaxWidth, Math.Ceiling(measured.Width));
+        heading.Height = Math.Max(heading.MinHeight, label.Width + heading.Padding.Top + heading.Padding.Bottom);
     }
 
     private Button CreateRailButton(SidebarItem row)

@@ -84,8 +84,21 @@ public partial class SidebarView : UserControl
     private JsonElement hubs;
     internal ContextMenu? ScenesMenu { get; set; }
 
-    internal void RenderHubs(JsonElement view) =>
+    internal void RenderHubs(JsonElement view)
+    {
+        if (TranscriptJson.Same(hubs, view)) return;
         hubs = view.ValueKind == JsonValueKind.Object ? view.Clone() : default;
+        string badge = hubs.Text("badge");
+        HubBadge.Content = badge;
+        HubBadge.Visibility = VisibilityOf(badge.Length > 0);
+        UpdateBarOverflow();
+    }
+
+    private void OnHubBadge(object sender, RoutedEventArgs e)
+    {
+        if (CreateHubMenu() is { } menu)
+            OpenChromeMenu(menu, HubBadge, PlacementMode.Bottom);
+    }
 
     private ContextMenu? CreateHubMenu()
     {

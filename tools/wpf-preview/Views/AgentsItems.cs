@@ -43,6 +43,7 @@ internal sealed class AgentsEntry(string kind) : INotifyPropertyChanged
     private bool _menuOpen;
 
     public string Kind { get; } = kind;
+    public bool IsCard { get; init; }
     public string ExpansionStatus => Expanded ? "Expanded" : "Collapsed";
     public string FoldLabel => Expanded ? "Show fewer" : $"Show {Data.Title} agents";
     public string CommandId { get; set; } = "";
@@ -244,7 +245,7 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Initial = provider.Length > 0 ? StringInfo.GetNextTextElement(provider).ToUpperInvariant() : "?",
             Logo = ReadLogo(row.StringField("logo")),
             LogoColor = ReadColor(row.StringField("logoColor")),
-            MarkIcon = readOnly ? "lock" : mark switch
+            MarkIcon = mark switch
             {
                 "needsYou" => "needs-you",
                 "paused" or "waiting" or "background" or "done" or "failed" => mark,

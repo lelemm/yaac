@@ -16,6 +16,7 @@ public partial class SidebarView
     internal string? ChromeAnchorId(FrameworkElement element) => element switch
     {
         _ when element == Wordmark => "sidebar.bar.wordmark",
+        _ when element == HubBadge => "sidebar.bar.hub",
         _ when element == BackButton => "sidebar.bar.back",
         _ when element == ForwardButton => "sidebar.bar.forward",
         _ when element == NeedsButton => "sidebar.bar.needs",
@@ -97,20 +98,14 @@ public partial class SidebarView
         overflow.Clear();
         NeedsButton.Visibility = VisibilityOf(needsCount > 0);
         BackButton.Visibility = ForwardButton.Visibility = Visibility.Visible;
-        var measuredWidths = candidates.Where(candidate => candidate.Button.Visibility == Visibility.Visible)
-            .Select(candidate => (candidate, width: MeasureWidth(candidate.Button))).ToArray();
-        double required = MeasureWidth(Wordmark) + MeasureWidth(NewButton) + MeasureWidth(CollapseButton)
-            + measuredWidths.Sum(item => item.width);
+        var visible = candidates.Where(candidate => candidate.Button.Visibility == Visibility.Visible).ToArray();
+        double required = MeasureWidth(Wordmark) + MeasureWidth(HubBadge) + MeasureWidth(NewButton)
+            + MeasureWidth(CollapseButton) + visible.Sum(item => MeasureWidth(item.Button));
         if (required > width)
         {
-            required += InteractionSurface.Metric("control.height");
-            foreach (var item in measuredWidths)
-            {
-                overflow.Add(item.candidate);
-                item.candidate.Button.Visibility = Visibility.Collapsed;
-                required -= item.width;
-                if (required <= width) break;
-            }
+            overflow.AddRange(visible);
+            foreach (var item in visible)
+                item.Button.Visibility = Visibility.Collapsed;
         }
         BarOverflow.Visibility = VisibilityOf(overflow.Count > 0);
     }
@@ -158,7 +153,7 @@ public partial class SidebarView
             .OrderByDescending(item => UsageMeter.Used(item.Bar)).ToArray();
 
         double pad = UsageMeter.Metric("pad", "space.xs");
-        StatusIndicators.Margin = new Thickness(pad, 0, pad, 0);
+        StatusIndicators.Margin = new Thickness(pad, 0, InteractionSurface.Metric("row.padX"), 0);
         StatusIndicators.Children.Clear();
         AddHubMark();
         double available = SidebarFooter.ActualWidth - MeasureWidth(SettingsButton);

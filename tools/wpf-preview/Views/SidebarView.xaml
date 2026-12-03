@@ -91,8 +91,15 @@
           <preview:IconGlyph Symbol="warning" FontSize="12" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0"
                      Visibility="{Binding State.OlderDaemon, Converter={StaticResource SidebarBooleanVisibility}}"
                      ToolTip="The daemon on this machine is older" />
-          <TextBlock IsHitTestVisible="False" Text="{Binding State.GroupTarget}" MaxWidth="128" ToolTip="{Binding State.GroupTarget}"
-                     Style="{StaticResource SidebarOptionalLabel}" />
+          <Grid>
+            <TextBlock x:Name="GroupTarget" IsHitTestVisible="False" Text="{Binding State.GroupTarget}"
+                       MaxWidth="128" Margin="0,0,6,0" Style="{StaticResource SidebarQuietLabel}" />
+            <Button x:Name="HeaderMenu" Width="16" MinWidth="16" Height="24" Padding="0" HorizontalAlignment="Right"
+                    Style="{StaticResource SidebarSmallButton}" Click="OnRowActions" Visibility="Collapsed"
+                    AutomationProperties.Name="Group actions" ToolTip="Group actions (Shift+F10)">
+              <preview:IconGlyph Symbol="more" />
+            </Button>
+          </Grid>
           <Button x:Name="HeaderAction" Height="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}" Style="{StaticResource SidebarSmallButton}"
                   Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
                   ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
@@ -110,6 +117,49 @@
           <Setter TargetName="Toggle" Property="Visibility" Value="Visible" />
           <Setter TargetName="StaticHeading" Property="Visibility" Value="Hidden" />
         </DataTrigger>
+        <DataTrigger Binding="{Binding State.HasActions}" Value="True">
+          <Setter TargetName="HeaderMenu" Property="Visibility" Value="Hidden" />
+        </DataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasActions}" Value="True" />
+            <Condition Binding="{Binding State.HasToggle}" Value="False" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="Header" Property="Focusable" Value="True" />
+          <Setter TargetName="Header" Property="KeyboardNavigation.IsTabStop" Value="True" />
+        </MultiDataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasActions}" Value="True" />
+            <Condition Binding="{Binding IsMouseOver, ElementName=Header}" Value="True" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderMenu" Property="Visibility" Value="Visible" />
+          <Setter TargetName="GroupTarget" Property="Visibility" Value="Hidden" />
+        </MultiDataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasActions}" Value="True" />
+            <Condition Binding="{Binding IsKeyboardFocusWithin, ElementName=Header}" Value="True" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderMenu" Property="Visibility" Value="Visible" />
+          <Setter TargetName="GroupTarget" Property="Visibility" Value="Hidden" />
+        </MultiDataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasActions}" Value="True" />
+            <Condition Binding="{Binding IsMenuOpen}" Value="True" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderMenu" Property="Visibility" Value="Visible" />
+          <Setter TargetName="GroupTarget" Property="Visibility" Value="Hidden" />
+        </MultiDataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasActions}" Value="True" />
+            <Condition Binding="{Binding Path=(preview:InteractionSurface.Pose), ElementName=Header}" Value="hover" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderMenu" Property="Visibility" Value="Visible" />
+          <Setter TargetName="GroupTarget" Property="Visibility" Value="Hidden" />
+        </MultiDataTrigger>
         <DataTrigger Binding="{Binding IsMenuOpen}" Value="True">
           <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacRaised}" />
         </DataTrigger>
@@ -125,7 +175,7 @@
             Selected="{Binding State.Selected}" Unread="{Binding State.Unseen}" UnreadDot="{Binding State.UnreadDot}" Multi="{Binding IsMulti}"
             ToolTip="{Binding State.ToolTip}">
         <Grid>
-          <Grid Margin="{Binding State.RowPadding}">
+          <Grid Margin="12,6">
             <Grid.RowDefinitions>
               <RowDefinition Height="{DynamicResource Design.type.rowTitle.line.grid}" />
               <RowDefinition Height="*" />
@@ -135,7 +185,6 @@
                 <ColumnDefinition Width="24" />
                 <ColumnDefinition Width="*" />
                 <ColumnDefinition Width="Auto" />
-                <ColumnDefinition Width="Auto" />
                 <ColumnDefinition Width="Auto"/>
               </Grid.ColumnDefinitions>
               <preview:IconGlyph Width="16" x:Name="Mark" Symbol="{Binding State.MarkIcon}"
@@ -144,15 +193,25 @@
               <preview:RunningSpinner x:Name="RowSpinner" Visibility="Collapsed" Width="16" Height="16"
                                       HorizontalAlignment="Left" VerticalAlignment="Center"
                                       Foreground="{DynamicResource YaacText}" />
-              <TextBlock x:Name="Title" Grid.Column="1" Text="{Binding State.Title}" FontWeight="Normal" FontSize="{DynamicResource Design.type.rowTitle.size}"
-                         Style="{StaticResource SidebarLabel}" />
-              <TextBlock Grid.Column="2" FontFamily="{DynamicResource YaacIconFont}" Text="{DynamicResource Design.icons.fork}"
-                         Style="{StaticResource SidebarQuietLabel}" Margin="4,0,0,0" ToolTip="Forked thread"
-                         Visibility="{Binding State.Forked, Converter={StaticResource SidebarBooleanVisibility}}" />
-              <Ellipse x:Name="UnreadDot" Grid.Column="3" Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}" Margin="8,0,0,0" Fill="{DynamicResource YaacUnseen}" Visibility="Collapsed" IsHitTestVisible="False"/>
-              <TextBlock Grid.Column="4" x:Name="Right" MinWidth="16" TextAlignment="Right" Text="{Binding State.Right}"
+              <Grid Grid.Column="1" HorizontalAlignment="Left">
+                <Grid.ColumnDefinitions>
+                  <ColumnDefinition Width="*" />
+                  <ColumnDefinition Width="Auto" />
+                  <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="Title" Text="{Binding State.Title}" FontWeight="Normal"
+                           FontSize="{DynamicResource Design.type.rowTitle.size}" Style="{StaticResource SidebarLabel}" />
+                <preview:IconGlyph Grid.Column="1" Symbol="lock" Margin="4,0,0,0"
+                                   FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
+                                   Visibility="{Binding State.ReadOnly, Converter={StaticResource SidebarBooleanVisibility}}" />
+                <preview:IconGlyph Grid.Column="2" Symbol="fork" Margin="4,0,0,0"
+                                   FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
+                                   Visibility="{Binding State.Forked, Converter={StaticResource SidebarBooleanVisibility}}" />
+              </Grid>
+              <Ellipse x:Name="UnreadDot" Grid.Column="2" Width="{DynamicResource Design.row.unreadDot}" Height="{DynamicResource Design.row.unreadDot}" Margin="8,0,0,0" Fill="{DynamicResource YaacUnseen}" Visibility="Collapsed" IsHitTestVisible="False"/>
+              <TextBlock Grid.Column="3" x:Name="Right" MinWidth="16" TextAlignment="Right" Text="{Binding State.Right}"
                          Style="{StaticResource SidebarQuietLabel}" Margin="8,0,0,0" />
-              <Button x:Name="RowActions" Grid.Column="4" Click="OnRowActions" Visibility="Collapsed"
+              <Button x:Name="RowActions" Grid.Column="3" Click="OnRowActions" Visibility="Collapsed"
                   HorizontalAlignment="Right" Style="{StaticResource SidebarSmallButton}" Padding="0" Width="16" Height="20" MinWidth="16" MinHeight="0"
                   ToolTip="More actions" AutomationProperties.Name="More actions"><preview:IconGlyph Symbol="more"/></Button>
             </Grid>
@@ -340,6 +399,10 @@
       <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
         <TextBlock x:Name="Wordmark" Text="YAAC" FontSize="{DynamicResource Design.type.section.size}" FontWeight="Bold"
                    VerticalAlignment="Center" Margin="12,0,8,0" />
+        <Button x:Name="HubBadge" Style="{StaticResource SidebarSmallButton}" Click="OnHubBadge"
+                MinWidth="24" Margin="0,0,4,0" Visibility="Collapsed"
+                AutomationProperties.Name="Switch hub" ToolTip="Switch hub"
+                shell:WindowChrome.IsHitTestVisibleInChrome="True" />
         <Button x:Name="BackButton" Style="{StaticResource SidebarIconButton}"
                 AutomationProperties.Name="Back" ToolTip="Back (Alt+Left)" shell:WindowChrome.IsHitTestVisibleInChrome="True">
           <preview:IconGlyph Symbol="back" />
