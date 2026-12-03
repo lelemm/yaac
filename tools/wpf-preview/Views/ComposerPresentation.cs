@@ -299,7 +299,7 @@ public partial class ComposerView
             throw new InvalidOperationException($"The composer menu '{id}' is unavailable in this scene.");
         // A capture window stays inactive. Paint the current keyboard cursor even
         // when Windows will not give the popup real keyboard focus.
-        var current = MenuCursor(menu);
+        var current = FlatMenuNavigation.InitialItem(menu);
         if (current is not null)
             InteractionSurface.SetPose(current, "hover");
         return menu;
@@ -357,29 +357,17 @@ public partial class ComposerView
         if (menu is null)
         {
             var inDraftHeader = draftSelectorsInHeader && button.Parent == ProjectActions;
-            button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: !inDraftHeader);
+            button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: !inDraftHeader,
+                flatKeyboardNavigation: true);
             if (button.Option?.Id == "model")
             {
                 menu.SetResourceReference(WidthProperty, "Design.menu.width");
                 menu.SetResourceReference(MinWidthProperty, "Design.menu.width");
             }
-            menu.Opened += (_, _) =>
-            {
-                // A selected row may itself be unavailable, for example a model turned off in Settings.
-                var current = MenuCursor(menu);
-                current?.Focus();
-                current?.BringIntoView();
-            };
         }
         if (button.Option is { } option)
             RenderMenu(menu, option);
         menu.IsOpen = true;
-    }
-
-    private static OptionMenuItem? MenuCursor(ContextMenu menu)
-    {
-        var items = menu.Items.OfType<OptionMenuItem>().Where(i => i.IsEnabled).ToArray();
-        return items.FirstOrDefault(i => i.IsChecked) ?? items.FirstOrDefault();
     }
 
     private void RenderMenu(ItemsControl owner, ComposerAction trigger)
