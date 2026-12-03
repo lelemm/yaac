@@ -24,7 +24,10 @@ internal static class TranscriptSyntax
             if (lineNumberTag is not null)
             {
                 var number = (i + 1).ToString(System.Globalization.CultureInfo.InvariantCulture).PadLeft(digits);
-                paragraph.Inlines.Add(new Run(number + "  ") { Foreground = TranscriptColors.Muted, Tag = lineNumberTag });
+                paragraph.Inlines.Add(new Run(number + "  ") {
+                    Foreground = TranscriptColors.Muted, Tag = lineNumberTag,
+                    FontSize = InteractionSurface.Metric("type.caption.size"),
+                });
             }
             AppendLine(paragraph, lines[i]);
         }

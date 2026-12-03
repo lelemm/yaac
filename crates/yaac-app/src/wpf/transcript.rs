@@ -62,6 +62,7 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
         return json!({ "kind": "activity", "mark": "✓", "lead": text, "detail": (!detail.is_empty()).then_some(detail),
             "tone": "muted", "disclosureName": "approval", "copyText": text });
     }
+    let needs_attention = matches!(status, CardState::Pending { .. } | CardState::OutcomeUnknown);
     let pending = matches!(status, CardState::Pending { actionable: true });
     let (label, tone) = match status {
         CardState::Pending { actionable: true } => ("Waiting for you".to_owned(), "warning"),
@@ -85,22 +86,24 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
     let mut questions = vec![];
     let mut fields = vec![];
     let mut dialog = None;
+    let mut approval_meta = None;
+    let mut approval_note = None;
     let (kind, title, text) = match &request.body {
         RequestBody::Approval(a) => {
             if let Some(cmd) = &a.command {
                 if let Some(warning) = requests::command_warning(cmd, a.cwd.as_ref().map(|v| v.as_str()), state.project_of(key).map(|p| p.folder.as_str())) {
-                    parts.push(json!({ "kind": "text", "text": format!("⚠ {warning}"), "tone": "warning" }));
+                    approval_note = Some(warning);
                 }
-                let (preview, label) = requests::command_preview(cmd);
-                parts.push(json!({ "kind": "code", "text": cmd, "preview": preview, "label": label, "expanded": false }));
+                parts.push(json!({ "id": "approvalCommand", "kind": "approvalCommand", "text": cmd }));
             }
             for f in &a.changes {
                 parts.push(json!({ "kind": "diff", "text": f.diff.as_deref().unwrap_or(f.path.as_str()), "label": f.path }));
             }
+            approval_meta = Some(json!({
+                "cwd": a.cwd,
+                "startedByAgent": pending && requests::started_by_agent(transcript, &item.turn_id),
+            }));
             if pending {
-                if a.command_explanation.is_none() && requests::explanation_input(a).is_some() && state.hub.explanations.main.is_none() {
-                    actions.push(json!({"id":"chooseExplanation","label":requests::CHOOSE_EXPLANATION,"enabled":true}));
-                }
                 let keys = requests::decision_keys(&a.decisions);
                 for (d, key) in a.decisions.iter().zip(keys) {
                     let key = key.map(|k| if k == "Esc" { "Escape" } else { k });
@@ -109,14 +112,16 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
                         "primary": key == Some("Enter"), "key": key,
                     }));
                 }
+                if a.command_explanation.is_none() && requests::explanation_input(a).is_some() && state.hub.explanations.main.is_none() {
+                    actions.push(json!({"id":"chooseExplanation","label":requests::CHOOSE_EXPLANATION,"enabled":true,"placement":"helper"}));
+                }
             }
             (
                 "approval",
                 requests::approval_title(a).to_owned(),
                 [a.command_explanation.as_ref().map(|text| format!("{}\n{text}", requests::EXPLANATION_LABEL)),
                     (pending && a.command_explanation.is_none() && requests::explanation_input(a).is_some() && state.hub.explanations.main.is_some() && transcript.explanations.get(&request.request_id) != Some(&false)).then(|| "Explaining…".to_owned()),
-                    requests::approval_reason(a), a.cwd.as_ref().map(|cwd| format!("Working directory · {}", cwd.as_str())), a.scope.clone(),
-                    (pending && requests::started_by_agent(transcript, &item.turn_id)).then(|| "Started by an agent, not by you".to_owned())]
+                    requests::approval_reason(a), a.scope.clone()]
                     .into_iter()
                     .flatten()
                     .collect::<Vec<_>>()
@@ -195,7 +200,15 @@ fn card(app: &YaacApp, viewing: &ThreadKey, key: &ThreadKey, transcript: &Transc
     }
     let label = yaac_core::copies::answered_where(state, key, request, viewing)
         .map_or_else(|| label.clone(), |place| format!("{label}\n{place}"));
-    json!({ "requestLocation": (request.state == RequestState::Pending).then(|| json!({ "target":key.target,"threadId":key.thread,"requestId":request.request_id })), "kind": kind, "title": title, "text": text, "tone": tone, "status": label,
+    let origin = (viewing != key).then(|| {
+        let header = yaac_core::copies::header(state, key);
+        json!({ "title": header.title, "detail": header.rest,
+            "id": "openWorker", "label": "Open", "enabled": true })
+    });
+    json!({ "requestId": request.request_id,
+        "requestLocation": (request.state == RequestState::Pending).then(|| json!({ "target":key.target,"threadId":key.thread,"requestId":request.request_id })),
+        "kind": kind, "title": title, "text": text, "tone": tone, "status": label, "needsAttention": needs_attention,
+        "origin": origin, "approvalMeta": approval_meta, "approvalWarning": approval_note,
         "actions": actions, "parts": parts, "questions": questions, "fields": fields, "dialog": dialog })
 }
 
@@ -1263,6 +1276,13 @@ mod tests {
         assert_eq!(row["requestLocation"]["target"], worker.target.as_str());
         assert_eq!(row["taskPeer"]["heading"], "From index-rebuild · Claude on gpu-box");
         assert_eq!(row["taskPeer"]["label"], "Open");
+        assert_eq!(row["requestId"], "r-index");
+        assert_eq!(row["origin"]["title"], "index-rebuild");
+        assert_eq!(row["origin"]["id"], "openWorker");
+        assert_eq!(row["approvalMeta"]["cwd"], "/srv/search");
+        assert_eq!(row["actions"][0]["id"], "approval:allow");
+        assert_eq!(row["actions"][0]["key"], "Enter");
+        assert_eq!(row["actions"].as_array().unwrap().last().unwrap()["placement"], "helper");
         assert_eq!(view["focusId"], id.as_str());
         assert_eq!(app.ui.focus_card.as_ref(), Some(&id));
         command(&mut app, "transcript.action", &json!({"threadId":root.address(),"id":id,"action":"approval:allow"})).unwrap();
@@ -1364,8 +1384,10 @@ mod tests {
         let card = render(&app, &map, &key, transcript, &item, &mut markdown, false).unwrap();
         assert_eq!(card["kind"], "approval");
         assert_eq!(card["title"], "Run a command");
-        assert_eq!(card["parts"][0]["label"], "Show command (1 line)");
-        assert_eq!(card["parts"][0]["expanded"], false);
+        assert_eq!(card["requestId"], "r-auto");
+        assert_eq!(card["needsAttention"], true);
+        assert!(card["origin"].is_null());
+        assert_eq!(card["parts"][0]["kind"], "approvalCommand");
         assert_eq!(card["parts"][0]["text"], "setsid sleep 30 &");
         assert!(card["text"].as_str().unwrap().contains("AI explanation — check the command\nStarts a 30-second wait in the background."));
         assert!(card["text"].as_str().unwrap().contains("What 'setsid' starts can't be checked before it runs"), "{card}");
