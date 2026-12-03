@@ -700,7 +700,7 @@ public partial class MainWindow : Window
 
     private void WindowKey(object sender, KeyEventArgs args)
     {
-        if (ModalLayer.IsVisible) return;
+        if (ModalLayer.IsVisible || RootMenuLayer.ContainsKeyboardFocus) return;
         ReportBrowserInput(ThreadContent.IsKeyboardFocusWithin);
         var key = args.Key == Key.System ? args.SystemKey : args.Key;
         if (ImageOverlay.IsVisible)

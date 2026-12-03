@@ -1,0 +1,87 @@
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+
+namespace Yaac.WpfPreview;
+
+/// Shared window-relative placement and dismissal. The layer has no background so the
+/// space between its surfaces stays interactive.
+public sealed class WindowFlyoutLayer : Panel
+{
+    private Window? owner;
+    private WindowFlyout? Top => Children.Count == 0 ? null : (WindowFlyout)Children[^1];
+
+    internal bool ContainsKeyboardFocus => IsKeyboardFocusWithin;
+
+    internal void Show(WindowFlyout flyout, Window window)
+    {
+        while (Top is { } top && !top.IsAncestorOf(flyout.Anchor))
+            Hide(top, false);
+        if (owner is null)
+        {
+            owner = window;
+            window.PreviewMouseDown += OutsidePress;
+            window.Deactivated += OwnerDeactivated;
+        }
+        Children.Add(flyout);
+        UpdateLayout();
+        flyout.Attach(this);
+    }
+
+    internal void Hide(WindowFlyout flyout, bool restoreFocus)
+    {
+        var index = Children.IndexOf(flyout);
+        if (index < 0) return;
+        while (Children.Count - 1 > index)
+            Hide(Top!, false);
+        Children.Remove(flyout);
+        if (Children.Count == 0 && owner is { } window)
+        {
+            window.PreviewMouseDown -= OutsidePress;
+            window.Deactivated -= OwnerDeactivated;
+            owner = null;
+        }
+        flyout.Detach(restoreFocus);
+    }
+
+    protected override Size MeasureOverride(Size available)
+    {
+        var inset = InteractionSurface.Metric("space.s");
+        var room = new Size(Math.Max(0, available.Width - 2 * inset), Math.Max(0, available.Height - 2 * inset));
+        foreach (WindowFlyout flyout in Children) flyout.Measure(room);
+        // This overlay must not contribute to the desired size of its owner.
+        return new Size();
+    }
+
+    protected override Size ArrangeOverride(Size viewport)
+    {
+        var inset = InteractionSurface.Metric("space.s");
+        foreach (WindowFlyout flyout in Children) flyout.ArrangeAt(this, viewport, inset);
+        return viewport;
+    }
+
+    protected override void OnPreviewKeyDown(KeyEventArgs e)
+    {
+        base.OnPreviewKeyDown(e);
+        if (!e.Handled && e.Key == Key.Escape && Keyboard.Modifiers == ModifierKeys.None
+            && Top is { DismissOnEscape: true } top)
+        {
+            e.Handled = true;
+            Hide(top, true);
+        }
+    }
+
+    private void OutsidePress(object sender, MouseButtonEventArgs e)
+    {
+        if (e.OriginalSource is not DependencyObject source) return;
+        while (Top is { DismissOnOutsidePress: true } top
+            && !top.IsAncestorOf(source) && !ReferenceEquals(top, source)
+            && !top.Anchor.IsAncestorOf(source) && !ReferenceEquals(top.Anchor, source))
+            Hide(top, false);
+    }
+
+    private void OwnerDeactivated(object? sender, EventArgs e)
+    {
+        while (Top is { } top) Hide(top, false);
+    }
+}

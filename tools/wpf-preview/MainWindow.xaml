@@ -384,5 +384,7 @@
           shell:WindowChrome.IsHitTestVisibleInChrome="True">
       <Border x:Name="ModalScrim" Background="Black" Opacity="{DynamicResource Design.depth.scrim}" />
     </Grid>
+    <preview:WindowFlyoutLayer x:Name="RootMenuLayer" Panel.ZIndex="10"
+                               shell:WindowChrome.IsHitTestVisibleInChrome="True" />
   </Grid>
 </Window>
