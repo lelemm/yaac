@@ -6,7 +6,6 @@ using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Input;
-using System.Windows.Interop;
 using System.Windows.Shapes;
 using System.Windows.Media.Imaging;
 
@@ -24,6 +23,7 @@ public partial class ComposerView
     private sealed class OptionButton : Button
     {
         public ComposerAction? Option { get; set; }
+        public FlatMenu? Menu { get; set; }
     }
 
     private sealed class OptionMenuItem(string id) : MenuItem
@@ -128,11 +128,7 @@ public partial class ComposerView
         host.Children.Add(ProjectActions);
         foreach (var button in ProjectActions.Children.OfType<OptionButton>())
         {
-            if (button.ContextMenu is { } menu)
-            {
-                menu.IsOpen = false;
-                button.ContextMenu = null;
-            }
+            button.Menu?.Close();
             if (button.Option is { } action)
                 FormatDraftSelector(button, action);
         }
@@ -233,12 +229,12 @@ public partial class ComposerView
                 if (draftSelectorsInHeader && panel == ProjectActions)
                     FormatDraftSelector(button, action);
 
-                if (button.ContextMenu is { } menu)
+                if (button.Menu is { } menu)
                 {
                     if (button.IsEnabled && action.Children.Length > 0)
                         RenderMenu(menu, action);
                     else
-                        menu.IsOpen = false;
+                        menu.Close();
                 }
             });
     }
@@ -299,47 +295,20 @@ public partial class ComposerView
     private void CloseOptionMenus()
     {
         foreach (var button in ControlActions.Children.OfType<OptionButton>().Concat(ProjectActions.Children.OfType<OptionButton>()))
-            if (button.ContextMenu is { } menu)
-                menu.IsOpen = false;
+            button.Menu?.Close();
     }
 
-    internal ContextMenu OpenMenuForCapture(string id)
+    internal FlatMenu OpenMenuForCapture(string id)
     {
         var button = ControlActions.Children.OfType<OptionButton>().Concat(ProjectActions.Children.OfType<OptionButton>())
             .FirstOrDefault(option => option.Option?.Id == id && option.IsEnabled && option.IsVisible);
-        if (button is not null)
-        {
-            FitCapturePopupToMonitor(button, above: !(draftSelectorsInHeader && button.Parent == ProjectActions));
-            button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
-        }
-        if (button?.ContextMenu is not { IsOpen: true } menu)
+        button?.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
+        if (button?.Menu is not { IsOpen: true } menu)
             throw new InvalidOperationException($"The composer menu '{id}' is unavailable in this scene.");
-        // A capture window stays inactive. Paint the current keyboard cursor even
-        // when Windows will not give the popup real keyboard focus.
-        var current = FlatMenuNavigation.InitialItem(menu);
-        if (current is not null)
-            InteractionSurface.SetPose(current, "hover");
+        // Capture windows stay inactive, so pose the same initial keyboard cursor.
+        if (FlatMenuNavigation.InitialItem(menu) is { } item)
+            InteractionSurface.SetPose(item, "hover");
         return menu;
-    }
-
-    private static void FitCapturePopupToMonitor(FrameworkElement trigger, bool above)
-    {
-        if (Window.GetWindow(trigger) is not { } window
-            || PresentationSource.FromVisual(trigger)?.CompositionTarget is not { } coordinates)
-            return;
-        var screen = System.Windows.Forms.Screen.FromHandle(new WindowInteropHelper(window).Handle);
-        var work = screen.WorkingArea;
-        var size = coordinates.TransformToDevice.Transform(new Vector(window.ActualWidth, window.ActualHeight));
-        var topLeft = trigger.PointToScreen(new Point());
-        var bottomLeft = trigger.PointToScreen(new Point(0, trigger.ActualHeight));
-        // Give native placement room on a monitor smaller than the logical capture viewport.
-        var shift = new Vector(size.X > work.Width ? work.Left - topLeft.X : 0,
-            size.Y > work.Height ? (above ? work.Bottom - topLeft.Y : work.Top - bottomLeft.Y) : 0);
-        if (shift.X == 0 && shift.Y == 0) return;
-        var delta = coordinates.TransformFromDevice.Transform(shift);
-        window.Left += delta.X;
-        window.Top += delta.Y;
-        window.UpdateLayout();
     }
 
     private OptionButton CreateAction(string id)
@@ -349,16 +318,19 @@ public partial class ComposerView
             Tag = id,
             Style = (Style)FindResource("ComposerButton"),
         };
-        button.Unloaded += (_, _) =>
-        {
-            if (button.ContextMenu is { } menu)
-                menu.IsOpen = false;
-        };
+        button.Unloaded += (_, _) => button.Menu?.Close();
         button.PreviewKeyDown += (_, e) =>
         {
-            if (e.Key != Key.Enter || button.Option?.Children.Length is not > 0)
+            if (button.Option?.Children.Length is not > 0
+                || !(e.Key is Key.Enter or Key.Apps || e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))
                 return;
-            OpenMenu(button);
+            if (!e.IsRepeat) OpenMenu(button);
+            e.Handled = true;
+        };
+        button.PreviewMouseRightButtonUp += (_, e) =>
+        {
+            if (button.Option?.Children.Length is not > 0) return;
+            OpenMenu(button, e.GetPosition(button));
             e.Handled = true;
         };
         button.Click += (_, _) =>
@@ -373,22 +345,25 @@ public partial class ComposerView
         return button;
     }
 
-    private void OpenMenu(OptionButton button)
+    private void OpenMenu(OptionButton button, Point? pointer = null)
     {
-        var menu = button.ContextMenu;
-        if (menu is null)
+        if (button.Menu is { IsOpen: true } open)
         {
-            var inDraftHeader = draftSelectorsInHeader && button.Parent == ProjectActions;
-            button.ContextMenu = menu = DropdownPlacement.CreateMenu(button, preferAbove: !inDraftHeader);
-            if (button.Option?.Id is "model" or "project")
-            {
-                menu.SetResourceReference(WidthProperty, "Design.menu.width");
-                menu.SetResourceReference(MinWidthProperty, "Design.menu.width");
-            }
+            open.Close(restoreFocus: true);
+            return;
         }
-        if (button.Option is { } option)
-            RenderMenu(menu, option);
-        menu.IsOpen = true;
+        if (button.Option is not { } option) return;
+        var menu = new FlatMenu(button, pointer);
+        if (option.Id is "model" or "project")
+        {
+            menu.SetResourceReference(WidthProperty, "Design.menu.width");
+            menu.SetResourceReference(MinWidthProperty, "Design.menu.width");
+        }
+        RenderMenu(menu, option);
+        button.Menu = menu;
+        menu.Closed += (_, _) => { if (button.Menu == menu) button.Menu = null; };
+        menu.Open();
+        if (!menu.IsOpen) button.Menu = null;
     }
 
     private void RenderMenu(ItemsControl owner, ComposerAction trigger)
