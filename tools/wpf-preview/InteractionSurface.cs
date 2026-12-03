@@ -6,7 +6,7 @@ using System.Windows.Media;
 namespace Yaac.WpfPreview;
 
 /// Paints the same interaction layer in a live template and in a deterministically posed capture.
-public sealed class InteractionSurface : Border
+public class InteractionSurface : Border
 {
     public static readonly DependencyProperty PoseProperty = DependencyProperty.RegisterAttached("Pose",
         typeof(string), typeof(InteractionSurface), new FrameworkPropertyMetadata(null,

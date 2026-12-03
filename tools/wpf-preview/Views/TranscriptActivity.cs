@@ -12,7 +12,7 @@ internal sealed class TranscriptActivity : StackPanel
 {
     private readonly DockPanel line = new() { MinHeight = 28, ClipToBounds = true, LastChildFill = false };
     internal FrameworkElement LineHitArea => linePlate;
-    private readonly InteractionSurface linePlate = new() { Background = Brushes.Transparent };
+    private readonly ActivityDisclosure linePlate = new() { Background = Brushes.Transparent };
     private readonly DockPanel expandedArea = new() { Margin = new Thickness(8, 8, 8, 8) };
     private readonly StackPanel expanded = new();
     private readonly WrapPanel peers = new();
@@ -47,6 +47,7 @@ internal sealed class TranscriptActivity : StackPanel
         this.call = call;
         this.open = open;
         this.showDetails = showDetails;
+        linePlate.ToggleRequested += Toggle;
         linePlate.MinHeight = InteractionSurface.Metric("row.activity");
         linePlate.Padding = new Thickness(8, 0, 8, 0);
         linePlate.Child = line;
@@ -336,6 +337,7 @@ internal sealed class TranscriptActivity : StackPanel
 
     private void UpdateDisclosure(bool value)
     {
+        linePlate.SetExpanded(value);
         var verb = value ? "Collapse" : "Expand";
         var subject = current.Value("disclosureName").OptionalText() ?? (call ? "agent call" : "tool details");
         var name = $"{verb} {subject}";

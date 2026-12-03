@@ -61,7 +61,7 @@ public partial class MainWindow
                 }
                 if (!string.IsNullOrEmpty(id) && element.RenderSize.Width > 0 && element.RenderSize.Height > 0)
                 {
-                    FrameworkElement visual = cell is null ? SideCaptureVisual(element) : element;
+                    FrameworkElement visual = element;
                     FrameworkElement hitArea = element is TranscriptActivity activity ? activity.LineHitArea : element;
                     if (element is TranscriptRowView { DataContext: TranscriptRow { IsActivity: true } } &&
                         FindNamedElement<TranscriptActivity>(element, "") is { } leaf)
@@ -105,7 +105,7 @@ public partial class MainWindow
                             }
                             if (!first.IsEmpty) text = RectValues(Bounds(label, first));
                         }
-                        var hit = cell != null || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
+                        var hit = cell != null || !ReferenceEquals(hitArea, visual) || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
                         anchors[id] = new CaptureAnchor(RectValues(rect), hit, text);
                     }

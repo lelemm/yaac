@@ -45,9 +45,6 @@ public partial class MainWindow
         _ => SidebarPane.ChromeAnchorId(element),
     };
 
-    private static FrameworkElement SideCaptureVisual(FrameworkElement element) =>
-        element is Button { Content: IconGlyph glyph } ? glyph : element;
-
     private static TextBlock? SideCaptureText(FrameworkElement element, string id) => id switch
     {
         "sidebar.search" => FindNamedElement<TextBlock>(element, "SearchPlaceholder"),
