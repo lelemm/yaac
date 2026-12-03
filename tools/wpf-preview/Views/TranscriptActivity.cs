@@ -124,6 +124,7 @@ internal sealed class TranscriptActivity : StackPanel
             || pills.Length > 0 || data.Value("parts").Elements().Any(part =>
                 part.Value("kind").Text() == "image" || part.Value("text").OptionalText() is not null)
             || new[] { "detail", "message", "result", "receipt" }.Any(field => data.Value(field).OptionalText() is not null);
+        if (data.TryGetProperty("expandable", out var expandable)) canExpand = expandable.Flag();
         disclosure.Foreground = markerTone;
         staticMark.Foreground = markerTone;
         staticMark.Symbol = mark switch
@@ -150,15 +151,17 @@ internal sealed class TranscriptActivity : StackPanel
         string lead = data.Value("lead").Text();
         if (worked && data.Value("stepsLabel").OptionalText() is { } steps) lead += " · " + steps;
         bool inlineDisclosure = canExpand && !worked && pills.Length == 0 && !call
-            && data.Value("after").OptionalText() == null && data.Value("added").OptionalText() == null
-            && data.Value("removed").OptionalText() == null;
+            && data.Value("after").OptionalText() == null;
         if (inlineDisclosure)
         {
             var labels = new OptionalMetadata { TrimIndex = 0, Gap = InteractionSurface.Metric("space.m"), ClipToBounds = true };
             var title = Label(lead, tone);
             title.Name = "Title";
             title.Margin = new Thickness();
+            title.ToolTip = lead;
             labels.Children.Add(title);
+            AddLabel(labels, data.Value("added").Text(), TranscriptColors.Success);
+            AddLabel(labels, data.Value("removed").Text(), TranscriptColors.Error);
             disclosure.Margin = new Thickness();
             labels.Children.Add(disclosure);
             line.Children.Add(labels);
@@ -176,7 +179,7 @@ internal sealed class TranscriptActivity : StackPanel
         var preview = data.Value("preview").OptionalText();
         if (call)
             line.Children.Add(Label(preview is null ? "" : $"“{preview}”", tone));
-        else
+        else if (!inlineDisclosure && (data.Value("added").OptionalText() != null || data.Value("removed").OptionalText() != null))
         {
             // The last child gets the remaining width, so long titles elide before the counts.
             var counts = new StackPanel { Orientation = Orientation.Horizontal };
@@ -186,7 +189,7 @@ internal sealed class TranscriptActivity : StackPanel
             line.Children.Add(counts);
         }
 
-        bool textToggle = worked && data.Value("stepsLabel").OptionalText() != null;
+        bool textToggle = worked && (data.Value("workedLabel").Flag() || data.Value("stepsLabel").OptionalText() != null);
         linePlate.Focusable = canExpand && textToggle;
         if (linePlate.Focusable) AutomationProperties.SetName(linePlate, lead);
         if (canExpand && !textToggle && !inlineDisclosure) line.Children.Add(disclosure);
@@ -287,7 +290,7 @@ internal sealed class TranscriptActivity : StackPanel
         };
         bool worked = current.Value("kind").Text() == "worked";
         disclosure.Content = worked && current.Value("stepsLabel").OptionalText() is { } steps
-            ? "· " + steps : opened ? (current.Value("hide").OptionalText() ?? "Hide") : holds;
+            ? "· " + steps : current.Value("stepLabel").OptionalText() ?? (opened ? (current.Value("hide").OptionalText() ?? "Hide") : holds);
         disclosure.Foreground = line.IsMouseOver || disclosure.IsKeyboardFocusWithin ? TranscriptColors.Text : TranscriptColors.Muted;
 
     }

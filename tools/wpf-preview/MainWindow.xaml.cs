@@ -558,7 +558,7 @@ public partial class MainWindow : Window
     }
 
     private void RailNewClicked(object sender, RoutedEventArgs args) => Send("shell.new");
-    private double preferredChatWidth = 860;
+    private double preferredChatWidth = double.PositiveInfinity;
 
     private void ThreadContentSizeChanged(object sender, SizeChangedEventArgs e)
     {
@@ -572,20 +572,29 @@ public partial class MainWindow : Window
 
     private void ComposerResize(object sender, System.Windows.Controls.Primitives.DragDeltaEventArgs e)
     {
-        var max = BrowserChat.ActualWidth * .95;
-        if (max <= 0) return;
-        preferredChatWidth = Math.Clamp(ComposerColumn.ActualWidth + e.HorizontalChange * 2, Math.Min(360, max), max);
-        ApplyChatWidth(BrowserChat.ActualWidth);
+        var viewport = BrowserChat.ActualWidth;
+        if (viewport <= 0) return;
+        var max = ColumnMaximum(viewport);
+        preferredChatWidth = Math.Clamp(ComposerColumn.ActualWidth + e.HorizontalChange * 2,
+            Math.Min(Metric("shell.columnMin"), max), max);
+        ApplyChatWidth(viewport);
     }
+
+    private static double ColumnMaximum(double viewport) =>
+        Math.Max(0, Math.Min(Metric("shell.columnMax"), viewport - 2 * Metric("space.chatGutter")));
 
     private void ApplyChatWidth(double viewport)
     {
         if (viewport <= 0 || ComposerColumn is null || TranscriptPane is null || TranscriptPreviewPane is null) return;
-        var max = viewport * .95;
-        var width = Math.Clamp(preferredChatWidth, Math.Min(360, max), max);
-        var gutter = Math.Min(28, (viewport - width) / 2);
+        var width = Math.Min(preferredChatWidth, ColumnMaximum(viewport));
+        var gutter = (viewport - width) / 2;
+        var mark = Metric("row.icon") + Metric("row.gap");
+        var reserve = 4 * Metric("control.height") + (CaptionUpdate?.Visibility == Visibility.Visible ? CaptionUpdate.Width : 0);
+        CaptionThreadHeader.Margin = new Thickness(Math.Max(0, gutter - mark), 0,
+            Math.Max(ThreadContent.ActualWidth - viewport + gutter, reserve), 0);
+        HeaderDetails.Margin = new Thickness(gutter, 0, gutter, Metric("space.panelInset"));
         ComposerColumn.Width = width;
-        TranscriptPane.Width = width + gutter * 2;
+        TranscriptPane.Width = viewport;
         TranscriptPane.SetChatGutter(gutter);
         TranscriptPreviewPane.Width = TranscriptPane.Width;
         TranscriptPreviewPane.SetChatGutter(gutter);
@@ -602,7 +611,7 @@ public partial class MainWindow : Window
     {
         var visible = update.ValueKind == JsonValueKind.Object;
         CaptionUpdate.Visibility = visible ? Visibility.Visible : Visibility.Collapsed;
-        CaptionThreadHeader.Margin = new Thickness(28, 0, 176 + (visible ? CaptionUpdate.Width : 0), 0);
+        ApplyChatWidth(BrowserChat.ActualWidth);
         if (!visible) return;
 
         var action = Text(update, "action");

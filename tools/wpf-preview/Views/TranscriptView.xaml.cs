@@ -117,8 +117,9 @@ public partial class TranscriptView : UserControl
 
     public void SetChatGutter(double width)
     {
-        chatGutter = width;
-        TimelineColumn.Width = new GridLength(width);
+        // Reserve the activity hover padding outside the text column.
+        chatGutter = Math.Max(0, width - InteractionSurface.Metric("row.gap"));
+        TimelineColumn.Width = new GridLength(chatGutter);
         ApplyChatPadding();
     }
 
@@ -131,7 +132,7 @@ public partial class TranscriptView : UserControl
             if (scroll.ComputedVerticalScrollBarVisibility == Visibility.Visible)
                 rightPadding -= Math.Min(scrollbar.Width, chatGutter);
         }
-        Rows.Padding = new Thickness(0, 10, rightPadding, 16);
+        Rows.Padding = new Thickness(0, 0, rightPadding, InteractionSurface.Metric("space.panelInset"));
     }
 
     public void Render(JsonElement view)
@@ -211,6 +212,7 @@ public partial class TranscriptView : UserControl
             {
                 dataChanged |= item.Update(data);
             }
+            dataChanged |= item.SpaceAfter(next.Count == 0 ? null : next[^1]);
             item.Index = next.Count;
             next.Add(item);
         }

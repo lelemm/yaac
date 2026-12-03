@@ -183,27 +183,17 @@
              AutomationProperties.Name="Resize sidebar" />
       <Grid Grid.Column="2" x:Name="ThreadContent">
         <Grid.RowDefinitions>
-          <RowDefinition Height="42" />
+          <RowDefinition Height="{DynamicResource Design.shell.titlebar.grid}" />
           <RowDefinition Height="*" />
         </Grid.RowDefinitions>
-        <DockPanel x:Name="CaptionThreadHeader" Margin="28,0,176,0" HorizontalAlignment="Left">
-          <Grid x:Name="ThreadMarkSlot" DockPanel.Dock="Left" Width="25" Margin="0,0,4,0" VerticalAlignment="Center">
-            <TextBlock x:Name="ThreadMark" FontSize="21" VerticalAlignment="Center" />
-            <preview:RunningSpinner x:Name="ThreadSpinner" Width="20" Height="20" Visibility="Collapsed" />
+        <DockPanel x:Name="CaptionThreadHeader" ClipToBounds="True">
+          <Grid x:Name="ThreadMarkSlot" DockPanel.Dock="Left" Width="{DynamicResource Design.row.slot}"
+                Margin="0,0,8,0" VerticalAlignment="Center">
+            <preview:IconGlyph x:Name="ThreadMark" />
+            <preview:RunningSpinner x:Name="ThreadSpinner" Width="16" Height="16" Visibility="Collapsed" />
           </Grid>
-          <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
-            <Border x:Name="ThreadTag" Visibility="Collapsed" Background="{DynamicResource YaacRaised}"
-                    CornerRadius="4" Padding="7,3" Margin="8,0,0,0" VerticalAlignment="Center">
-              <TextBlock x:Name="ThreadTagText" />
-            </Border>
-            <StackPanel x:Name="HeaderBudget" Visibility="Collapsed" Orientation="Horizontal"
-                        VerticalAlignment="Center" Margin="8,0,0,0">
-              <TextBlock Text="Agent budget reached" VerticalAlignment="Center" Foreground="{DynamicResource YaacMuted}" />
-              <Button Content="Continue" Click="ContinueClicked" shell:WindowChrome.IsHitTestVisibleInChrome="True" />
-            </StackPanel>
-          </StackPanel>
           <TextBlock x:Name="ThreadTitle" VerticalAlignment="Center"
-                     FontSize="19" FontWeight="Bold" TextTrimming="CharacterEllipsis" />
+                     FontSize="{DynamicResource Design.type.title.size}" LineHeight="{DynamicResource Design.type.title.line}" LineStackingStrategy="BlockLineHeight" FontWeight="Bold" TextTrimming="CharacterEllipsis" />
         </DockPanel>
         <Grid Grid.Row="1" x:Name="ThreadColumns" SizeChanged="ChatRegionSizeChanged">
           <Grid.ColumnDefinitions>
@@ -228,8 +218,15 @@
               <RowDefinition Height="*" />
               <RowDefinition Height="Auto" />
             </Grid.RowDefinitions>
-            <StackPanel x:Name="HeaderDetails" Margin="60,3,26,6">
-              <TextBlock x:Name="ThreadLocation" Foreground="{DynamicResource YaacMuted}" TextTrimming="CharacterEllipsis" />
+            <StackPanel x:Name="HeaderDetails">
+              <DockPanel HorizontalAlignment="Left">
+                <StackPanel DockPanel.Dock="Right" x:Name="HeaderBudget" Visibility="Collapsed" Orientation="Horizontal">
+                  <TextBlock Text=" · Agent budget reached · " VerticalAlignment="Center" Foreground="{DynamicResource YaacMuted}"
+                             FontSize="{DynamicResource Design.type.caption.size}"/>
+                  <Button Content="Continue" Click="ContinueClicked" FontSize="{DynamicResource Design.type.caption.size}" Padding="0" MinHeight="0" Style="{StaticResource YaacLinkButton}" />
+                </StackPanel>
+                <TextBlock x:Name="ThreadLocation" FontSize="{DynamicResource Design.type.caption.size}" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" Foreground="{DynamicResource YaacMuted}" TextTrimming="CharacterEllipsis" />
+              </DockPanel>
               <StackPanel x:Name="HeaderLinks" Orientation="Horizontal" />
               <Button x:Name="BrowserExternalFallback" HorizontalAlignment="Left" Visibility="Collapsed"
                       Style="{StaticResource YaacQuietButton}" Content="Open in browser"
@@ -253,8 +250,12 @@
                 <Thumb.Template>
                   <ControlTemplate TargetType="Thumb">
                     <Grid Background="Transparent">
-                      <Border Width="2" Height="21" CornerRadius="1" Background="{DynamicResource YaacMuted}" Opacity=".45" />
+                      <Border x:Name="WidthGrip" Width="2" Height="21" CornerRadius="1" Background="{DynamicResource YaacMuted}" Opacity="0" />
                     </Grid>
+                    <ControlTemplate.Triggers>
+                      <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="WidthGrip" Property="Opacity" Value="1"/></Trigger>
+                      <Trigger Property="IsDragging" Value="True"><Setter TargetName="WidthGrip" Property="Opacity" Value="1"/></Trigger>
+                    </ControlTemplate.Triggers>
                   </ControlTemplate>
                 </Thumb.Template>
               </Thumb>

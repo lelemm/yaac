@@ -10,7 +10,6 @@ namespace Yaac.WpfPreview;
 
 public sealed class RunningSpinner : ContentControl
 {
-    private static readonly Geometry Arc = Geometry.Parse("M 15.5,5.5 A 7,7 0 1 1 7,2.3");
     private static readonly HashSet<RunningSpinner> Active = new();
     private static readonly DispatcherTimer Ticker = new(DispatcherPriority.Render)
     {
@@ -44,19 +43,30 @@ public sealed class RunningSpinner : ContentControl
         IsHitTestVisible = false;
         HorizontalContentAlignment = HorizontalAlignment.Stretch;
         VerticalContentAlignment = VerticalAlignment.Stretch;
-        var path = new Path
+        var path = new Path { Stretch = Stretch.None };
+        var face = new Canvas { RenderTransform = rotation, RenderTransformOrigin = new Point(.5, .5) };
+        face.Children.Add(path);
+        face.SizeChanged += (_, _) =>
         {
-            Data = Arc,
-            Stretch = Stretch.Uniform,
-            StrokeThickness = 1.8,
-            StrokeStartLineCap = PenLineCap.Round,
-            StrokeEndLineCap = PenLineCap.Round,
-            RenderTransform = rotation,
-            RenderTransformOrigin = new Point(.5, .5),
-            Margin = new Thickness(1),
+            var diameter = Math.Min(face.ActualWidth, face.ActualHeight);
+            var r = diameter * Metric("radius");
+            if (r <= 0) return;
+            var center = new Point(face.ActualWidth / 2, face.ActualHeight / 2);
+            var sweep = Metric("arc");
+            var angle = sweep * 2 * Math.PI;
+            var arc = new StreamGeometry();
+            using (var ctx = arc.Open())
+            {
+                ctx.BeginFigure(new Point(center.X + r, center.Y), false, false);
+                ctx.ArcTo(new Point(center.X + r * Math.Cos(angle), center.Y + r * Math.Sin(angle)),
+                    new Size(r, r), 0, sweep > .5, SweepDirection.Clockwise, true, false);
+            }
+            arc.Freeze();
+            path.Data = arc;
+            path.StrokeThickness = Math.Max(Metric("strokeMin"), diameter * Metric("stroke"));
         };
         path.SetBinding(Shape.StrokeProperty, new Binding(nameof(Foreground)) { Source = this });
-        Content = path;
+        Content = face;
         Loaded += (_, _) => WatchWindow(Window.GetWindow(this) ?? Application.Current?.MainWindow);
         Unloaded += (_, _) => WatchWindow(null);
         IsVisibleChanged += (_, _) => UpdateTicking();
@@ -100,9 +110,11 @@ public sealed class RunningSpinner : ContentControl
         }
     }
 
+    private static double Metric(string name) => InteractionSurface.Metric("drawn.spinner." + name);
+
     private void Advance(long now)
     {
-        var period = Ultrafast ? .35 : Fast ? 1.8 : 2.5;
+        var period = Metric(Ultrafast ? "periodUltrafast" : Fast ? "periodFast" : "period");
         var elapsed = Stopwatch.GetElapsedTime(lastTick, now).TotalSeconds;
         rotation.Angle = (rotation.Angle + elapsed * 360 / period) % 360;
         lastTick = now;

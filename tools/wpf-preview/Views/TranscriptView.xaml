@@ -7,13 +7,18 @@
     <Style x:Key="TranscriptContainer" TargetType="ListBoxItem">
       <Setter Property="HorizontalContentAlignment" Value="Stretch" />
       <Setter Property="Focusable" Value="False" />
+      <Setter Property="Margin" Value="{Binding Before}" />
+      <Setter Property="Padding" Value="{DynamicResource Design.row.gap.horizontal}" />
       <Setter Property="Template">
         <Setter.Value>
           <ControlTemplate TargetType="ListBoxItem">
-            <ContentPresenter HorizontalAlignment="Stretch" />
+            <ContentPresenter HorizontalAlignment="Stretch" Margin="{TemplateBinding Padding}" />
           </ControlTemplate>
         </Setter.Value>
       </Setter>
+      <Style.Triggers>
+        <DataTrigger Binding="{Binding IsActivity}" Value="True"><Setter Property="Padding" Value="0" /></DataTrigger>
+      </Style.Triggers>
     </Style>
     <Style x:Key="TimelineButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
       <Setter Property="Padding" Value="0" />

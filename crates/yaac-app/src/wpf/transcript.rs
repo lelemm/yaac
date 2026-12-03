@@ -557,21 +557,25 @@ impl Projection<'_> {
                 render_file(self.app, self.key, item, line.expect("file line"), &id, self.markdown)
             }
             None => {
-                let Some(mut row) = render(self.app, self.map, self.key, self.transcript, item, self.markdown, line.is_none()) else {
+                let Some(row) = render(self.app, self.map, self.key, self.transcript, item, self.markdown, line.is_none()) else {
                     return;
                 };
-                if let Some(line) = line
-                    && (row["parts"].as_array().is_some_and(|parts| !parts.is_empty())
-                        || row["pills"].as_array().is_some_and(|pills| !pills.is_empty())
-                        || ["detail", "message", "result", "receipt"].iter()
-                            .any(|field| row[*field].as_str().is_some_and(|text| !text.is_empty())))
-                {
-                    row["activityOpen"] = json!(line.expanded);
-                    row["activityToggle"] = sidebar_view::action("toggleActivity", "Toggle details", true);
-                }
                 row
             }
         };
+        if let Some(line) = line {
+            let holds = activity::holds(item, line);
+            row["step"] = json!(true);
+            row["expandable"] = json!(holds.is_some());
+            if let Some(holds) = holds {
+                row["stepLabel"] = json!(activity::step_label(&holds, line.expanded));
+                row["holds"] = json!(holds);
+                if line.diff.is_none() {
+                    row["activityOpen"] = json!(line.expanded);
+                    row["activityToggle"] = sidebar_view::action("toggleActivity", "Toggle details", true);
+                }
+            }
+        }
         if line.is_some_and(|line| line.highlighted) {
             row["highlighted"] = json!(true);
         }
@@ -627,11 +631,11 @@ impl Projection<'_> {
                     self.push(row, &items[index].turn_id);
                 }
             }
-            Block::Worked { turn, text, failed, error, expanded, .. } => {
+            Block::Worked { turn, text, steps, failed, error, expanded } => {
                 if let Some(first) = items.iter().find(|item| item.turn_id == turn) {
                     self.push(json!({ "id": format!("~worked:{turn}"), "actionId": first.id, "kind": "worked",
-                        "mark": "›", "tone": if failed { "error" } else { "muted" }, "lead": text,
-                        "groupError": error, "groupOpen": expanded, "disclosureName": "turn work",
+                        "mark": "›", "tone": if failed { "error" } else { "muted" }, "lead": turns::worked_label(&text, steps),
+                        "workedLabel": true, "groupError": error, "groupOpen": expanded, "disclosureName": "turn work",
                         "groupToggle": sidebar_view::action("toggleWorked", "Toggle turn work", true) }), &turn);
                 }
             }
