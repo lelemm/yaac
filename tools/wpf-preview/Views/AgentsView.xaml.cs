@@ -953,8 +953,11 @@ public partial class AgentsView : UserControl
     private void OpenMenu(FrameworkElement anchor, AgentsEntry entry, Point? pointer = null)
     {
         _menu?.Close();
-        var menu = new FlatMenu(anchor, pointer, FindChild<Button>(anchor, button => button.Name == "OpenRow"));
-        MenuAnchors.Surface(menu, "agents.row-context");
+        var menu = new FlatMenu(anchor, pointer, FindChild<Button>(anchor, button => button.Name == "OpenRow"))
+        {
+            MinWidth = 200 + InteractionSurface.Metric("menu.pad") * 2,
+        };
+        MenuAnchors.Surface(menu, "sidebar.thread");
         menu.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
         AddMenuOptions(menu, entry, entry.Actions);
         entry.MenuOpen = true;
@@ -977,12 +980,12 @@ public partial class AgentsView : UserControl
         {
             if (action.IsSeparator)
             {
-                menu.Items.Add(new Separator());
+                menu.Items.Add(new Border { Height = InteractionSurface.Metric("space.s"), IsHitTestVisible = false });
                 continue;
             }
             if (action.Children.Count > 0)
             {
-                menu.Items.Add(MenuAnchors.Heading("agents.row-context." + action.Id, action.Label));
+                menu.Items.Add(MenuAnchors.Heading("sidebar.thread." + action.Id, action.Label));
                 AddMenuOptions(menu, entry, action.Children, enabled && action.Enabled);
                 continue;
             }
