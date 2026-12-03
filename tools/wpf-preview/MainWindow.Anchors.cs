@@ -71,7 +71,7 @@ public partial class MainWindow
                         visual = FindNamedElement<IconGlyph>(element, "SampleGlyph") ?? visual;
                     if (cell != null && element is CheckBox check)
                         visual = (check.Template.FindName("Box", check) ?? check.Template.FindName("Track", check)) as FrameworkElement ?? check;
-                    if (cell != null && element is ScrollGrip)
+                    if (element is ScrollGrip)
                         for (DependencyObject? p = element; p is Visual; p = VisualTreeHelper.GetParent(p))
                             if (p is ScrollBar bar) { hitArea = bar; break; }
                     var rect = Bounds(visual, visual is ScrollGrip grip ? grip.InkBounds : new Rect(visual.RenderSize));
