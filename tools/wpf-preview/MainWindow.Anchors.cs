@@ -41,10 +41,13 @@ public partial class MainWindow
                     _ when element == ThreadTitle => "thread.title",
                     _ when element == SubtitleRow => "thread.subtitle",
                     _ when element == TranscriptPane => "thread.transcript",
-                    _ when element == ComposerPane => "composer",
+                    _ when element == ComposerPane.EditorPlate => "composer",
                     _ when element == ComposerPane.ControlActions => "composer.controls",
                     ModalSurface modal => AutomationProperties.GetAutomationId(modal),
-                    TranscriptRowView { DataContext: TranscriptRow row } => "transcript.row." + row.CaptureId,
+                    TranscriptRowView { DataContext: TranscriptRow row }
+                        when row.Data.Value("requestId").OptionalText() is null &&
+                             row.Data.Value("requestLocation").Value("requestId").OptionalText() is null
+                        => "transcript.row." + row.CaptureId,
                     MenuItem { Tag: string action } => "menu.item." + action,
                     _ => SideCaptureAnchorId(element)
                 };
@@ -124,7 +127,7 @@ public partial class MainWindow
                         }
                         bool action = element is ButtonBase or MenuItem or TextBoxBase or ListBoxItem
                             || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
-                            || element == railPreview || id == "composer";
+                            || element == railPreview;
                         var hit = cell != null || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             action && (element.IsHitTestVisible || !element.IsEnabled) ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.

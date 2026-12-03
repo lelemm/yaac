@@ -61,7 +61,7 @@
     <TextBlock x:Name="Empty" Grid.Column="1" Margin="16,24,44,0"
                HorizontalAlignment="Center" VerticalAlignment="Top" TextWrapping="Wrap"
                Foreground="{DynamicResource YaacMuted}" IsHitTestVisible="False" />
-    <Button x:Name="Latest" Grid.ColumnSpan="2" Content="Jump to bottom" Style="{StaticResource YaacQuietButton}"
+    <Button x:Name="Latest" AutomationProperties.AutomationId="live.transcript.jump" Grid.ColumnSpan="2" Content="Jump to bottom" Style="{StaticResource YaacQuietButton}"
             Background="{DynamicResource YaacRaised}" HorizontalAlignment="Center" VerticalAlignment="Bottom"
             Padding="{DynamicResource Design.control.padX.horizontal}" FontSize="{DynamicResource Design.type.caption.size}"
             Height="{DynamicResource Design.control.heightSmall}" Margin="{DynamicResource Design.space.m.bottom}"

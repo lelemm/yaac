@@ -18,7 +18,7 @@ public partial class MainWindow
     {
         captureScene = scene;
         captureTheme = theme;
-        captureMenu = menu ?? (scene == "08" ? "model" : null);
+        captureMenu = menu ?? (scene switch { "08" => "model", "08p" => "project", _ => null });
         captureFile = file;
         WindowState = WindowState.Normal;
         WindowStartupLocation = WindowStartupLocation.Manual;
@@ -48,6 +48,11 @@ public partial class MainWindow
             var root = (FrameworkElement)Content;
             root.UpdateLayout();
             await PrepareSideCaptureScene();
+            if (captureScene == "102h")
+            {
+                TranscriptPane.PoseActivityForCapture("pl30-t1", "hover");
+                TranscriptPane.PoseActivityForCapture("pl30-t2", "focus");
+            }
             if (captureScene is "28" or "131")
                 AgentsPane.OpenCardForCapture();
             if (captureMenu is not null) ComposerPane.OpenMenuForCapture(captureMenu);

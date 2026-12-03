@@ -354,6 +354,12 @@ internal sealed class TranscriptActivity : StackPanel
         UpdateMark();
     }
 
+    internal void PoseForCapture(string state)
+    {
+        InteractionSurface.SetPose(linePlate, state);
+        UpdateMark();
+    }
+
     private void UpdateMark()
     {
         bool opened = groupToggle.Value("enabled").Flag() ? groupOpen : IsExpanded;

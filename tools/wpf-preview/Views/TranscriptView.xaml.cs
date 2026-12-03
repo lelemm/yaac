@@ -361,6 +361,12 @@ public partial class TranscriptView : UserControl
     private TranscriptRow? FindRow(string? id) =>
         id is null ? null : byId.GetValueOrDefault(id) ?? items.FirstOrDefault(row => row.ActionId == id);
 
+    internal void PoseActivityForCapture(string id, string state)
+    {
+        if (FindRow(id) is { } row && Rows.ItemContainerGenerator.ContainerFromItem(row) is FrameworkElement container)
+            FindVisual<TranscriptActivity>(container)?.PoseForCapture(state);
+    }
+
     private IEnumerable<JsonElement> ReadRows(JsonElement view)
     {
         var changes = view.Value("rowChanges");

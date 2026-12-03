@@ -135,7 +135,9 @@ pub(super) fn controller_main(scenario: Option<&str>, theme: Option<&str>) -> Ex
     // The WPF capture host poses the production rows while the controller supplies the
     // exact base fixture. The normal demo command does not use these aliases.
     let scenario = scenario.map(|id| match id {
-        "02h" => "02",
+        "02h" | "02f" => "02",
+        "102h" => "102",
+        "08p" => "08",
         "132h" => "132",
         id => id,
     });
