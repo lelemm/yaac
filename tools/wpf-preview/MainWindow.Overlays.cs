@@ -5,6 +5,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
+using System.Windows.Documents;
 using System.Windows.Input;
 
 namespace Yaac.WpfPreview;
@@ -24,6 +25,7 @@ public partial class MainWindow
     private bool renderingCommander;
     private string? commanderStep;
     private string commanderRenderedQuery = "";
+    private string? commanderRenderedRows;
     private TextBlock? dialogBody;
     private TextBlock? dialogHint;
     private Button? dialogSubmit;
@@ -76,6 +78,7 @@ public partial class MainWindow
         }
         if (commanderOpening || commanderPendingPick is not null)
             return;
+        RootMenuLayer.DismissAll(restoreFocus: RootMenuLayer.ContainsKeyboardFocus);
         commanderOpening = true;
         CaptureCommanderSource();
         var approval = TranscriptPane.FocusedApproval;
@@ -114,48 +117,138 @@ public partial class MainWindow
                 if (!commanderOpening)
                     CaptureCommanderSource();
                 commanderOpening = false;
+                RootMenuLayer.DismissAll();
                 AgentsPane.DismissFloatingCard();
                 CommanderOverlay.Visibility = Visibility.Visible;
             }
-            if (opening || commanderStep != step)
+            var pageChanged = opening || commanderStep != step;
+            if (pageChanged)
             {
                 commanderChangingPage = false;
                 commanderStep = step;
+                var stepLabel = Text(data, "stepLabel");
+                CommanderStepCaption.Text = stepLabel;
+                CommanderStepChip.Visibility = stepLabel.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
+                CommanderPlaceholder.Text = step.Length > 0 ? "Choose…" : "Type a command…";
                 CommanderQuery.Text = query;
                 CommanderQuery.CaretIndex = query.Length;
                 CommanderQuery.Focus();
             }
-            var previous = (CommanderRows.SelectedItem as ListBoxItem)?.Tag as string;
+            var queryChanged = commanderRenderedQuery != query;
             commanderRenderedQuery = query;
+            var rows = data.Value("rows");
+            var signature = rows.ValueKind == JsonValueKind.Array ? rows.GetRawText() : "";
+            if (!pageChanged && !queryChanged && commanderRenderedRows == signature)
+                return;
+
+            commanderRenderedRows = signature;
+            var previous = !pageChanged && !queryChanged
+                ? (CommanderRows.SelectedItem as ListBoxItem)?.Tag as string : null;
             CommanderRows.Items.Clear();
-            if (data.TryGetProperty("rows", out var rows))
+            if (rows.ValueKind == JsonValueKind.Array)
             {
                 foreach (var row in rows.EnumerateArray())
                 {
-                    var label = (Flag(row, "checked") ? "✓ " : "") + Text(row, "label");
-                    var key = Text(row, "key");
-                    var detail = Text(row, "detail");
                     var heading = Text(row, "heading");
-                    var title = string.IsNullOrEmpty(key) ? label : $"{label}  ·  {key}";
-                    if (!string.IsNullOrEmpty(heading))
-                        CommanderRows.Items.Add(new ListBoxItem { Content = heading, IsEnabled = false, Opacity = .68 });
-                    CommanderRows.Items.Add(new ListBoxItem
-                    {
-                        Content = title,
-                        ToolTip = detail,
-                        Tag = Text(row, "id"),
-                        IsEnabled = Flag(row, "enabled"),
-                    });
+                    if (heading.Length > 0)
+                        AddCommanderHeading(heading, "menu.header.commander." + heading.ToLowerInvariant().Replace(' ', '-'));
+                    CommanderRows.Items.Add(CreateCommanderRow(row, step));
                 }
             }
-            CommanderRows.SelectedItem = CommanderRows.Items.OfType<ListBoxItem>()
-                .FirstOrDefault(item => item.IsEnabled && Equals(item.Tag, previous))
-                ?? CommanderRows.Items.OfType<ListBoxItem>().FirstOrDefault(item => item.IsEnabled);
+            if (CommanderRows.Items.Count == 0)
+                AddCommanderHeading(step.Length > 0 ? "Nothing to choose here." : "No command matches.");
+            var choices = CommanderChoices();
+            var initial = choices.FirstOrDefault(item => Equals(item.Tag, previous))
+                ?? (pageChanged && step.Length > 0
+                    ? choices.FirstOrDefault(item => AutomationProperties.GetItemStatus(item) == "Current") : null)
+                ?? choices.FirstOrDefault();
+            SelectCommand(initial);
         }
         finally
         {
             renderingCommander = false;
         }
+    }
+
+    private void AddCommanderHeading(string heading, string? anchor = null)
+    {
+        var label = CommanderText(heading, caption: true);
+        label.Margin = new Thickness(12, 0, 12, 0);
+        var item = new ListBoxItem { Height = 24, IsEnabled = false, Content = label };
+        if (anchor is not null)
+            AutomationProperties.SetAutomationId(item, "live." + anchor);
+        CommanderRows.Items.Add(item);
+    }
+
+    private static ListBoxItem CreateCommanderRow(JsonElement row, string step)
+    {
+        var id = Text(row, "id");
+        var name = Text(row, "label");
+        var detail = Text(row, "detail");
+        var key = Text(row, "key");
+        var current = Flag(row, "checked");
+        var anchor = Text(row, "anchorId");
+        if (anchor.Length == 0)
+            anchor = step.Length > 0 ? $"{step}:{id}" : id;
+
+        var title = CommanderText(name);
+        title.Name = "Title";
+        if (Flag(row, "default"))
+        {
+            var badge = new Run("  default");
+            badge.SetResourceReference(TextElement.FontSizeProperty, "Design.type.caption.size");
+            badge.SetResourceReference(TextElement.ForegroundProperty, "YaacMuted");
+            title.Inlines.Add(badge);
+        }
+
+        var nameRow = new DockPanel();
+        if (key.Length > 0)
+        {
+            var shortcut = CommanderText(key, caption: true);
+            shortcut.Margin = new Thickness(8, 0, 0, 0);
+            DockPanel.SetDock(shortcut, Dock.Right);
+            nameRow.Children.Add(shortcut);
+        }
+        nameRow.Children.Add(title);
+        var text = new StackPanel { VerticalAlignment = VerticalAlignment.Center };
+        text.Children.Add(nameRow);
+        if (detail.Length > 0)
+            text.Children.Add(CommanderText(detail, caption: true));
+
+        var check = new Grid { Width = 24, IsHitTestVisible = false };
+        if (current)
+        {
+            var glyph = new IconGlyph { Symbol = "check", Width = 16, Height = 18,
+                HorizontalAlignment = HorizontalAlignment.Left, VerticalAlignment = VerticalAlignment.Top };
+            glyph.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+            check.Children.Add(glyph);
+        }
+
+        var face = new DockPanel { Margin = new Thickness(12, 6, 12, 6) };
+        face.Children.Add(check);
+        face.Children.Add(text);
+        var item = new ListBoxItem { Content = face, Tag = id, IsEnabled = Flag(row, "enabled") };
+        if (detail.Length > 0)
+        {
+            item.ToolTip = detail;
+            ToolTipService.SetShowOnDisabled(item, true);
+        }
+        AutomationProperties.SetAutomationId(item, "live.menu.item." + anchor);
+        AutomationProperties.SetName(item, name);
+        AutomationProperties.SetHelpText(item, detail);
+        if (current)
+            AutomationProperties.SetItemStatus(item, "Current");
+        return item;
+    }
+
+    private static TextBlock CommanderText(string text, bool caption = false)
+    {
+        var label = new TextBlock { Text = text, VerticalAlignment = VerticalAlignment.Center,
+            TextTrimming = TextTrimming.CharacterEllipsis };
+        label.SetResourceReference(TextBlock.FontSizeProperty, caption ? "Design.type.caption.size" : "Design.type.ui.size");
+        if (caption)
+            label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+        return label;
     }
 
     private void CommanderQueryChanged(object sender, TextChangedEventArgs e)
@@ -188,9 +281,11 @@ public partial class MainWindow
             case Key.Back when CommanderQuery.Text.Length == 0 && !string.IsNullOrEmpty(commanderStep):
                 ChangeCommanderPage("commander.back");
                 break;
-            case Key.Down:
             case Key.Up:
-                MoveCommand(e.Key == Key.Down ? 1 : -1);
+            case Key.Down:
+            case Key.Home when Keyboard.Modifiers == ModifierKeys.None:
+            case Key.End when Keyboard.Modifiers == ModifierKeys.None:
+                MoveCommand(e.Key);
                 break;
             default:
                 return;
@@ -208,18 +303,30 @@ public partial class MainWindow
         e.Handled = true;
     }
 
-    private void MoveCommand(int direction)
+    private ListBoxItem[] CommanderChoices() => CommanderRows.Items.OfType<ListBoxItem>()
+        .Where(item => item.IsEnabled).ToArray();
+
+    private void SelectCommand(ListBoxItem? item)
     {
-        for (var index = CommanderRows.SelectedIndex + direction;
-             index >= 0 && index < CommanderRows.Items.Count; index += direction)
+        CommanderRows.SelectedItem = item;
+        if (item is not null)
+            CommanderRows.ScrollIntoView(item);
+    }
+
+    private void MoveCommand(Key key)
+    {
+        var choices = CommanderChoices();
+        if (choices.Length == 0)
+            return;
+        var index = Array.IndexOf(choices, CommanderRows.SelectedItem);
+        var next = key switch
         {
-            if (CommanderRows.Items[index] is ListBoxItem item && item.IsEnabled)
-            {
-                CommanderRows.SelectedItem = item;
-                CommanderRows.ScrollIntoView(item);
-                return;
-            }
-        }
+            Key.Home => 0,
+            Key.End => choices.Length - 1,
+            Key.Up => index <= 0 ? choices.Length - 1 : index - 1,
+            _ => (index + 1) % choices.Length,
+        };
+        SelectCommand(choices[next]);
     }
 
     private void ChangeCommanderPage(string command)

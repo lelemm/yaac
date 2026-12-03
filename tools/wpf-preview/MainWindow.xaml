@@ -344,29 +344,103 @@
                ItemContainerStyle="{StaticResource YaacNavigationItem}" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
                AutomationProperties.Name="Full-screen tabs" />
     </Border>
-    <Grid x:Name="CommanderOverlay" Panel.ZIndex="5" Visibility="Collapsed"
+    <views:ImageViewer x:Name="ImageOverlay" Panel.ZIndex="6" Visibility="Collapsed"
+                       shell:WindowChrome.IsHitTestVisibleInChrome="True" />
+    </Grid>
+    <Grid x:Name="CommanderOverlay" Panel.ZIndex="7" Visibility="Collapsed"
           PreviewKeyDown="CommanderKeyDown" shell:WindowChrome.IsHitTestVisibleInChrome="True">
-      <Border Background="#50000000" MouseLeftButtonDown="CommanderOutsideClicked"
-              MouseRightButtonDown="CommanderOutsideClicked" />
-      <Border HorizontalAlignment="Center" VerticalAlignment="Center" Margin="24"
-              Width="620" MaxHeight="500" Padding="12" CornerRadius="8"
-              Background="{DynamicResource YaacPanel}" KeyboardNavigation.TabNavigation="Cycle">
+      <Grid.Resources>
+        <Style x:Key="CommanderRow" TargetType="ListBoxItem">
+          <Setter Property="Height" Value="48" />
+          <Setter Property="Focusable" Value="False" />
+          <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+          <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+          <Setter Property="Template">
+            <Setter.Value>
+              <ControlTemplate TargetType="ListBoxItem">
+                <Border x:Name="Plate" Background="Transparent" CornerRadius="{DynamicResource Design.radius.control.corners}"
+                        TextElement.Foreground="{TemplateBinding Foreground}">
+                  <ContentPresenter />
+                </Border>
+                <ControlTemplate.Triggers>
+                  <Trigger Property="IsSelected" Value="True">
+                    <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacHover}" />
+                  </Trigger>
+                  <MultiTrigger>
+                    <MultiTrigger.Conditions>
+                      <Condition Property="IsMouseOver" Value="True" />
+                      <Condition Property="IsEnabled" Value="True" />
+                    </MultiTrigger.Conditions>
+                    <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacHover}" />
+                  </MultiTrigger>
+                  <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
+                  </Trigger>
+                </ControlTemplate.Triggers>
+              </ControlTemplate>
+            </Setter.Value>
+          </Setter>
+        </Style>
+      </Grid.Resources>
+      <Border Background="Black" Opacity="{DynamicResource Design.depth.scrim}"
+              MouseLeftButtonDown="CommanderOutsideClicked" MouseRightButtonDown="CommanderOutsideClicked" />
+      <Border VerticalAlignment="Top" Margin="16,112,16,24" MaxWidth="600"
+              AutomationProperties.AutomationId="live.commander"
+              CornerRadius="{DynamicResource Design.radius.modal.corners}" BorderThickness="1"
+              Background="{DynamicResource YaacRaised}" BorderBrush="{DynamicResource YaacRule}"
+              KeyboardNavigation.TabNavigation="Cycle">
+        <Border.Effect>
+          <DropShadowEffect Color="Black" Direction="270" BlurRadius="{DynamicResource Design.depth.dialog.blur}"
+                            ShadowDepth="{DynamicResource Design.depth.dialog.y}" Opacity="{DynamicResource Design.depth.dialog.opacity}" />
+        </Border.Effect>
         <Grid>
           <Grid.RowDefinitions>
-            <RowDefinition Height="Auto" />
+            <RowDefinition Height="40" />
             <RowDefinition Height="*" />
           </Grid.RowDefinitions>
-          <TextBox x:Name="CommanderQuery" Margin="0,0,0,8" TextChanged="CommanderQueryChanged"
-                   AutomationProperties.Name="Search commands" />
-          <ListBox x:Name="CommanderRows" Grid.Row="1" Background="Transparent" BorderThickness="0"
-                   ItemContainerStyle="{StaticResource YaacNavigationItem}"
-                   ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+          <Border BorderBrush="{DynamicResource YaacRule}" BorderThickness="0,0,0,1" Padding="12,0">
+            <DockPanel>
+              <Border x:Name="CommanderStepChip" DockPanel.Dock="Left" Visibility="Collapsed"
+                      Margin="0,0,8,0" Padding="8,4" VerticalAlignment="Center"
+                      CornerRadius="{DynamicResource Design.radius.control.corners}" Background="{DynamicResource YaacInput}">
+                <TextBlock x:Name="CommanderStepCaption" FontSize="{DynamicResource Design.type.caption.size}" />
+              </Border>
+              <Grid>
+                <TextBox x:Name="CommanderQuery" Background="Transparent" BorderThickness="0" Padding="0"
+                         VerticalContentAlignment="Center" TextChanged="CommanderQueryChanged"
+                         FontSize="{DynamicResource Design.type.ui.size}"
+                         AutomationProperties.Name="Search commands" AutomationProperties.AutomationId="live.commander.query">
+                  <TextBox.Template>
+                    <ControlTemplate TargetType="TextBox">
+                      <Border Background="{TemplateBinding Background}">
+                        <ScrollViewer x:Name="PART_ContentHost" Focusable="False" VerticalAlignment="Center" />
+                      </Border>
+                    </ControlTemplate>
+                  </TextBox.Template>
+                </TextBox>
+                <TextBlock x:Name="CommanderPlaceholder" IsHitTestVisible="False" VerticalAlignment="Center"
+                           FontSize="{DynamicResource Design.type.ui.size}" Foreground="{DynamicResource YaacMuted}">
+                  <TextBlock.Style>
+                    <Style TargetType="TextBlock">
+                      <Setter Property="Visibility" Value="Collapsed" />
+                      <Style.Triggers>
+                        <DataTrigger Binding="{Binding Text, ElementName=CommanderQuery}" Value="">
+                          <Setter Property="Visibility" Value="Visible" />
+                        </DataTrigger>
+                      </Style.Triggers>
+                    </Style>
+                  </TextBlock.Style>
+                </TextBlock>
+              </Grid>
+            </DockPanel>
+          </Border>
+          <ListBox x:Name="CommanderRows" Grid.Row="1" Background="Transparent" Padding="8,4,8,8"
+                   Style="{StaticResource YaacVerticalList}" ItemContainerStyle="{StaticResource CommanderRow}"
+                   Focusable="False" IsTabStop="False" ScrollViewer.CanContentScroll="False"
+                   ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.VerticalScrollBarVisibility="Auto"
                    AutomationProperties.Name="Commands" PreviewMouseLeftButtonUp="CommanderRowClicked" />
         </Grid>
       </Border>
-    </Grid>
-    <views:ImageViewer x:Name="ImageOverlay" Panel.ZIndex="6" Visibility="Collapsed"
-                       shell:WindowChrome.IsHitTestVisibleInChrome="True" />
     </Grid>
     <Canvas x:Name="StateSheet" Panel.ZIndex="9" Background="{DynamicResource YaacCanvas}" Visibility="Collapsed" />
     <Grid x:Name="ModalLayer" Visibility="Collapsed" Panel.ZIndex="8"
