@@ -27,9 +27,8 @@ public partial class MainWindow
         bool sidePane = scene.StartsWith("term-") || scene.StartsWith("pane-") && !scene.StartsWith("pane-docked");
         Width = MinWidth = sidePane || scene == "21" ? 960 : 1280;
         Height = MinHeight = sidePane ? 587 : scene == "21" ? 720 : 800;
-        // The card lives in a native Popup. Keep its right edge on the capture monitor,
-        // including when the logical screenshot is wider than the physical work area.
-        if (scene is "28" or "61" or "131")
+        // Keep the PR overflow menu on the monitor in an oversized capture window.
+        if (scene == "61")
             Left = Math.Min(Left, SystemParameters.WorkArea.Right - Width);
         ((FrameworkElement)Content).Width = Width;
         ((FrameworkElement)Content).Height = Height;
@@ -68,7 +67,7 @@ public partial class MainWindow
                 foreach (var source in PresentationSource.CurrentSources.OfType<HwndSource>())
                 {
                     if (source.RootVisual is not FrameworkElement layer || layer == this) continue;
-                    // A dialog's client tree or a PopupRoot (menus, floating agent card).
+                    // A dialog's client tree or a native menu popup.
                     if (layer is Window window && window.Content is FrameworkElement content)
                         layer = content;
                     if (!layer.IsVisible || layer.ActualWidth <= 0 || layer.ActualHeight <= 0) continue;
