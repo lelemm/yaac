@@ -16,7 +16,7 @@ internal static class UsageMeter
         {
             Orientation = Orientation.Horizontal,
             VerticalAlignment = VerticalAlignment.Center,
-            Margin = compact ? new Thickness(0, 4, 0, 0) : new Thickness(0, 0, 4, 0),
+            Margin = compact ? new Thickness(0, 4, 0, 0) : new Thickness(0, 0, 8, 0),
             Opacity = account.Flag("stale") ? .55 : 1,
         };
         if (!compact)
@@ -40,7 +40,7 @@ internal static class UsageMeter
         }
         if (!compact && showText && bar.Flag("near"))
         {
-            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(4, 0, 0, 0) };
+            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(6, 0, 0, 0) };
             label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
             label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
             meter.Children.Add(label);

@@ -176,7 +176,7 @@
             <preview:IconGlyph Symbol="more" />
           </Button>
           <TextBlock Grid.Row="1" Margin="24,0,0,0" Text="{Binding Data.LastAction}" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"
-                     FontSize="{DynamicResource Design.type.ui.size}" VerticalAlignment="Center"/>
+                     FontSize="{DynamicResource Design.type.ui.size}" Foreground="{DynamicResource YaacMuted}" VerticalAlignment="Center"/>
           <preview:OptionalMetadata Grid.Row="2" Margin="24,0,0,0" Gap="8" TrimIndex="1" BranchMinChars="{Binding Data.BranchMinChars}" ClipToBounds="True"
                   TextElement.FontSize="{DynamicResource Design.type.caption.size}" TextElement.Foreground="{DynamicResource YaacMuted}">
             <Grid Width="12" Height="12" IsHitTestVisible="False" ToolTip="{Binding Data.Provider}" AutomationProperties.Name="{Binding Data.Provider}">

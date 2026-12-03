@@ -1,7 +1,6 @@
 <UserControl x:Class="Yaac.WpfPreview.Views.PullRequestBadge"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:preview="clr-namespace:Yaac.WpfPreview"
              Focusable="False" Visibility="Collapsed" VerticalAlignment="Center">
   <UserControl.Resources>
     <Style x:Key="BadgeButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
@@ -18,11 +17,9 @@
         <StackPanel Orientation="Horizontal" IsHitTestVisible="False">
           <TextBlock Text="#" VerticalAlignment="Center" />
           <TextBlock x:Name="Number" VerticalAlignment="Center" Margin="0" />
-          <preview:IconGlyph x:Name="Mark" FontSize="{DynamicResource Design.type.caption.size}"
-                             Foreground="{DynamicResource YaacMuted}" Margin="4,0,0,0" />
         </StackPanel>
       </Button>
-      <TextBlock x:Name="TailLabel" Style="{x:Null}" VerticalAlignment="Center"
+      <TextBlock x:Name="TailLabel" VerticalAlignment="Center"
                  FontSize="{DynamicResource Design.type.caption.size}"
                  Foreground="{DynamicResource YaacMuted}" FontWeight="Normal" Visibility="Collapsed" />
       <Button x:Name="More" Style="{StaticResource BadgeButton}" Click="OnMoreClick" Margin="4,0,0,0" FontWeight="Normal"

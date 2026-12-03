@@ -17,7 +17,6 @@ public sealed class PullRequestBadgeState
         Number = value.Get("number").GetUInt64();
         Detail = value.Text("detail");
         Hint = value.Text("hint");
-        Checks = value.Text("checks");
         Enabled = value.Flag("enabled");
         More = value.Text("more");
         Actions = SidebarAction.ReadList(value.Get("actions"));
@@ -29,7 +28,6 @@ public sealed class PullRequestBadgeState
     internal ulong Number { get; }
     internal string Detail { get; }
     internal string Hint { get; }
-    internal string Checks { get; }
     internal bool Enabled { get; }
     internal string More { get; }
     internal IReadOnlyList<SidebarAction> Actions { get; }
@@ -47,7 +45,7 @@ public sealed class PullRequestBadgeEventArgs(string action, ulong number) : Eve
     public ulong Number { get; } = number;
 }
 
-public enum PrBadgePart { All, Number, Tail }
+public enum PrBadgePart { Number, Tail }
 
 public partial class PullRequestBadge : UserControl
 {
@@ -62,7 +60,7 @@ public partial class PullRequestBadge : UserControl
 
     public static readonly DependencyProperty PartProperty = DependencyProperty.Register(
         nameof(Part), typeof(PrBadgePart), typeof(PullRequestBadge),
-        new PropertyMetadata(PrBadgePart.All, (d, _) => ((PullRequestBadge)d).RenderPart()));
+        new PropertyMetadata(PrBadgePart.Number, (d, _) => ((PullRequestBadge)d).RenderPart()));
 
     public static readonly DependencyProperty TailProperty = DependencyProperty.Register(
         nameof(Tail), typeof(string), typeof(PullRequestBadge),
@@ -150,13 +148,6 @@ public partial class PullRequestBadge : UserControl
         Number.Text = badge.Number.ToString(System.Globalization.CultureInfo.InvariantCulture);
         Number.SetResourceReference(TextBlock.ForegroundProperty, muted ? "YaacMuted" : "YaacText");
         Number.TextDecorations = badge.Hint == "closed" ? TextDecorations.Strikethrough : null;
-        Mark.Symbol = badge.Hint == "merged" ? "pull-request" : badge.Checks switch
-        {
-            "failing" => "failed",
-            "pending" => "waiting",
-            _ => "",
-        };
-        Mark.Visibility = Mark.Symbol.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
         Primary.ToolTip = badge.Detail.Tip();
         Primary.IsEnabled = badge.Enabled;
         AutomationProperties.SetName(Primary, $"Open pull request #{Number.Text}");
@@ -170,15 +161,13 @@ public partial class PullRequestBadge : UserControl
     {
         if (Primary is null || Badge is not { } badge) return;
         bool tail = Part == PrBadgePart.Tail;
-        bool hasMore = badge.More.Length > 0 && Part != PrBadgePart.Number && (!tail || Tail.Length > 0);
+        bool hasMore = tail && badge.More.Length > 0 && Tail.Length > 0;
         Visibility = !tail || Tail.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
         Primary.Visibility = tail ? Visibility.Collapsed : Visibility.Visible;
-        Mark.Visibility = Part == PrBadgePart.All && Mark.Symbol.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
         TailLabel.Text = Tail;
         TailLabel.Visibility = tail && !hasMore ? Visibility.Visible : Visibility.Collapsed;
         More.Visibility = hasMore ? Visibility.Visible : Visibility.Collapsed;
-        More.Margin = tail ? new Thickness() : new Thickness(4, 0, 0, 0);
-        More.Content = tail ? Tail : badge.More;
+        More.Content = Tail;
     }
 
     protected override void OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)
