@@ -17,7 +17,6 @@ public partial class MainWindow
 
     private void InitializeBrowser()
     {
-        PaneIcon.Set(ComposerPane.TerminalToggle, "Terminal");
         ComposerPane.TerminalToggle.Click += (_, _) => Send("shell.shortcut", new { id = ToggleTerminal });
         ChatRegion.SizeChanged += (_, e) => { if (e.HeightChanged) SizeTerminalPanel(); };
         ComposerColumn.SizeChanged += (_, e) => { if (panelOpen && e.HeightChanged) SizeTerminalPanel(); };
@@ -73,7 +72,7 @@ public partial class MainWindow
             BrowserChatColumn.Width = new GridLength(full ? 0 : active ? ratio : 1, GridUnitType.Star);
             BrowserColumn.Width = new GridLength(full ? 1 : active ? 1 - ratio : 0, GridUnitType.Star);
         }
-        ThreadLocation.Visibility = showChatTab ? Visibility.Collapsed : Visibility.Visible;
+        SubtitleRow.Visibility = showChatTab ? Visibility.Collapsed : Visibility.Visible;
         UpdateDockLayout();
         BrowserPane.Render(state);
         RenderTerminalPanel(state);

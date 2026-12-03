@@ -19,14 +19,16 @@ namespace Yaac.WpfPreview.Views;
 internal sealed class DialogLayoutView : StackPanel
 {
     private readonly Dictionary<string, object?> values;
+    private readonly Action<Button, string>? identifyAction;
     private JsonElement shown;
     private bool enabled;
     private JsonElement problems;
     private string newerYaac = "This part of the dialog needs a newer YAAC";
 
-    public DialogLayoutView(Dictionary<string, object?> values)
+    public DialogLayoutView(Dictionary<string, object?> values, Action<Button, string>? identifyAction = null)
     {
         this.values = values;
+        this.identifyAction = identifyAction;
         Margin = new Thickness(0, 4, 0, 4);
     }
 
@@ -321,6 +323,7 @@ internal sealed class DialogLayoutView : StackPanel
                     button.Style = (Style)FindResource("YaacPrimaryButton");
                 else if (kind == "danger")
                     button.Foreground = TranscriptColors.Error;
+                identifyAction?.Invoke(button, $"dialog:{id}");
                 button.Click += (_, _) => Pressed?.Invoke(id);
                 into.Add(button);
                 break;

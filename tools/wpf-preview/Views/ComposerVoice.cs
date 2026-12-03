@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Automation;
 using System.Windows.Media.Animation;
 
 namespace Yaac.WpfPreview.Views;
@@ -18,14 +19,17 @@ public partial class ComposerView
         // Only when this controller records: a renderer that records itself (Android) is not WPF.
         var shown = voice.ValueKind == JsonValueKind.Object && Field(voice, "capture").String() == "controller";
         voiceAction = shown ? ReadAction(Field(voice, "button")) : null;
-        SetButton(VoiceButton, voiceAction, editingEnabled && !shellMode);
-        if (shellMode)
-            VoiceButton.Visibility = Visibility.Collapsed;
         var state = shown ? Field(voice, "state").String() : "";
+        var listening = state is "starting" or "listening";
+        var unavailable = voiceAction is { Enabled: false, Detail.Length: > 0 };
+        // Keep the reason reachable by Tab. Activation still requires an available transcriber.
+        var displayAction = unavailable && editingEnabled ? voiceAction! with { Enabled = true } : voiceAction;
+        SetButton(VoiceButton, shellMode ? null : displayAction, editingEnabled, icon: listening ? "mic-on" : "mic");
+        VoiceButton.Opacity = unavailable ? InteractionSurface.Metric("control.disabledOpacity") : 1;
+        AutomationProperties.SetItemStatus(VoiceButton, unavailable ? "Unavailable" : "");
         if (state != voiceState)
         {
             voiceState = state;
-            var listening = state is "starting" or "listening";
             // Listening: the button pulses until the dictation stops.
             if (listening)
             {
@@ -49,7 +53,7 @@ public partial class ComposerView
 
     private void VoiceClicked(object sender, RoutedEventArgs e)
     {
-        if (voiceAction is not { Enabled: true } || !editingEnabled)
+        if (voiceAction is not { Enabled: true } || !editingEnabled || shellMode)
             return;
         Command?.Invoke(voiceAction.Id, new { key });
     }

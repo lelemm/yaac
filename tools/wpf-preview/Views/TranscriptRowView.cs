@@ -9,10 +9,10 @@ using System.Windows.Media;
 
 namespace Yaac.WpfPreview.Views;
 
-public sealed class TranscriptRowView : UserControl
+public sealed partial class TranscriptRowView : UserControl
 {
-    private const double UserBubbleShare = 0.8;
-    private readonly Border plate = new() { CornerRadius = new CornerRadius(7) };
+    private const double UserBubbleShare = 0.75;
+    private readonly TranscriptPlate plate = new();
     private readonly StackPanel content = new();
     private readonly Grid heading = new();
     private readonly TextBlock title = Label(semiBold: true);
@@ -24,7 +24,7 @@ public sealed class TranscriptRowView : UserControl
     private readonly TextBlock handoffDivider = Label(color: TranscriptColors.Muted);
     private readonly Grid handoffRule = new() { Margin = new Thickness(0, 10, 0, 3) };
     private readonly WrapPanel attachments = new();
-    private readonly WrapPanel actions = new();
+    private readonly CardActions actions = new();
     private readonly StackPanel workflow = new();
     private readonly StackPanel details = new();
     private readonly StackPanel detailContent = new();
@@ -46,21 +46,24 @@ public sealed class TranscriptRowView : UserControl
     private JsonElement previous;
     private JsonElement escape;
     private bool card;
-    private bool reserveStamp;
     private bool showStatusStamp;
 
     public TranscriptRowView()
     {
         Focusable = false;
         HorizontalAlignment = HorizontalAlignment.Stretch;
-        Margin = new Thickness(0, 0, 0, 9);
-        var root = new StackPanel { Background = Brushes.Transparent };
+        var root = new Grid { Background = Brushes.Transparent };
         plate.Child = content;
+        root.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
+        root.RowDefinitions.Add(new RowDefinition { Height = GridLength.Auto });
         root.Children.Add(plate);
         root.Children.Add(stamp);
         Content = root;
-        stamp.FontSize = 11;
-        stamp.Margin = new Thickness(1, 2, 1, 0);
+        stamp.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        stamp.SetResourceReference(TextBlock.LineHeightProperty, "Design.type.caption.line");
+        stamp.LineStackingStrategy = LineStackingStrategy.BlockLineHeight;
+        stamp.VerticalAlignment = VerticalAlignment.Bottom;
+        stamp.IsHitTestVisible = false;
         status.FontSize = 12;
         status.Margin = new Thickness(0, 2, 0, 1);
         publicationTime.FontSize = 11;
@@ -68,7 +71,11 @@ public sealed class TranscriptRowView : UserControl
         publicationTime.TextWrapping = TextWrapping.NoWrap;
         heading.ColumnDefinitions.Add(new ColumnDefinition());
         heading.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
-        heading.Children.Add(title);
+        var titleFace = new DockPanel { LastChildFill = true };
+        DockPanel.SetDock(requestGlyph, Dock.Left);
+        titleFace.Children.Add(requestGlyph);
+        titleFace.Children.Add(title);
+        heading.Children.Add(titleFace);
         Grid.SetColumn(publicationTime, 1);
         heading.Children.Add(publicationTime);
         handoffDivider.HorizontalAlignment = HorizontalAlignment.Center;
@@ -103,6 +110,7 @@ public sealed class TranscriptRowView : UserControl
 
         MouseEnter += (_, _) => ShowStamp();
         MouseLeave += (_, _) => ShowStamp();
+        IsKeyboardFocusWithinChanged += (_, _) => ShowStamp();
         DataContextChanged += (_, _) => Bind();
         Loaded += (_, _) => Bind();
         Unloaded += (_, _) => Unbind();
@@ -139,7 +147,10 @@ public sealed class TranscriptRowView : UserControl
         }
         content.Children.Add(taskHeader);
         content.Children.Add(heading);
-        content.Children.Add(body);
+        if (row.Kind == "approval")
+            content.Children.Add(approvalWarning);
+        else
+            content.Children.Add(body);
         if (row.Kind == "workflow")
             content.Children.Add(workflow);
         content.Children.Add(handoffRule);
@@ -152,6 +163,11 @@ public sealed class TranscriptRowView : UserControl
         }
         else
             content.Children.Add(details);
+        if (row.Kind == "approval")
+        {
+            content.Children.Add(approvalMeta);
+            content.Children.Add(body);
+        }
         content.Children.Add(attachments);
         content.Children.Add(questions);
         content.Children.Add(dialogHost);
@@ -175,6 +191,9 @@ public sealed class TranscriptRowView : UserControl
         state = null;
         previous = default;
         escape = default;
+        requestId = null;
+        AutomationProperties.SetAutomationId(plate, "");
+        approvalMeta.Children.Clear();
         content.Children.Clear();
         diagram = null;
         activityRow?.DetachDetails(details);
@@ -220,25 +239,41 @@ public sealed class TranscriptRowView : UserControl
         var tone = TranscriptColors.Tone(data.Value("tone").Text(), activity ? TranscriptColors.Muted : TranscriptColors.Text);
 
         plate.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Stretch;
-        plate.Margin = user ? new Thickness(42, 0, 0, 0) : new Thickness(0);
+        plate.Margin = new Thickness(0);
         plate.Background = user ? TranscriptColors.User : card || kind == "task" ? TranscriptColors.Panel : Brushes.Transparent;
-        plate.BorderBrush = kind is "workflow" or "artifact" ? TranscriptColors.Rule : card ? TranscriptColors.Tone(data.Value("tone").Text(), TranscriptColors.Warning) : TranscriptColors.Rule;
-        plate.BorderThickness = card ? new Thickness(3, 0, 0, 0) : user || kind == "task" ? new Thickness(1) : new Thickness(0);
-        plate.Padding = user || card || kind == "task" ? new Thickness(12, 8, 12, 8) : new Thickness(2, activity ? 2 : 3, 2, 0);
-        Margin = new Thickness(0, 0, 0, activityRow is null ? 9 : 0);
+        var small = InteractionSurface.Metric("space.s");
+        var medium = InteractionSurface.Metric("space.m");
+        plate.BorderBrush = TranscriptColors.Rule;
+        plate.BorderThickness = kind == "task" ? new Thickness(InteractionSurface.Metric("line.hairline")) : new Thickness(0);
+        plate.Padding = user || kind == "task" ? new Thickness(medium, small, medium, small)
+            : card ? new Thickness(InteractionSurface.Metric("space.l")) : new Thickness(0);
+        plate.SetAccent(card ? data.Value("needsAttention").Flag(data.Value("tone").Text() == "warning")
+            ? TranscriptColors.Warning : TranscriptColors.Rule : null);
+        RefreshRequestChrome(data, kind);
 
-        SetLabel(title, user || kind == "task" ? "" : data.Value("title").Text(), tone);
+        SetLabel(title, user || kind == "task" ? "" : data.Value("title").Text(),
+            card ? TranscriptColors.Text : tone);
         SetLabel(publicationTime, kind == "artifact" ? data.Value("publishedAt").Text() : "");
         SetLabel(handoffDivider, data.Value("divider").Text(), TranscriptColors.Muted);
         handoffRule.Visibility = kind == "handoff" ? Visibility.Visible : Visibility.Collapsed;
-        if (!Same("taskPeer", data))
-            UpdateTaskHeader(data.Value("taskPeer"));
-        taskHeader.Visibility = data.Value("taskPeer").ValueKind == JsonValueKind.Object ? Visibility.Visible : Visibility.Collapsed;
+        var origin = data.Value("origin");
+        var peer = data.Value("taskPeer");
+        if (!Same("taskPeer", data) || !Same("origin", data))
+        {
+            if (origin.ValueKind == JsonValueKind.Object)
+                UpdateRequestOrigin(origin);
+            else if (card && peer.ValueKind == JsonValueKind.Object)
+                UpdateRequestOrigin(peer);
+            else
+                UpdateTaskHeader(peer);
+        }
+        taskHeader.Visibility = taskHeader.Children.Count > 0 ? Visibility.Visible : Visibility.Collapsed;
         var activityWasOpen = activityRow?.IsExpanded == true;
         activityRow?.Render(data);
         var format = data.Value("markdown").Flag(kind is "agent" or "task" or "handoff") ? "markdown" : "text";
-        body.Foreground = kind == "handoff" ? TranscriptColors.Muted : tone;
-        if (kind is "agent" or "task") body.FontSize = 15;
+        body.Foreground = kind is "handoff" or "approval" ? TranscriptColors.Muted : card ? TranscriptColors.Text : tone;
+        body.SetTypography(kind == "approval" ? "caption" : kind is "agent" or "task" or "user" ? "message" : "ui");
+        body.Margin = new Thickness(0, card ? small : 0, 0, 0);
         body.Show(data.Value("text").Text(), format, data.Value("textBlocks"));
         if (kind == "workflow" && (!Same("workflowState", data) || !Same("phases", data) || !Same("result", data)))
             UpdateWorkflow(data);
@@ -251,16 +286,17 @@ public sealed class TranscriptRowView : UserControl
             if (diagram is not null) content.Children.Insert(content.Children.IndexOf(body) + 1, diagram);
         }
         var statusText = data.Value("status").OptionalText();
-        var statusTone = TranscriptColors.Tone(data.Value("tone").Text(), TranscriptColors.Muted);
+        var statusTone = card ? TranscriptColors.Muted : TranscriptColors.Tone(data.Value("tone").Text(), TranscriptColors.Muted);
         showStatusStamp = user && statusText is not null && !data.Value("actions").Elements().Any();
-        reserveStamp = user || kind is "agent" or "task";
-        stamp.MinHeight = reserveStamp ? 14 : 0;
+        if (kind == "approval" && statusText == "Waiting for you")
+            statusText = null;
         SetLabel(status, showStatusStamp ? "" : statusText ?? "", statusTone);
         SetLabel(stamp, showStatusStamp ? statusText! : data.Value("stamp").Text(),
             showStatusStamp ? statusTone : TranscriptColors.Muted);
         stamp.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Left;
         ShowStamp();
-        actions.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Left;
+        actions.Margin = new Thickness(0, card ? medium : 0, 0, 0);
+        actions.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Stretch;
 
         if (activityRow?.IsExpanded != false)
             UpdateDetails(data, force: activityRow is not null && !activityWasOpen);
@@ -284,8 +320,8 @@ public sealed class TranscriptRowView : UserControl
         plate.Background = Brushes.Transparent;
         plate.BorderThickness = new Thickness(0);
         plate.Padding = new Thickness(2, 3, 2, 0);
-        Margin = new Thickness(0, 0, 0, 9);
-        reserveStamp = false;
+        plate.SetAccent(null);
+        actions.Margin = new Thickness(0);
         showStatusStamp = false;
         SetLabel(stamp, "");
         ShowStamp();
@@ -299,13 +335,19 @@ public sealed class TranscriptRowView : UserControl
     private bool Same(string name, JsonElement data) =>
         previous.ValueKind != JsonValueKind.Undefined && TranscriptJson.Same(previous.Value(name), data.Value(name));
 
-    private void ShowStamp() => stamp.Visibility = showStatusStamp || stamp.Text.Length > 0 && IsMouseOver
-        ? Visibility.Visible
-        : reserveStamp || stamp.Text.Length > 0 ? Visibility.Hidden : Visibility.Collapsed;
+    private void ShowStamp()
+    {
+        Grid.SetRow(stamp, showStatusStamp ? 1 : 0);
+        stamp.Margin = showStatusStamp ? new Thickness(0)
+            : new Thickness(0, 0, 0, -InteractionSurface.Metric("type.caption.line"));
+        stamp.Visibility = showStatusStamp || stamp.Text.Length > 0 && (IsMouseOver || IsKeyboardFocusWithin)
+            ? Visibility.Visible : Visibility.Collapsed;
+    }
 
     private void UpdateTaskHeader(JsonElement peer)
     {
         taskHeader.Children.Clear();
+        taskHeader.ClearValue(MarginProperty);
         if (peer.ValueKind != JsonValueKind.Object)
             return;
         var from = Label(peer.Value("heading").OptionalText() ?? "From", color: TranscriptColors.Muted);
@@ -466,6 +508,17 @@ public sealed class TranscriptRowView : UserControl
         if (state is null)
             return;
         var kind = part.Value("kind").Text();
+        slot.Host.Margin = new Thickness(0, card ? InteractionSurface.Metric("space.s") : 0, 0, 0);
+        if (kind == "approvalCommand")
+        {
+            if (slot.Host.Content is not ApprovalCommand command)
+            {
+                command = new ApprovalCommand(state, slot.Id, CreateText("part:" + slot.Id));
+                slot.Host.Content = command;
+            }
+            command.Show(part.Value("text").Text());
+            return;
+        }
         if (kind == "image")
         {
             if (slot.Host.Content is not TranscriptImage image)
@@ -504,7 +557,7 @@ public sealed class TranscriptRowView : UserControl
             label ??= part.Value("language").OptionalText();
 
         var text = slot.Text ??= CreateText("part:" + slot.Id);
-        if (row?.Kind == "user" && kind == "markdown") text.FontSize = 15;
+        if (row?.Kind == "user" && kind == "markdown") text.SetTypography("message", hug: true);
         text.Foreground = TranscriptColors.Tone(part.Value("tone").Text(),
             kind == "detail" ? TranscriptColors.Muted : TranscriptColors.Text);
         void Show() => text.Show(slot.Value, slot.Format, slot.Blocks);
@@ -723,7 +776,7 @@ public sealed class TranscriptRowView : UserControl
             dialogHost.Children.Clear();
             dialogHost.Children.Add(Label(color: TranscriptColors.Muted));
             dialogHost.Children.Add(Label(color: TranscriptColors.Warning));
-            dialog = new DialogLayoutView(state.Dialog);
+            dialog = new DialogLayoutView(state.Dialog, (button, action) => IdentifyRequestAction(button, action));
             dialog.Pressed += button =>
             {
                 if (row is null || !ReferenceEquals(bound, row) || dialog is null)
@@ -812,6 +865,7 @@ public sealed class TranscriptRowView : UserControl
         var previousFocus = actions.IsKeyboardFocusWithin && Keyboard.FocusedElement is Button focused && focused.Tag is string id ? id : null;
         CloseMenus(actions);
         actions.Children.Clear();
+        actions.Helper = null;
         buttons.Clear();
         escape = default;
         foreach (var descriptor in data.Elements())
@@ -820,6 +874,8 @@ public sealed class TranscriptRowView : UserControl
                 continue;
             var button = ActionButton(descriptor);
             actions.Children.Add(button);
+            if (descriptor.Value("placement").Text() == "helper")
+                actions.Helper = button;
             buttons.TryAdd(actionId, button);
             if (descriptor.Value("key").Text() is "Escape" or "Esc" && descriptor.Value("enabled").Flag())
                 escape = descriptor;
@@ -846,8 +902,11 @@ public sealed class TranscriptRowView : UserControl
             Margin = new Thickness(0, 3, 5, 2),
             FontWeight = descriptor.Value("primary").Flag() ? FontWeights.SemiBold : FontWeights.Normal,
         };
-        if (descriptor.Value("primary").Flag())
+        var primary = descriptor.Value("primary").Flag();
+        if (primary)
             button.Style = (Style)FindResource("YaacPrimaryButton");
+        if (requestId is not null)
+            StyleRequestAction(button, descriptor, checkedMark + caption, primary);
         ToolTipService.SetShowOnDisabled(button, true);
         if (entries.Length == 0)
         {
@@ -879,6 +938,7 @@ public sealed class TranscriptRowView : UserControl
             IsCheckable = descriptor.Value("checked").ValueKind is JsonValueKind.True or JsonValueKind.False,
             IsChecked = descriptor.Value("checked").Flag(),
         };
+        IdentifyRequestAction(entry, id, descriptor.Value("detail").OptionalText());
         ToolTipService.SetShowOnDisabled(entry, true);
         foreach (var child in descriptor.Value("children").Elements())
             entry.Items.Add(MenuEntry(child, includeDraft, bound));
@@ -972,7 +1032,8 @@ public sealed class TranscriptRowView : UserControl
     {
         if (!card)
             return;
-        var first = buttons.Values.FirstOrDefault(button => button.IsEnabled);
+        var first = buttons.Values.FirstOrDefault(button => button.IsEnabled && InteractionSurface.GetFilledButton(button))
+            ?? buttons.Values.FirstOrDefault(button => button.IsEnabled);
         first?.Focus();
     }
 

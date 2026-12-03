@@ -117,8 +117,9 @@ public partial class TranscriptView : UserControl
 
     public void SetChatGutter(double width)
     {
-        chatGutter = width;
-        TimelineColumn.Width = new GridLength(width);
+        // Reserve the activity hover padding outside the text column.
+        chatGutter = Math.Max(0, width - InteractionSurface.Metric("row.gap"));
+        TimelineColumn.Width = new GridLength(chatGutter);
         ApplyChatPadding();
     }
 
@@ -131,8 +132,10 @@ public partial class TranscriptView : UserControl
             if (scroll.ComputedVerticalScrollBarVisibility == Visibility.Visible)
                 rightPadding -= Math.Min(scrollbar.Width, chatGutter);
         }
-        Rows.Padding = new Thickness(0, 10, rightPadding, 16);
+        Rows.Padding = new Thickness(0, 0, rightPadding, InteractionSurface.Metric("space.panelInset"));
     }
+
+    private string jumpKey = "";
 
     public void Render(JsonElement view)
     {
@@ -169,6 +172,7 @@ public partial class TranscriptView : UserControl
             follow = pin.Bottom;
         }
 
+        jumpKey = view.Value("jumpKey").Text();
         historyAway = view.Value("historyAway").Flag();
         var pageData = view.Value("page");
         var pageChanged = !TranscriptJson.Same(page, pageData);
@@ -211,6 +215,7 @@ public partial class TranscriptView : UserControl
             {
                 dataChanged |= item.Update(data);
             }
+            dataChanged |= item.SpaceAfter(next.Count == 0 ? null : next[^1]);
             item.Index = next.Count;
             next.Add(item);
         }
@@ -240,6 +245,11 @@ public partial class TranscriptView : UserControl
         var empty = items.Count == 0
             ? view.Value("loading").Flag() ? "Loading…" : view.Value("emptyText").OptionalText() ?? ""
             : "";
+        var draft = view.Value("draft").Flag();
+        Grid.SetColumn(Empty, draft ? 0 : 1);
+        Grid.SetColumnSpan(Empty, draft ? 2 : 1);
+        Empty.Margin = draft ? new Thickness(0) : new Thickness(16, 24, 44, 0);
+        Empty.VerticalAlignment = draft ? VerticalAlignment.Center : VerticalAlignment.Top;
         Empty.Text = empty;
         Empty.Visibility = empty.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
 
@@ -680,7 +690,8 @@ public partial class TranscriptView : UserControl
     private void UpdateLatest()
     {
         var fresh = Math.Max(0, messages - seen);
-        Latest.Content = historyAway ? "Latest messages" : fresh switch { 0 => "Jump to bottom", 1 => "1 new message", _ => $"{fresh} new messages" };
+        var jumpLabel = historyAway ? "Latest messages" : fresh switch { 0 => "Jump to bottom", 1 => "1 new message", _ => $"{fresh} new messages" };
+        Latest.Content = jumpKey.Length == 0 ? jumpLabel : $"{jumpLabel} ({jumpKey})";
         Latest.Visibility = historyAway || !follow && items.Count > 0 && !AtBottom() ? Visibility.Visible : Visibility.Collapsed;
     }
 

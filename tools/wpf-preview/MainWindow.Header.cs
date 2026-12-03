@@ -2,6 +2,9 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
+using System.Windows.Automation;
+using System.Windows.Documents;
+using Yaac.WpfPreview.Views;
 
 namespace Yaac.WpfPreview;
 
@@ -14,19 +17,15 @@ public partial class MainWindow
 
     private static string MarkGlyph(string mark) => mark switch
     {
-        "done" => "✓",
-        "needsYou" => "!",
-        "failed" => "×",
-        "paused" => "Ⅱ",
-        "waiting" => "⌛",
-        // Waiting on its background processes (P439): the shell prompt.
-        "background" => ">_",
+        "done" or "failed" or "paused" or "waiting" or "background" => mark,
+        "needsYou" => "needs-you",
         _ => "",
     };
 
     private static Brush MarkColor(string tone) => Palette.Brush(tone switch
     {
-        "needsYou" or "failed" => "YaacFailure",
+        "needsYou" => "YaacWarning",
+        "failed" => "YaacFailure",
         "paused" => "YaacWarning",
         "done" => "YaacSuccess",
         "running" => "YaacText",
@@ -36,33 +35,26 @@ public partial class MainWindow
     private void RenderHeader(JsonElement shell)
     {
         ThreadTitle.Text = Text(shell, "title");
-        ThreadLocation.Text = Text(shell, "location");
+        var stateLine = shell.Value("stateLine");
+        var word = stateLine.Value("state").Text();
+        var rest = stateLine.Value("rest").OptionalText() ?? shell.Value("draftTarget").OptionalText() ?? Text(shell, "location");
+        ThreadLocation.Inlines.Clear();
+        if (word.Length > 0)
+            ThreadLocation.Inlines.Add(new Run(word) { Foreground = MarkColor(stateLine.Value("tone").Text()) });
+        ThreadLocation.Inlines.Add(new Run(rest));
+        AutomationProperties.SetName(ThreadLocation, word + rest);
         var mark = Text(shell, "mark");
-        var tag = Text(shell, "tag");
         var glyph = MarkGlyph(mark);
-        ThreadMark.Text = glyph.Length == 0 && Flag(shell, "readOnly") ? "▫" : glyph;
+        ThreadMark.Symbol = glyph.Length == 0 && Flag(shell, "readOnly") ? "lock" : glyph;
         ThreadMark.Foreground = MarkColor(mark);
-        // The prompt is two characters: smaller, in the code font, so it fits the slot.
-        if (mark == "background")
-        {
-            ThreadMark.FontSize = 14;
-            ThreadMark.FontFamily = new FontFamily("Consolas");
-        }
-        else
-        {
-            ThreadMark.FontSize = 21;
-            ThreadMark.ClearValue(TextBlock.FontFamilyProperty);
-        }
         var markTip = Text(shell, "markTip");
         ThreadMarkSlot.ToolTip = markTip.Length == 0 ? null : markTip;
-        ThreadMarkSlot.Visibility = Flag(shell, "hasThread") ? Visibility.Visible : Visibility.Collapsed;
+        ThreadMarkSlot.Visibility = Flag(shell, "hasThread") ? Visibility.Visible : Visibility.Hidden;
         ThreadSpinner.Visibility = mark == "running" ? Visibility.Visible : Visibility.Collapsed;
         ThreadSpinner.Fast = Flag(shell, "fast");
         ThreadSpinner.Ultrafast = Flag(shell, "ultrafast");
         ThreadSpinner.Foreground = RunningSpinner.Ink(ThreadSpinner.Fast, ThreadSpinner.Ultrafast);
-        ThreadTagText.Text = tag;
-        ThreadTagText.Foreground = MarkColor(Text(shell, "tagTone"));
-        ThreadTag.Visibility = tag.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
+        HeaderBudget.ToolTip = shell.Value("budgetReason").OptionalText();
         HeaderBudget.Visibility = Flag(shell, "budget") ? Visibility.Visible : Visibility.Collapsed;
         headerKey = Text(shell, "threadId");
 
@@ -78,7 +70,7 @@ public partial class MainWindow
                 {
                     HeaderLinks.Children.Add(new TextBlock
                     {
-                        Text = label, Margin = new Thickness(0, 0, 5, 0),
+                        Text = label, FontSize = Metric("type.caption.size"), Margin = new Thickness(0, 0, Metric("space.xs"), 0),
                         VerticalAlignment = VerticalAlignment.Center, Foreground = Palette.Brush("YaacMuted"),
                     });
                 }

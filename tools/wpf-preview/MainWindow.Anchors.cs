@@ -38,21 +38,18 @@ public partial class MainWindow
                 if (!element.IsVisible) return;
                 string? id = element switch
                 {
-                    _ when element == SidebarPane || element == SidebarRail => "shell.sidebar",
                     _ when element == ThreadTitle => "thread.title",
-                    _ when element == ThreadLocation => "thread.subtitle",
+                    _ when element == SubtitleRow => "thread.subtitle",
                     _ when element == TranscriptPane => "thread.transcript",
                     _ when element == ComposerPane => "composer",
                     _ when element == ComposerPane.ControlActions => "composer.controls",
-                    _ when element == AgentsPane.Docked => "agents.dock",
                     ModalSurface modal => AutomationProperties.GetAutomationId(modal),
-                    ListBoxItem { Content: SidebarItem { Kind: SidebarItemKind.Row } row } => "sidebar.row." + row.Id,
-                    ListBoxItem { Content: AgentsEntry { RowId.Length: > 0 } row } => "agents.row." + row.RowId,
-                    TranscriptRowView { DataContext: TranscriptRow row } => "transcript.row." + row.Id,
+                    TranscriptRowView { DataContext: TranscriptRow row } => "transcript.row." + row.CaptureId,
                     MenuItem { Tag: string action } => "menu.item." + action,
-                    _ => null
+                    _ => SideCaptureAnchorId(element)
                 };
                 var automation = AutomationProperties.GetAutomationId(element);
+                if (automation.StartsWith("live.", StringComparison.Ordinal)) id = automation[5..];
                 if (automation.StartsWith("sheet.", StringComparison.Ordinal)) id = cell = automation;
                 if (cell != null)
                 {
@@ -66,6 +63,9 @@ public partial class MainWindow
                 {
                     FrameworkElement visual = element;
                     FrameworkElement hitArea = element is TranscriptActivity activity ? activity.LineHitArea : element;
+                    if (element is TranscriptRowView { DataContext: TranscriptRow { IsActivity: true } } &&
+                        FindNamedElement<TranscriptActivity>(element, "") is { } leaf)
+                        visual = hitArea = leaf.LineHitArea;
                     if (cell != null && cell.StartsWith("sheet.icons.", StringComparison.Ordinal) && element is Grid)
                         visual = FindNamedElement<IconGlyph>(element, "SampleGlyph") ?? visual;
                     if (cell != null && element is CheckBox check)
@@ -81,7 +81,7 @@ public partial class MainWindow
                     visible.Intersect(viewport);
                     if (!visible.IsEmpty && visible.Width > 0 && visible.Height > 0)
                     {
-                        var label = element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
+                        var label = (cell == null ? SideCaptureText(element, id) : null) ?? element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
                         double[]? text = null;
                         if (label is not null && label.Text.Length > 0)
                         {
@@ -105,7 +105,7 @@ public partial class MainWindow
                             }
                             if (!first.IsEmpty) text = RectValues(Bounds(label, first));
                         }
-                        var hit = cell != null ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
+                        var hit = cell != null || !ReferenceEquals(hitArea, visual) || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
                         anchors[id] = new CaptureAnchor(RectValues(rect), hit, text);
                     }

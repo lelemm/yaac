@@ -2,6 +2,7 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
+using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
 
@@ -11,7 +12,7 @@ internal sealed class TranscriptActivity : StackPanel
 {
     private readonly DockPanel line = new() { MinHeight = 28, ClipToBounds = true, LastChildFill = false };
     internal FrameworkElement LineHitArea => linePlate;
-    private readonly InteractionSurface linePlate = new() { Background = Brushes.Transparent };
+    private readonly ActivityDisclosure linePlate = new() { Background = Brushes.Transparent };
     private readonly DockPanel expandedArea = new() { Margin = new Thickness(8, 8, 8, 8) };
     private readonly StackPanel expanded = new();
     private readonly WrapPanel peers = new();
@@ -29,10 +30,12 @@ internal sealed class TranscriptActivity : StackPanel
     private readonly Button disclosure;
     private readonly Button rest;
     private readonly IconGlyph staticMark = new();
+    private readonly RunningSpinner spinner = new();
     private readonly bool call;
     private readonly Action showDetails;
     private JsonElement current;
     private bool canExpand;
+    private Run? workedHint;
     private JsonElement groupToggle;
     private bool groupOpen;
     private string mark = "";
@@ -44,6 +47,7 @@ internal sealed class TranscriptActivity : StackPanel
         this.call = call;
         this.open = open;
         this.showDetails = showDetails;
+        linePlate.ToggleRequested += Toggle;
         linePlate.MinHeight = InteractionSurface.Metric("row.activity");
         linePlate.Padding = new Thickness(8, 0, 8, 0);
         linePlate.Child = line;
@@ -59,8 +63,10 @@ internal sealed class TranscriptActivity : StackPanel
         Children.Add(groupError);
         Children.Add(expandedArea);
         line.Background = Brushes.Transparent;
-        line.MouseEnter += (_, _) => UpdateMark();
-        line.MouseLeave += (_, _) => UpdateMark();
+        linePlate.MouseEnter += (_, _) => UpdateMark();
+        linePlate.MouseLeave += (_, _) => UpdateMark();
+        linePlate.IsKeyboardFocusWithinChanged += (_, _) => UpdateMark();
+        Loaded += (_, _) => UpdateMark();
         linePlate.MouseLeftButtonUp += (_, _) => Toggle();
         disclosure = new Button
         {
@@ -124,6 +130,7 @@ internal sealed class TranscriptActivity : StackPanel
             || pills.Length > 0 || data.Value("parts").Elements().Any(part =>
                 part.Value("kind").Text() == "image" || part.Value("text").OptionalText() is not null)
             || new[] { "detail", "message", "result", "receipt" }.Any(field => data.Value(field).OptionalText() is not null);
+        if (data.TryGetProperty("expandable", out var expandable)) canExpand = expandable.Flag();
         disclosure.Foreground = markerTone;
         staticMark.Foreground = markerTone;
         staticMark.Symbol = mark switch
@@ -138,7 +145,23 @@ internal sealed class TranscriptActivity : StackPanel
         bool worked = data.Value("kind").Text() == "worked";
         bool step = data.Value("step").Flag() || data.Value("foldRun").OptionalText() != null;
         if (step || staticMark.Symbol.Length > 0) line.Children.Add(staticMark);
-        var tail = data.Value("tail").OptionalText();
+        var compact = data.Value("compactLine");
+        bool oneLine = compact.ValueKind == JsonValueKind.Object;
+        if (oneLine)
+        {
+            if (staticMark.Parent == line) line.Children.Remove(staticMark);
+            staticMark.Symbol = compact.Value("glyph").Text();
+            if (staticMark.Symbol == "spinner")
+            {
+                spinner.Width = spinner.Height = InteractionSurface.Metric("row.icon");
+                spinner.Margin = new Thickness(0, 0, InteractionSurface.Metric("row.gap"), 0);
+                spinner.Foreground = TranscriptColors.Text;
+                line.Children.Add(spinner);
+            }
+            else line.Children.Add(staticMark);
+            tone = TranscriptColors.Muted;
+        }
+        var tail = oneLine ? null : data.Value("tail").OptionalText();
         if (tail is not null)
         {
             var status = Label($"· {tail}", tone);
@@ -147,18 +170,28 @@ internal sealed class TranscriptActivity : StackPanel
             DockPanel.SetDock(status, Dock.Right);
             line.Children.Add(status);
         }
-        string lead = data.Value("lead").Text();
+        workedHint = null;
+        string lead = oneLine ? compact.Value("text").Text() : data.Value("lead").Text();
         if (worked && data.Value("stepsLabel").OptionalText() is { } steps) lead += " · " + steps;
-        bool inlineDisclosure = canExpand && !worked && pills.Length == 0 && !call
-            && data.Value("after").OptionalText() == null && data.Value("added").OptionalText() == null
-            && data.Value("removed").OptionalText() == null;
+        bool inlineDisclosure = canExpand && !worked && (oneLine ||
+            (pills.Length == 0 && !call && data.Value("after").OptionalText() == null));
         if (inlineDisclosure)
         {
             var labels = new OptionalMetadata { TrimIndex = 0, Gap = InteractionSurface.Metric("space.m"), ClipToBounds = true };
             var title = Label(lead, tone);
+            if (oneLine && compact.Value("name").OptionalText() is { } name)
+            {
+                title.Inlines.Clear();
+                title.Inlines.Add(new Run(compact.Value("before").Text()));
+                title.Inlines.Add(PeerLink(name, compact.Value("action")));
+                title.Inlines.Add(new Run(compact.Value("after").Text()));
+            }
             title.Name = "Title";
             title.Margin = new Thickness();
+            title.ToolTip = lead;
             labels.Children.Add(title);
+            AddLabel(labels, data.Value("added").Text(), TranscriptColors.Success);
+            AddLabel(labels, data.Value("removed").Text(), TranscriptColors.Error);
             disclosure.Margin = new Thickness();
             labels.Children.Add(disclosure);
             line.Children.Add(labels);
@@ -166,28 +199,41 @@ internal sealed class TranscriptActivity : StackPanel
         else
         {
             disclosure.Margin = new Thickness(6, 0, 0, 0);
-            AddLabel(line, lead, tone);
+            var resting = data.Value("leadAtRest").OptionalText();
+            if (worked && resting != null && resting.Length < lead.Length && lead.StartsWith(resting, StringComparison.Ordinal))
+            {
+                var label = Label("", tone);
+                label.Inlines.Add(resting);
+                workedHint = new Run(lead[resting.Length..]);
+                label.Inlines.Add(workedHint);
+                line.Children.Add(label);
+            }
+            else AddLabel(line, lead, tone);
         }
-        foreach (var pill in pills.Take(3))
-            line.Children.Add(Pill(pill));
-        if (pills.Length > 3)
-            AddLabel(line, $"+{pills.Length - 3}", tone);
-        AddLabel(line, data.Value("after").Text(), tone);
-        var preview = data.Value("preview").OptionalText();
-        if (call)
-            line.Children.Add(Label(preview is null ? "" : $"“{preview}”", tone));
-        else
+        if (!oneLine)
         {
-            // The last child gets the remaining width, so long titles elide before the counts.
-            var counts = new StackPanel { Orientation = Orientation.Horizontal };
-            AddLabel(counts, data.Value("added").Text(), TranscriptColors.Success);
-            AddLabel(counts, data.Value("removed").Text(), TranscriptColors.Error);
-            DockPanel.SetDock(counts, Dock.Right);
-            line.Children.Add(counts);
+            foreach (var pill in pills.Take(3))
+                line.Children.Add(Pill(pill));
+            if (pills.Length > 3)
+                AddLabel(line, $"+{pills.Length - 3}", tone);
+            AddLabel(line, data.Value("after").Text(), tone);
+            var preview = data.Value("preview").OptionalText();
+            if (call)
+                line.Children.Add(Label(preview is null ? "" : $"“{preview}”", tone));
+            else if (!inlineDisclosure && (data.Value("added").OptionalText() != null || data.Value("removed").OptionalText() != null))
+            {
+                // The last child gets the remaining width, so long titles elide before the counts.
+                var counts = new StackPanel { Orientation = Orientation.Horizontal };
+                AddLabel(counts, data.Value("added").Text(), TranscriptColors.Success);
+                AddLabel(counts, data.Value("removed").Text(), TranscriptColors.Error);
+                DockPanel.SetDock(counts, Dock.Right);
+                line.Children.Add(counts);
+            }
         }
 
-        bool textToggle = worked && data.Value("stepsLabel").OptionalText() != null;
-        linePlate.Focusable = canExpand && textToggle;
+        bool textToggle = worked && (data.Value("workedLabel").Flag() || data.Value("stepsLabel").OptionalText() != null);
+        linePlate.Focusable = canExpand;
+        disclosure.Focusable = false;
         if (linePlate.Focusable) AutomationProperties.SetName(linePlate, lead);
         if (canExpand && !textToggle && !inlineDisclosure) line.Children.Add(disclosure);
         if (groupToggle.Value("enabled").Flag())
@@ -207,8 +253,31 @@ internal sealed class TranscriptActivity : StackPanel
         var tone = TranscriptColors.Tone(data.Value("tone").Text(), TranscriptColors.Muted);
         var pills = data.Value("pills").Elements().ToArray();
         peers.Children.Clear();
-        if (pills.Length > 0)
+        var compact = data.Value("compactLine");
+        if (compact.ValueKind == JsonValueKind.Object)
         {
+            peers.Orientation = Orientation.Vertical;
+            var lines = compact.Value("body").Elements().Select(x => x.Text()).ToArray();
+            for (int i = 0; i < Math.Max(lines.Length, pills.Length); i++)
+            {
+                var peer = i < pills.Length ? pills[i] : default;
+                var name = peer.Value("label").Text();
+                var text = i < lines.Length ? lines[i] : name;
+                var label = Label(text, TranscriptColors.Text);
+                label.TextWrapping = TextWrapping.Wrap;
+                if (name.Length > 0 && text.StartsWith(name, StringComparison.Ordinal))
+                {
+                    label.Inlines.Clear();
+                    label.Inlines.Add(PeerLink(name, peer));
+                    label.Inlines.Add(new Run(text[name.Length..]));
+                }
+                peers.Children.Add(label);
+                AddLabel(peers, peer.Value("detail").Text(), TranscriptColors.Muted);
+            }
+        }
+        else if (pills.Length > 0)
+        {
+            peers.Orientation = Orientation.Horizontal;
             AddLabel(peers, data.Value("heading").Text(), tone);
             foreach (var pill in pills)
             {
@@ -218,7 +287,7 @@ internal sealed class TranscriptActivity : StackPanel
             }
         }
         message.Show(data.Value("message").Text(), "markdown", data.Value("messageBlocks"));
-        receipt.Text = data.Value("receipt").Text();
+        receipt.Text = compact.Value("receipt").OptionalText() ?? data.Value("receipt").Text();
         receipt.Foreground = tone;
         receipt.Visibility = receipt.Text.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
         var resultText = data.Value("result").Text();
@@ -268,6 +337,7 @@ internal sealed class TranscriptActivity : StackPanel
 
     private void UpdateDisclosure(bool value)
     {
+        linePlate.SetExpanded(value);
         var verb = value ? "Collapse" : "Expand";
         var subject = current.Value("disclosureName").OptionalText() ?? (call ? "agent call" : "tool details");
         var name = $"{verb} {subject}";
@@ -287,9 +357,33 @@ internal sealed class TranscriptActivity : StackPanel
         };
         bool worked = current.Value("kind").Text() == "worked";
         disclosure.Content = worked && current.Value("stepsLabel").OptionalText() is { } steps
-            ? "· " + steps : opened ? (current.Value("hide").OptionalText() ?? "Hide") : holds;
-        disclosure.Foreground = line.IsMouseOver || disclosure.IsKeyboardFocusWithin ? TranscriptColors.Text : TranscriptColors.Muted;
+            ? "· " + steps : current.Value("stepLabel").OptionalText() ?? (opened ? (current.Value("hide").OptionalText() ?? "Hide") : holds);
+        var pose = InteractionSurface.GetPose(linePlate)?.Split('+');
+        bool active = pose is null ? linePlate.IsMouseOver || linePlate.IsKeyboardFocusWithin :
+            pose.Contains("hover") || pose.Contains("focus") || pose.Contains("pressed");
+        if (workedHint != null)
+            workedHint.Foreground = active ? TranscriptColors.Muted : Brushes.Transparent;
+        bool generic = !worked && !opened && (current.TryGetProperty("stepLabelAtRest", out var resting)
+            ? resting.ValueKind == JsonValueKind.Null : holds == "Details");
+        disclosure.Opacity = generic && !active ? 0 : 1;
+        disclosure.Foreground = active ? TranscriptColors.Text : TranscriptColors.Muted;
+        if (linePlate.Focusable)
+            AutomationProperties.SetHelpText(linePlate, opened ? "Hide details" : $"Show {holds}");
 
+    }
+
+    private Inline PeerLink(string name, JsonElement action)
+    {
+        if (!action.Value("enabled").Flag()) return new Run(name);
+        var link = new Hyperlink(new Run(name)) { Foreground = TranscriptColors.Text };
+        void Decorate() => link.TextDecorations = link.IsMouseOver || link.IsKeyboardFocusWithin ? TextDecorations.Underline : null;
+        Decorate();
+        link.MouseEnter += (_, _) => Decorate();
+        link.MouseLeave += (_, _) => Decorate();
+        link.IsKeyboardFocusWithinChanged += (_, _) => Decorate();
+        link.Click += (_, e) => { open(action); e.Handled = true; };
+        AutomationProperties.SetName(link, name);
+        return link;
     }
 
     private FrameworkElement Pill(JsonElement data)

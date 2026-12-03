@@ -319,7 +319,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                 },
                 |ui| {
                     app.upkeep(ui.ctx());
-                    if window_shown && !app.ui.settings && !visible_pr_rows.is_empty() && app.shots.is_none() {
+                    if window_shown && !app.ui.settings && !visible_pr_rows.is_empty() && app.shots.is_none() && scene.is_none() {
                         app.client.forge_visible(&visible_pr_rows, app.now());
                         // Preserve the wake time across earlier repaints from unrelated work.
                         let now = Instant::now();

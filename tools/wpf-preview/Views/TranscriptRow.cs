@@ -1,4 +1,6 @@
 using System.Text.Json;
+using System.ComponentModel;
+using System.Windows;
 using System.Windows.Media;
 
 namespace Yaac.WpfPreview.Views;
@@ -81,7 +83,7 @@ internal sealed class TranscriptAnswerDraft
     public bool Secret { get; set; }
 }
 
-internal sealed class TranscriptRow
+internal sealed class TranscriptRow : INotifyPropertyChanged
 {
     private readonly Func<TranscriptRowState> state;
     private readonly Action<TranscriptRow, object> emit;
@@ -99,12 +101,29 @@ internal sealed class TranscriptRow
     public string Id { get; }
     public string ThreadId { get; }
     public string ActionId => Data.Value("actionId").OptionalText() ?? Id;
+    public string CaptureId => Data.Value("activityToggle").Value("id").Text() is { } action &&
+        action.StartsWith("toggleFile:", StringComparison.Ordinal) ? ActionId + "#" + action["toggleFile:".Length..] : Id;
     public int Index { get; set; }
     internal int Revision { get; private set; }
     public JsonElement Data { get; private set; }
     public string Kind { get; private set; } = "";
     public string Prompt { get; private set; } = "";
     public TranscriptRowState State => state();
+    public event PropertyChangedEventHandler? PropertyChanged;
+    public Thickness Before { get; private set; }
+    public bool IsActivity => Kind is "activity" or "worked" or "changes" or "call" or "tool";
+
+    public bool SpaceAfter(TranscriptRow? prior)
+    {
+        var gap = prior is null || (IsActivity && prior.IsActivity && Data.Value("turnId").Text() == prior.Data.Value("turnId").Text()) ? 0 :
+            InteractionSurface.Metric(Kind == "user" || prior.Kind == "user" ? "space.sectionGap" : "space.panelInset");
+        if (Before.Top == gap) return false;
+        Before = new Thickness(0, gap, 0, 0);
+        Revision++;
+        PropertyChanged?.Invoke(this, new(nameof(Before)));
+        return true;
+    }
+
     public event Action? Changed;
 
     public bool Update(JsonElement data)
@@ -114,6 +133,7 @@ internal sealed class TranscriptRow
         Data = data.Snapshot();
         Revision++;
         RefreshLabel();
+        PropertyChanged?.Invoke(this, new(nameof(IsActivity)));
         Changed?.Invoke();
         return true;
     }

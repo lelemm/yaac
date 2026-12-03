@@ -43,6 +43,7 @@ public partial class ComposerView : UserControl
     public ComposerView()
     {
         InitializeComponent();
+        Editor.MinHeight = 3 * InteractionSurface.Metric("type.message.line");
         Markdown.Attach(Editor);
         IsVisibleChanged += (_, _) =>
         {
@@ -71,6 +72,8 @@ public partial class ComposerView : UserControl
         var nextKey = Field(view, "key").Identifier();
         if (nextKey.Length == 0)
         {
+            CloseOptionMenus();
+            RenderProject(default);
             key = "";
             pendingEdits.Clear();
             messageHistoryIndex = -1;
@@ -90,6 +93,7 @@ public partial class ComposerView : UserControl
         textKey = nextTextKey;
         if (editorChanged)
         {
+            CloseOptionMenus();
             messageHistoryIndex = -1;
             CloseFiles();
             pasteSelection = null;
@@ -336,12 +340,6 @@ public partial class ComposerView : UserControl
     }
 
     private void UpdatePlaceholder() => Placeholder.Visibility = VisibleWhen(Editor.Text.Length == 0);
-
-    private void EditorRowSizeChanged(object sender, SizeChangedEventArgs e)
-    {
-        if (EditorActions is not null)
-            EditorActions.MaxWidth = Math.Clamp(e.NewSize.Width - 135, 110, 420);
-    }
 
     private void EditorKeyDown(object sender, KeyEventArgs e)
     {

@@ -98,7 +98,8 @@ public partial class MainWindow
     {
         double room = Math.Max(0, ThreadColumns.ActualWidth - 5);
         bool split = BrowserPane.Visibility == Visibility.Visible && BrowserDivider.Visibility == Visibility.Visible;
-        const double minimumPane = 280, minimumChat = 360, pillGutter = 64;
+        const double minimumPane = 280;
+        double minimumChat = Metric("shell.columnMin") + 2 * Metric("space.chatGutter");
         BrowserColumn.MinWidth = split ? Math.Min(minimumPane, Math.Max(0, room - minimumChat)) : 0;
         BrowserChatColumn.MinWidth = split ? Math.Min(minimumChat, room) : 0;
 
@@ -108,16 +109,15 @@ public partial class MainWindow
         bool docked = AgentsPane.IsDocked && AgentsPane.Visibility == Visibility.Visible;
         var requested = paneDrag is { Sidebar: false } drag ? DraggedWidth(drag) : null;
         var width = Math.Clamp(requested ?? dockWidth, DockMinWidth, DockMaxWidth);
-        DockColumn.Width = new GridLength(AgentsPane.Visibility != Visibility.Visible ? 0 : docked
-            ? Math.Min(width, Math.Min(Workspace.ActualWidth * .4, Math.Max(DockMinWidth, available - minimumChat)))
-            : Math.Min(pillGutter, available));
+        DockColumn.Width = new GridLength(docked ? Math.Min(width, Math.Max(0, available - minimumChat)) : 0);
+        Grid.SetColumn(AgentsPane, docked ? 1 : 0);
         ChatWork.Visibility = panelMaximised && docked ? Visibility.Collapsed : Visibility.Visible;
-        TerminalPanelHost.Margin = new Thickness(0, 0, panelMaximised && !docked ? DockColumn.Width.Value : 0, 0);
+        TerminalPanelHost.Margin = new Thickness();
         DockSplitter.Visibility = docked ? Visibility.Visible : Visibility.Collapsed;
         DockSplitter.IsHitTestVisible = paneSizingReady;
-        AgentsPane.HorizontalAlignment = docked ? HorizontalAlignment.Stretch : HorizontalAlignment.Center;
+        AgentsPane.HorizontalAlignment = docked ? HorizontalAlignment.Stretch : HorizontalAlignment.Right;
         AgentsPane.VerticalAlignment = docked ? VerticalAlignment.Stretch : VerticalAlignment.Center;
-        AgentsPane.Margin = new Thickness(0);
+        AgentsPane.Margin = new Thickness(0, 0, docked ? 0 : Metric("space.s"), 0);
     }
 
     private double? DraggedWidth(PaneDrag drag)

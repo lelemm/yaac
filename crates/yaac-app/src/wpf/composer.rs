@@ -30,19 +30,21 @@ fn choices<T: PartialEq>(id: &str, value: &Choice<T>, to_id: impl Fn(&T) -> Stri
             .iter()
             .map(|(v, label, default)| {
                 let selected = value.current.as_ref() == Some(v);
-                option(
+                let mut item = option(
                     &format!("{id}:{}", to_id(v)),
                     label,
                     true,
                     selected,
                     default.then_some("Default"),
-                )
+                );
+                item["trailing"] = json!(default.then_some("default"));
+                item
             })
             .collect(),
     )
 }
 
-fn controls(row: &ControlRow) -> Vec<Value> {
+fn controls(row: &ControlRow, target: Option<&yaac_core::state::TargetRecord>) -> Vec<Value> {
     let mut v = Vec::new();
     if let Some(model) = &row.model {
         let groups = model
@@ -53,26 +55,39 @@ fn controls(row: &ControlRow) -> Vec<Value> {
                     .models
                     .iter()
                     .map(|m| {
-                        option(
+                        let mut item = option(
                             &format!("model:{}", json!([group.instance, m.id])),
                             &m.name,
                             m.enabled,
                             m.selected,
                             m.effort_range.as_deref(),
-                        )
+                        );
+                        item["trailing"] = json!(m.effort_range);
+                        item["default"] = json!(m.is_default);
+                        item["image"] = json!(m.image.is_supported());
+                        item
                     })
                     .collect();
                 let mut action = menu(group.instance.as_str(), &group.name, group.enabled, models);
                 action["detail"] = json!(group.reason);
+                action["section"] = json!(true);
                 action
             })
             .collect();
-        v.push(menu(
+        let mut selector = menu(
             "model",
             &format!("{} · {}", model.instance_label, model.model_label),
             model.changeable,
             groups,
-        ));
+        );
+        selector["prefix"] = json!(model.instance_label);
+        selector["value"] = json!(model.model_label);
+        selector["inspectable"] = json!(!model.groups.is_empty());
+        if let Some(target) = target {
+            let freshness = if target.providers_fresh { "updated just now" } else { "from the cache" };
+            selector["footer"] = json!(format!("Read from {} · {freshness}", target.entry.name));
+        }
+        v.push(selector);
     }
     if let Some(effort) = &row.effort {
         v.push(choices("effort", effort, ToString::to_string));
@@ -102,7 +117,10 @@ fn controls(row: &ControlRow) -> Vec<Value> {
                 }).collect::<Vec<_>>(),
             }));
         } else {
-            v.push(option("fast", "Fast mode", true, fast.on, None));
+            let mut toggle = option("fast", "Fast mode", true, fast.on, None);
+            toggle["tone"] = json!(fast.current().id());
+            toggle["detail"] = json!(format!("Speed · {}", fast.current().label()));
+            v.push(toggle);
         }
     }
     if row.fork {
@@ -429,7 +447,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                     v["hint"] = json!(if editing {
                         Some("Editing a queued message")
                     } else {
-                        dimmed_hint.as_deref().or(blocked.as_deref())
+                        dimmed_hint.as_deref().or(blocked.as_deref()).or_else(|| running.then_some("Delivered when the running turn ends"))
                     });
                     v["send"] = action("send", label, allowed);
                     v["sendNow"] = json!(
@@ -481,7 +499,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                 }
             }
             if let ControlRowView::Row(row) = controls::thread_row(state, &key) {
-                v["controls"] = json!(controls(&row));
+                v["controls"] = json!(controls(&row, state.target(&key.target)));
                 if row.fast.is_some_and(|speed| speed.ultrafast_on) {
                     v["ultrafastWarning"] = json!(ULTRAFAST_WARNING);
                 }
@@ -575,7 +593,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                 ready && (!text.trim().is_empty() || !views.is_empty()),
             );
             if let Some(row) = controls::draft_row_of(state, id) {
-                v["controls"] = json!(controls(&row));
+                v["controls"] = json!(controls(&row, d.target.as_ref().and_then(|id| state.target(id))));
                 if row.fast.is_some_and(|speed| speed.ultrafast_on) {
                     v["ultrafastWarning"] = json!(ULTRAFAST_WARNING);
                 }

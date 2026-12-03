@@ -1,3 +1,4 @@
+using System.Globalization;
 using System.Text;
 using System.Text.Json;
 using System.Windows;
@@ -13,6 +14,9 @@ namespace Yaac.WpfPreview.Views;
 
 internal sealed class TranscriptText : ContentControl
 {
+    // WPF's FlowDocumentView coerces the RichTextBox page's horizontal padding to 5 DIP.
+    private const double RichTextInset = 5;
+
     private readonly string key;
     private readonly TranscriptRowState state;
     private readonly Func<string?> copyMessage;
@@ -22,6 +26,10 @@ internal sealed class TranscriptText : ContentControl
     private string text = "";
     private string mode = "";
     private bool setting;
+    private double lineHeight => InteractionSurface.Metric($"type.{typeRole}.line");
+    private string typeRole = "ui";
+    private bool hugText;
+    private double? naturalWidth;
 
     private sealed record Piece(string Kind, string Text, string? Language = null, JsonElement Data = default)
     {
@@ -39,6 +47,92 @@ internal sealed class TranscriptText : ContentControl
         Visibility = Visibility.Collapsed;
     }
 
+    internal void SetTypography(string role, bool hug = false)
+    {
+        hugText = hug;
+        typeRole = role;
+        SetResourceReference(FontSizeProperty, $"Design.type.{role}.size");
+    }
+
+    protected override Size MeasureOverride(Size constraint)
+    {
+        // FlowDocument fills its page. Give short user messages an intrinsic page width.
+        if (hugText && Content is RichTextBox editor)
+        {
+            var width = naturalWidth ??= MessageWidth(editor.Document);
+            if (double.IsFinite(width))
+                constraint.Width = Math.Min(constraint.Width, width);
+        }
+        return base.MeasureOverride(constraint);
+    }
+
+    protected override void OnPropertyChanged(DependencyPropertyChangedEventArgs e)
+    {
+        base.OnPropertyChanged(e);
+        if (e.Property == FontFamilyProperty || e.Property == FontSizeProperty)
+        {
+            naturalWidth = null;
+            if (hugText) InvalidateMeasure();
+        }
+    }
+
+    private double MessageWidth(FlowDocument document)
+    {
+        var width = 0.0;
+        var density = VisualTreeHelper.GetDpi(this).PixelsPerDip;
+        foreach (var block in document.Blocks)
+        {
+            if (block is not Paragraph paragraph || !CollectRuns(paragraph.Inlines, new StringBuilder(), out var text, out var runs))
+                return double.PositiveInfinity;
+            if (text.Length == 0)
+                continue;
+            var type = new Typeface(paragraph.FontFamily, paragraph.FontStyle, paragraph.FontWeight, paragraph.FontStretch);
+            var measure = new FormattedText(text, CultureInfo.CurrentUICulture, paragraph.FlowDirection,
+                type, paragraph.FontSize, Foreground, density);
+            foreach (var (run, start) in runs)
+            {
+                measure.SetFontTypeface(new Typeface(run.FontFamily, run.FontStyle, run.FontWeight, run.FontStretch),
+                    start, run.Text.Length);
+                measure.SetFontSize(run.FontSize, start, run.Text.Length);
+            }
+            width = Math.Max(width, measure.WidthIncludingTrailingWhitespace + paragraph.Margin.Left + paragraph.Padding.Left);
+        }
+        return Math.Ceiling(width);
+    }
+
+    private static bool CollectRuns(InlineCollection inlines, StringBuilder builder, out string text,
+        out List<(Run Run, int Start)> runs)
+    {
+        runs = new();
+        var supported = Append(inlines, builder, runs);
+        text = builder.ToString();
+        return supported;
+
+        static bool Append(InlineCollection parts, StringBuilder result, List<(Run, int)> spans)
+        {
+            foreach (var inline in parts)
+            {
+                switch (inline)
+                {
+                    case Run run when run.Text.Length > 0:
+                        spans.Add((run, result.Length));
+                        result.Append(run.Text);
+                        break;
+                    case Run:
+                        break;
+                    case LineBreak:
+                        result.Append('\n');
+                        break;
+                    case Span span when Append(span.Inlines, result, spans):
+                        break;
+                    default:
+                        return false;
+                }
+            }
+            return true;
+        }
+    }
+
     private TextBox CreatePlain()
     {
         var box = new TextBox { TextWrapping = TextWrapping.Wrap, AcceptsReturn = true, IsUndoEnabled = false };
@@ -53,19 +147,20 @@ internal sealed class TranscriptText : ContentControl
 
     private RichTextBox CreateRich()
     {
-        var box = new RichTextBox
+        var box = new TranscriptDocument
         {
             Document = new FlowDocument { PagePadding = new Thickness(0), TextAlignment = TextAlignment.Left },
             IsDocumentEnabled = true,
             IsUndoEnabled = false,
         };
         InitializeBox(box);
+        box.Margin = new Thickness(-RichTextInset, 0, -RichTextInset, 0);
         BindingOperations.SetBinding(box.Document, TextElement.ForegroundProperty, new Binding(nameof(Foreground)) { Source = this });
         BindingOperations.SetBinding(box.Document, TextElement.FontFamilyProperty, new Binding(nameof(FontFamily)) { Source = this });
         BindingOperations.SetBinding(box.Document, TextElement.FontSizeProperty, new Binding(nameof(FontSize)) { Source = this });
         CommandManager.AddPreviewExecutedHandler(box, (_, e) =>
         {
-            if (mode == "markdown" && e.Command == ApplicationCommands.Copy
+            if (e.Command == ApplicationCommands.Copy
                 && WithoutCodePadding(box.Selection.Start, box.Selection.End) is { } selected)
             {
                 Copy(selected);
@@ -173,7 +268,7 @@ internal sealed class TranscriptText : ContentControl
         {
             var from = PositionAt(richEditor, start);
             var to = PositionAt(richEditor, end);
-            return (mode == "markdown" ? WithoutCodePadding(from, to) : null) ?? new TextRange(from, to).Text;
+            return WithoutCodePadding(from, to) ?? new TextRange(from, to).Text;
         }
         return "";
     }
@@ -212,6 +307,7 @@ internal sealed class TranscriptText : ContentControl
 
     internal IEnumerable<Rect> SelectionRectangles(int start, int end, Rect clip)
     {
+        if (Clip is { } ownClip) clip.Intersect(ownClip.Bounds);
         if (Content is TextBox plainEditor)
         {
             var origin = plainEditor.TranslatePoint(new Point(), this);
@@ -277,12 +373,14 @@ internal sealed class TranscriptText : ContentControl
             return;
         }
         renderedBlocks = markdown;
+        naturalWidth = null;
+        if (hugText) InvalidateMeasure();
         var (start, length) = state.Selection.GetValueOrDefault(key);
         setting = true;
         var previous = Content;
         try
         {
-            if (format is "markdown" or "diff" or "code" or "command" or "terminal")
+            if (format is "markdown" or "diff" or "code" or "command" or "terminal" or "commandPreview")
             {
                 var editor = rich ??= CreateRich();
                 Content = editor;
@@ -293,10 +391,12 @@ internal sealed class TranscriptText : ContentControl
                             block.Value("language").OptionalText(), block)).ToList()
                         : [new Piece("paragraph", value)],
                     "diff" => [new Piece("diff", value, Data: markdown)],
+                    "commandPreview" => [new Piece("commandPreview", value)],
                     // A command's output (P346): the terminal's plain text, never highlighted.
                     "terminal" => [new Piece("code", value, "terminal")],
                     _ => [new Piece("code", value)],
                 });
+                ((TranscriptDocument)editor).InvalidateSurfaces();
                 var begin = editor.Document.ContentStart;
                 var total = begin.GetOffsetToPosition(editor.Document.ContentEnd);
                 var from = begin.GetPositionAtOffset(Math.Clamp(start, 0, total)) ?? begin;
@@ -356,10 +456,18 @@ internal sealed class TranscriptText : ContentControl
             codeText = ReferenceEquals(box, plain) && mode is ("code" or "command") ? text : null;
             if (box is RichTextBox editor)
             {
-                var pointer = editor.GetPositionFromPoint(Mouse.GetPosition(editor), snapToText: true);
+                var position = Mouse.GetPosition(editor);
+                var pointer = editor.IsMouseOver ? editor.GetPositionFromPoint(position, snapToText: true)
+                    : editor.Selection.Start;
                 codeText = pointer?.Paragraph?.Tag as string;
             }
-            code.Header = mode == "diff" ? "Copy diff" : "Copy code";
+            code.Header = mode switch
+            {
+                "diff" => "Copy diff",
+                "commandPreview" => "Copy command",
+                "terminal" => "Copy output",
+                _ => "Copy code",
+            };
             code.Visibility = codeText is null ? Visibility.Collapsed : Visibility.Visible;
         };
         menu.Items.Add(selection);
@@ -387,34 +495,53 @@ internal sealed class TranscriptText : ContentControl
             blocks.Remove(blocks.LastBlock!);
             pieces.RemoveAt(pieces.Count - 1);
         }
+        if (blocks.LastBlock is { } previous && common < next.Count)
+            previous.Margin = FollowingGap(previous.Margin);
         for (var i = common; i < next.Count; i++)
         {
             var piece = next[i];
-            blocks.Add(BlockFor(piece));
+            var block = BlockFor(piece);
+            if (i < next.Count - 1) block.Margin = FollowingGap(block.Margin);
+            blocks.Add(block);
             pieces.Add(piece);
         }
+        if (blocks.LastBlock is { } last)
+            last.Margin = new Thickness(last.Margin.Left, 0, last.Margin.Right, 0);
     }
+
+    private static Thickness FollowingGap(Thickness margin) =>
+        new(margin.Left, 0, margin.Right, InteractionSurface.Metric("space.m"));
 
     private Block BlockFor(Piece piece)
     {
         if (piece.Kind == "mermaid") return new BlockUIContainer(new MermaidDiagram(piece.Text));
         if (piece.Kind is "code" or "diff") return CodeBlock(piece);
         if (piece.Kind == "table") return TableFor(piece.Data);
+        if (piece.Kind == "commandPreview")
+        {
+            var command = MonoParagraph(piece.Text);
+            command.Inlines.Add(new Run(piece.Text) { Foreground = Foreground });
+            return command;
+        }
 
-        var paragraph = new Paragraph { Margin = new Thickness(0, 0, 0, 6), Foreground = Foreground, FontSize = FontSize };
+        var paragraph = new Paragraph { Margin = new Thickness(0), Foreground = Foreground, FontSize = FontSize };
+        var line = lineHeight;
         if (piece.Kind == "heading")
         {
             paragraph.FontWeight = FontWeights.Bold;
-            paragraph.FontSize = FontSize + (piece.Data.Value("level").GetInt32() switch { 1 => 5, 2 => 3, _ => 1 });
+            var role = piece.Data.Value("level").GetInt32() == 1 ? "title" : "section";
+            paragraph.FontSize = InteractionSurface.Metric($"type.{role}.size");
+            line = InteractionSurface.Metric($"type.{role}.line");
         }
         else if (piece.Kind == "quote")
         {
             paragraph.Foreground = TranscriptColors.Muted;
-            paragraph.Padding = new Thickness(12, 0, 0, 0);
+            paragraph.Padding = new Thickness(InteractionSurface.Metric("space.m"), 0, 0, 0);
         }
         else if (piece.Kind == "item")
         {
-            paragraph.Margin = new Thickness(6 + 18 * piece.Data.Value("depth").GetInt32(), 0, 0, 6);
+            paragraph.Margin = new Thickness(InteractionSurface.Metric("space.s") +
+                InteractionSurface.Metric("row.indent") * piece.Data.Value("depth").GetInt32(), 0, 0, 0);
             paragraph.Inlines.Add(new Run(piece.Data.Value("marker").Text() + "  ") { Foreground = TranscriptColors.Muted });
         }
         else if (piece.Kind == "rule")
@@ -426,7 +553,7 @@ internal sealed class TranscriptText : ContentControl
         if (piece.Kind != "rule")
         {
             paragraph.LineStackingStrategy = LineStackingStrategy.BlockLineHeight;
-            paragraph.LineHeight = paragraph.FontSize * 1.45;
+            paragraph.LineHeight = line;
         }
         AddSpans(paragraph, piece.Data.Value("spans"));
         if (piece.Text.Length > 0)
@@ -436,7 +563,7 @@ internal sealed class TranscriptText : ContentControl
 
     private Table TableFor(JsonElement data)
     {
-        var table = new Table { CellSpacing = 0, Margin = new Thickness(0, 3, 0, 6) };
+        var table = new Table { CellSpacing = 0, Margin = new Thickness(0) };
         var group = new TableRowGroup();
         table.RowGroups.Add(group);
         var rows = data.Value("rows").Elements()
@@ -444,31 +571,29 @@ internal sealed class TranscriptText : ContentControl
             .ToArray();
         if (rows.Length == 0) return table;
         var columns = rows.Max(row => row.GetArrayLength());
-        var columnLimit = Math.Max(28, Math.Min(220, 360.0 / Math.Max(1, columns - 1)));
-        for (var i = 0; i < columns - 1; i++)
-        {
-            var column = i;
-            var longest = rows.Where(row => column < row.GetArrayLength())
-                .Max(row => row[column].Elements().Sum(span => span.Value("text").Text().Length));
-            var width = Math.Clamp(longest * FontSize * 0.58 + 18, 28, columnLimit);
-            table.Columns.Add(new TableColumn { Width = new GridLength(width) });
-        }
-        table.Columns.Add(new TableColumn { Width = GridLength.Auto });
+        for (var column = 0; column < columns; column++)
+            table.Columns.Add(new TableColumn { Width = GridLength.Auto });
+        var x = InteractionSurface.Metric("space.m");
+        var y = InteractionSurface.Metric("space.s");
         for (var i = 0; i < rows.Length; i++)
         {
             var row = new TableRow();
             group.Rows.Add(row);
             for (var column = 0; column < columns; column++)
             {
-                var paragraph = new Paragraph { Margin = new Thickness(0), Foreground = Foreground, LineHeight = FontSize * 1.45 };
+                var paragraph = new Paragraph
+                {
+                    Margin = new Thickness(0), Foreground = Foreground, LineHeight = lineHeight,
+                    LineStackingStrategy = LineStackingStrategy.BlockLineHeight,
+                };
                 if (column < rows[i].GetArrayLength())
                     AddSpans(paragraph, rows[i][column]);
-                var cell = new TableCell(paragraph) { Padding = new Thickness(0, 3, 9, 3) };
+                var cell = new TableCell(paragraph) { Padding = new Thickness(x, y, x, y) };
                 if (i == 0)
                 {
                     cell.FontWeight = FontWeights.Bold;
                     cell.BorderBrush = TranscriptColors.Rule;
-                    cell.BorderThickness = new Thickness(0, 0, 0, 1);
+                    cell.BorderThickness = new Thickness(0, 0, 0, InteractionSurface.Metric("line.hairline"));
                 }
                 row.Cells.Add(cell);
             }
@@ -476,27 +601,26 @@ internal sealed class TranscriptText : ContentControl
         return table;
     }
 
-    private static Section CodeBlock(Piece piece)
+    internal static Button SmallButton(string label)
     {
-        var diff = piece.Kind == "diff";
-        var copyText = piece.Data.Value("copyText").OptionalText() ?? piece.Text;
-        var copyLabel = diff ? "Copy diff" : piece.Language == "terminal" ? "Copy output"
-            : piece.Language is { Length: > 0 } language ? $"Copy {language} code" : "Copy code";
-        var section = new Section
-        {
-            Background = TranscriptColors.Code,
-            Margin = new Thickness(0, 0, 0, 6),
-            Padding = new Thickness(10, 6, 10, 7),
-        };
         var button = new Button
         {
-            Content = "Copy",
+            Content = label,
             Style = (Style)Application.Current.FindResource("YaacQuietButton"),
-            ToolTip = copyLabel,
-            FontSize = 11,
         };
         button.SetResourceReference(Control.FontFamilyProperty, YaacFonts.UiResource);
-        AutomationProperties.SetName(button, copyLabel);
+        button.SetResourceReference(FontSizeProperty, "Design.type.caption.size");
+        button.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
+        button.SetResourceReference(PaddingProperty, "Design.control.padXSmall.horizontal");
+        return button;
+    }
+
+    internal static Button CopyButton(Func<string> value, string name)
+    {
+        var button = SmallButton("Copy");
+        button.ToolTip = name;
+        button.MinWidth = InteractionSurface.Metric("space.xxl") + InteractionSurface.Metric("space.xl");
+        AutomationProperties.SetName(button, name);
         var reset = new DispatcherTimer { Interval = TimeSpan.FromSeconds(1.5) };
         reset.Tick += (_, _) =>
         {
@@ -506,22 +630,59 @@ internal sealed class TranscriptText : ContentControl
         button.Unloaded += (_, _) => reset.Stop();
         button.Click += (_, _) =>
         {
-            if (!TryCopy(copyText)) return;
+            if (!TryCopy(value())) return;
             button.Content = "Copied";
             reset.Stop();
             reset.Start();
         };
+        return button;
+    }
 
+    private static Paragraph MonoParagraph(string copyText)
+    {
         var paragraph = new Paragraph
         {
             Margin = new Thickness(0),
-            FontSize = 13,
-            LineHeight = 20,
+            FontSize = InteractionSurface.Metric("type.mono.size"),
+            LineHeight = InteractionSurface.Metric("type.mono.line"),
             LineStackingStrategy = LineStackingStrategy.BlockLineHeight,
             Tag = copyText,
         };
         paragraph.SetResourceReference(TextElement.FontFamilyProperty, YaacFonts.CodeResource);
-        var copy = new Floater { HorizontalAlignment = HorizontalAlignment.Right, Width = 58, Padding = new Thickness(0) };
+        return paragraph;
+    }
+
+    private static Section CodeBlock(Piece piece)
+    {
+        var diff = piece.Kind == "diff";
+        var copyText = piece.Data.Value("copyText").OptionalText() ?? piece.Text;
+        var copyLabel = diff ? "Copy diff" : piece.Language == "terminal" ? "Copy output"
+            : piece.Language is { Length: > 0 } language ? $"Copy {language} code" : "Copy code";
+        var section = new CodeSection
+        {
+            Margin = new Thickness(0),
+            Padding = new Thickness(InteractionSurface.Metric("space.m")),
+        };
+        var button = CopyButton(() => copyText, copyLabel);
+        // Opacity preserves the layout slot and keyboard access when the block is at rest.
+        var visible = new Style(typeof(Button), button.Style);
+        visible.Setters.Add(new Setter(OpacityProperty, 0.0));
+        var hover = new DataTrigger { Binding = new Binding(nameof(ContentElement.IsMouseOver)) { Source = section }, Value = true };
+        hover.Setters.Add(new Setter(OpacityProperty, 1.0));
+        visible.Triggers.Add(hover);
+        var focus = new Trigger { Property = IsKeyboardFocusWithinProperty, Value = true };
+        focus.Setters.Add(new Setter(OpacityProperty, 1.0));
+        visible.Triggers.Add(focus);
+        button.Style = visible;
+
+        var paragraph = MonoParagraph(copyText);
+        var copy = new Floater
+        {
+            HorizontalAlignment = HorizontalAlignment.Right,
+            Width = InteractionSurface.Metric("space.xxl") + InteractionSurface.Metric("space.xl"),
+            Padding = new Thickness(0),
+            Margin = new Thickness(0),
+        };
         copy.Blocks.Add(new BlockUIContainer(button) { Margin = new Thickness(0) });
         paragraph.Inlines.Add(copy);
         if (diff)
@@ -553,6 +714,55 @@ internal sealed class TranscriptText : ContentControl
 
         section.Blocks.Add(paragraph);
         return section;
+    }
+
+    private sealed class CodeSection : Section;
+
+    // Draw the rounded plate behind the document so code and prose keep one text selection.
+    private sealed class TranscriptDocument : RichTextBox
+    {
+        private readonly List<Rect> surfaces = new();
+        private bool needsSurfaces;
+        private double previousWidth;
+        private double previousHeight;
+
+        public TranscriptDocument()
+        {
+            Loaded += (_, _) => LayoutUpdated += UpdateSurfaces;
+            Unloaded += (_, _) => LayoutUpdated -= UpdateSurfaces;
+        }
+
+        internal void InvalidateSurfaces() => needsSurfaces = true;
+
+        private void UpdateSurfaces(object? sender, EventArgs e)
+        {
+            if (!needsSurfaces && previousWidth == ActualWidth && previousHeight == ActualHeight) return;
+            previousWidth = ActualWidth;
+            previousHeight = ActualHeight;
+            needsSurfaces = false;
+            surfaces.Clear();
+            foreach (var section in Document.Blocks.OfType<CodeSection>())
+            {
+                var paragraph = (Paragraph)section.Blocks.FirstBlock!;
+                var first = paragraph.ContentStart.GetNextInsertionPosition(LogicalDirection.Forward);
+                var start = first?.GetCharacterRect(LogicalDirection.Forward) ?? Rect.Empty;
+                var end = paragraph.ContentEnd.GetCharacterRect(LogicalDirection.Backward);
+                if (start.IsEmpty || end.IsEmpty) continue;
+                var top = start.Top - section.Padding.Top;
+                var bottom = Math.Max(end.Bottom, start.Top + InteractionSurface.Metric("control.heightSmall"))
+                    + section.Padding.Bottom;
+                surfaces.Add(new Rect(RichTextInset, top, Math.Max(0, ActualWidth - 2 * RichTextInset), bottom - top));
+            }
+            InvalidateVisual();
+        }
+
+        protected override void OnRender(DrawingContext drawing)
+        {
+            base.OnRender(drawing);
+            var radius = InteractionSurface.Metric("radius.card");
+            foreach (var rect in surfaces)
+                drawing.DrawRoundedRectangle(TranscriptColors.Code, null, rect, radius, radius);
+        }
     }
 
     private static void AddSpans(Paragraph paragraph, JsonElement spans)

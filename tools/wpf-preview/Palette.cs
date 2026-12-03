@@ -35,6 +35,7 @@ internal static class Palette
         var light = requested == "light" || requested == "system"
             && app.TryFindResource("ApplicationBackgroundBrush") is SolidColorBrush background
             && background.Color.R + background.Color.G + background.Color.B > 381;
+        app.Resources["Design.depth.menu.opacity"] = app.Resources[light ? "Design.depth.menu.light" : "Design.depth.menu.dark"];
         var roles = DesignResources.Colors.GetProperty(light ? "light" : "dark");
         app.Resources["Design.depth.scrim"] = app.Resources[light ? "Design.depth.scrimLight" : "Design.depth.scrimDark"];
         foreach (var role in roles.EnumerateObject())

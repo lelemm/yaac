@@ -27,7 +27,12 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
         } else {
             ("", None)
         };
-        return json!({ "title": title, "location": location, "links": [], "banners": [] });
+        let draft_target = match state.selection {
+            Selection::NewThread(id) => state.new_threads.iter().find(|d| d.id == id)
+                .and_then(|d| d.target.as_ref()).map(|t| state.target_name(t)),
+            _ => None,
+        };
+        return json!({ "title": title, "location": location, "draftTarget": draft_target, "links": [], "banners": [] });
     };
     let Some(h) = header::header(state, map, key) else {
         return json!({});
@@ -41,6 +46,7 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
         };
         (tag.as_str(), tone)
     });
+    let line = h.state_line();
     let links = match h.links {
         LinkLine::None => vec![],
         LinkLine::SpawnedBy { parent, target } => vec![
@@ -53,7 +59,7 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
             .enumerate()
             .flat_map(|(i, part)| {
                 (i > 0)
-                    .then(|| label("›"))
+                    .then(|| label("/"))
                     .into_iter()
                     .chain(std::iter::once(link(part)))
             })
@@ -89,6 +95,7 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
         Banner::StoreAway { text } => json!({ "label": text, "actions": [] }),
     }).collect::<Vec<_>>();
     json!({
+        "stateLine": { "state": line.state.as_ref().map(|(word, _)| word), "tone": tone, "rest": line.rest, "text": line.text() },
         "title": h.title, "location": h.breadcrumb.join(" · "), "hasThread": true, "threadId": key.address(),
         "showEditor": !h.display.read_only, "readOnly": h.display.read_only, "mark": sidebar_view::tone(h.display.mark),
         "fast": h.display.fast, "ultrafast": h.display.ultrafast, "tag": tag, "tagTone": tone, "markTip": h.mark_tip, "links": links, "banners": banners, "budget": h.budget.is_some(),
