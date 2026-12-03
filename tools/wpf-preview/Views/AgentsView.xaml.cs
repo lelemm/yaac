@@ -42,6 +42,9 @@ public partial class AgentsView : UserControl
     private bool _waitForExit;
     private double _floatingViewport;
     private readonly TranslateTransform _pillPosition = new();
+    private readonly TranslateTransform _cardPosition = new();
+
+    private bool IsCardOpen => Card.Visibility == Visibility.Visible;
 
     public AgentsView()
     {
@@ -56,12 +59,8 @@ public partial class AgentsView : UserControl
         };
         foreach (var rows in new[] { CardRows, DockRows })
             rows.AddHandler(ScrollViewer.ScrollChangedEvent, new ScrollChangedEventHandler((_, _) => TrackHover()));
-        Floating.Closed += (_, _) => CancelHoverPreview();
         Pill.RenderTransform = _pillPosition;
-        Floating.CustomPopupPlacementCallback = (size, target, _) =>
-        [
-            new(new Point(target.Width - size.Width - InteractionSurface.Metric("space.xs"), (target.Height - size.Height) / 2 + CardOffset(size.Height)), PopupPrimaryAxis.Vertical)
-        ];
+        Card.RenderTransform = _cardPosition;
         FloatingAnchor.MouseMove += (_, _) => { if (_draggingPill) UpdatePillDrag(); };
         FloatingAnchor.MouseLeftButtonUp += (_, _) =>
         {
@@ -103,8 +102,7 @@ public partial class AgentsView : UserControl
     {
         VisibleListRows.Observe(DockRows, changed);
         VisibleListRows.Observe(CardRows, changed);
-        Floating.Opened += (_, _) => changed();
-        Floating.Closed += (_, _) => changed();
+        Card.IsVisibleChanged += (_, _) => changed();
     }
 
     internal IEnumerable<string> VisiblePrRows()
@@ -119,7 +117,7 @@ public partial class AgentsView : UserControl
             .Select(entry => entry.CommandId);
     }
 
-    internal bool AreRowsVisible => IsVisible && (IsDocked || Floating.IsOpen);
+    internal bool AreRowsVisible => IsVisible && (IsDocked || IsCardOpen);
 
     internal bool IsDocked => _mode == "docked" && !_dockFolded;
 
@@ -135,8 +133,7 @@ public partial class AgentsView : UserControl
     internal void SetFloatingViewport(double height)
     {
         _floatingViewport = height;
-        if (Floating.IsOpen)
-            UpdateFloatingHeight();
+        UpdateFloatingHeight();
         PositionFloating();
     }
 
@@ -159,7 +156,7 @@ public partial class AgentsView : UserControl
         var travel = FloatingTravel;
         var offset = (2 * _pillFraction - 1) * travel;
         _pillPosition.Y = offset;
-        Floating.VerticalOffset = offset;
+        _cardPosition.Y = CardOffset(Card.ActualHeight);
     }
 
     private void OnFloatingDrag(object sender, DragDeltaEventArgs e)
@@ -214,6 +211,7 @@ public partial class AgentsView : UserControl
 
         int maxHeight = view.Number("maxHeight");
         _heightLimit = maxHeight > 0 ? maxHeight : null;
+        UpdateFloatingHeight();
 
         JsonElement budget = view.Field("budget");
         _budgetId = budget.StringField("id");
@@ -547,9 +545,9 @@ public partial class AgentsView : UserControl
     private void ApplyMode()
     {
         bool docked = IsDocked;
-        Pill.Visibility = docked ? Visibility.Collapsed : Floating.IsOpen ? Visibility.Hidden : Visibility.Visible;
+        Pill.Visibility = docked ? Visibility.Collapsed : IsCardOpen ? Visibility.Hidden : Visibility.Visible;
         Docked.Visibility = Show(docked);
-        if (!IsVisible || docked && Floating.IsOpen)
+        if (!IsVisible || docked && IsCardOpen)
             CloseCard(force: true);
         else if (_mode == "card" && IsLoaded)
             OpenCard();
@@ -589,10 +587,12 @@ public partial class AgentsView : UserControl
         _focusCard |= focus;
         _scrollHidden |= hidden;
         _keyboardCard |= focus;
-        UpdateFloatingHeight();
-        if (!Floating.IsOpen)
-            Floating.IsOpen = true;
-        else if (_focusCard || _scrollHidden)
+        if (!IsCardOpen)
+        {
+            Pill.Visibility = Visibility.Hidden;
+            Card.Visibility = Visibility.Visible;
+        }
+        if (_focusCard || _scrollHidden)
             ScheduleCardPosition();
     }
 
@@ -607,7 +607,11 @@ public partial class AgentsView : UserControl
         _keyboardCard = false;
         if (_menu is not null)
             _menu.IsOpen = false;
-        Floating.IsOpen = false;
+        if (IsCardOpen)
+        {
+            Card.Visibility = Visibility.Collapsed;
+            CancelHoverPreview();
+        }
         Pill.Visibility = Show(!IsDocked);
         if (focusPill && Pill.IsVisible)
         {
@@ -621,7 +625,7 @@ public partial class AgentsView : UserControl
     {
         Dispatcher.BeginInvoke(DispatcherPriority.Loaded, new Action(() =>
         {
-            if (!Floating.IsOpen)
+            if (!IsCardOpen)
                 return;
 
             bool focus = _focusCard;
@@ -671,11 +675,6 @@ public partial class AgentsView : UserControl
     internal void DismissFloatingCard() => CloseCard(force: true);
 
     private void OnUnloaded(object sender, RoutedEventArgs e) => DismissFloatingCard();
-    private void OnFloatingOpened(object sender, EventArgs e)
-    {
-        Pill.Visibility = Visibility.Hidden;
-        ScheduleCardPosition();
-    }
     private void OnPillEnter(object sender, MouseEventArgs e) => OpenCard();
     private void OnCardEnter(object sender, MouseEventArgs e)
     {
@@ -717,7 +716,7 @@ public partial class AgentsView : UserControl
 
     private void OnFloatingKeyDown(object sender, KeyEventArgs e)
     {
-        if (e.Key == Key.Escape && Floating.IsOpen)
+        if (e.Key == Key.Escape && IsCardOpen)
         {
             if (FindChild<PullRequestBadge>(Card, badge => badge.IsFlyoutFocused) is not null)
                 return;
@@ -743,7 +742,7 @@ public partial class AgentsView : UserControl
         ListBox list;
         if (Docked.IsVisible && Docked.IsMouseOver)
             list = DockRows;
-        else if (Floating.IsOpen && Card.IsMouseOver)
+        else if (IsCardOpen && Card.IsMouseOver)
             list = CardRows;
         else
             return;
@@ -863,7 +862,7 @@ public partial class AgentsView : UserControl
     {
         if (EntryOf(sender) is { Data.CanOpen: true, CommandId.Length: > 0 } entry)
         {
-            if (Floating.IsOpen && entry.Kind == "cardRow" && entry.CommandId != _threadId)
+            if (IsCardOpen && entry.Kind == "cardRow" && entry.CommandId != _threadId)
                 _floatingDestination = entry.CommandId;
             Command?.Invoke("agents.open", new { id = entry.CommandId });
         }
@@ -923,7 +922,7 @@ public partial class AgentsView : UserControl
 
     private void OnPrFlyoutChanged(object? sender, EventArgs e)
     {
-        if (Floating.IsOpen && sender is PullRequestBadge { IsFlyoutOpen: false })
+        if (IsCardOpen && sender is PullRequestBadge { IsFlyoutOpen: false })
             _closeTimer.Start();
     }
 
