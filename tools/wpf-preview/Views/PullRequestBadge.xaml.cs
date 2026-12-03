@@ -47,6 +47,8 @@ public sealed class PullRequestBadgeEventArgs(string action, ulong number) : Eve
     public ulong Number { get; } = number;
 }
 
+public enum PrBadgePart { All, Number, Tail }
+
 public partial class PullRequestBadge : UserControl
 {
     public static readonly DependencyProperty BadgeProperty = DependencyProperty.Register(
@@ -57,6 +59,17 @@ public partial class PullRequestBadge : UserControl
     public static readonly DependencyProperty ThreadIdProperty = DependencyProperty.Register(
         nameof(ThreadId), typeof(string), typeof(PullRequestBadge),
         new PropertyMetadata("", (d, _) => ((PullRequestBadge)d).CloseFlyouts()));
+
+    public static readonly DependencyProperty PartProperty = DependencyProperty.Register(
+        nameof(Part), typeof(PrBadgePart), typeof(PullRequestBadge),
+        new PropertyMetadata(PrBadgePart.All, (d, _) => ((PullRequestBadge)d).RenderPart()));
+
+    public static readonly DependencyProperty TailProperty = DependencyProperty.Register(
+        nameof(Tail), typeof(string), typeof(PullRequestBadge),
+        new PropertyMetadata("", (d, _) => ((PullRequestBadge)d).RenderPart()));
+
+    public PrBadgePart Part { get => (PrBadgePart)GetValue(PartProperty); set => SetValue(PartProperty, value); }
+    public string Tail { get => (string)GetValue(TailProperty); set => SetValue(TailProperty, value); }
 
     private readonly DispatcherTimer closeTimer = new() { Interval = TimeSpan.FromMilliseconds(180) };
     private ContextMenu? menu;
@@ -149,9 +162,23 @@ public partial class PullRequestBadge : UserControl
         AutomationProperties.SetName(Primary, $"Open pull request #{Number.Text}");
         AutomationProperties.SetHelpText(Primary, badge.Detail);
 
-        More.Visibility = badge.More == "" ? Visibility.Collapsed : Visibility.Visible;
-        More.Content = badge.More;
         AutomationProperties.SetName(More, $"Other pull requests from this branch ({badge.Others.Count})");
+        RenderPart();
+    }
+
+    private void RenderPart()
+    {
+        if (Primary is null || Badge is not { } badge) return;
+        bool tail = Part == PrBadgePart.Tail;
+        bool hasMore = badge.More.Length > 0 && Part != PrBadgePart.Number && (!tail || Tail.Length > 0);
+        Visibility = !tail || Tail.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
+        Primary.Visibility = tail ? Visibility.Collapsed : Visibility.Visible;
+        Mark.Visibility = Part == PrBadgePart.All && Mark.Symbol.Length > 0 ? Visibility.Visible : Visibility.Collapsed;
+        TailLabel.Text = Tail;
+        TailLabel.Visibility = tail && !hasMore ? Visibility.Visible : Visibility.Collapsed;
+        More.Visibility = hasMore ? Visibility.Visible : Visibility.Collapsed;
+        More.Margin = tail ? new Thickness() : new Thickness(4, 0, 0, 0);
+        More.Content = tail ? Tail : badge.More;
     }
 
     protected override void OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)
@@ -199,6 +226,16 @@ public partial class PullRequestBadge : UserControl
     private void UpdateMenuItems(ContextMenu opened, PullRequestBadgeState badge)
     {
         opened.Items.Clear();
+        if (badge.Others.Count > 0)
+        {
+            var other = new MenuItem { Header = "Other pull requests" };
+            other.Click += (_, _) =>
+            {
+                opened.IsOpen = false;
+                Dispatcher.InvokeAsync(OpenOthers, DispatcherPriority.Input);
+            };
+            opened.Items.Add(other);
+        }
         foreach (var action in badge.Actions)
         {
             var item = new MenuItem { Header = action.Label, IsEnabled = action.Enabled, ToolTip = action.ToolTip };

@@ -22,6 +22,9 @@
                              Foreground="{DynamicResource YaacMuted}" Margin="4,0,0,0" />
         </StackPanel>
       </Button>
+      <TextBlock x:Name="TailLabel" Style="{x:Null}" VerticalAlignment="Center"
+                 FontSize="{DynamicResource Design.type.caption.size}"
+                 Foreground="{DynamicResource YaacMuted}" FontWeight="Normal" Visibility="Collapsed" />
       <Button x:Name="More" Style="{StaticResource BadgeButton}" Click="OnMoreClick" Margin="4,0,0,0" FontWeight="Normal"
               MouseEnter="OnMoreEnter" MouseLeave="OnMoreLeave" />
     </StackPanel>

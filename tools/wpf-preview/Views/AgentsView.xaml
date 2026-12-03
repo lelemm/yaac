@@ -100,7 +100,7 @@
     <DataTemplate x:Key="AgentsSpawnedBy">
       <Grid Tag="Section" Margin="0,8,0,0" Height="{DynamicResource Design.row.one}">
         <DockPanel Margin="12,0">
-          <TextBlock x:Name="Title" DockPanel.Dock="Left" Text="Spawned by" Style="{StaticResource AgentsMeta}" />
+          <TextBlock x:Name="Title" DockPanel.Dock="Left" Text="{Binding Data.RelationLabel}" Style="{StaticResource AgentsMeta}" />
           <TextBlock x:Name="StaticParent" Text="{Binding Data.Title}" Margin="4,0,0,0" Style="{StaticResource AgentsMeta}" />
           <Button x:Name="ParentLink" Style="{StaticResource AgentsLink}" IsEnabled="{Binding Data.CanOpen}"
                   HorizontalAlignment="Left" Padding="4,0" Content="{Binding Data.Title}" Click="OpenAgent"
@@ -177,7 +177,7 @@
           </Button>
           <TextBlock Grid.Row="1" Margin="24,0,0,0" Text="{Binding Data.LastAction}" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"
                      FontSize="{DynamicResource Design.type.ui.size}" VerticalAlignment="Center"/>
-          <preview:OptionalMetadata Grid.Row="2" Margin="24,0,0,0" Gap="8" TrimIndex="1" ClipToBounds="True"
+          <preview:OptionalMetadata Grid.Row="2" Margin="24,0,0,0" Gap="8" TrimIndex="1" BranchMinChars="{Binding Data.BranchMinChars}" ClipToBounds="True"
                   TextElement.FontSize="{DynamicResource Design.type.caption.size}" TextElement.Foreground="{DynamicResource YaacMuted}">
             <Grid Width="12" Height="12" IsHitTestVisible="False" ToolTip="{Binding Data.Provider}" AutomationProperties.Name="{Binding Data.Provider}">
               <Path Data="{Binding Data.Logo}" Fill="{Binding Data.LogoColor}" Stretch="Uniform" Visibility="{Binding Data.HasLogo, Converter={StaticResource AgentsVisible}}" />
@@ -187,14 +187,17 @@
               <TextBlock DockPanel.Dock="Left" Text="{DynamicResource Design.icons.branch}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
               <TextBlock Text="{Binding Data.Branch}" IsHitTestVisible="False" TextTrimming="CharacterEllipsis"/>
             </DockPanel>
-            <TextBlock IsHitTestVisible="False">
+            <TextBlock IsHitTestVisible="False" preview:OptionalMetadata.DropPriority="{Binding Data.GitPriority}">
               <Run Foreground="{DynamicResource YaacSuccess}" Text="{Binding Data.Added,Mode=OneWay}"/><Run Foreground="{DynamicResource YaacWarning}" Text="{Binding Data.Modified,Mode=OneWay}"/><Run Foreground="{DynamicResource YaacFailure}" Text="{Binding Data.Deleted,Mode=OneWay}"/><Run Text="{Binding Data.Ahead,Mode=OneWay}"/><Run Text="{Binding Data.Behind,Mode=OneWay}"/>
             </TextBlock>
             <StackPanel Orientation="Horizontal" preview:OptionalMetadata.DropPriority="{Binding Data.WorkersPriority}" Visibility="{Binding Data.HasWorkers, Converter={StaticResource AgentsVisible}}">
               <TextBlock Text="{DynamicResource Design.icons.people}" FontFamily="{DynamicResource YaacIconFont}" Margin="0,0,4,0"/>
               <TextBlock Text="{Binding Data.Workers}"/>
             </StackPanel>
-            <local:PullRequestBadge FontWeight="Bold" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}" Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"/>
+            <local:PullRequestBadge Part="Number" FontWeight="Bold" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}" Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"/>
+            <local:PullRequestBadge Part="Tail" Tail="{Binding Data.PrTail}" Badge="{Binding Data.Badge}"
+                                    ThreadId="{Binding CommandId}" preview:OptionalMetadata.DropPriority="{Binding Data.PrTailPriority}"
+                                    Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" />
             <TextBlock preview:OptionalMetadata.DropPriority="{Binding Data.ModelPriority}" Text="{Binding Data.Model}"/>
             <TextBlock preview:OptionalMetadata.DropPriority="{Binding Data.TargetPriority}" Text="{Binding Data.Target}"/>
           </preview:OptionalMetadata>

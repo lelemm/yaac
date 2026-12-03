@@ -200,6 +200,9 @@ internal sealed class SidebarItemState
         Badge = !projection.Available || projection.Meta("pr").ValueKind == JsonValueKind.Object
             ? PullRequestBadgeState.Read(value.Get("badge")) : null;
         PrPriority = projection.DropPriority("pr", 2);
+        PrTailPriority = projection.DropPriority("prState", 3);
+        PrTail = projection.Meta("prState").Text("text");
+        BranchMinChars = value.Get("branchMinChars") is { ValueKind: JsonValueKind.Number } minimum ? minimum.GetInt32() : 0;
         GitPriority = projection.DropPriority("git", 1);
         HarnessName = value.Text("providerName");
         HarnessLogo = AgentsRow.ReadLogo(value.Text("logo"));
@@ -269,6 +272,9 @@ internal sealed class SidebarItemState
     public SidebarAction? Primary { get; }
     public PullRequestBadgeState? Badge { get; }
     public int PrPriority { get; }
+    public int PrTailPriority { get; }
+    public string PrTail { get; } = "";
+    public int BranchMinChars { get; }
     public int GitPriority { get; }
     public string HarnessName { get; } = "";
     public Geometry? HarnessLogo { get; }

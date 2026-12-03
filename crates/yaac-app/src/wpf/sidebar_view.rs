@@ -372,7 +372,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             let badge = pull_requests::badge(state, &r.key);
             let projection = yaac_core::row_view::sidebar_row(state, s, r);
             json!({
-                "id": r.key.address(), "projection": projection, "copyId": yaac_core::thread_menu::copy_id(state, &r.key),
+                "id": r.key.address(), "projection": projection, "branchMinChars": yaac_core::row_view::BRANCH_MIN_CHARS, "copyId": yaac_core::thread_menu::copy_id(state, &r.key),
                 "title": r.title, "right": right, "status": display.mark.word(),
                 "tone": tone(display.mark), "detail": detail(state, &r.key, &display),
                 "selected": r.selected, "unseen": display.unseen, "readOnly": display.read_only,

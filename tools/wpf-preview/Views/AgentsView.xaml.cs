@@ -266,7 +266,7 @@ public partial class AgentsView : UserControl
         HashSet<string> used = new(StringComparer.Ordinal);
         var pill = BuildPill(view.Field("pill"), groups, exhausted, hasBudget, used);
         var card = BuildCard(view.Field("cardGroups"), groups, rows, used);
-        var dock = BuildDock(view.Field("root"), view.Array("siblings").Select(s => s.StringField("id")), groups, rows, used);
+        var dock = BuildDock(view.Field("spawnedBy"), view.Field("root"), view.Array("siblings").Select(s => s.StringField("id")), groups, rows, used);
         Synchronize(_pill, pill);
         Synchronize(_card, card, CardRows);
         Synchronize(_dock, dock, DockRows);
@@ -402,10 +402,10 @@ public partial class AgentsView : UserControl
         }
     }
 
-    private List<AgentsEntry> BuildDock(JsonElement root, IEnumerable<string> siblingIds, List<AgentsGroup> groups, Dictionary<string, AgentsRow> rows,
+    private List<AgentsEntry> BuildDock(JsonElement spawnedBy, JsonElement root, IEnumerable<string> siblingIds, List<AgentsGroup> groups, Dictionary<string, AgentsRow> rows,
         HashSet<string> used)
     {
-        var result = BuildDockParent(root, groups, used);
+        var result = BuildDockParent(spawnedBy, root, groups, used);
         var siblings = siblingIds.Where(rows.ContainsKey).Select(id => rows[id]).ToArray();
         if (siblings.Length > 0)
         {
@@ -449,13 +449,17 @@ public partial class AgentsView : UserControl
         return result;
     }
 
-    private List<AgentsEntry> BuildDockParent(JsonElement root, List<AgentsGroup> groups, HashSet<string> used)
+    private List<AgentsEntry> BuildDockParent(JsonElement spawnedBy, JsonElement root, List<AgentsGroup> groups, HashSet<string> used)
     {
+        var copy = spawnedBy.Field("copy");
         var parent = groups.FirstOrDefault(group => group.Id == "spawnedBy")?.Rows.FirstOrDefault();
+        string relation = copy.StringField("text", parent is null ? "Spawned by you" : "Spawned by");
+        string name = copy.StringField("link", parent?.Data.Title ?? "");
+        string target = spawnedBy.StringField("threadId", parent?.CommandId ?? "");
         var parentEntry = Entry("dock", "spawnedBy", "spawnedBy",
-            parent?.Data ?? new() { Title = "you" }, used);
+            new() { RelationLabel = relation, Title = name, CanOpen = target.Length > 0, Tooltip = parent?.Data.Tooltip ?? "" }, used);
         parentEntry.GroupId = "spawnedBy";
-        parentEntry.CommandId = parent?.CommandId ?? "";
+        parentEntry.CommandId = target;
         List<AgentsEntry> result = [parentEntry];
         AddRoot(result, root, used);
         return result;
@@ -558,7 +562,10 @@ public partial class AgentsView : UserControl
         DockRows.ScrollIntoView(row);
         await Dispatcher.InvokeAsync(() => DockRows.UpdateLayout(), DispatcherPriority.Loaded);
         if (DockRows.ItemContainerGenerator.ContainerFromItem(row) is ListBoxItem container)
-            FindChild<PullRequestBadge>(container)?.OpenOthers();
+        {
+            var tail = FindChild<PullRequestBadge>(container, badge => badge.Part == PrBadgePart.Tail && LayoutInformation.GetLayoutSlot(badge).Width > 0);
+            (tail ?? FindChild<PullRequestBadge>(container))?.OpenOthers();
+        }
     }
 
     internal void OpenCardForCapture() => OpenCard(focus: true);
