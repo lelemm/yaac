@@ -455,7 +455,8 @@ public partial class AgentsView : UserControl
         var parent = groups.FirstOrDefault(group => group.Id == "spawnedBy")?.Rows.FirstOrDefault();
         string relation = copy.StringField("text", parent is null ? "Spawned by you" : "Spawned by");
         string name = copy.StringField("link", parent?.Data.Title ?? "");
-        string target = spawnedBy.StringField("threadId", parent?.CommandId ?? "");
+        string target = copy.ValueKind == JsonValueKind.Object ? spawnedBy.StringField("threadId")
+            : parent is { Data.CanOpen: true } ? parent.CommandId : "";
         var parentEntry = Entry("dock", "spawnedBy", "spawnedBy",
             new() { RelationLabel = relation, Title = name, CanOpen = target.Length > 0, Tooltip = parent?.Data.Tooltip ?? "" }, used);
         parentEntry.GroupId = "spawnedBy";
