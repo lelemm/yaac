@@ -494,6 +494,10 @@ public sealed partial class TranscriptRowView : UserControl
                 parts.Add(slot);
                 detailContent.Children.Add(slot.Host);
             }
+            var gap = card ? InteractionSurface.Metric("space.s")
+                : row.Kind == "tool" && (count > 0 || detail.Visibility == Visibility.Visible)
+                    ? InteractionSurface.Metric("space.xs") : 0;
+            parts[count].Host.Margin = new Thickness(0, gap, 0, 0);
             UpdatePart(parts[count], part);
             count++;
         }
@@ -524,7 +528,6 @@ public sealed partial class TranscriptRowView : UserControl
         if (state is null)
             return;
         var kind = part.Value("kind").Text();
-        slot.Host.Margin = new Thickness(0, card ? InteractionSurface.Metric("space.s") : 0, 0, 0);
         if (kind == "approvalCommand")
         {
             if (slot.Host.Content is not ApprovalCommand command)

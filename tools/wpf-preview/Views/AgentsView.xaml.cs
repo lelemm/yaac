@@ -32,6 +32,7 @@ public partial class AgentsView : UserControl
     private JsonElement _timeMenu;
     private FlatMenu? _menu;
     private bool _suppressPillFocus;
+    private FrameworkElement? _pillOpener;
     private bool _focusCard;
     private string _capturePrMore = "";
     private bool _scrollHidden;
@@ -545,7 +546,7 @@ public partial class AgentsView : UserControl
     private void ApplyMode()
     {
         bool docked = IsDocked;
-        Pill.Visibility = docked ? Visibility.Collapsed : IsCardOpen ? Visibility.Hidden : Visibility.Visible;
+        UpdatePill();
         Docked.Visibility = Show(docked);
         if (!IsVisible || docked && IsCardOpen)
             CloseCard(force: true);
@@ -604,11 +605,21 @@ public partial class AgentsView : UserControl
         _keyboardCard |= focus;
         if (!IsCardOpen)
         {
-            Pill.Visibility = Visibility.Hidden;
             Card.Visibility = Visibility.Visible;
+            UpdatePill();
         }
         if (_focusCard || _scrollHidden)
             ScheduleCardPosition();
+    }
+
+    private void UpdatePill()
+    {
+        // The card covers the pill. Keep its keyboard opener in the tree so Enter
+        // can enter the card and Escape can return to the same icon.
+        Pill.Visibility = Show(!IsDocked);
+        Pill.Opacity = IsCardOpen ? 0 : 1;
+        Pill.IsHitTestVisible = !IsCardOpen;
+        KeyboardNavigation.SetIsTabStop(Pill, !_pill.Any(entry => entry.Data.CanOpen || entry.Kind == "more"));
     }
 
     private void CloseCard(bool force = false, bool focusPill = false)
@@ -626,13 +637,15 @@ public partial class AgentsView : UserControl
             Card.Visibility = Visibility.Collapsed;
             CancelHoverPreview();
         }
-        Pill.Visibility = Show(!IsDocked);
+        UpdatePill();
         if (focusPill && Pill.IsVisible)
         {
             _suppressPillFocus = true;
-            Pill.Focus();
+            if (_pillOpener is not { IsVisible: true, IsEnabled: true } opener || !Pill.IsAncestorOf(opener) || !opener.Focus())
+                Pill.Focus();
             _suppressPillFocus = false;
         }
+        _pillOpener = null;
     }
 
     private void ScheduleCardPosition()
@@ -709,8 +722,11 @@ public partial class AgentsView : UserControl
 
     private void OnPillFocus(object sender, KeyboardFocusChangedEventArgs e)
     {
-        if (!_suppressPillFocus)
-            OpenCard(focus: true);
+        if (_suppressPillFocus) return;
+        _waitForExit = false;
+        _pillOpener = e.NewFocus as FrameworkElement;
+        _keyboardCard = true;
+        OpenCard();
     }
 
     private void OnPillFocusLost(object sender, KeyboardFocusChangedEventArgs e)
@@ -739,7 +755,8 @@ public partial class AgentsView : UserControl
         }
         else if (sender == Pill && e.Key is Key.Enter or Key.Space or Key.Left or Key.Down)
         {
-            OpenCard(focus: true, hidden: e.Key == Key.Down && _firstHidden != "");
+            _pillOpener = e.OriginalSource as FrameworkElement;
+            OpenCard(focus: true);
             e.Handled = true;
         }
     }

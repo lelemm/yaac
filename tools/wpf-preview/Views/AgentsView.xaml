@@ -65,7 +65,7 @@
 
     <DataTemplate x:Key="AgentsPillRow">
       <Button Style="{StaticResource AgentsLink}" Padding="0" Height="32"
-              IsTabStop="False" Focusable="False" IsEnabled="{Binding Data.CanOpen}"
+              IsEnabled="{Binding Data.CanOpen}"
               HorizontalContentAlignment="Center" Click="OpenAgent" ToolTip="{Binding Data.Tooltip}"
               ToolTipService.ShowOnDisabled="True" AutomationProperties.Name="{Binding Data.Tooltip}">
         <Grid Width="36">
@@ -84,7 +84,7 @@
     </DataTemplate>
     <DataTemplate x:Key="AgentsMore">
       <Button Style="{StaticResource AgentsLink}" Padding="0,2" HorizontalContentAlignment="Stretch"
-              Focusable="False" IsTabStop="False" MouseEnter="OnMoreEnter" Click="OnMoreClick"
+              MouseEnter="OnMoreEnter" Click="OnMoreClick"
               ToolTip="{Binding Data.Tooltip}" AutomationProperties.Name="{Binding Data.Tooltip}">
         <Grid>
           <TextBlock Text="{Binding Data.Title}" TextAlignment="Center" FontSize="{DynamicResource Design.type.caption.size}"
