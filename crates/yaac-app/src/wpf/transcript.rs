@@ -337,7 +337,12 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
             let (text, link) = line.one_line();
             let glyph = if failed { "failed" } else if item.status == ItemStatus::InProgress { "spinner" }
                 else { match mark { "↗" => "mesh-out", "↙" => "mesh-in", _ => "" } };
-            let compact = compact_line(text, link, glyph, line.body(), None, pills.first().unwrap_or(&Value::Null));
+            let mut body = line.body();
+            // body() ends with the quoted preview. The expanded message below is complete.
+            if line.preview.is_some() && detail.text.as_ref().is_some_and(|text| !text.is_empty()) {
+                body.pop();
+            }
+            let compact = compact_line(text, link, glyph, body, None, pills.first().unwrap_or(&Value::Null));
             json!({ "compactLine": compact, "kind": "call", "mark": mark, "lead": line.lead, "after": line.after,
                 "preview": line.preview, "tail": tail, "pills": pills, "tone": if failed { "error" } else { "muted" },
                 "heading": detail.heading, "message": detail.text, "result": detail.result, "receipt": detail.status,

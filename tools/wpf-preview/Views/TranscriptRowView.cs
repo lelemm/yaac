@@ -42,6 +42,7 @@ public sealed partial class TranscriptRowView : UserControl
     private TranscriptActivity? activityRow;
     private TranscriptShell? shellBlock;
     private Expander? detailExpander;
+    private Button? rawToggle;
     private MermaidDiagram? diagram;
     private JsonElement previous;
     private JsonElement escape;
@@ -206,6 +207,8 @@ public sealed partial class TranscriptRowView : UserControl
         if (detailExpander is not null)
             detailExpander.Content = null;
         detailExpander = null;
+        rawToggle = null;
+        detailContent.Visibility = Visibility.Visible;
         detailContent.Children.Clear();
         parts.Clear();
         buttons.Clear();
@@ -429,6 +432,25 @@ public sealed partial class TranscriptRowView : UserControl
 
         var hasContent = data.Value("detail").OptionalText() is not null || data.Value("parts").Elements().Any();
         details.Visibility = hasContent ? Visibility.Visible : Visibility.Collapsed;
+        if (row?.Kind == "call" && label == "Raw call")
+        {
+            if (rawToggle is null)
+            {
+                rawToggle = TranscriptText.SmallButton("Show raw call");
+                rawToggle.HorizontalAlignment = HorizontalAlignment.Left;
+                rawToggle.Click += (_, _) =>
+                {
+                    if (state is null) return;
+                    state.Expanded["rawCall"] = !state.Expanded.GetValueOrDefault("rawCall");
+                    UpdateRawCall();
+                };
+                details.Children.Clear();
+                details.Children.Add(rawToggle);
+                details.Children.Add(detailContent);
+            }
+            UpdateRawCall();
+            return;
+        }
         if (label is null)
         {
             if (detailExpander is not null)
@@ -455,6 +477,16 @@ public sealed partial class TranscriptRowView : UserControl
 
         if (detailExpander is null || detailExpander.IsExpanded)
             RebuildDetails();
+    }
+
+    private void UpdateRawCall()
+    {
+        if (rawToggle is null || state is null) return;
+        var opened = state.Expanded.GetValueOrDefault("rawCall");
+        rawToggle.Content = opened ? "Hide raw call" : "Show raw call";
+        AutomationProperties.SetItemStatus(rawToggle, opened ? "Expanded" : "Collapsed");
+        detailContent.Visibility = opened ? Visibility.Visible : Visibility.Collapsed;
+        if (opened) RebuildDetails();
     }
 
     private void RebuildDetails()
@@ -563,6 +595,19 @@ public sealed partial class TranscriptRowView : UserControl
         text.Foreground = TranscriptColors.Tone(part.Value("tone").Text(),
             kind == "detail" ? TranscriptColors.Muted : TranscriptColors.Text);
         void Show() => text.Show(slot.Value, slot.Format, slot.Blocks);
+        if (rawToggle != null && kind == "code" && label != null)
+        {
+            if (slot.Host.Content is not StackPanel layout)
+            {
+                layout = new StackPanel();
+                layout.Children.Add(Label(color: TranscriptColors.Muted));
+                layout.Children.Add(text);
+                slot.Host.Content = layout;
+            }
+            SetLabel((TextBlock)layout.Children[0], label);
+            Show();
+            return;
+        }
         if (label is null || kind is "text" or "markdown" or "command")
         {
             if (slot.Host.Content is Expander old)

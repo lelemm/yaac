@@ -268,7 +268,7 @@ internal sealed class TranscriptActivity : StackPanel
                 if (name.Length > 0 && text.StartsWith(name, StringComparison.Ordinal))
                 {
                     label.Inlines.Clear();
-                    if (lines.Length == 0 && i == 0 && data.Value("heading").OptionalText() is { } heading)
+                    if (i == 0 && data.Value("heading").OptionalText() is { } heading)
                         label.Inlines.Add(new Run(heading + " ") { Foreground = TranscriptColors.Muted });
                     label.Inlines.Add(PeerLink(name, peer));
                     label.Inlines.Add(new Run(text[name.Length..]));
