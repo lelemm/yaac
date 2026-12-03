@@ -1,7 +1,7 @@
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
-using System.Windows.Media;
+using System.Windows.Controls.Primitives;
 
 namespace Yaac.WpfPreview;
 
@@ -41,24 +41,28 @@ public sealed class FlatMenu : ItemsControl
     protected override void OnPreviewKeyDown(KeyEventArgs e)
     {
         base.OnPreviewKeyDown(e);
-        FlatMenuNavigation.NavigateItems(this, e);
+        if (e.OriginalSource == this || ItemAt(e.OriginalSource) is not null)
+            FlatMenuNavigation.NavigateItems(this, e);
     }
 
     protected override void OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)
     {
         base.OnPreviewMouseLeftButtonUp(e);
-        if (e.Handled) return;
-        for (var node = e.OriginalSource as DependencyObject; node is not null && node != this;)
+        if (e.Handled || ItemAt(e.OriginalSource) is not { IsEnabled: true, Focusable: true, HasItems: false } item)
+            return;
+        e.Handled = true;
+        item.Focus();
+        FlatMenuNavigation.Invoke(item);
+    }
+
+    private MenuItem? ItemAt(object source)
+    {
+        for (var node = source as DependencyObject; node is not null && node != this; node = WindowFlyoutLayer.ParentOf(node))
         {
-            if (node is MenuItem { IsEnabled: true, Focusable: true, HasItems: false } item)
-            {
-                e.Handled = true;
-                item.Focus();
-                FlatMenuNavigation.Invoke(item);
-                return;
-            }
-            node = node is Visual ? VisualTreeHelper.GetParent(node) : LogicalTreeHelper.GetParent(node);
+            if (node is MenuItem item) return item;
+            if (node is TextBoxBase or PasswordBox or ButtonBase) return null;
         }
+        return null;
     }
 
     private void Invoked(object sender, RoutedEventArgs e)

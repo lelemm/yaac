@@ -1,6 +1,8 @@
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Media3D;
 
 namespace Yaac.WpfPreview;
 
@@ -75,10 +77,23 @@ public sealed class WindowFlyoutLayer : Panel
     {
         if (e.OriginalSource is not DependencyObject source) return;
         while (Top is { DismissOnOutsidePress: true } top
-            && !top.IsAncestorOf(source) && !ReferenceEquals(top, source)
-            && !top.Anchor.IsAncestorOf(source) && !ReferenceEquals(top.Anchor, source))
+            && !Contains(top, source) && !Contains(top.Anchor, source))
             Hide(top, false);
     }
+
+    private static bool Contains(DependencyObject root, DependencyObject? source)
+    {
+        for (var element = source; element is not null; element = ParentOf(element))
+            if (ReferenceEquals(root, element)) return true;
+        return false;
+    }
+
+    internal static DependencyObject? ParentOf(DependencyObject node) => node switch
+    {
+        Visual or Visual3D => VisualTreeHelper.GetParent(node),
+        FrameworkContentElement content => content.Parent ?? ContentOperations.GetParent(content),
+        _ => LogicalTreeHelper.GetParent(node),
+    };
 
     private void OwnerDeactivated(object? sender, EventArgs e)
     {
