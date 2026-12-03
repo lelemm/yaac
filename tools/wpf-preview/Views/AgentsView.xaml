@@ -326,7 +326,7 @@
               CornerRadius="{DynamicResource Design.radius.card.corners}" IsHitTestVisible="False" />
       <DockPanel Margin="{DynamicResource Design.menu.pad.thickness}">
         <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.row.one}" Margin="16,0,4,4">
-          <Button x:Name="DockButton" DockPanel.Dock="Right" Click="OnDock" Content="Dock"
+          <Button x:Name="DockButton" DockPanel.Dock="Right" Click="OnDock" Content="Dock" TabIndex="0"
                   ToolTip="Pin to the side" VerticalAlignment="Center" Height="{DynamicResource Design.control.height}" />
           <Thumb x:Name="FloatingGrip" DockPanel.Dock="Left" Width="{DynamicResource Design.row.slot}" Margin="0,0,8,0" Cursor="SizeNS"
                  ToolTip="Move Related agents" AutomationProperties.Name="Move Related agents"
@@ -343,7 +343,7 @@
                      FontWeight="Bold" VerticalAlignment="Center" AutomationProperties.HeadingLevel="Level1" />
         </DockPanel>
         <DockPanel DockPanel.Dock="Top">
-          <Button x:Name="MarkCard" DockPanel.Dock="Right" Content="Mark all as read" Click="OnMarkRead"
+          <Button x:Name="MarkCard" DockPanel.Dock="Right" Content="Mark all as read" Click="OnMarkRead" TabIndex="1"
                   Style="{StaticResource AgentsLink}" Margin="0,0,4,0" VerticalAlignment="Top"
                   MinHeight="{DynamicResource Design.control.heightSmall}" Padding="{DynamicResource Design.control.padXSmall.horizontal}"
                   FontSize="{DynamicResource Design.type.caption.size}" />
@@ -362,6 +362,7 @@
           </StackPanel>
         </DockPanel>
         <ListBox x:Name="CardRows" Style="{StaticResource AgentsList}" Margin="{DynamicResource Design.menu.pad.horizontal}"
+                 TabIndex="2" KeyboardNavigation.TabNavigation="Local"
                  ScrollViewer.VerticalScrollBarVisibility="Hidden" />
       </DockPanel>
     </Grid>

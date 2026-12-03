@@ -586,7 +586,7 @@ public sealed partial class TranscriptRowView : UserControl
             if (slot.Host.Content is not StackPanel layout)
             {
                 layout = new StackPanel();
-                layout.Children.Add(Label(color: TranscriptColors.Muted));
+                layout.Children.Add(Caption(label));
                 layout.Children.Add(text);
                 slot.Host.Content = layout;
             }
