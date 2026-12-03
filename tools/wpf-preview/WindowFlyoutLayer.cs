@@ -62,15 +62,14 @@ public sealed class WindowFlyoutLayer : Panel
         return viewport;
     }
 
-    protected override void OnPreviewKeyDown(KeyEventArgs e)
+    internal bool DismissOnEscape(KeyEventArgs e)
     {
-        base.OnPreviewKeyDown(e);
-        if (!e.Handled && e.Key == Key.Escape && Keyboard.Modifiers == ModifierKeys.None
-            && Top is { DismissOnEscape: true } top)
-        {
-            e.Handled = true;
-            Hide(top, true);
-        }
+        if (e.Handled || e.Key != Key.Escape || Keyboard.Modifiers != ModifierKeys.None
+            || Top is not { DismissOnEscape: true } top)
+            return false;
+        e.Handled = true;
+        Hide(top, true);
+        return true;
     }
 
     private void OutsidePress(object sender, MouseButtonEventArgs e)
