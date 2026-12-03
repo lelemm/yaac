@@ -370,10 +370,13 @@ public partial class TranscriptView : UserControl
     private TranscriptRow? FindRow(string? id) =>
         id is null ? null : byId.GetValueOrDefault(id) ?? items.FirstOrDefault(row => row.ActionId == id);
 
-    internal void PoseActivityForCapture(string id, string state)
+    internal bool PoseActivityForCapture(string id, string state)
     {
-        if (FindRow(id) is { } row && Rows.ItemContainerGenerator.ContainerFromItem(row) is FrameworkElement container)
-            FindVisual<TranscriptActivity>(container)?.PoseForCapture(state);
+        if (FindRow(id) is not { } row || Rows.ItemContainerGenerator.ContainerFromItem(row) is not FrameworkElement container
+            || FindVisual<TranscriptActivity>(container) is not { } activity)
+            return false;
+        activity.PoseForCapture(state);
+        return true;
     }
 
     private IEnumerable<JsonElement> ReadRows(JsonElement view)

@@ -44,13 +44,8 @@ public partial class MainWindow
             var root = (FrameworkElement)Content;
             root.UpdateLayout();
             await PrepareSideCaptureScene();
-            if (captureScene == "02f" && !TranscriptPane.PoseApprovalFocusForCapture("r-index"))
-                throw new InvalidOperationException("The approval decision for scene 02f was not realized.");
-            if (captureScene == "102h")
-            {
-                TranscriptPane.PoseActivityForCapture("pl30-t1", "hover");
-                TranscriptPane.PoseActivityForCapture("pl30-t2", "focus");
-            }
+            if (captureScene is "02f" or "102h")
+                await PoseTranscriptForCapture(root);
             if (captureScene is "28" or "131")
                 AgentsPane.OpenCardForCapture();
             if (captureMenu is not null && !await OpenSideMenuForCapture(captureMenu))
@@ -82,6 +77,23 @@ public partial class MainWindow
             Environment.Exit(0);
         }
         catch (Exception error) { FailCapture(error.ToString()); }
+    }
+
+    private async Task PoseTranscriptForCapture(FrameworkElement root)
+    {
+        // History and the virtualized item containers can arrive after the initial frame.
+        var elapsed = System.Diagnostics.Stopwatch.StartNew();
+        do
+        {
+            await Dispatcher.InvokeAsync(root.UpdateLayout, DispatcherPriority.ApplicationIdle);
+            bool ready = captureScene == "02f"
+                ? TranscriptPane.PoseApprovalFocusForCapture("r-index")
+                : TranscriptPane.PoseActivityForCapture("pl30-t1", "hover")
+                    && TranscriptPane.PoseActivityForCapture("pl30-t2", "focus");
+            if (ready) return;
+            await Task.Delay(32);
+        } while (elapsed.Elapsed < TimeSpan.FromSeconds(5));
+        throw new InvalidOperationException($"The transcript controls for scene {captureScene} were not realized.");
     }
 
     private static void SaveVisual(Visual visual, Size size, string path)
