@@ -356,11 +356,7 @@ public partial class ComposerView
         if (button.Option is not { } option) return;
         var menu = new FlatMenu(button, pointer);
         MenuAnchors.Surface(menu, "composer." + option.Id);
-        if (option.Id is "model" or "project")
-        {
-            menu.SetResourceReference(WidthProperty, "Design.menu.width");
-            menu.SetResourceReference(MinWidthProperty, "Design.menu.width");
-        }
+        menu.SetResourceReference(WidthProperty, "Design.menu.width");
         RenderMenu(menu, option);
         button.Menu = menu;
         menu.Closed += (_, _) => { if (button.Menu == menu) button.Menu = null; };
