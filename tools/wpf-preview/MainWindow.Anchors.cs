@@ -135,7 +135,11 @@ public partial class MainWindow
                                 bounds.Intersect(visible);
                                 if (bounds.IsEmpty || bounds.Width <= 0 || bounds.Height <= 0) continue;
                                 var linkRect = RectValues(bounds);
-                                anchors[linkId[5..]] = new CaptureAnchor(linkRect, linkRect, linkRect);
+                                var glyphs = link.Inlines.FirstInline!.ContentStart.GetCharacterRect(LogicalDirection.Forward);
+                                glyphs.Union(link.Inlines.LastInline!.ContentEnd.GetCharacterRect(LogicalDirection.Backward));
+                                var glyphBounds = Bounds(label, glyphs);
+                                glyphBounds.Intersect(visible);
+                                anchors[linkId[5..]] = new CaptureAnchor(linkRect, linkRect, glyphBounds.IsEmpty ? null : RectValues(glyphBounds));
                             }
                         }
                         if (cell == null && element is Button { Content: DockPanel face } &&
