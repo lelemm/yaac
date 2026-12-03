@@ -46,6 +46,8 @@ public sealed partial class TranscriptRowView : UserControl
     private MermaidDiagram? diagram;
     private JsonElement previous;
     private JsonElement escape;
+    private FlatMenu? copyMenu;
+    private FlatMenu? actionMenu;
     private bool card;
     private bool showStatusStamp;
 
@@ -94,20 +96,6 @@ public sealed partial class TranscriptRowView : UserControl
             handoffRule.Children.Add(line);
         }
         KeyboardNavigation.SetTabNavigation(this, KeyboardNavigationMode.Continue);
-
-        var menu = new ContextMenu();
-        // Copy the transcript selection (handled by TranscriptSelection), shown while there is one.
-        var selection = new MenuItem { Header = "Copy", Command = ApplicationCommands.Copy, CommandTarget = plate };
-        var copy = new MenuItem { Header = "Copy message" };
-        copy.Click += (_, _) => TranscriptText.Copy(CopyMessage());
-        menu.Items.Add(selection);
-        menu.Items.Add(copy);
-        menu.Opened += (_, _) =>
-        {
-            selection.Visibility = ApplicationCommands.Copy.CanExecute(null, plate) ? Visibility.Visible : Visibility.Collapsed;
-            copy.IsEnabled = CopyMessage() is not null;
-        };
-        plate.ContextMenu = menu;
 
         MouseEnter += (_, _) => ShowStamp();
         MouseLeave += (_, _) => ShowStamp();
@@ -158,7 +146,7 @@ public sealed partial class TranscriptRowView : UserControl
         content.Children.Add(cursor);
         if (row.Kind is "call" or "tool" or "activity" or "worked" or "changes")
         {
-            activityRow = new TranscriptActivity(state, CopyMessage, descriptor => Submit(descriptor, false),
+            activityRow = new TranscriptActivity(state, descriptor => Submit(descriptor, false),
                 details, () => UpdateDetails(next.Data, force: true), row.Kind == "call");
             content.Children.Add(activityRow);
         }
@@ -183,10 +171,8 @@ public sealed partial class TranscriptRowView : UserControl
     {
         if (row is null)
             return;
-        if (plate.ContextMenu is { } menu)
-            menu.IsOpen = false;
-        CloseMenus(actions);
-        CloseMenus(attachments);
+        copyMenu?.Close();
+        actionMenu?.Close();
         row.Changed -= Refresh;
         row = null;
         boundKind = null;
@@ -412,11 +398,7 @@ public sealed partial class TranscriptRowView : UserControl
         return string.Join("\n", new[] { text }.Concat(extra).Where(value => value.Length > 0));
     }
 
-    private TranscriptText CreateText(string key)
-    {
-        var bound = row;
-        return new TranscriptText(key, state!, () => ReferenceEquals(bound, row) ? CopyMessage() : null);
-    }
+    private TranscriptText CreateText(string key) => new(key, state!);
 
     private void UpdateDetails(JsonElement data, bool force = false)
     {
@@ -686,7 +668,7 @@ public sealed partial class TranscriptRowView : UserControl
 
     private void UpdateAttachments(JsonElement data)
     {
-        CloseMenus(attachments);
+        actionMenu?.Close();
         attachments.Children.Clear();
         foreach (var attachment in data.Elements())
         {
@@ -898,19 +880,98 @@ public sealed partial class TranscriptRowView : UserControl
         }
     }
 
-    private static void CloseMenus(Panel scope)
+    internal bool ShowContextMenu(DependencyObject source, Point? pointer, FrameworkElement focusTarget,
+        string? selection, int? selectionOffset)
     {
-        foreach (FrameworkElement element in scope.Children)
+        if (TranscriptView.FindAncestor<OverflowButton>(source) is { IsEnabled: true } overflow)
         {
-            if (element.ContextMenu is { } menu)
-                menu.IsOpen = false;
+            ShowActionMenu(overflow, RelativeTo(overflow));
+            return true;
+        }
+
+        var text = TranscriptView.FindAncestor<TranscriptText>(source);
+        var code = text?.CodeAt(RelativeTo(text), selectionOffset);
+        copyMenu?.Close();
+        var focus = pointer is null ? focusTarget
+            : text?.ContextEditor ?? FlatMenuNavigation.EscapeTarget(plate) ?? focusTarget;
+        var menu = TranscriptView.OpenCopyMenu(plate, RelativeTo(plate), focus,
+            selection ?? text?.SelectedText(), CopyMessage, code);
+        if (menu is null) return false;
+        copyMenu = menu;
+        menu.Closed += (_, _) => { if (copyMenu == menu) copyMenu = null; };
+        return true;
+
+        Point? RelativeTo(UIElement target) => pointer is { } point ? TranslatePoint(point, target) : null;
+    }
+
+    private sealed class OverflowButton(JsonElement[] entries, bool includeDraft, TranscriptRow? bound) : Button
+    {
+        public JsonElement[] Entries { get; } = entries;
+        public bool IncludeDraft { get; } = includeDraft;
+        public TranscriptRow? Bound { get; } = bound;
+    }
+
+    private void ShowActionMenu(OverflowButton button, Point? pointer = null)
+    {
+        if (!ReferenceEquals(button.Bound, row)) return;
+        if (actionMenu is { IsOpen: true } open)
+        {
+            var toggle = WindowFlyout.GetIsAnchorOpen(button);
+            open.Close(restoreFocus: toggle);
+            if (toggle) return;
+        }
+
+        var menu = new FlatMenu(button, pointer, button);
+        AddMenuEntries(menu, button.Entries, button);
+        actionMenu = menu;
+        menu.Closed += (_, _) => { if (actionMenu == menu) actionMenu = null; };
+        menu.Open();
+        if (!menu.IsOpen) actionMenu = null;
+    }
+
+    private void AddMenuEntries(FlatMenu menu, IEnumerable<JsonElement> descriptors, OverflowButton opener, bool parentEnabled = true)
+    {
+        foreach (var descriptor in descriptors)
+        {
+            var id = descriptor.Value("id").Text();
+            var label = descriptor.Value("label").OptionalText() ?? id;
+            var enabled = parentEnabled && descriptor.Value("enabled").Flag();
+            var children = descriptor.Value("children").Elements().ToArray();
+            if (children.Length > 0)
+            {
+                var heading = Caption(label);
+                heading.SetResourceReference(MinHeightProperty, "Design.menu.header");
+                heading.SetResourceReference(MarginProperty, "Design.row.padX.horizontal");
+                menu.Items.Add(heading);
+                AddMenuEntries(menu, children, opener, enabled);
+                continue;
+            }
+
+            var reason = descriptor.Value("detail").OptionalText();
+            var entry = new MenuItem
+            {
+                Header = label,
+                IsEnabled = id.Length > 0 && enabled,
+                ToolTip = reason,
+                IsCheckable = descriptor.Value("checked").ValueKind is JsonValueKind.True or JsonValueKind.False,
+                IsChecked = descriptor.Value("checked").Flag(),
+            };
+            IdentifyRequestAction(entry, id, reason);
+            ToolTipService.SetShowOnDisabled(entry, true);
+            entry.Click += (_, _) =>
+            {
+                entry.IsChecked = descriptor.Value("checked").Flag();
+                if (ReferenceEquals(opener.Bound, row))
+                    Submit(descriptor, opener.IncludeDraft);
+            };
+            menu.Items.Add(entry);
         }
     }
 
     private void UpdateActions(JsonElement data)
     {
         var previousFocus = actions.IsKeyboardFocusWithin && Keyboard.FocusedElement is Button focused && focused.Tag is string id ? id : null;
-        CloseMenus(actions);
+        actionMenu?.Close();
         actions.Children.Clear();
         actions.Helper = null;
         buttons.Clear();
@@ -939,67 +1000,29 @@ public sealed partial class TranscriptRowView : UserControl
         var entries = descriptor.Value("children").Elements().ToArray();
         var checkedMark = descriptor.Value("checked").Flag() ? "✓  " : "";
         var caption = label ?? descriptor.Value("label").OptionalText() ?? id;
-        var button = new Button
-        {
-            Tag = id,
-            Content = checkedMark + caption + (entries.Length > 0 ? "  ▾" : ""),
-            IsEnabled = id.Length > 0 && descriptor.Value("enabled").Flag(),
-            ToolTip = descriptor.Value("detail").OptionalText(),
-            Padding = new Thickness(10, 4, 10, 4),
-            Margin = new Thickness(0, 3, 5, 2),
-            FontWeight = descriptor.Value("primary").Flag() ? FontWeights.SemiBold : FontWeights.Normal,
-        };
+        var button = entries.Length == 0 ? new Button() : new OverflowButton(entries, includeDraft, bound);
+        button.Tag = id;
+        button.Content = checkedMark + caption;
+        button.IsEnabled = id.Length > 0 && descriptor.Value("enabled").Flag();
+        button.ToolTip = descriptor.Value("detail").OptionalText();
+        button.Padding = new Thickness(10, 4, 10, 4);
+        button.Margin = new Thickness(0, 3, 5, 2);
+        button.FontWeight = descriptor.Value("primary").Flag() ? FontWeights.SemiBold : FontWeights.Normal;
         var primary = descriptor.Value("primary").Flag();
         if (primary)
             button.Style = (Style)FindResource("YaacPrimaryButton");
         if (requestId is not null)
             StyleRequestAction(button, descriptor, checkedMark + caption, primary);
         ToolTipService.SetShowOnDisabled(button, true);
-        if (entries.Length == 0)
-        {
+        if (button is OverflowButton overflow)
+            button.Click += (_, _) => ShowActionMenu(overflow);
+        else
             button.Click += (_, _) =>
             {
                 if (ReferenceEquals(bound, row))
                     Submit(descriptor, includeDraft);
             };
-        }
-        else
-        {
-            var menu = new ContextMenu { PlacementTarget = button, Placement = PlacementMode.Bottom };
-            foreach (var entry in entries)
-                menu.Items.Add(MenuEntry(entry, includeDraft, bound));
-            button.ContextMenu = menu;
-            button.Click += (_, _) => menu.IsOpen = true;
-        }
         return button;
-    }
-
-    private MenuItem MenuEntry(JsonElement descriptor, bool includeDraft, TranscriptRow? bound)
-    {
-        var id = descriptor.Value("id").Text();
-        var entry = new MenuItem
-        {
-            Header = descriptor.Value("label").OptionalText() ?? id,
-            IsEnabled = id.Length > 0 && descriptor.Value("enabled").Flag(),
-            ToolTip = descriptor.Value("detail").OptionalText(),
-            IsCheckable = descriptor.Value("checked").ValueKind is JsonValueKind.True or JsonValueKind.False,
-            IsChecked = descriptor.Value("checked").Flag(),
-        };
-        IdentifyRequestAction(entry, id, descriptor.Value("detail").OptionalText());
-        ToolTipService.SetShowOnDisabled(entry, true);
-        foreach (var child in descriptor.Value("children").Elements())
-            entry.Items.Add(MenuEntry(child, includeDraft, bound));
-        if (entry.Items.Count == 0)
-        {
-            entry.Click += (_, e) =>
-            {
-                e.Handled = true;
-                entry.IsChecked = descriptor.Value("checked").Flag();
-                if (ReferenceEquals(bound, row))
-                    Submit(descriptor, includeDraft);
-            };
-        }
-        return entry;
     }
 
     private void Submit(JsonElement descriptor, bool includeDraft)

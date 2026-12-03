@@ -70,10 +70,8 @@ internal sealed class TranscriptSelection
         rows.Unloaded += (_, _) => Clear();
     }
 
-    // Mouse events from a context menu or other popup over the transcript route through the
-    // transcript as well (a popup's events reach its placement target). They are not presses on
-    // the text: they must neither clear nor restart the selection, or the menu's Copy finds
-    // nothing to copy.
+    // Native popups from an embedded input can route back through the transcript.
+    // Only presses in the list's presentation source participate in its selection.
     private bool FromTranscript(RoutedEventArgs e) => e.OriginalSource is DependencyObject source
         && PresentationSource.FromDependencyObject(source) is { } origin
         && ReferenceEquals(origin, PresentationSource.FromVisual(rows));
@@ -314,11 +312,27 @@ internal sealed class TranscriptSelection
         Paint();
     }
 
+    internal (FrameworkElement Fragment, int Offset)? ContextFragment()
+    {
+        if (!HasRange() || head is not { } end) return null;
+        foreach (var (row, container) in realized())
+            if (ReferenceEquals(row, end.Row) && Fragments(container).ElementAtOrDefault(end.Part) is { } fragment)
+                return (fragment, end.Offset);
+        return null;
+    }
+
     private bool HasRange() => anchor is { } a && head is { } b && a.CompareTo(b) != 0;
 
     private bool Copy()
     {
-        if (!HasRange()) return false;
+        if (TextForCopy() is not { } value) return false;
+        TranscriptText.Copy(value);
+        return true;
+    }
+
+    internal string? TextForCopy()
+    {
+        if (!HasRange()) return null;
         var (first, last) = Ordered();
         Paint();
         var text = copied.OrderBy(entry => entry.Key.Row.Index).ThenBy(entry => entry.Key.Part)
@@ -326,9 +340,7 @@ internal sealed class TranscriptSelection
             .Select(entry => entry.Value.Text)
             .Where(value => value.Length > 0);
         var value = string.Join(Environment.NewLine, text);
-        if (value.Length == 0) return false;
-        TranscriptText.Copy(value);
-        return true;
+        return value.Length == 0 ? null : value;
     }
 
     private (Endpoint First, Endpoint Last) Ordered() => anchor!.Value.CompareTo(head!.Value) <= 0

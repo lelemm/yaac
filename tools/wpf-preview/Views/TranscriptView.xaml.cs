@@ -69,6 +69,8 @@ public partial class TranscriptView : UserControl
         InitializeComponent();
         Rows.ItemsSource = items;
         selection = new TranscriptSelection(Rows, () => viewport, RealizedContainers, ScrollSelectionBy);
+        Rows.PreviewMouseRightButtonUp += ContextPointer;
+        Rows.PreviewKeyDown += ContextKey;
         reportTimer = new DispatcherTimer(DispatcherPriority.Background, Dispatcher)
         {
             Interval = TimeSpan.FromMilliseconds(120),
@@ -772,10 +774,7 @@ public partial class TranscriptView : UserControl
             ScrollToPrompt(prompts[first]);
             return;
         }
-        var menu = new ContextMenu
-        {
-            PlacementTarget = button, Placement = PlacementMode.Right, MaxHeight = 320,
-        };
+        var menu = new FlatMenu(button);
         for (var i = first; i < end; i++)
         {
             var prompt = prompts[i];
@@ -783,7 +782,66 @@ public partial class TranscriptView : UserControl
             item.Click += (_, _) => ScrollToPrompt(prompt);
             menu.Items.Add(item);
         }
-        menu.IsOpen = true;
+        menu.Open();
+    }
+
+
+    private void ContextPointer(object sender, MouseButtonEventArgs e)
+    {
+        if (e.OriginalSource is DependencyObject source && ShowContextMenu(source, e.GetPosition(Rows), Rows))
+            e.Handled = true;
+    }
+
+    private void ContextKey(object sender, KeyEventArgs e)
+    {
+        var modifiers = Keyboard.Modifiers;
+        if (!(e.Key == Key.Apps && modifiers == ModifierKeys.None || e.Key == Key.F10 && modifiers == ModifierKeys.Shift))
+            return;
+        if (!e.IsRepeat && e.OriginalSource is DependencyObject source)
+        {
+            var focus = Keyboard.FocusedElement as FrameworkElement ?? Rows;
+            var selected = ReferenceEquals(source, Rows) ? selection.ContextFragment() : null;
+            e.Handled = ShowContextMenu(selected?.Fragment ?? source, null, focus, selected?.Offset);
+        }
+    }
+
+    private bool ShowContextMenu(DependencyObject source, Point? pointer, FrameworkElement focus,
+        int? selectionOffset = null)
+    {
+        if (FindAncestor<TextBoxBase>(source) is { IsReadOnly: false } || FindAncestor<PasswordBox>(source) is not null
+            || FindAncestor<MenuItem>(source) is not null)
+            return false;
+
+        var chosenText = selection.TextForCopy();
+        if (FindAncestor<TranscriptRowView>(source) is { } row)
+            return row.ShowContextMenu(source, pointer is { } point ? Rows.TranslatePoint(point, row) : null,
+                focus, chosenText, selectionOffset);
+
+        return OpenCopyMenu(Rows, pointer, focus, chosenText) is { IsOpen: true };
+    }
+
+    internal static FlatMenu? OpenCopyMenu(FrameworkElement anchor, Point? pointer, FrameworkElement focus,
+        string? selection, Func<string?>? message = null, (string Label, string Text)? code = null)
+    {
+        var menu = new FlatMenu(anchor, pointer, focus);
+        // TextBoxBase gates its Copy command on keyboard focus. Resolve the selection
+        // before focus moves to the window overlay so the menu owns the same text.
+        if (selection is { Length: > 0 })
+            AddCopy("Copy", () => selection, "transcript-copy-selection", "Ctrl+C");
+        if (message?.Invoke() is { Length: > 0 })
+            AddCopy("Copy message", message, "transcript-copy-message");
+        if (code is { } snippet)
+            AddCopy(snippet.Label, () => snippet.Text, "transcript-copy-code");
+        if (menu.Items.Count == 0) return null;
+        menu.Open();
+        return menu.IsOpen ? menu : null;
+
+        void AddCopy(string label, Func<string?> source, string id, string shortcut = "")
+        {
+            var item = new MenuItem { Header = label, Tag = id, InputGestureText = shortcut };
+            item.Click += (_, _) => TranscriptText.Copy(source());
+            menu.Items.Add(item);
+        }
     }
 
     private void UpdateTimeline(bool labels = false)

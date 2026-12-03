@@ -303,7 +303,7 @@ public partial class MainWindow
         var body = new StackPanel();
         foreach (var line in c.Get("body").Items())
             body.Children.Add(SheetText(line.GetString()!, c.Flag("mono") ? "mono" : "ui"));
-        var activity = new TranscriptActivity(new TranscriptRowState(), () => null, _ => {}, body, () => {}, false);
+        var activity = new TranscriptActivity(new TranscriptRowState(), _ => {}, body, () => {}, false);
         activity.Render(SheetData(new { kind = worked ? "worked" : "tool", lead = c.Text("text"), step = !worked,
             stepsLabel = c.Text("steps"), holds = c.Text("holds"), hide = c.Text("hide"), mark = c.Text("mark") switch
             { "failed" => "×", "out" => "↗", "in" => "↙", _ => "" },
