@@ -171,6 +171,7 @@ public partial class ComposerView
         }).ToArray();
         RenderActions(ControlActions, selectors, anchorControls: true);
         RenderActions(ForkActions, actions.Where(a => a.Id == "fork").ToArray(), anchorControls: true);
+        ForkActions.Visibility = VisibleWhen(ForkActions.Children.Count > 0);
 
         var gap = InteractionSurface.Metric("space.l");
         var selectorTail = InteractionSurface.Metric("space.xs");
@@ -192,8 +193,10 @@ public partial class ComposerView
     internal Rect OccupiedControlBounds()
     {
         var right = 0d;
-        foreach (var child in ControlActions.Children.OfType<FrameworkElement>().Where(child => child.IsVisible))
+        foreach (var child in ControlActions.Children.OfType<FrameworkElement>())
         {
+            if (!child.IsVisible || child.ActualWidth <= 0 || child.ActualHeight <= 0)
+                continue;
             var bounds = child.TransformToAncestor(ControlActions).TransformBounds(new Rect(child.RenderSize));
             right = Math.Max(right, bounds.Right);
         }
