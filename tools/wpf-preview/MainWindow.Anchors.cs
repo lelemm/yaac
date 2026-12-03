@@ -30,6 +30,21 @@ public partial class MainWindow
                 root.PointFromScreen(e.PointToScreen(local.BottomRight)));
         }
 
+        Rect LabelBounds(TextBlock? label)
+        {
+            if (label == null || !label.IsVisible || label.Text.Length == 0) return Rect.Empty;
+            var ink = label.ContentStart.GetCharacterRect(LogicalDirection.Forward);
+            ink.Union(label.ContentEnd.GetCharacterRect(LogicalDirection.Backward));
+            // The rendered runs include the generated ellipsis and fractional glyph advances.
+            if (!ink.IsEmpty && label.TextTrimming != TextTrimming.None && label.TextWrapping == TextWrapping.NoWrap &&
+                VisualTreeHelper.GetDrawing(label) is { } drawing && GlyphRunBounds(drawing) is { IsEmpty: false } drawn)
+            {
+                ink.X = drawn.Left;
+                ink.Width = drawn.Width;
+            }
+            return ink.IsEmpty ? ink : Bounds(label, ink);
+        }
+
         static double[] RectValues(Rect r) => [r.X, r.Y, r.Width, r.Height];
         void Walk(DependencyObject node, string? cell = null)
         {
@@ -40,7 +55,7 @@ public partial class MainWindow
                 {
                     _ when element == ThreadTitle => "thread.title",
                     _ when element == SubtitleRow => "thread.subtitle",
-                    _ when element == TranscriptPane => "thread.transcript",
+                    _ when element == TranscriptPane && TranscriptPane.Rows.IsVisible && headerKey.Length > 0 => "thread.transcript",
                     _ when element == ComposerPane.EditorPlate => "composer",
                     _ when element == ComposerPane.ControlActions => "composer.controls",
                     ModalSurface modal => AutomationProperties.GetAutomationId(modal),
@@ -99,38 +114,22 @@ public partial class MainWindow
                             label = FindSideLabel(element);
                         if (cell == null && element is Button button && label == null && !id.Contains(".approval:", StringComparison.Ordinal))
                             label = button.Content as IconGlyph ?? FindNamedElement<IconGlyph>(button, "");
-                        double[]? text = null;
-                        if (label is not null && label.Text.Length > 0)
+                        var ink = LabelBounds(label);
+                        if (cell == null && element is Button { Content: DockPanel face } &&
+                            (id.StartsWith("composer.controls.", StringComparison.Ordinal) ||
+                             id.StartsWith("thread.subtitle.", StringComparison.Ordinal)))
                         {
-                            var first = label.ContentStart.GetCharacterRect(LogicalDirection.Forward);
-                            var last = label.ContentEnd.GetCharacterRect(LogicalDirection.Backward);
-                            first.Union(last);
-                            // Carets exclude a generated ellipsis. The glyph runs that WPF drew
-                            // include it and retain fractional advances when the slot rounds down.
-                            if (!first.IsEmpty && label.TextTrimming != TextTrimming.None &&
-                                label.TextWrapping == TextWrapping.NoWrap &&
-                                VisualTreeHelper.GetDrawing(label) is { } drawing)
-                            {
-                                Rect drawn = GlyphRunBounds(drawing);
-                                if (!drawn.IsEmpty)
-                                {
-                                    first.X = drawn.Left;
-                                    first.Width = drawn.Width;
-                                }
-                            }
-                            if (!first.IsEmpty)
-                            {
-                                var ink = Bounds(label, first);
-                                if (id == "sidebar.bar.needs" && FindNamedElement<IconGlyph>(element, "") is { } mark)
-                                {
-                                    var symbol = mark.ContentStart.GetCharacterRect(LogicalDirection.Forward);
-                                    symbol.Union(mark.ContentEnd.GetCharacterRect(LogicalDirection.Backward));
-                                    if (!symbol.IsEmpty) ink.Union(Bounds(mark, symbol));
-                                }
-                                if (listRow) ink.Intersect(visible);
-                                if (!ink.IsEmpty) text = RectValues(ink);
-                            }
+                            var caption = face.Children.OfType<TextBlock>().Where(block => block is not IconGlyph);
+                            if (id.StartsWith("thread.subtitle.", StringComparison.Ordinal)) caption = caption.TakeLast(1);
+                            foreach (var block in caption) ink.Union(LabelBounds(block));
                         }
+                        if (element == SubtitleRow) ink.Union(LabelBounds(ThreadLocation));
+                        if (element is MenuItem { Header: ComposerModelFace model } && model.Children.Count > 0)
+                            ink.Union(LabelBounds(model.Children[0] as TextBlock));
+                        if (id == "sidebar.bar.needs")
+                            ink.Union(LabelBounds(FindNamedElement<IconGlyph>(element, "")));
+                        if (listRow) ink.Intersect(visible);
+                        var text = ink.IsEmpty ? null : RectValues(ink);
                         bool action = element is ButtonBase or MenuItem or TextBoxBase or ListBoxItem
                             || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
                             || element == railPreview;
