@@ -85,6 +85,8 @@ public partial class MainWindow
                         var label = (cell == null ? SideCaptureText(element, id) : null) ?? element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
                         bool listRow = cell == null && (id.StartsWith("agents.row.", StringComparison.Ordinal)
                             || id.StartsWith("sidebar.row.", StringComparison.Ordinal));
+                        if (cell == null && element is Button button && label == null)
+                            label = button.Content as IconGlyph ?? FindNamedElement<IconGlyph>(button, "");
                         double[]? text = null;
                         if (label is not null && label.Text.Length > 0)
                         {
@@ -113,8 +115,11 @@ public partial class MainWindow
                                 if (!ink.IsEmpty) text = RectValues(ink);
                             }
                         }
-                        var hit = cell != null || !ReferenceEquals(hitArea, visual) || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
-                            element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
+                        bool action = element is ButtonBase or MenuItem or TextBoxBase or ListBoxItem
+                            || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
+                            || id == "composer";
+                        var hit = cell != null || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
+                            action && element.IsHitTestVisible ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.
                         var visualBounds = element == ThreadTitle && text != null ? text : RectValues(listRow ? visible : rect);
                         anchors[id] = new CaptureAnchor(visualBounds, hit, text);
