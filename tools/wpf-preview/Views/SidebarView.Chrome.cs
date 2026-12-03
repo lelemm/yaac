@@ -1,6 +1,5 @@
 using System.Text.Json;
 using System.Windows;
-using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Threading;
@@ -204,39 +203,65 @@ public partial class SidebarView
     internal void OnStatus(object sender, RoutedEventArgs e)
     {
         if (sender is not Button anchor) return;
-        var menu = new FlatMenu(anchor);
+        double pad = InteractionSurface.Metric("space.s");
+        double inset = pad - InteractionSurface.Metric("menu.pad");
+        var menu = new FlatMenu(anchor) { Width = 300 + 2 * pad };
+        menu.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
         MenuAnchors.Surface(menu, "sidebar.usage");
-        var lines = new StackPanel { Margin = new Thickness(12, 4, 12, 8), MaxWidth = 440 };
+
+        var body = new StackPanel { Margin = new Thickness(inset, inset, inset, 0) };
+        var accounts = usageData.Items().ToArray();
+        if (accounts.Length > 0)
+            body.Children.Add(MenuAnchors.Heading("sidebar.usage.usage", "Usage"));
+        foreach (var account in accounts)
+        {
+            foreach (var bar in account.Get("bars").Items())
+            {
+                var value = StatusLabel(bar.Text("text"), caption: true, bar.Flag("near") ? "YaacFailure" : "YaacMuted");
+                body.Children.Add(StatusRow(UsageMeter.PopoverProviderMark(account), bar.Text("label"), value,
+                    UsageMeter.PopoverBar(account, bar)));
+            }
+            foreach (string line in account.Text("tooltip").Split('\n', StringSplitOptions.RemoveEmptyEntries))
+                body.Children.Add(StatusDetail(line));
+            body.Children.Add(new Border { Height = pad });
+        }
+
+        body.Children.Add(MenuAnchors.Heading("sidebar.usage.hub", "Hub"));
+        bool reachable = statusData.Flag("reachable");
+        double iconSize = InteractionSurface.Metric("row.icon");
+        var hub = new IconGlyph
+        {
+            Symbol = reachable ? "connected" : "disconnected",
+            FontSize = iconSize,
+            Width = iconSize,
+            Foreground = Palette.Brush(reachable ? "YaacMuted" : "YaacFailure"),
+        };
         string counts = statusData.Text("counts");
         if (counts.Length > 0 && !counts.Contains('↓')) counts += " ↓0";
-        var hub = new DockPanel();
-        var sync = ChromeCaption(counts);
-        sync.Margin = new Thickness(8, 0, 0, 0);
-        DockPanel.SetDock(sync, Dock.Right);
-        hub.Children.Add(sync);
-        var hubName = ChromeCaption(statusData.Text("detail").Split(" · ", 2)[0]);
-        AutomationProperties.SetAutomationId(hubName, "live.menu.header.sidebar.usage.hub");
-        hub.Children.Add(hubName);
-        lines.Children.Add(hub);
-        foreach (var target in statusData.Get("targets").Items())
-            lines.Children.Add(ChromeCaption(target.GetString() ?? ""));
-        foreach (var account in usageData.Items())
-        {
-            var text = ChromeCaption($"{account.Text("label")}\n{account.Text("tooltip")}");
-            text.Margin = new Thickness(0, 8, 0, 0);
-            lines.Children.Add(text);
-        }
-        menu.Items.Add(lines);
+        body.Children.Add(StatusRow(hub, reachable ? "Hub running" : "The hub cannot be reached",
+            StatusLabel(counts, caption: true, "YaacMuted")));
 
+        var targets = statusData.Get("popoverTargets");
+        if (targets.ValueKind != JsonValueKind.Array)
+            targets = statusData.Get("targets");
+        foreach (var target in targets.Items())
+            body.Children.Add(StatusDetail(target.GetString() ?? ""));
+        menu.Items.Add(body);
+
+        var actions = new List<MenuItem>();
         if (statusData.Get("outdated") is { ValueKind: JsonValueKind.Number } outdated && outdated.GetInt32() > 0)
         {
-            var update = new MenuItem { Header = $"{outdated.GetInt32()} to update" };
-            MenuAnchors.Item(update, "settings.page.About");
+            var update = new MenuItem
+            {
+                Header = $"{outdated.GetInt32()} to update",
+                ToolTip = "Some of YAAC's components are older than this build. Show them",
+            };
+            MenuAnchors.Item(update, "status.components");
             update.Click += (_, _) =>
             {
                 Command?.Invoke("settings.page", new { id = "About" });
             };
-            menu.Items.Add(update);
+            actions.Add(update);
         }
         if (hubs.ValueKind == JsonValueKind.Object)
             AddLink("hubs.switch", "Switch hub", CreateHubMenu);
@@ -252,19 +277,61 @@ public partial class SidebarView
                 menu.Close();
                 Dispatcher.InvokeAsync(() => destination(anchor)?.Open(), DispatcherPriority.Input);
             };
-            menu.Items.Add(link);
+            actions.Add(link);
         }
 
+        if (actions.Count > 0)
+            menu.Items.Add(new Border { Height = pad });
+        foreach (var item in actions)
+        {
+            item.Margin = new Thickness(inset, 0, inset, 0);
+            menu.Items.Add(item);
+        }
+        menu.Items.Add(new Border { Height = inset });
         menu.Open();
     }
 
-    private static TextBlock ChromeCaption(string text)
+    private static FrameworkElement StatusRow(FrameworkElement glyph, string title, TextBlock value, FrameworkElement? meter = null)
+    {
+        double pad = InteractionSurface.Metric("row.padX");
+        double gap = InteractionSurface.Metric("row.gap");
+        var row = new DockPanel
+        {
+            Height = InteractionSurface.Metric("row.one"),
+            Margin = new Thickness(pad, 0, pad, 0),
+            LastChildFill = false,
+        };
+        DockPanel.SetDock(value, Dock.Right);
+        row.Children.Add(value);
+        glyph.Margin = new Thickness(0, 0, gap, 0);
+        row.Children.Add(glyph);
+        row.Children.Add(StatusLabel(title, caption: false, "YaacText"));
+        if (meter is not null)
+        {
+            meter.Margin = new Thickness(gap, 0, 0, 0);
+            row.Children.Add(meter);
+        }
+        return row;
+    }
+
+    private static Border StatusDetail(string text)
+    {
+        double pad = InteractionSurface.Metric("row.padX");
+        return new Border
+        {
+            Height = InteractionSurface.Metric("type.caption.line"),
+            Padding = new Thickness(pad, 0, pad, 0),
+            Child = StatusLabel(text, caption: true, "YaacMuted"),
+        };
+    }
+
+    private static TextBlock StatusLabel(string text, bool caption, string color)
     {
         var label = SymbolText.Label(text);
         label.VerticalAlignment = VerticalAlignment.Center;
-        label.TextWrapping = TextWrapping.Wrap;
-        label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
-        label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        label.TextTrimming = TextTrimming.CharacterEllipsis;
+        label.SetResourceReference(TextBlock.ForegroundProperty, color);
+        label.SetResourceReference(TextBlock.FontSizeProperty, caption ? "Design.type.caption.size" : "Design.type.ui.size");
         return label;
     }
 

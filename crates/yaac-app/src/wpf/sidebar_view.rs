@@ -416,6 +416,10 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
         };
         format!("{} · {status}", target.entry.name)
     }).collect();
+    let popover_targets: Vec<_> = state.targets.iter().filter(|target| target.entry.enabled)
+        .map(|target| format!("{} · {}", target.entry.name,
+            if target.connected() { "connected" } else { "not connected" }))
+        .collect();
     let bulk = [
         ("bulk.archive", "Archive…", BulkKind::Archive),
         ("bulk.mute", "Mute…", BulkKind::Mute),
@@ -472,6 +476,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
         ],
         "bulkActions": bulk, "usage": usage(app, now),
         "footer": { "reachable": footer.reachable, "counts": counts, "targets": targets,
+            "popoverTargets": popover_targets,
             "detail": format!("{hub} · {} connected · {} offline", footer.up, footer.down),
             "outdated": yaac_core::components::outdated(state, crate::BUILD) },
         "notice": app.client.bulk_report.as_ref().map(|report| json!({

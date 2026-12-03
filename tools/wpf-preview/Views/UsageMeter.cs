@@ -31,7 +31,30 @@ internal static class UsageMeter
             meter.Children.Add(mark);
         }
 
+        AddSegments(meter, account, bar, usePressedTrack: false);
+        if (!compact && showText && bar.Flag("near"))
+        {
+            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(Metric("textGap", "row.padY"), 0, 0, 0) };
+            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+            label.SetResourceReference(TextBlock.ForegroundProperty, "YaacFailure");
+            meter.Children.Add(label);
+        }
+        AutomationProperties.SetName(meter, $"{provider} usage · {bar.Text("text")}");
+        return meter;
+    }
+
+    internal static FrameworkElement PopoverBar(JsonElement account, JsonElement bar)
+    {
+        var meter = new StackPanel { Orientation = Orientation.Horizontal, VerticalAlignment = VerticalAlignment.Center };
+        AddSegments(meter, account, bar, usePressedTrack: true);
+        return meter;
+    }
+
+    private static void AddSegments(StackPanel meter, JsonElement account, JsonElement bar, bool usePressedTrack)
+    {
         Brush accent = BrushFrom(account.Text("color"));
+        Brush track = Palette.Brush(usePressedTrack ? "YaacPressed" : "YaacMuted");
+        double stale = usePressedTrack && account.Flag("stale") ? .55 : 1;
         var segments = bar.Get("segments").Items().ToArray();
         double size = Metric("segment", "space.xs");
         double gap = Metric("segmentGap", "line.hairline");
@@ -42,19 +65,11 @@ internal static class UsageMeter
             {
                 Width = size, Height = size, CornerRadius = new CornerRadius(gap),
                 Margin = new Thickness(0, 0, i + 1 == segments.Length ? 0 : gap, 0),
-                VerticalAlignment = VerticalAlignment.Center, Background = fill == 0 ? Palette.Brush("YaacMuted") : accent,
-                Opacity = fill == 0 ? .22 : fill,
+                VerticalAlignment = VerticalAlignment.Center,
+                Background = fill == 0 ? track : accent,
+                Opacity = fill == 0 ? usePressedTrack ? 1 : .22 : fill * stale,
             });
         }
-        if (!compact && showText && bar.Flag("near"))
-        {
-            var label = new TextBlock { Text = bar.Text("text"), Margin = new Thickness(Metric("textGap", "row.padY"), 0, 0, 0) };
-            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
-            label.SetResourceReference(TextBlock.ForegroundProperty, "YaacFailure");
-            meter.Children.Add(label);
-        }
-        AutomationProperties.SetName(meter, $"{provider} usage · {bar.Text("text")}");
-        return meter;
     }
 
     internal static IEnumerable<(JsonElement Account, JsonElement Bar)> Providers(JsonElement usage) =>
@@ -75,11 +90,16 @@ internal static class UsageMeter
         return cell;
     }
 
-    private static FrameworkElement ProviderMark(JsonElement account)
+    internal static FrameworkElement PopoverProviderMark(JsonElement account) =>
+        ProviderMark(account, InteractionSurface.Metric("row.icon"),
+            account.Flag("stale") ? Palette.Brush("YaacUnavailable") : BrushFrom(account.Text("logoColor"), "YaacText"));
+
+    private static FrameworkElement ProviderMark(JsonElement account) =>
+        ProviderMark(account, Metric("glyph", "type.caption.size"), BrushFrom(account.Text("logoColor")));
+
+    private static FrameworkElement ProviderMark(JsonElement account, double size, Brush ink)
     {
-        double size = Metric("glyph", "type.caption.size");
         var logo = AgentsRow.ReadLogo(account.Text("logo"));
-        Brush ink = BrushFrom(account.Text("logoColor"));
         FrameworkElement mark = logo is not null
             ? new Path { Data = logo, Fill = ink, Stretch = Stretch.Uniform }
             : new IconGlyph { Symbol = "person", FontSize = size, Foreground = ink };
@@ -91,7 +111,7 @@ internal static class UsageMeter
     internal static int Used(JsonElement bar) =>
         bar.Get("percent") is { ValueKind: JsonValueKind.Number } number ? number.GetInt32() : 0;
 
-    private static Brush BrushFrom(string color) => color.Length == 7
+    private static Brush BrushFrom(string color, string fallback = "YaacMuted") => color.Length == 7
         ? (Brush)new BrushConverter().ConvertFromString(color)!
-        : Palette.Brush("YaacMuted");
+        : Palette.Brush(fallback);
 }
