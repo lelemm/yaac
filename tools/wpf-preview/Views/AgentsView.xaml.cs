@@ -30,7 +30,7 @@ public partial class AgentsView : UserControl
     private string _budgetId = "";
     private AgentsAction? _continueBudget;
     private JsonElement _timeMenu;
-    private ContextMenu? _menu;
+    private FlatMenu? _menu;
     private bool _suppressPillFocus;
     private bool _focusCard;
     private string _capturePrMore = "";
@@ -605,8 +605,7 @@ public partial class AgentsView : UserControl
         _focusCard = false;
         _scrollHidden = false;
         _keyboardCard = false;
-        if (_menu is not null)
-            _menu.IsOpen = false;
+        _menu?.Close();
         if (IsCardOpen)
         {
             Card.Visibility = Visibility.Collapsed;
@@ -775,26 +774,34 @@ public partial class AgentsView : UserControl
         Command?.Invoke("agents.markRead", new { floating = ReferenceEquals(sender, MarkCard) });
     private void OnContinue(object sender, RoutedEventArgs e) => InvokeAction(_budgetId, _continueBudget);
 
-    /// <summary>The budget duration's menu (P352): add hours, any number of them, or remove the limit.</summary>
-    private void OnBudgetTimeMenu(object sender, ContextMenuEventArgs e)
+    private void OnBudgetTimeRightClick(object sender, MouseButtonEventArgs e)
     {
-        e.Handled = true;
         if (sender is FrameworkElement anchor)
-            OpenBudgetTimeMenu(anchor);
+            e.Handled = OpenBudgetTimeMenu(anchor, e.GetPosition(anchor));
     }
 
-    private void OpenBudgetTimeMenu(FrameworkElement anchor)
+    private void OnBudgetTimeKeyDown(object sender, KeyEventArgs e)
+    {
+        if (sender is FrameworkElement anchor &&
+            (e.Key == Key.Apps || e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))
+            e.Handled = OpenBudgetTimeMenu(anchor);
+    }
+
+    private bool OpenBudgetTimeMenu(FrameworkElement anchor, Point? pointer = null)
     {
         if (_budgetId.Length == 0 || _timeMenu.ValueKind != JsonValueKind.Object)
-            return;
-        if (_menu is not null)
-            _menu.IsOpen = false;
-        var menu = new ContextMenu { PlacementTarget = anchor, Placement = PlacementMode.Bottom };
-        menu.Items.Add(new MenuItem { Header = _timeMenu.StringField("title"), IsEnabled = false, FontWeight = FontWeights.SemiBold });
+            return false;
+        _menu?.Close();
+        var menu = new FlatMenu(anchor, pointer);
+        menu.Items.Add(SymbolText.MenuHeading(_timeMenu.StringField("title")));
         string unavailable = _timeMenu.StringField("unavailable");
         if (unavailable.Length > 0)
         {
-            menu.Items.Add(new MenuItem { Header = new TextBlock { Text = unavailable, TextWrapping = TextWrapping.Wrap, MaxWidth = 260 }, IsEnabled = false });
+            var detail = SymbolText.Label(unavailable);
+            detail.TextWrapping = TextWrapping.Wrap;
+            detail.MaxWidth = 260;
+            detail.Margin = new Thickness(12, 4, 12, 8);
+            menu.Items.Add(detail);
         }
         else
         {
@@ -815,13 +822,13 @@ public partial class AgentsView : UserControl
             // Any number of hours.
             var hours = new TextBox { Text = _timeMenu.Number("customDefault", 2).ToString(System.Globalization.CultureInfo.InvariantCulture), Width = 44, VerticalContentAlignment = VerticalAlignment.Center };
             System.Windows.Automation.AutomationProperties.SetName(hours, "Hours to add");
-            var add = new Button { Content = "Add", Padding = new Thickness(8, 1, 8, 1), Margin = new Thickness(6, 0, 0, 0), IsDefault = true };
+            var add = new Button { Content = "Add", Padding = new Thickness(8, 1, 8, 1), Margin = new Thickness(6, 0, 0, 0) };
             void Submit()
             {
                 if (int.TryParse(hours.Text.Trim(), System.Globalization.NumberStyles.None, System.Globalization.CultureInfo.InvariantCulture, out int n) && n is >= 1 and <= 10_000)
                 {
                     Command?.Invoke("agents.timeLimit", new { id = root, hours = n });
-                    menu.IsOpen = false;
+                    menu.Close(restoreFocus: true);
                 }
             }
             add.Click += (_, _) => Submit();
@@ -838,7 +845,8 @@ public partial class AgentsView : UserControl
             row.Children.Add(hours);
             row.Children.Add(new TextBlock { Text = "h", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0) });
             row.Children.Add(add);
-            menu.Items.Add(new MenuItem { Header = row, StaysOpenOnClick = true, Focusable = false });
+            row.Margin = new Thickness(12, 4, 12, 4);
+            menu.Items.Add(row);
             if (remove is JsonElement r)
             {
                 int index = r.Number("index");
@@ -855,7 +863,8 @@ public partial class AgentsView : UserControl
             _closeTimer.Start();
         };
         _menu = menu;
-        menu.IsOpen = true;
+        menu.Open();
+        return true;
     }
 
     private void OpenAgent(object sender, RoutedEventArgs e)
@@ -890,7 +899,7 @@ public partial class AgentsView : UserControl
     private void OnOptions(object sender, RoutedEventArgs e)
     {
         if (sender is FrameworkElement anchor && EntryOf(anchor) is { } entry)
-            OpenMenu(anchor, entry, PlacementMode.Bottom);
+            OpenMenu(anchor, entry);
     }
 
     private void OnRowRightClick(object sender, MouseButtonEventArgs e)
@@ -898,7 +907,7 @@ public partial class AgentsView : UserControl
         if (!PullRequestBadge.IsSource(e.OriginalSource) &&
             sender is FrameworkElement row && EntryOf(row) is { Actions.Count: > 0 } entry)
         {
-            OpenMenu(row, entry, PlacementMode.MousePoint);
+            OpenMenu(row, entry, e.GetPosition(row));
             e.Handled = true;
         }
     }
@@ -909,7 +918,7 @@ public partial class AgentsView : UserControl
             && !PullRequestBadge.IsSource(e.OriginalSource)
             && sender is FrameworkElement row && EntryOf(row) is { Actions.Count: > 0 } entry)
         {
-            OpenMenu(row, entry, PlacementMode.Bottom);
+            OpenMenu(row, entry);
             e.Handled = true;
         }
     }
@@ -926,13 +935,11 @@ public partial class AgentsView : UserControl
             _closeTimer.Start();
     }
 
-    private void OpenMenu(FrameworkElement anchor, AgentsEntry entry, PlacementMode placement)
+    private void OpenMenu(FrameworkElement anchor, AgentsEntry entry, Point? pointer = null)
     {
-        if (_menu is not null)
-            _menu.IsOpen = false;
-        var menu = new ContextMenu { PlacementTarget = anchor, Placement = placement };
-        foreach (AgentsAction action in entry.Actions)
-            menu.Items.Add(action.IsSeparator ? new Separator() : MenuOption(entry, action));
+        _menu?.Close();
+        var menu = new FlatMenu(anchor, pointer, FindChild<Button>(anchor, button => button.Name == "OpenRow"));
+        AddMenuOptions(menu, entry, entry.Actions);
         entry.MenuOpen = true;
         menu.Closed += (_, _) =>
         {
@@ -944,31 +951,40 @@ public partial class AgentsView : UserControl
             _closeTimer.Start();
         };
         _menu = menu;
-        menu.IsOpen = true;
+        menu.Open();
     }
 
-    private MenuItem MenuOption(AgentsEntry entry, AgentsAction action)
+    private void AddMenuOptions(FlatMenu menu, AgentsEntry entry, IReadOnlyList<AgentsAction> actions, bool enabled = true)
     {
-        var option = new MenuItem
+        foreach (var action in actions)
         {
-            Header = action.Label,
-            IsEnabled = action.Enabled && (action.Id != "" || action.Children.Count > 0),
-            IsCheckable = action.Checked.HasValue,
-            IsChecked = action.Checked ?? false,
-            ToolTip = action.Detail != "" ? action.Detail : null
-        };
-        ToolTipService.SetShowOnDisabled(option, true);
-        foreach (AgentsAction child in action.Children)
-            option.Items.Add(child.IsSeparator ? new Separator() : MenuOption(entry, child));
-        if (action.Children.Count == 0)
-        {
+            if (action.IsSeparator)
+            {
+                menu.Items.Add(new Separator());
+                continue;
+            }
+            if (action.Children.Count > 0)
+            {
+                menu.Items.Add(SymbolText.MenuHeading(action.Label));
+                AddMenuOptions(menu, entry, action.Children, enabled && action.Enabled);
+                continue;
+            }
+            var option = new MenuItem
+            {
+                IsEnabled = enabled && action.Enabled && action.Id.Length > 0,
+                IsCheckable = action.Checked.HasValue,
+                IsChecked = action.Checked ?? false,
+                ToolTip = action.Detail.Tip()
+            };
+            SymbolText.SetMenuHeader(option, action.Label);
+            ToolTipService.SetShowOnDisabled(option, true);
             option.Click += (_, _) =>
             {
-                if (_rows.TryGetValue(entry.RowId, out AgentsRow? row))
+                if (_rows.TryGetValue(entry.RowId, out var row))
                     InvokeAction(row.CommandId, AgentsAction.Find(row.Actions, action.Id));
             };
+            menu.Items.Add(option);
         }
-        return option;
     }
 
     private void InvokeAction(string id, AgentsAction? action)

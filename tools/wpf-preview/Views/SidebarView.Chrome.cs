@@ -62,7 +62,7 @@ public partial class SidebarView
             await Dispatcher.InvokeAsync(() => Threads.UpdateLayout(), DispatcherPriority.Loaded);
         }
         if (Threads.ItemContainerGenerator.ContainerFromItem(item) is ListBoxItem anchor)
-            OpenItemMenu(item, anchor, PlacementMode.Right);
+            OpenItemMenu(item, anchor);
     }
 
     internal void PoseCaptureRow(string threadId, string pose)
@@ -118,14 +118,14 @@ public partial class SidebarView
 
     private void OnBarOverflow(object sender, RoutedEventArgs e)
     {
-        var menu = new ContextMenu();
+        var menu = new FlatMenu(BarOverflow);
         foreach (var entry in overflow)
         {
             var item = new MenuItem { Header = entry.Label, InputGestureText = entry.Shortcut, IsEnabled = entry.Button.IsEnabled };
             item.Click += (_, _) => entry.Button.RaiseEvent(new RoutedEventArgs(ButtonBase.ClickEvent, entry.Button));
             menu.Items.Add(item);
         }
-        OpenChromeMenu(menu, BarOverflow, PlacementMode.Bottom);
+        menu.Open();
     }
 
     private void UpdateSearchActions()
@@ -201,7 +201,7 @@ public partial class SidebarView
     internal void OnStatus(object sender, RoutedEventArgs e)
     {
         if (sender is not Button anchor) return;
-        var menu = new ContextMenu();
+        var menu = new FlatMenu(anchor);
         var lines = new StackPanel { Margin = new Thickness(12, 4, 12, 8), MaxWidth = 440 };
         string counts = statusData.Text("counts");
         if (counts.Length > 0 && !counts.Contains('↓')) counts += " ↓0";
@@ -231,23 +231,23 @@ public partial class SidebarView
             };
             menu.Items.Add(update);
         }
-        if (CreateHubMenu() is { } hubsMenu)
-            AddLink("Switch hub", hubsMenu);
+        if (hubs.ValueKind == JsonValueKind.Object)
+            AddLink("Switch hub", CreateHubMenu);
         if (ScenesMenu is { } scenes)
             AddLink("Play the story", scenes);
 
-        void AddLink(string label, ContextMenu destination)
+        void AddLink(string label, Func<FrameworkElement, FlatMenu?> destination)
         {
             var link = new MenuItem { Header = label };
             link.Click += (_, _) =>
             {
-                menu.IsOpen = false;
-                Dispatcher.InvokeAsync(() => OpenChromeMenu(destination, anchor, PlacementMode.Top), DispatcherPriority.Input);
+                menu.Close();
+                Dispatcher.InvokeAsync(() => destination(anchor)?.Open(), DispatcherPriority.Input);
             };
             menu.Items.Add(link);
         }
 
-        OpenChromeMenu(menu, anchor, PlacementMode.Top);
+        menu.Open();
     }
 
     private static TextBlock ChromeCaption(string text)
@@ -260,18 +260,4 @@ public partial class SidebarView
         return label;
     }
 
-    private static void OpenChromeMenu(ContextMenu menu, FrameworkElement target, PlacementMode placement)
-    {
-        menu.PlacementTarget = target;
-        menu.Placement = placement;
-        target.ContextMenu = menu;
-        RoutedEventHandler? closed = null;
-        closed = (_, _) =>
-        {
-            menu.Closed -= closed;
-            if (target.ContextMenu == menu) target.ClearValue(ContextMenuProperty);
-        };
-        menu.Closed += closed;
-        menu.IsOpen = true;
-    }
 }

@@ -25,22 +25,5 @@
       <Button x:Name="More" Style="{StaticResource BadgeButton}" Click="OnMoreClick" Margin="4,0,0,0" FontWeight="Normal"
               MouseEnter="OnMoreEnter" MouseLeave="OnMoreLeave" />
     </StackPanel>
-    <Popup x:Name="Others" PlacementTarget="{Binding ElementName=BadgeLine}" Placement="Bottom"
-           AllowsTransparency="True" Opened="OnPopupChanged" Closed="OnPopupChanged">
-      <Border x:Name="OtherPanel" Background="{DynamicResource YaacRaised}"
-              BorderBrush="{DynamicResource YaacRule}" BorderThickness="1" CornerRadius="5"
-              MaxWidth="360" Padding="4" MouseEnter="OnMoreEnter" MouseLeave="OnMoreLeave"
-              PreviewKeyDown="OnOtherKeyDown" LostKeyboardFocus="OnOtherFocusLost"
-              KeyboardNavigation.TabNavigation="Cycle">
-        <StackPanel>
-          <TextBlock Text="Also from this branch" FontSize="11" Margin="5,2"
-                     FontFamily="{DynamicResource YaacUiFont}" Foreground="{DynamicResource YaacMuted}" />
-          <ScrollViewer MaxHeight="240" VerticalScrollBarVisibility="Auto"
-                        HorizontalScrollBarVisibility="Disabled" Focusable="False">
-            <StackPanel x:Name="OtherLinks" />
-          </ScrollViewer>
-        </StackPanel>
-      </Border>
-    </Popup>
   </Grid>
 </UserControl>

@@ -352,7 +352,7 @@
                        LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
             <TextBlock x:Name="CardBudgetTime" Margin="0,1" LineHeight="{DynamicResource Design.type.caption.line}"
                        LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis"
-                       Focusable="True" Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
+                       Focusable="True" Background="Transparent" PreviewMouseRightButtonUp="OnBudgetTimeRightClick" PreviewKeyDown="OnBudgetTimeKeyDown" />
             <WrapPanel x:Name="CardBudgetReached">
               <TextBlock x:Name="CardBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}"
                          Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
@@ -383,7 +383,7 @@
           <StackPanel x:Name="DockBudget" Margin="20,4,12,0">
           <TextBlock x:Name="DockBudgetTurns" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" />
           <TextBlock x:Name="DockBudgetTime" LineHeight="{DynamicResource Design.type.caption.line}" LineStackingStrategy="BlockLineHeight" FontSize="{DynamicResource Design.type.caption.size}" TextTrimming="CharacterEllipsis" Focusable="True"
-                     Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
+                     Background="Transparent" PreviewMouseRightButtonUp="OnBudgetTimeRightClick" PreviewKeyDown="OnBudgetTimeKeyDown" />
           <WrapPanel x:Name="DockBudgetReached">
             <TextBlock x:Name="DockBudgetReachedText" FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
             <Button x:Name="ContinueDock" Click="OnContinue" Style="{StaticResource AgentsLink}"

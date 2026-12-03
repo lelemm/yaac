@@ -45,7 +45,7 @@ public partial class SidebarView : UserControl
     private SidebarItem[] highlighted = [];
     private ScrollViewer? scroll;
     private ScrollContentPresenter? scrollContent;
-    private ContextMenu? activeMenu;
+    private FlatMenu? activeMenu;
     private Action? refreshActiveMenu;
     private bool menuHoldsLayout;
     private bool syncingSearch;
@@ -82,7 +82,7 @@ public partial class SidebarView : UserControl
     internal bool SearchHasText => SearchBox.Text.Length > 0;
 
     private JsonElement hubs;
-    internal ContextMenu? ScenesMenu { get; set; }
+    internal Func<FrameworkElement, FlatMenu>? ScenesMenu { get; set; }
 
     internal void RenderHubs(JsonElement view)
     {
@@ -96,15 +96,14 @@ public partial class SidebarView : UserControl
 
     private void OnHubBadge(object sender, RoutedEventArgs e)
     {
-        if (CreateHubMenu() is { } menu)
-            OpenChromeMenu(menu, HubBadge, PlacementMode.Bottom);
+        CreateHubMenu(HubBadge)?.Open();
     }
 
-    private ContextMenu? CreateHubMenu()
+    private FlatMenu? CreateHubMenu(FrameworkElement anchor)
     {
         if (hubs.ValueKind != JsonValueKind.Object)
             return null;
-        var menu = new ContextMenu();
+        var menu = new FlatMenu(anchor);
         var itemStyle = TryFindResource("YaacMenuItem") as Style;
         foreach (var hub in hubs.Get("list").Items())
         {
@@ -251,8 +250,8 @@ public partial class SidebarView : UserControl
         };
     }
 
-    internal void OpenRailMenu(SidebarItem row, FrameworkElement anchor, PlacementMode placement) =>
-        ShowMenu(anchor, () => row.State.Actions, action => InvokeRowAction(row, action, rail: true), placement, row);
+    internal FlatMenu? OpenRailMenu(SidebarItem row, FrameworkElement anchor, Point? pointer) =>
+        ShowMenu(anchor, () => row.State.Actions, action => InvokeRowAction(row, action, rail: true), pointer, row);
 
     private void RenderSearch(JsonElement view)
     {
@@ -693,7 +692,7 @@ public partial class SidebarView : UserControl
             if (row is null || Ancestor<PullRequestBadge>(source) is not null)
                 return;
             var target = (FrameworkElement?)ContainerAt(source) ?? StickyHeader;
-            OpenItemMenu(row, target, PlacementMode.Bottom);
+            OpenItemMenu(row, target);
         }
         else
         {
@@ -719,11 +718,11 @@ public partial class SidebarView : UserControl
         if (MenuItemAt(source) is not { } item)
             return;
         var anchor = (FrameworkElement?)ContainerAt(source) ?? StickyHeader;
-        OpenItemMenu(item, anchor, PlacementMode.MousePoint);
+        OpenItemMenu(item, anchor, e.GetPosition(anchor));
         e.Handled = true;
     }
 
-    private void OpenItemMenu(SidebarItem row, FrameworkElement anchor, PlacementMode placement)
+    private void OpenItemMenu(SidebarItem row, FrameworkElement anchor, Point? pointer = null)
     {
         bool forBulk = row.Kind == SidebarItemKind.Row && selected.Count >= 2 && selected.Contains(row);
         ShowMenu(anchor,
@@ -736,22 +735,21 @@ public partial class SidebarView : UserControl
                     InvokeAction(action, [], row.SectionId);
                 else
                     InvokeRowAction(row, action);
-            }, placement, row);
+            }, pointer, row);
     }
 
     private IReadOnlyList<SidebarAction> SelectionMenu() =>
         bulk.Items.Any(action => action.Id == LocalClear.Id) ? bulk.Items : [.. bulk.Items, LocalClear];
 
-    private void ShowMenu(FrameworkElement anchor, Func<IReadOnlyList<SidebarAction>> getActions,
-        Action<SidebarAction> invoke, PlacementMode placement = PlacementMode.Bottom,
+    private FlatMenu? ShowMenu(FrameworkElement anchor, Func<IReadOnlyList<SidebarAction>> getActions,
+        Action<SidebarAction> invoke, Point? pointer = null,
         SidebarItem? highlight = null, bool keepChecksOpen = false)
     {
         var actions = getActions();
         if (actions.Count == 0)
-            return;
-        if (activeMenu is not null)
-            activeMenu.IsOpen = false;
-        var menu = new ContextMenu { PlacementTarget = anchor, Placement = placement };
+            return null;
+        activeMenu?.Close();
+        var menu = new FlatMenu(anchor, pointer);
         var refresh = new List<Action>();
         AddEntries(menu, actions, getActions, invoke, keepChecksOpen, refresh);
         menuHoldsLayout = highlight is not null;
@@ -759,8 +757,6 @@ public partial class SidebarView : UserControl
         menu.Closed += (_, _) =>
         {
             highlight?.SetMenuOpen(false);
-            if (anchor.ContextMenu == menu)
-                anchor.ClearValue(ContextMenuProperty);
             if (activeMenu != menu)
                 return;
             activeMenu = null;
@@ -769,15 +765,14 @@ public partial class SidebarView : UserControl
             if (!HoldLayout)
                 ApplyLayout(false);
         };
-        // Assign the menu before opening it so WPF can resolve the placement/owner theme.
-        anchor.ContextMenu = menu;
         activeMenu = menu;
         refreshActiveMenu = () =>
         {
             foreach (var update in refresh)
                 update();
         };
-        menu.IsOpen = true;
+        menu.Open();
+        return menu;
     }
 
     private static void AddEntries(ItemsControl parent, IReadOnlyList<SidebarAction> actions,
@@ -791,9 +786,19 @@ public partial class SidebarView : UserControl
                 parent.Items.Add(new Separator());
                 continue;
             }
+            SidebarAction? Latest() => getLatest().FirstOrDefault(a => a.Id == action.Id);
+            if (action.Children.Count > 0)
+            {
+                var heading = SymbolText.MenuHeading(action.Label);
+                parent.Items.Add(heading);
+                refresh.Add(() => heading.Visibility = VisibilityOf(Latest() is not null));
+                AddEntries(parent, action.Children, () => Latest() is { } group
+                    ? group.Enabled ? group.Children : group.Children.Select(child => child with { Enabled = false }).ToArray()
+                    : [], invoke, keepChecksOpen, refresh);
+                continue;
+            }
             var item = new MenuItem();
             ToolTipService.SetShowOnDisabled(item, true);
-            SidebarAction? Latest() => getLatest().FirstOrDefault(a => a.Id == action.Id);
             void Apply(SidebarAction? choice)
             {
                 item.Visibility = VisibilityOf(choice is not null);
@@ -813,19 +818,12 @@ public partial class SidebarView : UserControl
 
             Apply(action);
             refresh.Add(() => Apply(Latest()));
-            if (action.Children.Count > 0)
+            item.Click += (_, e) =>
             {
-                AddEntries(item, action.Children, () => Latest()?.Children ?? [], invoke, keepChecksOpen, refresh);
-            }
-            else
-            {
-                item.Click += (_, e) =>
-                {
-                    if (Latest() is { Enabled: true } choice)
-                        invoke(choice);
-                    e.Handled = true;
-                };
-            }
+                if (Latest() is { Enabled: true } choice)
+                    invoke(choice);
+                e.Handled = true;
+            };
             parent.Items.Add(item);
         }
     }
@@ -957,7 +955,7 @@ public partial class SidebarView : UserControl
     private void OnRowActions(object sender, RoutedEventArgs e)
     {
         if (sender is Button { DataContext: SidebarItem row } button)
-            OpenItemMenu(row, button, PlacementMode.Bottom);
+            OpenItemMenu(row, button);
     }
 
     private void OnHeaderSurfaceClick(object sender, MouseButtonEventArgs e)

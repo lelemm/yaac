@@ -64,4 +64,18 @@ internal static class SymbolText
         item.Header = Label(label);
         AutomationProperties.SetName(item, label);
     }
+
+    internal static TextBlock MenuHeading(string text)
+    {
+        var label = Label(text);
+        var height = InteractionSurface.Metric("menu.header");
+        var pad = InteractionSurface.Metric("row.padX");
+        label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+        label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+        label.Margin = new Thickness(pad, 0, pad, 0);
+        label.MinHeight = height;
+        label.LineHeight = height;
+        label.LineStackingStrategy = LineStackingStrategy.BlockLineHeight;
+        return label;
+    }
 }

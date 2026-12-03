@@ -2,7 +2,6 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
-using System.Windows.Controls.Primitives;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Threading;
@@ -70,7 +69,8 @@ public partial class PullRequestBadge : UserControl
     public string Tail { get => (string)GetValue(TailProperty); set => SetValue(TailProperty, value); }
 
     private readonly DispatcherTimer closeTimer = new() { Interval = TimeSpan.FromMilliseconds(180) };
-    private ContextMenu? menu;
+    private FlatMenu? menu;
+    private FlatMenu? others;
 
     public PullRequestBadge()
     {
@@ -78,8 +78,8 @@ public partial class PullRequestBadge : UserControl
         closeTimer.Tick += (_, _) =>
         {
             closeTimer.Stop();
-            if (!More.IsMouseOver && !OtherPanel.IsMouseOver && !OtherPanel.IsKeyboardFocusWithin)
-                Others.IsOpen = false;
+            if (!More.IsMouseOver && others is { IsMouseOver: false, IsKeyboardFocusWithin: false })
+                others.Close();
         };
         Unloaded += (_, _) => CloseFlyouts();
         IsVisibleChanged += (_, _) =>
@@ -103,8 +103,8 @@ public partial class PullRequestBadge : UserControl
 
     public event EventHandler<PullRequestBadgeEventArgs>? Invoked;
     public event EventHandler? FlyoutChanged;
-    internal bool IsFlyoutOpen => Others.IsOpen || menu?.IsOpen == true;
-    internal bool IsFlyoutFocused => OtherPanel.IsKeyboardFocusWithin || menu?.IsKeyboardFocusWithin == true;
+    internal bool IsFlyoutOpen => others?.IsOpen == true || menu?.IsOpen == true;
+    internal bool IsFlyoutFocused => others?.IsKeyboardFocusWithin == true || menu?.IsKeyboardFocusWithin == true;
 
     internal static bool IsSource(object source)
     {
@@ -120,9 +120,8 @@ public partial class PullRequestBadge : UserControl
     internal void CloseFlyouts()
     {
         closeTimer.Stop();
-        Others.IsOpen = false;
-        if (menu is { } open)
-            open.IsOpen = false;
+        others?.Close();
+        menu?.Close();
     }
 
     private void UpdateBadge(PullRequestBadgeState? old, PullRequestBadgeState? badge)
@@ -135,8 +134,8 @@ public partial class PullRequestBadge : UserControl
         }
         else
         {
-            if (Others.IsOpen && !old.Others.SequenceEqual(badge.Others))
-                Others.IsOpen = false;
+            if (others?.IsOpen == true && !old.Others.SequenceEqual(badge.Others))
+                others?.Close();
             if (menu is { IsOpen: true } open && !old.Actions.SequenceEqual(badge.Actions))
                 UpdateMenuItems(open, badge);
         }
@@ -173,46 +172,45 @@ public partial class PullRequestBadge : UserControl
     protected override void OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)
     {
         base.OnPreviewMouseRightButtonUp(e);
-        OpenMenu(PlacementMode.MousePoint);
+        OpenMenu(e.GetPosition(this));
         e.Handled = true;
     }
 
     protected override void OnPreviewKeyDown(KeyEventArgs e)
     {
         base.OnPreviewKeyDown(e);
-        if (e.Key == Key.Escape && Others.IsOpen)
+        if (e.Key == Key.Escape && others?.IsOpen == true)
         {
-            if (OtherPanel.IsKeyboardFocusWithin)
-                More.Focus();
-            Others.IsOpen = false;
+            others.Close(restoreFocus: true);
             e.Handled = true;
             return;
         }
         if (e.Key != Key.Apps && !(e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))
             return;
-        OpenMenu(PlacementMode.Bottom);
+        OpenMenu();
         e.Handled = true;
     }
 
-    private void OpenMenu(PlacementMode placement)
+    private void OpenMenu(Point? pointer = null)
     {
         if (Badge is not { } badge || menu?.IsOpen == true)
             return;
-        Others.IsOpen = false;
-        var opened = new ContextMenu { PlacementTarget = this, Placement = placement };
+        others?.Close();
+        var focus = Part == PrBadgePart.Tail ? More : Primary;
+        var opened = new FlatMenu(this, pointer, focus);
         UpdateMenuItems(opened, badge);
         opened.Closed += (_, _) =>
         {
-            menu = null;
+            if (menu == opened) menu = null;
             FlyoutChanged?.Invoke(this, EventArgs.Empty);
         };
         menu = opened;
-        opened.IsOpen = true;
+        opened.Open();
         FlyoutChanged?.Invoke(this, EventArgs.Empty);
         Invoke("refresh", badge.Number);
     }
 
-    private void UpdateMenuItems(ContextMenu opened, PullRequestBadgeState badge)
+    private void UpdateMenuItems(FlatMenu opened, PullRequestBadgeState badge)
     {
         opened.Items.Clear();
         if (badge.Others.Count > 0)
@@ -220,14 +218,15 @@ public partial class PullRequestBadge : UserControl
             var other = new MenuItem { Header = "Other pull requests" };
             other.Click += (_, _) =>
             {
-                opened.IsOpen = false;
-                Dispatcher.InvokeAsync(OpenOthers, DispatcherPriority.Input);
+                opened.Close();
+                Dispatcher.InvokeAsync(() => OpenOthers(focus: true), DispatcherPriority.Input);
             };
             opened.Items.Add(other);
         }
         foreach (var action in badge.Actions)
         {
-            var item = new MenuItem { Header = action.Label, IsEnabled = action.Enabled, ToolTip = action.ToolTip };
+            var item = new MenuItem { IsEnabled = action.Enabled, ToolTip = action.ToolTip };
+            SymbolText.SetMenuHeader(item, action.Label);
             ToolTipService.SetShowOnDisabled(item, true);
             item.Click += (_, _) => Invoke(action.Id, badge.Number);
             opened.Items.Add(item);
@@ -244,61 +243,56 @@ public partial class PullRequestBadge : UserControl
     private void OnMoreEnter(object sender, MouseEventArgs e)
     {
         closeTimer.Stop();
-        if (sender == More)
-            OpenOthers();
+        OpenOthers();
     }
 
     private void OnMoreLeave(object sender, MouseEventArgs e) => closeTimer.Start();
-    private void OnOtherFocusLost(object sender, KeyboardFocusChangedEventArgs e) => closeTimer.Start();
 
     private void OnMoreClick(object sender, RoutedEventArgs e)
     {
-        OpenOthers();
-        OtherLinks.Children.OfType<Button>().FirstOrDefault(link => link.IsEnabled)?.Focus();
+        OpenOthers(focus: true);
         e.Handled = true;
     }
 
-    internal void OpenOthers()
+    internal void OpenOthers(bool focus = false)
     {
-        if (Others.IsOpen || Badge is not { Others.Count: > 0 } badge || menu?.IsOpen == true)
+        if (others?.IsOpen == true)
+        {
+            if (focus) others.FocusFirst();
             return;
-        OtherLinks.Children.Clear();
+        }
+        if (Badge is not { Others.Count: > 0 } badge || menu?.IsOpen == true)
+            return;
+
+        FrameworkElement anchor = More.IsVisible ? More : Primary.IsVisible ? Primary : this;
+        var opened = new FlatMenu(anchor)
+        {
+            FocusOnOpen = focus,
+            MaxWidth = 360,
+        };
+        opened.Items.Add(SymbolText.MenuHeading("Also from this branch"));
         foreach (var other in badge.Others)
         {
-            var link = new Button
-            {
-                Padding = new Thickness(5, 1, 5, 1),
-                MinHeight = 20,
-                HorizontalContentAlignment = HorizontalAlignment.Left,
-                IsEnabled = other.Enabled,
-                ToolTip = other.Label,
-                Content = new TextBlock { Text = other.Label, TextTrimming = TextTrimming.CharacterEllipsis }
-            };
-            link.SetResourceReference(Control.FontFamilyProperty, YaacFonts.UiResource);
+            var label = SymbolText.Label(other.Label);
+            label.TextTrimming = TextTrimming.CharacterEllipsis;
+            var link = new MenuItem { Header = label, IsEnabled = other.Enabled, ToolTip = other.Label };
             AutomationProperties.SetName(link, other.Label);
-            link.Click += (_, e) =>
-            {
-                if (OtherPanel.IsKeyboardFocusWithin)
-                    More.Focus();
-                Others.IsOpen = false;
-                Invoke("openOther", other.Number);
-                e.Handled = true;
-            };
-            OtherLinks.Children.Add(link);
+            ToolTipService.SetShowOnDisabled(link, true);
+            link.Click += (_, _) => Invoke("openOther", other.Number);
+            opened.Items.Add(link);
         }
-        Others.IsOpen = true;
+        others = opened;
+        opened.MouseEnter += (_, _) => closeTimer.Stop();
+        opened.MouseLeave += OnMoreLeave;
+        opened.LostKeyboardFocus += (_, _) => closeTimer.Start();
+        opened.Opened += (_, _) => FlyoutChanged?.Invoke(this, EventArgs.Empty);
+        opened.Closed += (_, _) =>
+        {
+            if (others == opened) others = null;
+            FlyoutChanged?.Invoke(this, EventArgs.Empty);
+        };
+        opened.Open();
     }
-
-    private void OnOtherKeyDown(object sender, KeyEventArgs e)
-    {
-        if (e.Key != Key.Escape)
-            return;
-        More.Focus();
-        Others.IsOpen = false;
-        e.Handled = true;
-    }
-
-    private void OnPopupChanged(object? sender, EventArgs e) => FlyoutChanged?.Invoke(this, e);
 
     private void Invoke(string action, ulong number)
     {

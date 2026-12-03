@@ -656,25 +656,29 @@ public partial class MainWindow : Window
     private void RenderScenes(JsonElement shell)
     {
         if (!Flag(shell, "demo") || SidebarPane.ScenesMenu is not null || !shell.TryGetProperty("scenes", out var scenes)) return;
-        var menu = new ContextMenu();
-        foreach (var scene in scenes.EnumerateArray())
+        var entries = scenes.EnumerateArray().Select(scene => scene.Clone()).ToArray();
+        SidebarPane.ScenesMenu = anchor =>
         {
-            var id = scene.GetProperty("id").GetInt32();
-            var item = new MenuItem { Header = Text(scene, "label") };
-            item.Click += (_, _) => Send("shell.scene", new { id });
-            menu.Items.Add(item);
-        }
-        menu.Items.Add(new Separator());
-        var stream = new MenuItem { Header = "Stream a reply in this thread" };
-        stream.Click += (_, _) => Send("shell.stream");
-        menu.Items.Add(stream);
-        var unread = new MenuItem { Header = "Mark finished agents unread" };
-        unread.Click += (_, _) => Send("shell.unreadDemo");
-        menu.Items.Add(unread);
-        var reset = new MenuItem { Header = "Reset demo" };
-        reset.Click += (_, _) => Send("shell.reset");
-        menu.Items.Add(reset);
-        SidebarPane.ScenesMenu = menu;
+            var menu = new FlatMenu(anchor);
+            foreach (var scene in entries)
+            {
+                var id = scene.GetProperty("id").GetInt32();
+                var item = new MenuItem { Header = Text(scene, "label") };
+                item.Click += (_, _) => Send("shell.scene", new { id });
+                menu.Items.Add(item);
+            }
+            menu.Items.Add(new Separator());
+            var stream = new MenuItem { Header = "Stream a reply in this thread" };
+            stream.Click += (_, _) => Send("shell.stream");
+            menu.Items.Add(stream);
+            var unread = new MenuItem { Header = "Mark finished agents unread" };
+            unread.Click += (_, _) => Send("shell.unreadDemo");
+            menu.Items.Add(unread);
+            var reset = new MenuItem { Header = "Reset demo" };
+            reset.Click += (_, _) => Send("shell.reset");
+            menu.Items.Add(reset);
+            return menu;
+        };
     }
 
     private void RenderShortcuts(JsonElement bindings)
