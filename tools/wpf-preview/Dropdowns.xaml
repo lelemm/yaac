@@ -82,13 +82,15 @@
             <local:InteractionSurface x:Name="Row" Background="Transparent" Focused="{TemplateBinding IsKeyboardFocused}" Padding="{TemplateBinding Padding}">
               <Grid>
                 <Grid.ColumnDefinitions>
-                  <ColumnDefinition Width="24" />
+                  <ColumnDefinition Width="Auto" />
                   <ColumnDefinition Width="Auto" />
                   <ColumnDefinition Width="*" />
                   <ColumnDefinition Width="Auto" />
                   <ColumnDefinition Width="Auto" />
                 </Grid.ColumnDefinitions>
-                <local:IconGlyph x:Name="Check" Symbol="check" Visibility="Collapsed" HorizontalAlignment="Left" Width="{DynamicResource Design.row.slot}" Foreground="{TemplateBinding Foreground}"/>
+                <Grid x:Name="CheckSlot" Width="24">
+                  <local:IconGlyph x:Name="Check" Symbol="check" Visibility="Collapsed" HorizontalAlignment="Left" Width="{DynamicResource Design.row.slot}" Foreground="{TemplateBinding Foreground}"/>
+                </Grid>
                 <ContentPresenter Grid.Column="1" Content="{TemplateBinding Icon}" VerticalAlignment="Center" />
                 <ContentPresenter Grid.Column="2" ContentSource="Header" VerticalAlignment="Center"
                                   RecognizesAccessKey="True" TextElement.Foreground="{TemplateBinding Foreground}" />
@@ -124,6 +126,9 @@
             </Trigger>
             <Trigger Property="IsChecked" Value="True">
               <Setter TargetName="Check" Property="Visibility" Value="Visible" />
+            </Trigger>
+            <Trigger Property="local:FlatMenu.ReservesCheckSlot" Value="False">
+              <Setter TargetName="CheckSlot" Property="Visibility" Value="Collapsed" />
             </Trigger>
             <Trigger Property="IsKeyboardFocused" Value="True">
               <Setter TargetName="Row" Property="Background" Value="{DynamicResource YaacHover}" />

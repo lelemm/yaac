@@ -18,7 +18,7 @@ public partial class ComposerView
     private sealed record ComposerAction(
         string Id, string Label, bool Enabled, bool Checked, string Detail, bool Warn, ComposerAction[] Children,
         string Prefix = "", string Value = "", string Trailing = "", string Footer = "", string Tone = "", string AnchorId = "",
-        bool Section = false, bool Default = false, bool Image = false, bool Inspectable = false);
+        bool Section = false, bool Default = false, bool Image = false, bool Inspectable = false, bool SelectionChoice = false);
 
     private sealed class OptionButton : Button
     {
@@ -64,7 +64,8 @@ public partial class ComposerView
             Field(value, "section").ComposerFlag(),
             Field(value, "default").ComposerFlag(),
             Field(value, "image").ComposerFlag(),
-            Field(value, "inspectable").ComposerFlag());
+            Field(value, "inspectable").ComposerFlag(),
+            Field(value, "checked").ValueKind is JsonValueKind.True or JsonValueKind.False);
     }
 
     private static ComposerAction[] ReadActions(JsonElement value) =>
@@ -402,6 +403,7 @@ public partial class ComposerView
                 item.Focusable = !action.Section;
                 item.IsEnabled = action.Enabled;
                 item.IsChecked = action.Checked;
+                FlatMenu.SetIsSelectionChoice(item, !action.Section && action.SelectionChoice);
                 var detail = model ? string.Join(" · ", new[] {
                     action.Label, action.Default ? "default" : "",
                     action.Image ? "Supports images" : "", action.Detail
