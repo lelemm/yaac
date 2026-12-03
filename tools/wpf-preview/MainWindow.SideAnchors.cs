@@ -1,4 +1,5 @@
 using System.Windows;
+using System.Windows.Automation;
 using System.Windows.Controls;
 using Yaac.WpfPreview.Views;
 
@@ -56,6 +57,10 @@ public partial class MainWindow
             FindNamedElement<TextBlock>(element, "HeaderTitle") ?? FindSideLabel(element),
         _ when id.StartsWith("agents.section.", StringComparison.Ordinal) => FindNamedElement<TextBlock>(element, "Title"),
         _ when id.StartsWith("sidebar.row.", StringComparison.Ordinal) => FindNamedElement<TextBlock>(element, "Title"),
+        _ when element is MenuItem item &&
+               AutomationProperties.GetAutomationId(item).StartsWith("live.menu.item.", StringComparison.Ordinal) =>
+            item.Header as TextBlock ?? FindSideLabel(element),
+        _ when id.StartsWith("menu.header.", StringComparison.Ordinal) => element as TextBlock ?? FindSideLabel(element),
         _ => null,
     };
 

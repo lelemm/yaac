@@ -660,21 +660,26 @@ public partial class MainWindow : Window
         SidebarPane.ScenesMenu = anchor =>
         {
             var menu = new FlatMenu(anchor);
+            MenuAnchors.Surface(menu, "sidebar.story");
             foreach (var scene in entries)
             {
                 var id = scene.GetProperty("id").GetInt32();
                 var item = new MenuItem { Header = Text(scene, "label") };
+                MenuAnchors.Item(item, $"shell.scene.{id}");
                 item.Click += (_, _) => Send("shell.scene", new { id });
                 menu.Items.Add(item);
             }
             menu.Items.Add(new Separator());
             var stream = new MenuItem { Header = "Stream a reply in this thread" };
+            MenuAnchors.Item(stream, "shell.stream");
             stream.Click += (_, _) => Send("shell.stream");
             menu.Items.Add(stream);
             var unread = new MenuItem { Header = "Mark finished agents unread" };
+            MenuAnchors.Item(unread, "shell.unreadDemo");
             unread.Click += (_, _) => Send("shell.unreadDemo");
             menu.Items.Add(unread);
             var reset = new MenuItem { Header = "Reset demo" };
+            MenuAnchors.Item(reset, "shell.reset");
             reset.Click += (_, _) => Send("shell.reset");
             menu.Items.Add(reset);
             return menu;

@@ -44,6 +44,7 @@ public partial class MainWindow
             Width = 300, Background = System.Windows.Media.Brushes.Transparent,
             Children = { surface, railPreview },
         };
+        AutomationProperties.SetAutomationId(railHoverCard, "live.sidebar.rail-preview");
         railHoverCard.MouseEnter += (_, _) => railHoverTimer.Stop();
         railHoverCard.MouseLeave += RailHoverLeave;
         SidebarPane.RailPrFlyoutChanged += () =>
@@ -118,6 +119,26 @@ public partial class MainWindow
         if (captureScene == "132h")
             AgentsPane.PoseCaptureRow("gpu-box/t-search", "hover");
         await AgentsPane.OpenPrListForCapture();
+    }
+
+    private async Task<bool> OpenSideMenuForCapture(string menu)
+    {
+        switch (menu)
+        {
+            case "dock-menu":
+            case "card-menu":
+                await AgentsPane.OpenRowMenuForCapture(menu == "card-menu", "devbox/t-ci");
+                return true;
+            case "usage":
+            case "sidebar-group":
+                string name = menu == "usage" ? "StatusButton" : "GroupButton";
+                if (FindNamedElement<Button>(SidebarPane, name) is not { IsVisible: true } trigger)
+                    throw new InvalidOperationException($"The {name} trigger for {menu} was not realized.");
+                trigger.RaiseEvent(new RoutedEventArgs(ButtonBase.ClickEvent, trigger));
+                return true;
+            default:
+                return false;
+        }
     }
 
     private void SetRailData(JsonElement sidebar)
@@ -229,7 +250,10 @@ public partial class MainWindow
         {
             if (!railNewSections.Contains(id)) return false;
             var menu = new FlatMenu(heading, pointer);
+            menu.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
+            MenuAnchors.Surface(menu, "sidebar.group-context");
             var create = new MenuItem { Header = "New Thread" };
+            MenuAnchors.Item(create, "section.newThread");
             create.Click += (_, _) =>
             {
                 if (railNewSections.Contains(id))

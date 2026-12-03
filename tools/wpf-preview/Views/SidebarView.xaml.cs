@@ -17,8 +17,8 @@ public partial class SidebarView : UserControl
     private readonly ObservableCollection<SidebarItem> items = [];
     private readonly Dictionary<(SidebarItemKind, string), SidebarItem> models = [];
     private readonly HashSet<SidebarItem> selected = [];
-    private readonly SidebarActions grouping = new();
-    private readonly SidebarActions ordering = new();
+    private SidebarSelectorMenu grouping = SidebarSelectorMenu.Empty;
+    private SidebarSelectorMenu ordering = SidebarSelectorMenu.Empty;
     private readonly SidebarActions bulk = new();
     private readonly SidebarActions notice = new();
     private readonly SidebarItem searchError = new(SidebarItemKind.Status, "searchError");
@@ -26,7 +26,7 @@ public partial class SidebarView : UserControl
     private readonly SidebarItem searchEmpty = new(SidebarItemKind.Status, "searchEmpty");
     private readonly SidebarItem searchMore = new(SidebarItemKind.More, "searchMore");
     private static readonly SidebarAction LocalClear = new("clearSelection", "Clear selection",
-        true, null, "Esc", []);
+        true, null, "", [], Shortcut: "Esc");
 
     private List<SidebarItem> desired = [];
     private Dictionary<string, SidebarAction> dropActions = new(StringComparer.Ordinal);
@@ -104,6 +104,7 @@ public partial class SidebarView : UserControl
         if (hubs.ValueKind != JsonValueKind.Object)
             return null;
         var menu = new FlatMenu(anchor);
+        MenuAnchors.Surface(menu, "sidebar.hubs");
         var itemStyle = TryFindResource("YaacMenuItem") as Style;
         foreach (var hub in hubs.Get("list").Items())
         {
@@ -116,6 +117,7 @@ public partial class SidebarView : UserControl
             };
             if (itemStyle is not null)
                 item.Style = itemStyle;
+            MenuAnchors.Item(item, $"hubs.select.{index}");
             item.Click += (_, _) =>
             {
                 if (!chosen)
@@ -125,6 +127,7 @@ public partial class SidebarView : UserControl
         }
         menu.Items.Add(new Separator());
         var all = new MenuItem { Header = "Hubs…" };
+        MenuAnchors.Item(all, "hubs.open");
         if (itemStyle is not null)
             all.Style = itemStyle;
         all.Click += (_, _) => Command?.Invoke("hubs.open", new { });
@@ -141,8 +144,8 @@ public partial class SidebarView : UserControl
         RenderSearch(view);
         newThread = SidebarAction.Read(view.Get("newThread"));
         SetButton(NewButton, newThread);
-        grouping.Update(view.Get("grouping"));
-        ordering.Update(view.Get("ordering"));
+        grouping = SidebarSelectorMenu.Read(view.Get("groupMenu"), view.Get("grouping"), "sidebar.group", "Group by");
+        ordering = SidebarSelectorMenu.Read(view.Get("orderMenu"), view.Get("ordering"), "sidebar.order", "Order");
         UpdateSearchActions();
         UpdateBarOverflow();
         RenderStatus(view.Get("footer"), view.Get("usage"));
@@ -251,7 +254,7 @@ public partial class SidebarView : UserControl
     }
 
     internal FlatMenu? OpenRailMenu(SidebarItem row, FrameworkElement anchor, Point? pointer) =>
-        ShowMenu(anchor, () => row.State.Actions, action => InvokeRowAction(row, action, rail: true), pointer, row);
+        ShowMenu(anchor, () => row.State.Actions, action => InvokeRowAction(row, action, rail: true), "sidebar.thread", pointer, row);
 
     private void RenderSearch(JsonElement view)
     {
@@ -725,6 +728,8 @@ public partial class SidebarView : UserControl
     private void OpenItemMenu(SidebarItem row, FrameworkElement anchor, Point? pointer = null)
     {
         bool forBulk = row.Kind == SidebarItemKind.Row && selected.Count >= 2 && selected.Contains(row);
+        string scope = forBulk ? "sidebar.bulk" : row.Kind == SidebarItemKind.Header
+            ? "sidebar.group-context" : "sidebar.thread";
         ShowMenu(anchor,
             () => !items.Contains(row) ? [] : forBulk ? SelectionMenu() : row.State.Actions,
             action =>
@@ -735,23 +740,41 @@ public partial class SidebarView : UserControl
                     InvokeAction(action, [], row.SectionId);
                 else
                     InvokeRowAction(row, action);
-            }, pointer, row);
+            }, scope, pointer, row);
     }
 
-    private IReadOnlyList<SidebarAction> SelectionMenu() =>
-        bulk.Items.Any(action => action.Id == LocalClear.Id) ? bulk.Items : [.. bulk.Items, LocalClear];
+    private IReadOnlyList<SidebarAction> SelectionMenu()
+    {
+        var count = selected.Count;
+        return [.. bulk.Items.Where(action => action.Id != LocalClear.Id && (action.Id != "bulk.unmute" || action.Enabled))
+            .Select(action => action with
+            {
+                Label = action.Id switch
+                {
+                    "bulk.archive" => $"Archive selected ({count})…",
+                    "bulk.mute" => $"Mute selected ({count})…",
+                    "bulk.unmute" => "Unmute selected",
+                    "bulk.move" => $"Move selected ({count})…",
+                    _ => action.Label,
+                },
+            }), SidebarAction.Gap, LocalClear];
+    }
 
     private FlatMenu? ShowMenu(FrameworkElement anchor, Func<IReadOnlyList<SidebarAction>> getActions,
-        Action<SidebarAction> invoke, Point? pointer = null,
-        SidebarItem? highlight = null, bool keepChecksOpen = false)
+        Action<SidebarAction> invoke, string scope, Point? pointer = null,
+        SidebarItem? highlight = null, string? heading = null, double minWidth = 200)
     {
         var actions = getActions();
         if (actions.Count == 0)
             return null;
         activeMenu?.Close();
-        var menu = new FlatMenu(anchor, pointer);
+        var menu = new FlatMenu(anchor, pointer) { MinWidth = minWidth + InteractionSurface.Metric("menu.pad") * 2 };
+        menu.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
+        MenuAnchors.Surface(menu, scope);
+        if (heading is not null)
+            menu.Items.Add(MenuAnchors.Heading(scope, heading));
         var refresh = new List<Action>();
-        AddEntries(menu, actions, getActions, invoke, keepChecksOpen, refresh);
+        AddEntries(menu, actions, getActions, invoke, scope, heading is not null, refresh);
         menuHoldsLayout = highlight is not null;
         highlight?.SetMenuOpen(true);
         menu.Closed += (_, _) =>
@@ -776,28 +799,29 @@ public partial class SidebarView : UserControl
     }
 
     private static void AddEntries(ItemsControl parent, IReadOnlyList<SidebarAction> actions,
-        Func<IReadOnlyList<SidebarAction>> getLatest, Action<SidebarAction> invoke, bool keepChecksOpen,
+        Func<IReadOnlyList<SidebarAction>> getLatest, Action<SidebarAction> invoke, string scope, bool keepChecksOpen,
         List<Action> refresh)
     {
         foreach (var action in actions)
         {
             if (action.IsSeparator)
             {
-                parent.Items.Add(new Separator());
+                parent.Items.Add(new Border { Height = InteractionSurface.Metric("space.s"), IsHitTestVisible = false });
                 continue;
             }
             SidebarAction? Latest() => getLatest().FirstOrDefault(a => a.Id == action.Id);
             if (action.Children.Count > 0)
             {
-                var heading = SymbolText.MenuHeading(action.Label);
+                var heading = MenuAnchors.Heading(scope + "." + action.Id, action.Label);
                 parent.Items.Add(heading);
                 refresh.Add(() => heading.Visibility = VisibilityOf(Latest() is not null));
                 AddEntries(parent, action.Children, () => Latest() is { } group
                     ? group.Enabled ? group.Children : group.Children.Select(child => child with { Enabled = false }).ToArray()
-                    : [], invoke, keepChecksOpen, refresh);
+                    : [], invoke, scope, keepChecksOpen, refresh);
                 continue;
             }
             var item = new MenuItem();
+            MenuAnchors.Item(item, action.Id);
             ToolTipService.SetShowOnDisabled(item, true);
             void Apply(SidebarAction? choice)
             {
@@ -805,6 +829,7 @@ public partial class SidebarView : UserControl
                 if (choice is null)
                     return;
                 SymbolText.SetMenuHeader(item, choice.Label);
+                item.InputGestureText = choice.Shortcut;
                 item.IsEnabled = choice.Enabled;
                 item.IsCheckable = choice.Checked.HasValue;
                 item.IsChecked = choice.Checked.GetValueOrDefault();
@@ -930,7 +955,7 @@ public partial class SidebarView : UserControl
                     InvokeBulk(action);
                 else
                     InvokeAction(action, []);
-            });
+            }, selected.Count > 0 ? "sidebar.bulk" : "sidebar.notice");
 
     private void OnClearSelection(object sender, RoutedEventArgs e)
     {
@@ -947,10 +972,12 @@ public partial class SidebarView : UserControl
     }
 
     private void OnGroup(object sender, RoutedEventArgs e) =>
-        ShowMenu(GroupButton, () => grouping.Items, choice => InvokeAction(choice, []), keepChecksOpen: true);
+        ShowMenu(GroupButton, () => grouping.Items, choice => InvokeAction(choice, []),
+            grouping.Scope, heading: grouping.Heading);
 
     private void OnOrder(object sender, RoutedEventArgs e) =>
-        ShowMenu(OrderButton, () => ordering.Items, choice => InvokeAction(choice, []), keepChecksOpen: true);
+        ShowMenu(OrderButton, () => ordering.Items, choice => InvokeAction(choice, []),
+            ordering.Scope, heading: ordering.Heading, minWidth: 290);
 
     private void OnRowActions(object sender, RoutedEventArgs e)
     {

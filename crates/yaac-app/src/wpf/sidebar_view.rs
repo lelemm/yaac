@@ -3,6 +3,7 @@ use yaac_core::attention::Mark;
 use yaac_core::bulk::{self, BulkKind, Click};
 use yaac_core::moving::{self, Drop};
 use yaac_core::sidebar::{Order, RowRight, Section, SectionKind};
+use yaac_core::sidebar_menus;
 use yaac_core::thread_menu::{self, MenuAction};
 use yaac_protocol::TargetId;
 
@@ -298,6 +299,8 @@ fn usage(app: &YaacApp, now: i64) -> Vec<Value> {
 pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> Value {
     let grouping = app.ui.grouping;
     let ordering = app.ui.ordering;
+    let running_only = yaac_core::commands::Cmd::RunningOnly;
+
     let state = &app.client.state;
     let now = app.now();
     let find = hub_find(app);
@@ -450,6 +453,9 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
         "searchEmpty": find.is_some_and(|f| f.results.is_empty() && !f.loading && f.error.is_none()),
         "searchMore": find.filter(|f| f.cursor.is_some() && !f.loading).map(|_| action("search.more", "More results", true)),
         "newThread": action("new", "New", !state.targets.is_empty()),
+        "groupMenu": sidebar_menus::group_menu(&grouping),
+        "orderMenu": sidebar_menus::order_menu(&ordering, &app.ui.bindings.label(running_only)),
+        // Android still reads the action arrays.
         "grouping": [
             check("group.machine", "Group by machine", grouping.machine),
             check("group.project", "Group by project", grouping.project),
@@ -536,49 +542,12 @@ pub(super) fn command(
         _ => {}
     }
     let id = string(p, "action");
-    let grouping = &mut app.ui.grouping;
-    let ordering = &mut app.ui.ordering;
+    if sidebar_menus::apply_group(&mut app.ui.grouping, id)
+        || sidebar_menus::apply_order(&mut app.ui.ordering, id)
+    {
+        return Ok(());
+    }
     let action = match id {
-        "group.machine" => {
-            grouping.machine = !grouping.machine;
-            None
-        }
-        "group.project" => {
-            grouping.project = !grouping.project;
-            None
-        }
-        "group.worktree" => {
-            grouping.worktree = !grouping.worktree;
-            None
-        }
-        "group.dismissed" => {
-            grouping.show_dismissed = !grouping.show_dismissed;
-            None
-        }
-        "order.last" => {
-            ordering.order = Order::LastMessage;
-            None
-        }
-        "order.az" => {
-            ordering.order = Order::AToZ;
-            None
-        }
-        "order.za" => {
-            ordering.order = Order::ZToA;
-            None
-        }
-        "order.unseen" => {
-            ordering.unseen_first = !ordering.unseen_first;
-            None
-        }
-        "order.needs" => {
-            ordering.needs_first = !ordering.needs_first;
-            None
-        }
-        "order.running" => {
-            ordering.running_only = !ordering.running_only;
-            None
-        }
         "bulk.archive" => Some(Action::OpenBulkArchive(selection(app, p))),
         "bulk.mute" => Some(Action::OpenBulkMute(selection(app, p))),
         "bulk.unmute" => Some(Action::UnmuteMany(selection(app, p))),

@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Threading;
@@ -29,6 +30,7 @@ public partial class SidebarView
         _ when element == GroupButton => "sidebar.search.group",
         _ when element == SettingsButton => "sidebar.footer.settings",
         _ when element == StatusButton => "sidebar.footer.status",
+        _ when element == SelectionContent && selected.Count > 0 => "sidebar.bulk",
         _ => null,
     };
 
@@ -119,6 +121,7 @@ public partial class SidebarView
     private void OnBarOverflow(object sender, RoutedEventArgs e)
     {
         var menu = new FlatMenu(BarOverflow);
+        MenuAnchors.Surface(menu, "sidebar.overflow");
         foreach (var entry in overflow)
         {
             var item = new MenuItem { Header = entry.Label, InputGestureText = entry.Shortcut, IsEnabled = entry.Button.IsEnabled };
@@ -202,6 +205,7 @@ public partial class SidebarView
     {
         if (sender is not Button anchor) return;
         var menu = new FlatMenu(anchor);
+        MenuAnchors.Surface(menu, "sidebar.usage");
         var lines = new StackPanel { Margin = new Thickness(12, 4, 12, 8), MaxWidth = 440 };
         string counts = statusData.Text("counts");
         if (counts.Length > 0 && !counts.Contains('↓')) counts += " ↓0";
@@ -210,7 +214,9 @@ public partial class SidebarView
         sync.Margin = new Thickness(8, 0, 0, 0);
         DockPanel.SetDock(sync, Dock.Right);
         hub.Children.Add(sync);
-        hub.Children.Add(ChromeCaption(statusData.Text("detail").Split(" · ", 2)[0]));
+        var hubName = ChromeCaption(statusData.Text("detail").Split(" · ", 2)[0]);
+        AutomationProperties.SetAutomationId(hubName, "live.menu.header.sidebar.usage.hub");
+        hub.Children.Add(hubName);
         lines.Children.Add(hub);
         foreach (var target in statusData.Get("targets").Items())
             lines.Children.Add(ChromeCaption(target.GetString() ?? ""));
@@ -225,6 +231,7 @@ public partial class SidebarView
         if (statusData.Get("outdated") is { ValueKind: JsonValueKind.Number } outdated && outdated.GetInt32() > 0)
         {
             var update = new MenuItem { Header = $"{outdated.GetInt32()} to update" };
+            MenuAnchors.Item(update, "settings.page.About");
             update.Click += (_, _) =>
             {
                 Command?.Invoke("settings.page", new { id = "About" });
@@ -232,13 +239,14 @@ public partial class SidebarView
             menu.Items.Add(update);
         }
         if (hubs.ValueKind == JsonValueKind.Object)
-            AddLink("Switch hub", CreateHubMenu);
+            AddLink("hubs.switch", "Switch hub", CreateHubMenu);
         if (ScenesMenu is { } scenes)
-            AddLink("Play the story", scenes);
+            AddLink("shell.story", "Play the story", scenes);
 
-        void AddLink(string label, Func<FrameworkElement, FlatMenu?> destination)
+        void AddLink(string id, string label, Func<FrameworkElement, FlatMenu?> destination)
         {
             var link = new MenuItem { Header = label };
+            MenuAnchors.Item(link, id);
             link.Click += (_, _) =>
             {
                 menu.Close();
