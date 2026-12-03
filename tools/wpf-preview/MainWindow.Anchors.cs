@@ -38,19 +38,15 @@ public partial class MainWindow
                 if (!element.IsVisible) return;
                 string? id = element switch
                 {
-                    _ when element == SidebarPane || element == SidebarRail => "shell.sidebar",
                     _ when element == ThreadTitle => "thread.title",
                     _ when element == ThreadLocation => "thread.subtitle",
                     _ when element == TranscriptPane => "thread.transcript",
                     _ when element == ComposerPane => "composer",
                     _ when element == ComposerPane.ControlActions => "composer.controls",
-                    _ when element == AgentsPane.Docked => "agents.dock",
                     ModalSurface modal => AutomationProperties.GetAutomationId(modal),
-                    ListBoxItem { Content: SidebarItem { Kind: SidebarItemKind.Row } row } => "sidebar.row." + row.Id,
-                    ListBoxItem { Content: AgentsEntry { RowId.Length: > 0 } row } => "agents.row." + row.RowId,
                     TranscriptRowView { DataContext: TranscriptRow row } => "transcript.row." + row.CaptureId,
                     MenuItem { Tag: string action } => "menu.item." + action,
-                    _ => null
+                    _ => SideCaptureAnchorId(element)
                 };
                 var automation = AutomationProperties.GetAutomationId(element);
                 if (automation.StartsWith("live.", StringComparison.Ordinal)) id = automation[5..];

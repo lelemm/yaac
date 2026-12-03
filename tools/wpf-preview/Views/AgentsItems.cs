@@ -9,7 +9,6 @@ namespace Yaac.WpfPreview.Views;
 
 public sealed class AgentsTemplates : DataTemplateSelector
 {
-    public DataTemplate? Row { get; set; }
     public DataTemplate? DockRow { get; set; }
     public DataTemplate? PillRow { get; set; }
     public DataTemplate? PillLabel { get; set; }
@@ -22,8 +21,7 @@ public sealed class AgentsTemplates : DataTemplateSelector
 
     public override DataTemplate? SelectTemplate(object item, DependencyObject container) => (item as AgentsEntry)?.Kind switch
     {
-        "cardRow" => Row,
-        "dockRow" => DockRow,
+        "cardRow" or "dockRow" => DockRow,
         "pillRow" => PillRow,
         "pillLabel" => PillLabel,
         "rule" => Rule,
@@ -43,6 +41,8 @@ internal sealed class AgentsEntry(string kind) : INotifyPropertyChanged
     private bool _menuOpen;
 
     public string Kind { get; } = kind;
+    public string ExpansionStatus => Expanded ? "Expanded" : "Collapsed";
+    public string FoldLabel => Expanded ? "Show fewer" : $"Show {Data.Title} agents";
     public string CommandId { get; set; } = "";
     public string RowId { get; set; } = "";
     public string GroupId { get; set; } = "";
@@ -59,6 +59,7 @@ internal sealed class AgentsEntry(string kind) : INotifyPropertyChanged
                 return;
             _data = value;
             PropertyChanged?.Invoke(this, new(nameof(Data)));
+            if (Kind == "fold") PropertyChanged?.Invoke(this, new(nameof(FoldLabel)));
         }
     }
 
@@ -71,6 +72,8 @@ internal sealed class AgentsEntry(string kind) : INotifyPropertyChanged
                 return;
             _expanded = value;
             PropertyChanged?.Invoke(this, new(nameof(Expanded)));
+            PropertyChanged?.Invoke(this, new(nameof(ExpansionStatus)));
+            PropertyChanged?.Invoke(this, new(nameof(FoldLabel)));
         }
     }
 
@@ -93,6 +96,7 @@ internal sealed record AgentsData
     public string Tooltip { get; init; } = "";
     public string LastAction { get; init; } = "";
     public string Metadata { get; init; } = "";
+    public string Provider { get; init; } = "";
     public string Model { get; init; } = "";
     public string Target { get; init; } = "";
     public int Workers { get; init; }
@@ -113,7 +117,9 @@ internal sealed record AgentsData
     public bool HasSpeed => Fast || Ultrafast;
     public bool ReadOnly { get; init; }
     public string Branch { get; init; } = "";
-    public string Changes { get; init; } = "";
+    public string Added { get; init; } = "";
+    public string Modified { get; init; } = "";
+    public string Deleted { get; init; } = "";
     public string Ahead { get; init; } = "";
     public string Behind { get; init; } = "";
     public PullRequestBadgeState? Badge { get; init; }
@@ -130,7 +136,7 @@ internal sealed record AgentsData
     public bool HasMetadata => Metadata.Length > 0;
     public bool HasAge => Age.Length > 0;
     public bool HasActivity => Activity.Length > 0;
-    public bool HasGit => Branch.Length + Changes.Length + Ahead.Length + Behind.Length > 0;
+    public bool Failed => MarkIcon == "failed";
 }
 
 internal sealed record AgentsGroup(string Id, string Label, string Glyph, int? Count,
@@ -175,8 +181,8 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
         label = row.StringField("markLabel", label);
         var (flow, transfer) = row.StringField("flow") switch
         {
-            "sending" => ("↑", "sending"),
-            "receiving" => ("↓", "receiving"),
+            "sending" => ("mesh-out", "sending"),
+            "receiving" => ("mesh-in", "receiving"),
             _ => ("", "")
         };
 
@@ -194,7 +200,7 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Tooltip = Joined("\n", title, info, row.StringField("markTip"), metadata, row.StringField("activity", last)),
             LastAction = last,
             Metadata = metadata,
-            Model = row.StringField("model"), Target = row.StringField("target"), Workers = row.Number("workers"),
+            Provider = provider, Model = row.StringField("model"), Target = row.StringField("target"), Workers = row.Number("workers"),
             Activity = row.StringField("activity"),
             Age = row.StringField("age"),
             Running = row.StringField("mark") == "running",
@@ -221,7 +227,9 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             ReadOnly = readOnly,
             Flow = flow,
             Branch = git.StringField("branch"),
-            Changes = git.CountText("changes"),
+            Added = WithArrow(git.CountText("added"), '+').TrimStart(),
+            Modified = WithArrow(git.CountText("modified"), '~'),
+            Deleted = WithArrow(git.CountText("deleted"), '−'),
             Ahead = WithArrow(git.CountText("ahead"), '↑'),
             Behind = WithArrow(git.CountText("behind"), '↓'),
             Badge = PullRequestBadgeState.Read(row.Field("badge"))
@@ -236,7 +244,7 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
     {
         if (text == "")
             return "";
-        return text.StartsWith(arrow) ? $"  {text}" : $"  {arrow}{text}";
+        return text.StartsWith(arrow) ? $" {text}" : $" {arrow}{text}";
     }
 
     private static readonly Dictionary<string, Geometry> Logos = new(StringComparer.Ordinal);

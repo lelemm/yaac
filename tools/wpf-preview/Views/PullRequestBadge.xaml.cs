@@ -58,12 +58,6 @@ public partial class PullRequestBadge : UserControl
         nameof(ThreadId), typeof(string), typeof(PullRequestBadge),
         new PropertyMetadata("", (d, _) => ((PullRequestBadge)d).CloseFlyouts()));
 
-    private static readonly DoubleCollection Dashes = new([3, 2]);
-    private static readonly DoubleCollection Dots = new([1, 1.5]);
-    private static readonly Geometry MergeMark = Geometry.Parse("M2,1 V7 M6,1 V2 Q6,4 2,5 M2,1 L1,2 M2,1 L3,2");
-    private static readonly Geometry FailingMark = Geometry.Parse("M1,1 L7,7 M1,7 L7,1");
-    private static readonly Geometry PendingMark = new EllipseGeometry(new Point(4, 4), 3, 3);
-
     private readonly DispatcherTimer closeTimer = new() { Interval = TimeSpan.FromMilliseconds(180) };
     private ContextMenu? menu;
 
@@ -143,23 +137,19 @@ public partial class PullRequestBadge : UserControl
         Number.Text = badge.Number.ToString(System.Globalization.CultureInfo.InvariantCulture);
         Number.SetResourceReference(TextBlock.ForegroundProperty, muted ? "YaacMuted" : "YaacText");
         Number.TextDecorations = badge.Hint == "closed" ? TextDecorations.Strikethrough : null;
-        Outline.StrokeDashArray = badge.Hint == "draft" ? Dashes : null;
-        Outline.SetResourceReference(System.Windows.Shapes.Shape.StrokeProperty,
-            badge.Hint == "draft" ? "YaacMuted" : "YaacRule");
-        Mark.Data = badge.Hint == "merged" ? MergeMark : badge.Checks switch
+        Mark.Symbol = badge.Hint == "merged" ? "pull-request" : badge.Checks switch
         {
-            "failing" => FailingMark,
-            "pending" => PendingMark,
-            _ => null,
+            "failing" => "failed",
+            "pending" => "waiting",
+            _ => "",
         };
-        Mark.StrokeDashArray = ReferenceEquals(Mark.Data, PendingMark) ? Dots : null;
-        Mark.Visibility = Mark.Data is null ? Visibility.Collapsed : Visibility.Visible;
+        Mark.Visibility = Mark.Symbol.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
         Primary.ToolTip = badge.Detail.Tip();
         Primary.IsEnabled = badge.Enabled;
         AutomationProperties.SetName(Primary, $"Open pull request #{Number.Text}");
         AutomationProperties.SetHelpText(Primary, badge.Detail);
 
-        More.Visibility = MoreRule.Visibility = badge.More == "" ? Visibility.Collapsed : Visibility.Visible;
+        More.Visibility = badge.More == "" ? Visibility.Collapsed : Visibility.Visible;
         More.Content = badge.More;
         AutomationProperties.SetName(More, $"Other pull requests from this branch ({badge.Others.Count})");
     }
@@ -242,7 +232,7 @@ public partial class PullRequestBadge : UserControl
         e.Handled = true;
     }
 
-    private void OpenOthers()
+    internal void OpenOthers()
     {
         if (Others.IsOpen || Badge is not { Others.Count: > 0 } badge || menu?.IsOpen == true)
             return;

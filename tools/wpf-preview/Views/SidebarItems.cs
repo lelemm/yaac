@@ -1,6 +1,7 @@
 using System.ComponentModel;
 using System.Globalization;
 using System.Text.Json;
+using System.Windows;
 using System.Windows.Media;
 
 namespace Yaac.WpfPreview.Views;
@@ -184,7 +185,8 @@ internal sealed class SidebarItemState
         Detail = value.Text("detail");
         Selected = value.Flag("selected");
         Unseen = value.Flag("unseen");
-        UnreadDot = value.Flag("unreadDot");
+        UnreadDot = value.Get("unreadDot").ValueKind != JsonValueKind.False;
+        RowPadding = new Thickness(value.Flag("child") ? 28 : 12, 6, 12, 6);
         Muted = value.Flag("muted");
         ReadOnly = value.Flag("readOnly");
         Forked = value.Flag("forked");
@@ -238,6 +240,7 @@ internal sealed class SidebarItemState
     public bool Selected { get; }
     public bool Unseen { get; }
     public bool UnreadDot { get; }
+    public Thickness RowPadding { get; } = new(12, 6, 12, 6);
     public bool Muted { get; }
     public bool ReadOnly { get; }
     public bool Forked { get; }

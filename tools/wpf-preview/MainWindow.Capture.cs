@@ -27,6 +27,10 @@ public partial class MainWindow
         bool sidePane = scene.StartsWith("term-") || scene.StartsWith("pane-") && !scene.StartsWith("pane-docked");
         Width = MinWidth = sidePane || scene == "21" ? 960 : 1280;
         Height = MinHeight = sidePane ? 587 : scene == "21" ? 720 : 800;
+        // The card lives in a native Popup. Keep its right edge on the capture monitor,
+        // including when the logical screenshot is wider than the physical work area.
+        if (scene is "28" or "61" or "131")
+            Left = Math.Min(Left, SystemParameters.WorkArea.Right - Width);
         ((FrameworkElement)Content).Width = Width;
         ((FrameworkElement)Content).Height = Height;
         ShowActivated = false;
@@ -43,6 +47,7 @@ public partial class MainWindow
             await Task.Delay(600);
             var root = (FrameworkElement)Content;
             root.UpdateLayout();
+            await PrepareSideCaptureScene();
             if (captureScene is "28" or "131")
                 AgentsPane.OpenCardForCapture();
             if (captureMenu is not null) ComposerPane.OpenMenuForCapture(captureMenu);

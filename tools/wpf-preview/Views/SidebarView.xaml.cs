@@ -13,14 +13,13 @@ namespace Yaac.WpfPreview.Views;
 public partial class SidebarView : UserControl
 {
     private const string DragFormat = "Yaac.WpfPreview.SidebarThreads";
-    private const double HeaderHeight = 26;
+    private static double HeaderHeight => InteractionSurface.Metric("row.one");
     private readonly ObservableCollection<SidebarItem> items = [];
     private readonly Dictionary<(SidebarItemKind, string), SidebarItem> models = [];
     private readonly HashSet<SidebarItem> selected = [];
     private readonly SidebarActions grouping = new();
     private readonly SidebarActions ordering = new();
     private readonly SidebarActions bulk = new();
-    private readonly SidebarActions footer = new();
     private readonly SidebarActions notice = new();
     private readonly SidebarItem searchError = new(SidebarItemKind.Status, "searchError");
     private readonly SidebarItem searchStatus = new(SidebarItemKind.Status, "searchStatus");
@@ -83,27 +82,16 @@ public partial class SidebarView : UserControl
     internal bool SearchHasText => SearchBox.Text.Length > 0;
 
     private JsonElement hubs;
+    internal ContextMenu? ScenesMenu { get; set; }
 
-    /// <summary>The desktop's saved hubs (shell.hubs, P412): the badge left of the mark, only
-    /// with more than one hub saved, and its drop-down.</summary>
-    internal void RenderHubs(JsonElement view)
-    {
+    internal void RenderHubs(JsonElement view) =>
         hubs = view.ValueKind == JsonValueKind.Object ? view.Clone() : default;
-        var badge = hubs.Text("badge");
-        HubBadge.Visibility = VisibilityOf(badge.Length > 0);
-        HubBadge.Content = badge;
-        HubBadge.FontSize = badge.Length > 1 ? 9.5 : 11;
-        var current = hubs.Get("list").Items().FirstOrDefault(h => h.Flag("selected"));
-        HubBadge.ToolTip = $"Hub: {current.Text("name")}. Switch hub";
-    }
 
-    private void OnHubBadge(object sender, RoutedEventArgs e)
+    private MenuItem? CreateHubMenu()
     {
         if (hubs.ValueKind != JsonValueKind.Object)
-            return;
-        var menu = new ContextMenu { PlacementTarget = HubBadge, Placement = PlacementMode.Bottom };
-        if (TryFindResource("YaacContextMenu") is Style menuStyle)
-            menu.Style = menuStyle;
+            return null;
+        var menu = new MenuItem { Header = "Switch hub" };
         var itemStyle = TryFindResource("YaacMenuItem") as Style;
         foreach (var hub in hubs.Get("list").Items())
         {
@@ -129,9 +117,7 @@ public partial class SidebarView : UserControl
             all.Style = itemStyle;
         all.Click += (_, _) => Command?.Invoke("hubs.open", new { });
         menu.Items.Add(all);
-        menu.Closed += (_, _) => HubBadge.ClearValue(ContextMenuProperty);
-        HubBadge.ContextMenu = menu;
-        menu.IsOpen = true;
+        return menu;
     }
 
     public void Render(JsonElement view)
@@ -145,18 +131,9 @@ public partial class SidebarView : UserControl
         SetButton(NewButton, newThread);
         grouping.Update(view.Get("grouping"));
         ordering.Update(view.Get("ordering"));
-        GroupButton.Visibility = VisibilityOf(SearchBox.IsEnabled && grouping.Items.Count > 0);
-        OrderButton.Visibility = VisibilityOf(SearchBox.IsEnabled && ordering.Items.Count > 0);
-
-        var footerData = view.Get("footer");
-        var footerLabel = footerData.Text("label");
-        bool footerChanged = footer.Update(footerData.Get("actions"));
-        if (footerChanged)
-            FooterActions.ItemsSource = Buttons(footer.Items);
-        FooterLabel.Text = footerLabel;
-        FooterLabel.ToolTip = footerData.Text("detail").Tip();
-        Usage.Render(view.Get("usage"));
-        SidebarFooter.Visibility = VisibilityOf(footerLabel.Length > 0 || footer.Items.Count > 0);
+        UpdateSearchActions();
+        UpdateBarOverflow();
+        RenderStatus(view.Get("footer"), view.Get("usage"));
 
         var noticeData = view.Get("notice");
         noticeLabel = noticeData.Text("label");
@@ -902,13 +879,15 @@ public partial class SidebarView : UserControl
         bool showNotice = !hasSelection && (noticeLabel.Length > 0 || notice.Items.Count > 0);
         SelectionBar.Visibility = VisibilityOf(hasSelection || showNotice);
         var actions = hasSelection ? bulk.Items : notice.Items;
-        var buttons = Buttons(actions).Where(action => action.Id != LocalClear.Id).ToArray();
+        var buttons = Buttons(actions).Where(action => action.Id != LocalClear.Id && !action.Id.EndsWith(".dismiss", StringComparison.Ordinal)).ToArray();
         var inline = buttons.Where(action => action.Children.Count == 0).Take(2).ToArray();
         if (SelectionActions.ItemsSource is not IEnumerable<SidebarAction> old || !old.SequenceEqual(inline))
             SelectionActions.ItemsSource = inline;
         SelectionLabel.Text = hasSelection ? $"{selected.Count} selected" : noticeLabel;
         SelectionLabel.ToolTip = hasSelection ? null : noticeDetail.Tip();
-        ClearSelection.Visibility = VisibilityOf(hasSelection);
+        ClearSelection.Visibility = VisibilityOf(hasSelection || showNotice);
+        ClearSelection.ToolTip = hasSelection ? "Clear selection (Esc)" : "Dismiss";
+        System.Windows.Automation.AutomationProperties.SetName(ClearSelection, hasSelection ? "Clear selection" : "Dismiss");
         MoreBulkActions.Visibility = VisibilityOf(buttons.Length > inline.Length);
     }
 
@@ -916,9 +895,7 @@ public partial class SidebarView : UserControl
     {
         if (sender is not Button { DataContext: SidebarAction action } button)
             return;
-        if (Ancestor<ItemsControl>(VisualTreeHelper.GetParent(button)) == FooterActions)
-            InvokeAction(action, []);
-        else if (selected.Count > 0)
+        if (selected.Count > 0)
             InvokeBulk(action);
         else
             InvokeAction(action, []);
@@ -936,7 +913,9 @@ public partial class SidebarView : UserControl
 
     private void OnClearSelection(object sender, RoutedEventArgs e)
     {
-        ClearLocalSelection();
+        if (selected.Count > 0) ClearLocalSelection();
+        else if (notice.Items.FirstOrDefault(a => a.Id.EndsWith(".dismiss", StringComparison.Ordinal)) is { } dismiss)
+            InvokeAction(dismiss, []);
         Threads.Focus();
     }
 
@@ -990,6 +969,7 @@ public partial class SidebarView : UserControl
 
     private void OnSearchChanged(object sender, TextChangedEventArgs e)
     {
+        UpdateSearchActions();
         if (syncingSearch || Command is null)
             return;
         string text = ((TextBox)sender).Text;

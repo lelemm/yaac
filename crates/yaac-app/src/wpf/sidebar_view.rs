@@ -118,6 +118,35 @@ fn wpf_archive_confirmation_sends_every_selected_thread() {
 
 #[cfg(test)]
 #[test]
+fn wpf_sidebar_reports_partial_archive_and_dismisses_it() {
+    let ctx = egui::Context::default();
+    let mut app = crate::app::tests::demo_app(&ctx);
+    app.client.bulk_report = bulk::archive_report(&[
+        ("Offline thread".into(), bulk::Outcome::Failed("Target is offline".into())),
+        ("Stale thread".into(), bulk::Outcome::Uncertain),
+    ]);
+    let map = AttentionMap::compute(&app.client.state);
+    assert_eq!(view(&app, &map, 0)["notice"]["actions"][0]["id"], "bulk.dismiss");
+    assert!(view(&app, &map, 0)["notice"]["detail"].as_str().unwrap().contains("Target is offline"));
+
+    command(&mut app, &ctx, "sidebar.action", &json!({ "action": "bulk.dismiss" })).unwrap();
+    assert!(view(&app, &map, 0)["notice"].is_null());
+}
+
+#[cfg(test)]
+#[test]
+fn wpf_sidebar_move_selection_opens_the_shared_chooser() {
+    let ctx = egui::Context::default();
+    let mut app = crate::app::tests::demo_app(&ctx);
+    let key = yaac_core::demo::threads::billing();
+    app.client.state.threads.get_mut(&key).unwrap().summary.spawned_by = None;
+    command(&mut app, &ctx, "sidebar.action",
+        &json!({ "action": "bulk.move", "ids": [key.address()] })).unwrap();
+    assert_eq!(app.ui.move_dialog.unwrap().keys, vec![key]);
+}
+
+#[cfg(test)]
+#[test]
 fn wpf_project_header_turns_discovery_off_and_on_again() {
     use yaac_core::projects::{DISABLE_DISCOVERY, RESUME_DISCOVERY};
     let ctx = egui::Context::default();
@@ -249,7 +278,7 @@ fn usage(app: &YaacApp, now: i64) -> Vec<Value> {
         let logo = crate::logos::for_kind(group.kind.as_str());
         let hex = |c: egui::Color32| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b());
         let bars: Vec<_> = group.bars.iter().map(|bar| json!({
-            "label": bar.label, "text": bar.text, "near": bar.near,
+            "label": bar.label, "text": bar.text, "near": bar.near, "percent": bar.percent,
             "segments": bar.segments.map(|segment| match segment {
                 Segment::Full => 1.0,
                 Segment::Partial => 0.45,
@@ -309,7 +338,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
                 actions.push(action("section.discovery", label, true));
             }
             json!({
-                "label": h.left, "count": s.count, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| s),
+                "label": h.left, "count": s.count, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| if h.retry { "offline" } else { s.as_str() }),
                 "tone": h.connection.as_ref().map(|(mark, _)| tone(*mark)), "temporary": h.temporary,
                 "olderDaemon": h.older_daemon, "toggle": toggle, "primary": retry, "actions": actions,
             })
@@ -344,6 +373,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
                 "title": r.title, "right": right, "status": display.mark.word(),
                 "tone": tone(display.mark), "detail": detail(state, &r.key, &display),
                 "selected": r.selected, "unseen": display.unseen, "readOnly": display.read_only,
+                "child": state.summary(&r.key).is_some_and(|s| s.spawned_by.is_some()),
                 "muted": r.muted, "fast": display.fast, "ultrafast": display.ultrafast, "draggable": moving::can_drag(grouping) && moving::blocked(state, &r.key).is_none(),
                 "actions": menu(app, &r.key), "line2": line2, "badge": badge,
                 "providerName": provider.map(|p| &p.display_name),
@@ -366,16 +396,20 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             .map(|s| group(s, true)).collect::<Vec<_>>()
     });
     let footer = sidebar::hub_footer(state);
-    let down = if footer.down > 0 {
-        format!("   ↓ {}", footer.down)
+    let counts = if footer.down > 0 {
+        format!("↑{} ↓{}", footer.up, footer.down)
     } else {
-        String::new()
+        format!("↑{}", footer.up)
     };
-    let footer_label = if footer.reachable {
-        format!("⌁   ↑ {}{down}", footer.up)
-    } else {
-        "Hub offline".to_owned()
-    };
+    let hub = if footer.reachable { "Hub running" } else { "Hub offline" };
+    let targets: Vec<_> = state.targets.iter().map(|target| {
+        let status = if !target.entry.enabled {
+            target.off_detail().unwrap_or("off")
+        } else {
+            target.entry.state.status.as_str()
+        };
+        format!("{} · {status}", target.entry.name)
+    }).collect();
     let bulk = [
         ("bulk.archive", "Archive…", BulkKind::Archive),
         ("bulk.mute", "Mute…", BulkKind::Mute),
@@ -387,10 +421,24 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             picked.is_empty() || !bulk::plan(state, &picked, kind, now).eligible.is_empty();
         action(id, label, enabled)
     })
+    .chain(std::iter::once(action("bulk.move", "Move selected…", true)))
     .collect::<Vec<_>>();
     json!({
         "search": app.ui.search, "searchEnabled": search_enabled(app), "sections": groups, "selectionReset": selection_epoch.to_string(),
         "railSections": rail_groups,
+        "capture": app.demo.as_ref().map(|_| json!({
+            "selection": picked.iter().map(ThreadKey::address).collect::<Vec<_>>(),
+            "railHover": app.ui.strip_hover_key.as_ref().map(|(key, _)| key.address()),
+            "rowMenu": match &app.ui.menu {
+                Some(crate::app::Menu::Context(key) | crate::app::Menu::Selection(key)) => Some(key.address()),
+                _ => None,
+            },
+            "headerMenu": match &app.ui.menu {
+                Some(crate::app::Menu::Header(id)) => Some(id.as_str()),
+                _ => None,
+            },
+            "orderMenu": matches!(&app.ui.menu, Some(crate::app::Menu::Ordering)),
+        })),
         "searchResults": find.is_some(), "searchRows": find.map(|f| search_rows(app, map, f)),
         "searchStatus": find.map(|f| {
             if f.loading && f.results.is_empty() { "Searching…".to_owned() } else { format!("{} found", f.total) }
@@ -414,10 +462,15 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             check("order.running", "Show only running", ordering.running_only),
         ],
         "bulkActions": bulk, "usage": usage(app, now),
-        "footer": { "label": footer_label, "detail": format!("{} connected · {} offline", footer.up, footer.down) },
-        "notice": app.client.move_notice.as_ref().map(|n| json!({
+        "footer": { "reachable": footer.reachable, "counts": counts, "targets": targets,
+            "detail": format!("{hub} · {} connected · {} offline", footer.up, footer.down),
+            "outdated": yaac_core::components::outdated(state, crate::BUILD) },
+        "notice": app.client.bulk_report.as_ref().map(|report| json!({
+            "label": report.text, "detail": report.detail.join("\n"),
+            "actions": [action("bulk.dismiss", "Dismiss", true)],
+        })).or_else(|| app.client.move_notice.as_ref().map(|n| json!({
             "label": n.text, "actions": [action("move.undo", "Undo", true), action("move.dismiss", "Dismiss", true)],
-        })),
+        }))),
     })
 }
 
@@ -526,6 +579,11 @@ pub(super) fn command(
         "bulk.archive" => Some(Action::OpenBulkArchive(selection(app, p))),
         "bulk.mute" => Some(Action::OpenBulkMute(selection(app, p))),
         "bulk.unmute" => Some(Action::UnmuteMany(selection(app, p))),
+        "bulk.move" => Some(Action::OpenMove(selection(app, p), None)),
+        "bulk.dismiss" => {
+            app.client.bulk_report = None;
+            None
+        }
         "move.undo" => Some(Action::UndoMove),
         "move.dismiss" => Some(Action::DismissMoveNotice),
         s if s.starts_with("target.retry:") => {
