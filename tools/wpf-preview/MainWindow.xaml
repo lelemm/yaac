@@ -200,7 +200,7 @@
             <preview:RunningSpinner x:Name="ThreadSpinner" Width="16" Height="16" Visibility="Collapsed" />
           </Grid>
           <TextBlock x:Name="ThreadTitle" VerticalAlignment="Center"
-                     FontSize="{DynamicResource Design.type.title.size}" LineHeight="{DynamicResource Design.type.title.line}" LineStackingStrategy="BlockLineHeight" FontWeight="Bold" TextTrimming="CharacterEllipsis" />
+                     FontSize="{DynamicResource Design.type.title.size}" FontWeight="Bold" TextTrimming="CharacterEllipsis" />
         </DockPanel>
         <Grid Grid.Row="1" x:Name="ThreadColumns" SizeChanged="ChatRegionSizeChanged">
           <Grid.ColumnDefinitions>
