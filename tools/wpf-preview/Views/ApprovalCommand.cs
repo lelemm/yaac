@@ -1,5 +1,4 @@
 using System.Windows;
-using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Media;
 
@@ -25,17 +24,12 @@ internal sealed class ApprovalCommand : Border
         text.Foreground = TranscriptColors.Text;
         text.SetTypography("mono");
 
-        var actions = new StackPanel
-        {
-            Orientation = Orientation.Horizontal,
-            HorizontalAlignment = HorizontalAlignment.Right,
-        };
+        var copy = TranscriptText.CopyButton(() => Command, "Copy command");
         var disclosure = TranscriptText.SmallButton("Show full command");
-        actions.Children.Add(disclosure);
-        actions.Children.Add(TranscriptText.CopyButton(() => Command, "Copy command"));
-        preview = new CommandPreview(text, actions, disclosure, () => state.Expanded.GetValueOrDefault(key));
+        preview = new CommandPreview(text, copy, disclosure, () => state.Expanded.GetValueOrDefault(key));
         preview.Children.Add(text);
-        preview.Children.Add(actions);
+        preview.Children.Add(copy);
+        preview.Children.Add(disclosure);
         disclosure.Click += (_, _) =>
         {
             state.Expanded[key] = !state.Expanded.GetValueOrDefault(key);
@@ -52,31 +46,42 @@ internal sealed class ApprovalCommand : Border
         text.Show(value, "commandPreview");
     }
 
-    private sealed class CommandPreview(TranscriptText text, StackPanel actions, Button disclosure, Func<bool> expanded)
+    private sealed class CommandPreview(TranscriptText text, Button copy, Button disclosure, Func<bool> expanded)
         : Panel
     {
         private double textHeight;
 
         protected override Size MeasureOverride(Size available)
         {
-            text.Measure(new Size(available.Width, double.PositiveInfinity));
+            copy.Measure(available);
+            var copyReserve = copy.DesiredSize.Width + InteractionSurface.Metric("space.s");
+            text.Measure(new Size(Math.Max(0, available.Width - copyReserve), double.PositiveInfinity));
             var open = expanded();
             var lineHeight = InteractionSurface.Metric("type.mono.line");
             var lines = (int)Math.Round(text.DesiredSize.Height / lineHeight);
             textHeight = open ? text.DesiredSize.Height : Math.Min(3 * lineHeight, text.DesiredSize.Height);
             disclosure.Visibility = lines > 3 ? Visibility.Visible : Visibility.Collapsed;
             disclosure.Content = open ? "Hide command" : $"Show all {lines} lines";
-            actions.Measure(available);
-            return new Size(Math.Max(text.DesiredSize.Width, actions.DesiredSize.Width), textHeight + actions.DesiredSize.Height);
+            disclosure.Measure(available);
+            return new Size(Math.Max(text.DesiredSize.Width + copyReserve, disclosure.DesiredSize.Width),
+                Math.Max(lineHeight, textHeight) + disclosure.DesiredSize.Height);
         }
 
         protected override Size ArrangeOverride(Size finalSize)
         {
-            text.Arrange(new Rect(0, 0, finalSize.Width, text.DesiredSize.Height));
+            var lineHeight = InteractionSurface.Metric("type.mono.line");
+            var copyWidth = copy.DesiredSize.Width;
+            var copyHeight = copy.DesiredSize.Height;
+            var textWidth = Math.Max(0, finalSize.Width - copyWidth - InteractionSurface.Metric("space.s"));
+            text.Arrange(new Rect(0, 0, textWidth, text.DesiredSize.Height));
             text.Clip = text.DesiredSize.Height > textHeight
-                ? new RectangleGeometry(new Rect(0, 0, finalSize.Width, textHeight))
+                ? new RectangleGeometry(new Rect(0, 0, textWidth, textHeight))
                 : null;
-            actions.Arrange(new Rect(0, textHeight, finalSize.Width, actions.DesiredSize.Height));
+            // Center the small button on the first line, using two DIP of the plate's padding.
+            copy.Arrange(new Rect(finalSize.Width - copyWidth, (lineHeight - copyHeight) / 2, copyWidth, copyHeight));
+            var disclosureSize = disclosure.DesiredSize;
+            disclosure.Arrange(new Rect(new Point(finalSize.Width - disclosureSize.Width, Math.Max(lineHeight, textHeight)),
+                disclosureSize));
             return finalSize;
         }
     }
