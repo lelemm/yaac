@@ -348,6 +348,18 @@
         "line": 20.0,
         "size": 14.0
       }
+    },
+    "usage": {
+      "barW": 24.0,
+      "glyph": 12.0,
+      "glyphGap": 4.0,
+      "itemGap": 8.0,
+      "pad": 4.0,
+      "segment": 4.0,
+      "segmentGap": 1.0,
+      "segments": 5,
+      "textFrom": 80,
+      "textGap": 6.0
     }
   }
 }

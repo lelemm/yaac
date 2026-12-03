@@ -39,7 +39,7 @@
              Background="Transparent" BorderThickness="0" Padding="0,10,28,16"
              ItemContainerStyle="{StaticResource TranscriptContainer}"
              ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-             ScrollViewer.VerticalScrollBarVisibility="Auto"
+             ScrollViewer.VerticalScrollBarVisibility="Visible"
              ScrollViewer.CanContentScroll="True"
              ScrollViewer.ScrollChanged="RowsScrolled"
              VirtualizingPanel.IsVirtualizing="True"

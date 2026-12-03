@@ -115,6 +115,8 @@ public partial class TranscriptView : UserControl
         ? FindAncestor<TranscriptRowView>(Keyboard.FocusedElement as DependencyObject)?.FocusedApproval
         : null;
 
+    internal ScrollBar? ScrollGutter => scroll?.Template.FindName("PART_VerticalScrollBar", scroll) as ScrollBar;
+
     public void SetChatGutter(double width)
     {
         // Reserve the activity hover padding outside the text column.
@@ -126,11 +128,11 @@ public partial class TranscriptView : UserControl
     private void ApplyChatPadding()
     {
         var rightPadding = chatGutter;
-        if (scroll?.Template.FindName("PART_VerticalScrollBar", scroll) is ScrollBar scrollbar)
+        if (ScrollGutter is { } scrollbar)
         {
             scrollbar.MaxWidth = chatGutter;
-            if (scroll.ComputedVerticalScrollBarVisibility == Visibility.Visible)
-                rightPadding -= Math.Min(scrollbar.Width, chatGutter);
+            scrollbar.Opacity = scroll!.ScrollableHeight > 0 ? 1 : 0;
+            rightPadding -= Math.Min(scrollbar.Width, chatGutter);
         }
         Rows.Padding = new Thickness(0, 0, rightPadding, InteractionSurface.Metric("space.panelInset"));
     }

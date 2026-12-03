@@ -63,6 +63,7 @@ public partial class MainWindow
                 {
                     FrameworkElement visual = element;
                     FrameworkElement hitArea = element is TranscriptActivity activity ? activity.LineHitArea : element;
+                    if (element == TranscriptPane && TranscriptPane.ScrollGutter is { } gutter) hitArea = gutter;
                     if (element is TranscriptRowView { DataContext: TranscriptRow { IsActivity: true } } &&
                         FindNamedElement<TranscriptActivity>(element, "") is { } leaf)
                         visual = hitArea = leaf.LineHitArea;
@@ -107,7 +108,9 @@ public partial class MainWindow
                         }
                         var hit = cell != null || !ReferenceEquals(hitArea, visual) || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
-                        anchors[id] = new CaptureAnchor(RectValues(rect), hit, text);
+                        // The title painter in both renderers reports its shaped text box.
+                        var visualBounds = element == ThreadTitle && text != null ? text : RectValues(rect);
+                        anchors[id] = new CaptureAnchor(visualBounds, hit, text);
                     }
                 }
             }
