@@ -1263,6 +1263,16 @@ fn wsl_update_rows(app: &YaacApp) -> Vec<Value> {
 }
 
 /// **Start the hub here again**, when the hub moved away from this PC and does not answer.
+fn confirmation_hub(app: &YaacApp) -> Value {
+    #[cfg(feature = "hub")]
+    if let Some(desk) = &app.desk_hubs
+        && let Some(saved) = desk.saved.hubs.get(desk.saved.selected)
+    {
+        return json!([saved.key(), app.client.state.hub.hub_id]);
+    }
+    json!(app.client.state.hub.hub_id)
+}
+
 fn reclaim_rows(app: &YaacApp) -> Vec<Value> {
     #[cfg(feature = "hub")]
     if let Some(line) = app.reclaim_line() {
@@ -1270,7 +1280,7 @@ fn reclaim_rows(app: &YaacApp) -> Vec<Value> {
             "actions": [with(action("hubs.reclaim", "Start the hub here again", true), json!({ "kind": "primary",
                 "confirm": { "title": "Start the hub on this computer again?",
                     "text": app.reclaim_confirm_text(),
-                    "ok": "Start here" } }))] })];
+                    "ok": "Start here", "hub": confirmation_hub(app) } }))] })];
     }
     let _ = app;
     Vec::new()
@@ -1295,7 +1305,7 @@ fn transfer_rows(app: &YaacApp) -> Vec<Value> {
         }
         let mut start = with(action("hub.transferStart", "Transfer hub…", view.can_start), json!({ "kind": "primary" }));
         if let Some((title, text)) = &view.confirm {
-            start["confirm"] = json!({ "title": title, "text": text, "ok": "Transfer" });
+            start["confirm"] = json!({ "title": title, "text": text, "ok": "Transfer", "hub": confirmation_hub(app), "target": view.picked });
         }
         row["actions"] = json!([start, action("hub.transferRefresh", "Refresh", app.client.state.hub.attached)]);
         let mut rows = vec![row];
@@ -1339,7 +1349,7 @@ fn hubs_page(app: &YaacApp) -> Value {
                 actions.push(args(with(action("hubs.reclaim", "Start the hub here again", true), json!({ "kind": "primary",
                     "confirm": { "title": "Start the hub on this computer again?",
                         "text": app.reclaim_confirm_text(),
-                        "ok": "Start here" } })), json!({ "index": h.index })));
+                        "ok": "Start here", "hub": confirmation_hub(app) } })), json!({ "index": h.index })));
             }
             if h.local {
                 // This PC: its hub is retired; the panel below says what that means (P435).
@@ -1347,7 +1357,7 @@ fn hubs_page(app: &YaacApp) -> Value {
             } else {
                 actions.push(args(with(action("hubs.remove", "Remove", h.removable), json!({
                     "detail": if h.selected { "Switch to another hub first." } else { "" },
-                    "confirm": { "title": format!("Remove {}?", h.name), "text": "This window forgets the hub. The hub itself, its threads and its targets are not touched.", "ok": "Remove" }
+                    "confirm": { "title": format!("Remove {}?", h.name), "text": "This window forgets the hub. The hub itself, its threads and its targets are not touched.", "ok": "Remove", "key": h.key }
                 })), json!({ "index": h.index })));
             }
             json!({ "id": format!("hub-{}", h.index), "label": if h.selected { format!("✓ {}", h.name) } else { h.name.clone() },
@@ -1522,7 +1532,15 @@ fn host_update_pc(app: &YaacApp) -> Option<String> {
 }
 
 fn host_update_section(app: &YaacApp) -> Option<Value> {
-    host_update_view(&host_update_pc(app)?, crate::BUILD, &app.client.state.hub)
+    let mut section = host_update_view(&host_update_pc(app)?, crate::BUILD, &app.client.state.hub)?;
+    if let Some(actions) = section["rows"][0]["actions"].as_array_mut() {
+        for action in actions {
+            if let Some(confirm) = action.get_mut("confirm") {
+                confirm["hub"] = confirmation_hub(app);
+            }
+        }
+    }
+    Some(section)
 }
 
 /// The same row on its own, for the shell (`shell.hub.pcUpdate`): a phone newer than the hub
@@ -1573,6 +1591,19 @@ fn host_update_view(pc: &str, own: &str, hub: &yaac_core::state::HubState) -> Op
     Some(section("pc", &format!("YAAC on {pc}"), vec![row]))
 }
 
+/// Check the choice again on the controller. Frames and clicks travel independently:
+/// an index can now refer to another saved hub or a selected transfer destination can change.
+fn offered_confirmation(node: &Value, id: &str, values: &Value) -> bool {
+    if node["id"] == id && node["enabled"] == true
+        && node["confirm"].is_object() && node["confirm"] == values["confirmed"]
+    {
+        return node["values"].as_object().is_none_or(|expected|
+            expected.iter().all(|(k, v)| values.get(k) == Some(v)));
+    }
+    ["actions", "rows", "sections", "children"].iter().any(|key|
+        node[*key].as_array().is_some_and(|items| items.iter().any(|item| offered_confirmation(item, id, values))))
+}
+
 pub(super) fn command(
     app: &mut YaacApp,
     settings_selection: &mut Option<TargetId>,
@@ -1586,6 +1617,11 @@ pub(super) fn command(
     let values = &p["values"];
     if id.starts_with("catalog.") {
         return crate::catalog_settings::wpf_command(app, id, values);
+    }
+    if matches!(id, "hubs.remove" | "hubs.reclaim" | "hub.transferStart" | "pc.update")
+        && !offered_confirmation(&view(app, settings_selection.as_ref()), id, values)
+    {
+        return Err("The confirmed action is no longer available for that hub or target.".into());
     }
     let action = match id {
         "first.start" if first_run::first_run(&app.client.state).can_start => Action::StartFirstThread,
@@ -2677,7 +2713,12 @@ mod tests {
         let rows = transfer(&app);
         let start = &rows.iter().find(|r| r["id"] == "transfer").unwrap()["actions"][0];
         assert_eq!((start["enabled"].as_bool(), start["confirm"]["ok"].as_str()), (Some(true), Some("Transfer")));
-        command(&mut app, &mut None, "settings.action", &json!({ "id": "hub.transferStart", "values": {} })).unwrap();
+        assert!(command(&mut app, &mut None, "settings.action", &json!({ "id": "hub.transferStart", "values": {} })).is_err());
+        let mut stale = start["confirm"].clone();
+        stale["target"] = json!("previous-target");
+        assert!(command(&mut app, &mut None, "settings.action", &json!({ "id": "hub.transferStart", "values": { "confirmed": stale } })).is_err());
+        assert!(app.client.state.hub.transfer.is_none());
+        command(&mut app, &mut None, "settings.action", &json!({ "id": "hub.transferStart", "values": { "confirmed": start["confirm"] } })).unwrap();
         assert_eq!(app.client.state.hub.transfer.as_ref().unwrap().phase, HubTransferPhase::Requesting);
         app.client.state.hub.transfer = Some(HubTransfer { op_id: None, target_id: TargetId::new("box"), phase: HubTransferPhase::Copying, done: Some(1), total: Some(4), message: None });
         let rows = transfer(&app);

@@ -36,6 +36,11 @@ Copy-Item target/release/yaac.exe dist/wpf-preview/yaac.exe
 Keep the entire output folder together. To test a native local provider, use an installer build
 or include the Windows YAAC daemon and its Node runtime as described in the install guide.
 
+Settings actions with a controller-provided confirmation open a card inside the window.
+Cancel, Esc and a change to the proposed hub or destination dismiss the card. Only the
+explicit confirmation dispatches the action. The controller checks the offered operation
+and its target again before applying it. Bare Enter cannot confirm Delete.
+
 ## Capture a desktop review scene
 
 Pass an ID from the Rust screenshot table to both the demo controller and the preview.
