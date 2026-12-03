@@ -118,6 +118,7 @@ public partial class MainWindow
         AgentsPane.HorizontalAlignment = docked ? HorizontalAlignment.Stretch : HorizontalAlignment.Right;
         AgentsPane.VerticalAlignment = docked ? VerticalAlignment.Stretch : VerticalAlignment.Center;
         AgentsPane.Margin = new Thickness(0, 0, docked ? 0 : Metric("space.s"), 0);
+        ApplyChatWidth(BrowserChat.ActualWidth);
     }
 
     private double? DraggedWidth(PaneDrag drag)
