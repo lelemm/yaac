@@ -424,13 +424,15 @@ public partial class ComposerView
 
     private void RenderRunningCommands(JsonElement view, bool keyChanged)
     {
-        var title = Field(view, "title").String();
+        // The controller also serves Android, which keeps its existing title format.
+        var title = Field(view, "title").String().TrimStart('▾', '▸', ' ');
         CommandArea.Visibility = VisibleWhen(title.Length > 0);
         if (title.Length == 0) return;
 
         CommandTitle.Content = title;
         var expanded = Field(view, "expanded").ComposerFlag();
         AutomationProperties.SetName(CommandTitle, title);
+        AutomationProperties.SetItemStatus(CommandTitle, expanded ? "Expanded" : "Collapsed");
         RenderRows(CommandRows, Field(view, "rows"), RowKind.Command);
         CommandScroller.Visibility = VisibleWhen(expanded && CommandRows.Children.Count > 0);
         if (keyChanged) CommandScroller.ScrollToTop();
