@@ -9,7 +9,7 @@
     <Style x:Key="ComposerButton" TargetType="Button" BasedOn="{StaticResource YaacButtonBase}">
       <Setter Property="VerticalAlignment" Value="Center" />
       <Style.Triggers>
-        <DataTrigger Binding="{Binding ContextMenu.IsOpen, RelativeSource={RelativeSource Self}}" Value="True">
+        <DataTrigger Binding="{Binding Path=(yaac:WindowFlyout.IsAnchorOpen), RelativeSource={RelativeSource Self}}" Value="True">
           <Setter Property="Background" Value="{DynamicResource YaacSelected}" />
         </DataTrigger>
       </Style.Triggers>
@@ -21,7 +21,7 @@
         <Trigger Property="IsKeyboardFocused" Value="True">
           <Setter Property="Background" Value="{DynamicResource YaacInput}" />
         </Trigger>
-        <DataTrigger Binding="{Binding ContextMenu.IsOpen, RelativeSource={RelativeSource Self}}" Value="True">
+        <DataTrigger Binding="{Binding Path=(yaac:WindowFlyout.IsAnchorOpen), RelativeSource={RelativeSource Self}}" Value="True">
           <Setter Property="Background" Value="{DynamicResource YaacSelected}" />
         </DataTrigger>
       </Style.Triggers>
