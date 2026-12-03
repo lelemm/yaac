@@ -83,6 +83,8 @@ public partial class MainWindow
                     if (!visible.IsEmpty && visible.Width > 0 && visible.Height > 0)
                     {
                         var label = (cell == null ? SideCaptureText(element, id) : null) ?? element as TextBlock ?? (element is ListBoxItem || cell != null ? FindNamedElement<TextBlock>(element, "Title") : null);
+                        bool listRow = cell == null && (id.StartsWith("agents.row.", StringComparison.Ordinal)
+                            || id.StartsWith("sidebar.row.", StringComparison.Ordinal));
                         double[]? text = null;
                         if (label is not null && label.Text.Length > 0)
                         {
@@ -104,12 +106,17 @@ public partial class MainWindow
                                     first.Width = formatted.Width;
                                 }
                             }
-                            if (!first.IsEmpty) text = RectValues(Bounds(label, first));
+                            if (!first.IsEmpty)
+                            {
+                                var ink = Bounds(label, first);
+                                if (listRow) ink.Intersect(visible);
+                                if (!ink.IsEmpty) text = RectValues(ink);
+                            }
                         }
                         var hit = cell != null || !ReferenceEquals(hitArea, visual) || !ReferenceEquals(hitArea, element) ? RectValues(Bounds(hitArea, new Rect(hitArea.RenderSize))) :
                             element is Control && element.IsHitTestVisible && element.IsEnabled ? RectValues(visible) : null;
                         // The title painter in both renderers reports its shaped text box.
-                        var visualBounds = element == ThreadTitle && text != null ? text : RectValues(rect);
+                        var visualBounds = element == ThreadTitle && text != null ? text : RectValues(listRow ? visible : rect);
                         anchors[id] = new CaptureAnchor(visualBounds, hit, text);
                     }
                 }
