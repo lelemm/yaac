@@ -20,6 +20,12 @@ public sealed class ElidedTitle : Decorator
 
     public ElidedTitle() => Child = label;
 
+    protected override void OnDpiChanged(DpiScale oldDpi, DpiScale newDpi)
+    {
+        base.OnDpiChanged(oldDpi, newDpi);
+        InvalidateMeasure();
+    }
+
     protected override Size MeasureOverride(Size constraint)
     {
         var full = Shape(FullText ?? "");
@@ -35,14 +41,19 @@ public sealed class ElidedTitle : Decorator
         {
             displayed = "";
             var starts = StringInfo.ParseCombiningCharacters(fullText);
-            for (int i = starts.Length - 1; i >= 0; i--)
+            int first = 0;
+            int last = starts.Length - 1;
+            while (first <= last)
             {
-                string candidate = fullText[..starts[i]] + "…";
+                int middle = first + (last - first) / 2;
+                string candidate = fullText[..starts[middle]] + "…";
                 if (Advance(candidate) <= size.Width)
                 {
                     displayed = candidate;
-                    break;
+                    first = middle + 1;
                 }
+                else
+                    last = middle - 1;
             }
         }
         if (label.Text != displayed)

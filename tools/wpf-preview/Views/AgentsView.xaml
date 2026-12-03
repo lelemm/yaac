@@ -174,7 +174,7 @@
                   Visibility="{Binding Data.Running, Converter={StaticResource AgentsVisible}}"/>
             <preview:OptionalMetadata Grid.Column="1" TrimFirst="True" Gap="4" ClipToBounds="True">
               <preview:ElidedTitle x:Name="Title" FullText="{Binding Data.Title}" TextElement.FontSize="{DynamicResource Design.type.rowTitle.size}"
-                                   TextElement.FontWeight="Normal" VerticalAlignment="Center" />
+                                   TextElement.FontWeight="Normal" UseLayoutRounding="False" VerticalAlignment="Center" />
               <preview:IconGlyph Symbol="lock" Width="{DynamicResource Design.type.caption.size}"
                                  FontSize="{DynamicResource Design.type.caption.size}" Foreground="{DynamicResource YaacMuted}"
                                  Visibility="{Binding Data.ReadOnly, Converter={StaticResource AgentsVisible}}" />
