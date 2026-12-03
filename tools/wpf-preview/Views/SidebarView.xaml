@@ -80,7 +80,7 @@
                 <TextBlock Width="8" Margin="4,0,0,0" Text="{Binding State.GroupSign}" TextAlignment="Center" Style="{StaticResource SidebarQuietLabel}"/>
               </StackPanel>
             </Border>
-            <TextBlock Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}"/>
+            <TextBlock x:Name="ToggleTitle" Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}"/>
           </DockPanel>
         </Button>
         <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="0,0,12,0">
@@ -341,7 +341,7 @@
                 AutomationProperties.Name="Forward" ToolTip="Forward (Alt+Right)" shell:WindowChrome.IsHitTestVisibleInChrome="True">
           <preview:IconGlyph Symbol="forward" />
         </Button>
-        <Button x:Name="NeedsButton" Foreground="{DynamicResource YaacFailure}" Padding="4,0"
+        <Button x:Name="NeedsButton" Foreground="{DynamicResource YaacFailure}" Padding="8,0"
                 FontSize="{DynamicResource Design.type.caption.size}" FontWeight="Bold"
                 AutomationProperties.Name="Needs you" ToolTip="Next thread that needs you (Ctrl+J)"
                 shell:WindowChrome.IsHitTestVisibleInChrome="True">
@@ -464,7 +464,7 @@
               ToolTip="Settings (Ctrl+,)" Style="{StaticResource YaacQuietButton}" Padding="12,0,0,0">
         <StackPanel Orientation="Horizontal">
           <preview:IconGlyph Symbol="gear" Foreground="{DynamicResource YaacMuted}" Margin="0,0,4,0" />
-          <TextBlock Text="Settings" VerticalAlignment="Center" />
+          <TextBlock x:Name="SettingsLabel" Text="Settings" VerticalAlignment="Center" />
         </StackPanel>
       </Button>
       <Button x:Name="StatusButton" DockPanel.Dock="Right" AutomationProperties.Name="Usage and hub"
