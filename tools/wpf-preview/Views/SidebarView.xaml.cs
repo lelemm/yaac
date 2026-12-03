@@ -87,11 +87,11 @@ public partial class SidebarView : UserControl
     internal void RenderHubs(JsonElement view) =>
         hubs = view.ValueKind == JsonValueKind.Object ? view.Clone() : default;
 
-    private MenuItem? CreateHubMenu()
+    private ContextMenu? CreateHubMenu()
     {
         if (hubs.ValueKind != JsonValueKind.Object)
             return null;
-        var menu = new MenuItem { Header = "Switch hub" };
+        var menu = new ContextMenu();
         var itemStyle = TryFindResource("YaacMenuItem") as Style;
         foreach (var hub in hubs.Get("list").Items())
         {
