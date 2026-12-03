@@ -169,8 +169,10 @@
               </Path>
               <TextBlock x:Name="ProviderInitial" DockPanel.Dock="Left" Text="{Binding State.ProviderInitial}"
                            Visibility="Collapsed" ToolTip="{Binding State.Provider}" Style="{StaticResource SidebarOptionalLabel}"/>
-              <DockPanel HorizontalAlignment="Left">
-                <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+              <preview:OptionalMetadata TrimFirst="True" ClipToBounds="True">
+                <TextBlock Text="{Binding State.BranchLabel}" ToolTip="{Binding State.Branch}"
+                           Style="{StaticResource SidebarOptionalLabel}" />
+                <StackPanel Orientation="Horizontal">
                   <TextBlock Text="{Binding State.Added}" Foreground="{DynamicResource YaacSuccess}" ToolTip="Files added"
                              Style="{StaticResource SidebarOptionalLabel}" />
                   <TextBlock Text="{Binding State.Modified}" Foreground="{DynamicResource YaacWarning}" ToolTip="Files modified"
@@ -180,9 +182,7 @@
                   <TextBlock Text="{Binding State.Ahead}" ToolTip="Commits ahead" Style="{StaticResource SidebarOptionalLabel}" />
                   <TextBlock Text="{Binding State.Behind}" ToolTip="Commits behind" Style="{StaticResource SidebarOptionalLabel}" />
                 </StackPanel>
-                <TextBlock Text="{Binding State.BranchLabel}" ToolTip="{Binding State.Branch}"
-                           Style="{StaticResource SidebarOptionalLabel}" />
-              </DockPanel>
+              </preview:OptionalMetadata>
             </DockPanel>
           </Grid>
         </Grid>

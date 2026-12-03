@@ -93,6 +93,9 @@ internal sealed record AgentsData
     public string Tooltip { get; init; } = "";
     public string LastAction { get; init; } = "";
     public string Metadata { get; init; } = "";
+    public string Model { get; init; } = "";
+    public string Target { get; init; } = "";
+    public string DockTarget => Target.Length > 0 && Model.Length > 0 ? " · " + Target : Target;
     public string Activity { get; init; } = "";
     public string Age { get; init; } = "";
     public string Flow { get; init; } = "";
@@ -188,6 +191,7 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Tooltip = Joined("\n", title, info, row.StringField("markTip"), metadata, row.StringField("activity", last)),
             LastAction = last,
             Metadata = metadata,
+            Model = row.StringField("model"), Target = row.StringField("target"),
             Activity = row.StringField("activity"),
             Age = row.StringField("age"),
             Running = row.StringField("mark") == "running",
