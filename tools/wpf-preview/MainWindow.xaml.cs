@@ -603,7 +603,7 @@ public partial class MainWindow : Window
         var reserve = Metric("space.s") + 4 * Metric("control.height") + (CaptionUpdate?.Visibility == Visibility.Visible ? CaptionUpdate.Width : 0);
         CaptionThreadHeader.Margin = new Thickness(Math.Max(0, gutter - mark), 0,
             Math.Max(ThreadContent.ActualWidth - viewport + gutter, reserve), 0);
-        HeaderDetails.Margin = new Thickness(gutter, 0, gutter, Metric("space.panelInset"));
+        HeaderDetails.Margin = new Thickness(gutter, 0, gutter, 0);
         ComposerColumn.Width = width;
         TranscriptPane.Width = viewport;
         TranscriptPane.SetChatGutter(gutter);

@@ -50,6 +50,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         var viewport = availableSize.Height;
         rows = ItemsControl.GetItemsOwner(this).Items.Cast<TranscriptRow>().ToArray();
         tops = new double[rows.Length + 1];
+        if (rows.Length > 0) tops[0] = InteractionSurface.Metric("space.panelInset");
         var anchor = requestedRow ?? (requestedOffset is null ? firstVisible : null);
         var anchorIndex = anchor is null ? -1 : Array.IndexOf(rows, anchor);
         // Measured item slots include their leading margin. The navigation target
