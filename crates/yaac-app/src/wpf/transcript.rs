@@ -352,28 +352,39 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
         }
         ItemBody::ToolCall(t) => {
             let line = yaac_core::activity::line_of(&app.client.state, map, key, 0, item).expect("tool activity");
+            let lead = yaac_core::message::one_line(&line.text);
+            let title = activity::tool_title_detail(&t.title, &lead);
+            let command = if t.tool == ToolKind::Command {
+                t.input.as_ref().and_then(|input| input.get("command")).and_then(Value::as_str)
+                    .filter(|command| !command.is_empty() && *command != lead)
+            } else {
+                None
+            };
             let mut parts = Vec::new();
-            if t.tool == ToolKind::Command {
-                let command = t.input.as_ref()
-                    .and_then(|input| input.get("command"))
-                    .and_then(Value::as_str)
-                    .filter(|command| !command.is_empty())
-                    .unwrap_or(&t.title);
-                if !command.is_empty() {
-                    parts.push(json!({ "kind": "command", "text": command }));
+            if let Some(title) = title {
+                // Preserve a literal command when the summary collapsed its formatting or added status.
+                if t.tool == ToolKind::Command && (title.contains(['\r', '\n']) || Some(title) == command) {
+                    parts.push(json!({ "kind": "command", "text": title }));
+                } else {
+                    parts.push(json!({ "kind": "markdown", "text": title, "tone": "muted" }));
                 }
             }
+            if let Some(cwd) = &t.cwd {
+                parts.push(json!({ "kind": "text", "text": cwd, "tone": "muted" }));
+            }
+            if let Some(command) = command.filter(|command| Some(*command) != title) {
+                parts.push(json!({ "kind": "command", "text": command }));
+            }
             if !t.output.is_empty() {
-                parts.push(json!({ "kind": "code", "text": t.output }));
+                parts.push(json!({ "kind": "terminal", "text": t.output }));
             }
             tool_output_details(t, &mut parts);
             tool_images(app, key, item, t, &mut parts);
             json!({
                 "kind": "tool", "mark": if line.failed { "×" } else { "•" },
-                "lead": yaac_core::message::one_line(&line.text),
+                "lead": lead,
                 "tone": if line.failed { "error" } else { "muted" },
-                "parts": parts,
-                "receipt": t.cwd, "copyText": line.text,
+                "parts": parts, "copyText": line.text,
             })
         }
         ItemBody::Plan(p) => {
@@ -687,9 +698,10 @@ impl Projection<'_> {
             Block::TurnChanges { turn, totals, expanded, items } => {
                 let (added, removed) = yaac_core::diff::counts(totals.added, totals.removed);
                 let text = totals.text();
+                let label = if expanded { "hide all" } else { "show all" };
                 self.push(json!({ "id": format!("~changes:{turn}"), "actionId": items.first(), "kind": "changes",
-                    "mark": "›", "lead": text, "added": added, "removed": removed, "copyText": text,
-                    "tail": if expanded { "hide all" } else { "show all" },
+                    "step": true, "lead": text, "added": added, "removed": removed, "copyText": text,
+                    "stepLabel": label, "stepLabelAtRest": label, "holds": "file changes",
                     "groupOpen": expanded, "disclosureName": "turn file changes",
                     "groupToggle": sidebar_view::action("toggleTurnChanges", "Toggle turn file changes", true) }), &turn);
             }
@@ -1488,19 +1500,34 @@ mod tests {
         let row = render(&app, &map, &key, transcript, &item, &mut markdown, false).unwrap();
         assert_eq!(row["lead"], "Read skill instructions");
         assert_eq!(row["parts"][0]["text"], command);
-        assert_eq!(row["parts"][1]["text"], "Hello\n");
+        assert_eq!(row["parts"][1], json!({ "kind": "terminal", "text": "Hello\n" }));
         assert_eq!(row["parts"][2]["text"], "Output is longer (4096 bytes). The rest is on the target.");
         assert_eq!(row["parts"][3], json!({ "kind": "text", "text": "Success", "tone": "success" }));
 
         let ItemBody::ToolCall(tool) = &mut item.body else { unreachable!() };
+        tool.title = "Ran `cargo test -p users` · 14 passed".to_owned();
+        tool.input = None;
+        tool.cwd = Some("/home/demo".into());
+        let row = render(&app, &map, &key, transcript, &item, &mut markdown, false).unwrap();
+        assert_eq!(row["lead"], "Ran cargo test -p users · 14 passed");
+        assert_eq!(row["parts"][0], json!({ "kind": "text", "text": "/home/demo", "tone": "muted" }));
+        assert_eq!(row["parts"][1], json!({ "kind": "terminal", "text": "Hello\n" }));
+        assert_eq!(row["parts"].as_array().unwrap().len(), 4);
+
+        let ItemBody::ToolCall(tool) = &mut item.body else { unreachable!() };
+        tool.title = "Read skill instructions".to_owned();
+        tool.input = Some(json!({ "command": command }));
+        tool.cwd = None;
         tool.exit_code = Some(2);
         tool.images.push(yaac_protocol::ToolImage { upload_id: yaac_protocol::UploadId::new("u_tool_image"), name: "Result image".into() });
         item.status = ItemStatus::Failed;
         let row = render(&app, &map, &key, transcript, &item, &mut markdown, false).unwrap();
-        assert_eq!(row["parts"][3], json!({ "kind": "text", "text": "Failed (exit 2)", "tone": "error" }));
-        assert_eq!(row["parts"][4]["kind"], "image");
-        assert_eq!(row["parts"][4]["action"]["id"], "openImage:0");
-        assert_eq!(row["parts"][4]["request"]["id"], "previewImage:0");
+        assert_eq!(row["parts"][0]["text"], "Read skill instructions");
+        assert_eq!(row["parts"][1]["text"], command);
+        assert_eq!(row["parts"][4], json!({ "kind": "text", "text": "Failed (exit 2)", "tone": "error" }));
+        assert_eq!(row["parts"][5]["kind"], "image");
+        assert_eq!(row["parts"][5]["action"]["id"], "openImage:0");
+        assert_eq!(row["parts"][5]["request"]["id"], "previewImage:0");
     }
 
     #[test]
@@ -1633,7 +1660,8 @@ mod tests {
         assert!(string(&rows[1], "lead").starts_with("Worked for "));
         assert_eq!(rows[2]["tone"], "error");
         assert_eq!(rows[4]["lead"], "Changed 2 files");
-        assert_eq!(rows[4]["tail"], "show all");
+        assert_eq!(rows[4]["stepLabel"], "show all");
+        assert_eq!(rows[4]["step"], true);
         assert_eq!(initial["anchor"], json!({ "id": "~worked:p-t1", "offset": 0 }));
 
         command(&mut app, "transcript.action", &act("parser-3", "toggleTurnChanges")).unwrap();
@@ -1643,7 +1671,7 @@ mod tests {
         for id in ["parser-3", "~file:1:parser-3"] {
             assert!(rows.iter().any(|row| row["id"] == id && row["activityOpen"] == true));
         }
-        assert_eq!(rows.last().unwrap()["tail"], "hide all");
+        assert_eq!(rows.last().unwrap()["stepLabel"], "hide all");
         command(&mut app, "transcript.action", &act("parser-3", "toggleTurnChanges")).unwrap();
         assert_eq!(read(&app, &mut markdown)["rows"], initial["rows"]);
 

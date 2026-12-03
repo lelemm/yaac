@@ -142,7 +142,8 @@ internal sealed class TranscriptActivity : StackPanel
         line.Cursor = canExpand ? Cursors.Hand : null;
         if (disclosure.Parent is OptionalMetadata oldInline) oldInline.Children.Clear();
         line.Children.Clear();
-        bool worked = data.Value("kind").Text() == "worked";
+        var kind = data.Value("kind").Text();
+        bool worked = kind == "worked";
         bool step = data.Value("step").Flag() || data.Value("foldRun").OptionalText() != null;
         if (step || staticMark.Symbol.Length > 0) line.Children.Add(staticMark);
         var compact = data.Value("compactLine");
@@ -190,9 +191,21 @@ internal sealed class TranscriptActivity : StackPanel
             title.Margin = new Thickness();
             title.ToolTip = lead;
             labels.Children.Add(title);
-            AddLabel(labels, data.Value("added").Text(), TranscriptColors.Success);
-            AddLabel(labels, data.Value("removed").Text(), TranscriptColors.Error);
+            var counts = kind == "changes" ? new OptionalMetadata { Gap = InteractionSurface.Metric("space.xs") } : labels;
+            AddLabel(counts, data.Value("added").Text(), TranscriptColors.Success);
+            AddLabel(counts, data.Value("removed").Text(), TranscriptColors.Error);
             disclosure.Margin = new Thickness();
+            if (kind == "changes")
+            {
+                labels.Gap = InteractionSurface.Metric("space.s");
+                foreach (TextBlock count in counts.Children)
+                {
+                    count.Margin = new Thickness(0);
+                    count.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+                }
+                labels.Children.Add(counts);
+                disclosure.Margin = new Thickness(InteractionSurface.Metric("space.xs"), 0, 0, 0);
+            }
             labels.Children.Add(disclosure);
             line.Children.Add(labels);
         }
