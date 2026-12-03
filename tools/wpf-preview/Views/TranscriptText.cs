@@ -656,6 +656,7 @@ internal sealed class TranscriptText : ContentControl
                     Margin = new Thickness(0), Foreground = Foreground, LineHeight = lineHeight,
                     LineStackingStrategy = LineStackingStrategy.BlockLineHeight,
                 };
+                paragraph.SetResourceReference(TextElement.FontSizeProperty, $"Design.type.{typeRole}.size");
                 if (column < rows[i].GetArrayLength())
                     AddSpans(paragraph, rows[i][column]);
                 var cell = new TableCell(paragraph) { Padding = new Thickness(0, top, x, bottom) };
@@ -787,11 +788,13 @@ internal sealed class TranscriptText : ContentControl
     }
 
     private sealed class CodeSection : Section;
+    private sealed class InlineCodeRun(string text) : Run(text);
 
     // Draw the rounded plate behind the document so code and prose keep one text selection.
     private sealed class TranscriptDocument : RichTextBox
     {
         private readonly List<Rect> surfaces = new();
+        private readonly List<Rect> inlineSurfaces = new();
         private bool needsSurfaces;
         private double previousWidth;
         private double previousHeight;
@@ -811,6 +814,7 @@ internal sealed class TranscriptText : ContentControl
             previousHeight = ActualHeight;
             needsSurfaces = false;
             surfaces.Clear();
+            inlineSurfaces.Clear();
             foreach (var section in Document.Blocks.OfType<CodeSection>())
             {
                 var paragraph = (Paragraph)section.Blocks.FirstBlock!;
@@ -823,6 +827,27 @@ internal sealed class TranscriptText : ContentControl
                     + section.Padding.Bottom;
                 surfaces.Add(new Rect(RichTextInset, top, Math.Max(0, ActualWidth - 2 * RichTextInset), bottom - top));
             }
+            for (var at = Document.ContentStart; at != null; at = at.GetNextContextPosition(LogicalDirection.Forward))
+            {
+                if (at.GetPointerContext(LogicalDirection.Forward) != TextPointerContext.ElementStart) continue;
+                var element = at.GetAdjacentElement(LogicalDirection.Forward);
+                if (element is CodeSection block) { at = block.ContentEnd; continue; }
+                if (element is not InlineCodeRun run) continue;
+                for (var line = run.ContentStart; line.CompareTo(run.ContentEnd) < 0;)
+                {
+                    var end = line.GetLineStartPosition(1);
+                    if (end == null || end.CompareTo(line) <= 0 || end.CompareTo(run.ContentEnd) >= 0)
+                        end = run.ContentEnd;
+                    var rect = CharacterBounds(line.GetCharacterRect(LogicalDirection.Forward), end.GetCharacterRect(LogicalDirection.Backward));
+                    if (!rect.IsEmpty)
+                    {
+                        rect.Inflate(InteractionSurface.Metric("space.hair"), 0);
+                        inlineSurfaces.Add(rect);
+                    }
+                    line = end;
+                }
+                at = run.ElementEnd;
+            }
             InvalidateVisual();
         }
 
@@ -832,10 +857,13 @@ internal sealed class TranscriptText : ContentControl
             var radius = InteractionSurface.Metric("radius.card");
             foreach (var rect in surfaces)
                 drawing.DrawRoundedRectangle(TranscriptColors.Code, null, rect, radius, radius);
+            var inlineRadius = InteractionSurface.Metric("space.xs");
+            foreach (var rect in inlineSurfaces)
+                drawing.DrawRoundedRectangle(TranscriptColors.Code, null, rect, inlineRadius, inlineRadius);
         }
     }
 
-    private static void AddSpans(Paragraph paragraph, JsonElement spans)
+    private void AddSpans(Paragraph paragraph, JsonElement spans)
     {
         foreach (var span in spans.Elements())
         {
@@ -844,31 +872,26 @@ internal sealed class TranscriptText : ContentControl
             {
                 if (i > 0) paragraph.Inlines.Add(new LineBreak());
                 if (lines[i].Length == 0) continue;
-                var run = new Run(lines[i]) { Foreground = paragraph.Foreground };
+                Run run = span.Value("code").Flag() ? new InlineCodeRun(lines[i]) : new Run(lines[i]);
+                run.Foreground = paragraph.Foreground;
                 if (span.Value("bold").Flag()) run.FontWeight = FontWeights.Bold;
                 if (span.Value("italic").Flag()) run.FontStyle = FontStyles.Italic;
-                Inline inline = span.Value("code").Flag() ? InlineCode(run) : run;
+                Inline inline = run is InlineCodeRun ? InlineCode(run) : run;
                 var target = span.Value("link").OptionalText();
                 paragraph.Inlines.Add(target is null ? inline : Link(inline, target));
             }
         }
     }
 
-    private static Span InlineCode(Run text)
+    private Span InlineCode(Run text)
     {
-        var background = TranscriptColors.Code;
         text.SetResourceReference(TextElement.FontFamilyProperty, YaacFonts.CodeResource);
+        text.SetResourceReference(TextElement.FontSizeProperty, typeRole == "caption" ? "Design.type.caption.size" : "Design.type.mono.size");
         text.Foreground = TranscriptColors.Text;
-        text.Background = background;
 
-        // Narrow no-break spaces give the background room at either edge while keeping
-        // the code itself in the document as selectable, wrappable text.
-        Run Padding()
-        {
-            var padding = new Run("\u202f") { Background = background, Tag = CodePadding };
-            padding.SetResourceReference(TextElement.FontFamilyProperty, YaacFonts.UiResource);
-            return padding;
-        }
+        // A half-em space at 4 DIP reserves 2 DIP. Word joiners keep it with the code
+        // at a wrap, and the tag excludes all three layout characters when copying.
+        static Run Padding() => new("\u2060\u2002\u2060") { FontSize = 2 * InteractionSurface.Metric("space.hair"), Tag = CodePadding };
         var code = new Span();
         code.Inlines.Add(Padding());
         code.Inlines.Add(text);
