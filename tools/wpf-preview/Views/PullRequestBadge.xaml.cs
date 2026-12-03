@@ -272,15 +272,15 @@ public partial class PullRequestBadge : UserControl
         var opened = new FlatMenu(anchor)
         {
             FocusOnOpen = focus,
-            Width = 280,
         };
+        opened.SetResourceReference(WidthProperty, "Design.menu.width");
         MenuAnchors.Surface(opened, "pr.others");
         opened.Items.Add(MenuAnchors.Heading("pr.others", "Also from this branch"));
         foreach (var other in badge.Others)
         {
             var label = new TextBlock();
             label.TextTrimming = TextTrimming.CharacterEllipsis;
-            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+            label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.ui.size");
             if (other.Title.Length == 0)
             {
                 label.Text = other.Label;

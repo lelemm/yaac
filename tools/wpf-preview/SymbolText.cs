@@ -69,12 +69,14 @@ internal static class SymbolText
     {
         var label = Label(text);
         var height = InteractionSurface.Metric("menu.header");
+        var line = InteractionSurface.Metric("type.caption.line");
         var pad = InteractionSurface.Metric("row.padX");
         label.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
         label.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
-        label.Margin = new Thickness(pad, 0, pad, 0);
-        label.MinHeight = height;
-        label.LineHeight = height;
+        var inset = (height - line) / 2;
+        label.Margin = new Thickness(pad, inset, pad, inset);
+        label.MinHeight = line;
+        label.LineHeight = line;
         label.LineStackingStrategy = LineStackingStrategy.BlockLineHeight;
         return label;
     }
