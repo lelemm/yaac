@@ -56,6 +56,8 @@ public partial class TranscriptView : UserControl
     private string? focusToken;
     private string? anchorToken;
     private ScrollPin? requestedPin;
+    private ScrollPin? navigationPin;
+    private double timelineInset = 10;
     private bool focusApplied;
     private JsonElement page;
     private bool historyAway;
@@ -143,7 +145,7 @@ public partial class TranscriptView : UserControl
     {
         var nextId = view.Value("threadId").Text();
         var switched = thread is null || nextId != threadId;
-        var pin = pendingPin ?? CapturePin();
+        var pin = pendingPin ?? navigationPin ?? CapturePin();
         var anchored = pin.Id is not null ? byId.GetValueOrDefault(pin.Id) : null;
         var oldIndex = anchored?.Index ?? -1;
         if (switched)
@@ -166,6 +168,7 @@ public partial class TranscriptView : UserControl
             anchorToken = null;
             requestedPin = null;
             promptIndex = null;
+            navigationPin = null;
             timelineTarget = requestedPage = pageDirection = null;
             jumpingLatest = false;
             byId.Clear();
@@ -176,6 +179,8 @@ public partial class TranscriptView : UserControl
 
         jumpKey = view.Value("jumpKey").Text();
         historyAway = view.Value("historyAway").Flag();
+        if (view.Value("timelineInset") is { ValueKind: JsonValueKind.Number } inset)
+            timelineInset = inset.GetDouble();
         var pageData = view.Value("page");
         var pageChanged = !TranscriptJson.Same(page, pageData);
         if (pageChanged)
@@ -319,15 +324,16 @@ public partial class TranscriptView : UserControl
             pageDirection = null;
             requestedPin = null;
             seen = messages;
-            var fromTimeline = requestedFocusRow.ActionId == timelineTarget;
+            var fromTimeline = requestedFocusRow.ActionId == timelineTarget || view.Value("focusTimeline").Flag();
             timelineTarget = null;
-            SetPin(new ScrollPin(requestedFocusRow.Id, fromTimeline ? 10 : 60, 0, false, Focus: !fromTimeline), report: true);
+            NavigateTo(requestedFocusRow.Id, fromTimeline ? timelineInset : 80, focus: !fromTimeline);
         }
         else if (requestedPin is { } toRestore && FindRow(toRestore.Id) is { } anchorRow)
         {
             requestedPin = null;
             pageDirection = null;
             seen = messages;
+            navigationPin = null;
             SetPin(toRestore with { Id = anchorRow.Id }, report: true);
         }
         else if (structureChanged || dataChanged)
@@ -335,6 +341,7 @@ public partial class TranscriptView : UserControl
             var removedAnchor = !pin.Bottom && pin.Id is not null && !byId.ContainsKey(pin.Id) && items.Count > 0;
             if (removedAnchor)
             {
+                navigationPin = null;
                 var run = anchored?.Data.Value("foldRun").OptionalText();
                 var turn = anchored?.Data.Value("turnId").OptionalText();
                 var fallback = (run is null ? null : byId.GetValueOrDefault(run))
@@ -399,6 +406,7 @@ public partial class TranscriptView : UserControl
 
     public void JumpToBottom()
     {
+        navigationPin = null;
         pageDirection = null;
         if (historyAway)
         {
@@ -440,7 +448,7 @@ public partial class TranscriptView : UserControl
         pageDirection = null;
         if (promptRows.TryGetValue(prompt.Id, out var row))
         {
-            SetPin(new ScrollPin(row.Id, 10, 0, false), report: true);
+            NavigateTo(row.Id, timelineInset, focus: false);
             return;
         }
 
@@ -474,6 +482,14 @@ public partial class TranscriptView : UserControl
     }
 
     private void LatestClicked(object sender, RoutedEventArgs e) => JumpToBottom();
+
+    // While navigation is pending, new rows and measured heights can change the scroll
+    // extent. Keep the destination at its requested inset until the reader moves again.
+    private void NavigateTo(string id, double inset, bool focus)
+    {
+        navigationPin = new ScrollPin(id, inset, 0, false);
+        SetPin(navigationPin with { Focus = focus }, report: true);
+    }
 
     private void SetPin(ScrollPin pin, bool report = false)
     {
@@ -586,6 +602,7 @@ public partial class TranscriptView : UserControl
 
     private void BeginManualScroll()
     {
+        navigationPin = null;
         pendingPin = null;
         panel?.CancelPin();
         requestedPin = null;

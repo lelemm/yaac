@@ -789,7 +789,9 @@ pub(super) fn preview(app: &YaacApp, map: &AttentionMap, markdown: &mut super::m
 fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdown_view::MarkdownView, key: &ThreadKey, preview: bool) -> Value {
     let state = &app.client.state;
     let transcript = state.transcripts.get(key);
-    let focus = (!preview).then(|| app.ui.focus_card.as_ref().or(app.ui.scroll_to.as_ref())).flatten();
+    let focus = (!preview).then(|| app.ui.focus_card.as_ref()
+        .or(app.ui.timeline.go_to.as_ref()).or(app.ui.scroll_to.as_ref())).flatten();
+    let focus_timeline = focus.is_some() && focus == app.ui.timeline.go_to.as_ref();
     let (mut rows, anchor) = if let Some(t) = transcript {
         let expansion = &app.ui.expansion;
         let blocks = activity::blocks(state, map, key, expansion);
@@ -855,7 +857,8 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
     json!({ "threadId": key.address(), "rows": rows, "loading": transcript.is_some_and(|t| !t.is_loaded()),
         "jumpKey": app.ui.bindings.label(yaac_core::commands::Cmd::JumpToBottom),
         "page": page, "prompts": prompts, "historyAway": transcript.is_some_and(|t| t.history_away),
-        "emptyText": "No messages yet", "focusId": focus, "focusToken": focus,
+        "emptyText": "No messages yet", "focusId": focus, "focusToken": focus, "focusTimeline": focus_timeline,
+        "timelineInset": yaac_core::timeline::MARGIN,
         "anchor": anchor, "anchorToken": anchor_token })
 }
 

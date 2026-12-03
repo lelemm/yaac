@@ -54,7 +54,6 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         var anchorIndex = anchor is null ? -1 : Array.IndexOf(rows, anchor);
         var anchorTop = requestedRow is null ? firstTop : requestedTop;
         var offset = requestedOffset ?? VerticalOffset;
-        requestedRow = null;
         requestedOffset = null;
 
         void RefreshTops()
