@@ -64,7 +64,7 @@
     <Button x:Name="Latest" AutomationProperties.AutomationId="live.transcript.jump" Grid.ColumnSpan="2" Content="Jump to bottom" Style="{StaticResource YaacQuietButton}"
             Background="{DynamicResource YaacRaised}" HorizontalAlignment="Center" VerticalAlignment="Bottom"
             Padding="{DynamicResource Design.control.padX.horizontal}" FontSize="{DynamicResource Design.type.caption.size}"
-            Height="{DynamicResource Design.control.heightSmall}" Margin="{DynamicResource Design.space.m.bottom}"
+            Height="{DynamicResource Design.control.heightSmall}" Margin="{DynamicResource Design.space.xs.bottom}"
             Visibility="Collapsed" Click="LatestClicked">
       <Button.Template>
         <ControlTemplate TargetType="Button">
