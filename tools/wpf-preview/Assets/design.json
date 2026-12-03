@@ -297,6 +297,7 @@
     "shell": {
       "columnMax": 800.0,
       "columnMin": 320.0,
+      "pillGutter": 64.0,
       "titlebar": 40.0
     },
     "space": {
@@ -311,6 +312,10 @@
       "xl": 24.0,
       "xs": 4.0,
       "xxl": 32.0
+    },
+    "timeline": {
+      "itemMargin": 80.0,
+      "margin": 16.0
     },
     "type": {
       "caption": {

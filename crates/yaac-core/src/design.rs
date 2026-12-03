@@ -206,6 +206,9 @@ pub mod shell {
     /// The content column's widest and narrowest.
     pub const COLUMN_MAX: f32 = 800.0;
     pub const COLUMN_MIN: f32 = 320.0;
+    /// While the agents pill floats over the content region, the column's side margin on
+    /// both sides (so the column stays centred and the pill never covers it).
+    pub const PILL_GUTTER: f32 = 64.0;
 }
 
 /// The footer's Usage and hub button (and the strip's foot): per provider its glyph and one
@@ -284,7 +287,7 @@ pub fn metrics() -> Value {
         },
         "drawn": drawn::metrics(),
         "icons": icon::TABLE.iter().map(|(name, code, _)| ((*name).to_owned(), json!(u32::from(*code)))).collect::<serde_json::Map<String, Value>>(),
-        "shell": { "titlebar": shell::TITLEBAR, "columnMax": shell::COLUMN_MAX, "columnMin": shell::COLUMN_MIN },
+        "shell": { "titlebar": shell::TITLEBAR, "columnMax": shell::COLUMN_MAX, "columnMin": shell::COLUMN_MIN, "pillGutter": shell::PILL_GUTTER },
         "menu": { "pad": menu::PAD, "header": menu::HEADER, "width": menu::WIDTH },
         "usage": {
             "glyph": usage::GLYPH, "segments": usage::SEGMENTS, "segment": usage::SEGMENT, "segmentGap": usage::SEGMENT_GAP,

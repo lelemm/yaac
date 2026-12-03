@@ -57,7 +57,7 @@ public partial class TranscriptView : UserControl
     private string? anchorToken;
     private ScrollPin? requestedPin;
     private ScrollPin? navigationPin;
-    private double timelineInset = 16;
+    private double timelineInset = InteractionSurface.Metric("timeline.margin");
     private bool focusApplied;
     private JsonElement page;
     private bool historyAway;
@@ -326,7 +326,7 @@ public partial class TranscriptView : UserControl
             seen = messages;
             var fromTimeline = requestedFocusRow.ActionId == timelineTarget || view.Value("focusTimeline").Flag();
             timelineTarget = null;
-            NavigateTo(requestedFocusRow.Id, fromTimeline ? timelineInset : 80, focus: !fromTimeline);
+            NavigateTo(requestedFocusRow.Id, fromTimeline ? timelineInset : InteractionSurface.Metric("timeline.itemMargin"), focus: !fromTimeline);
         }
         else if (requestedPin is { } toRestore && FindRow(toRestore.Id) is { } anchorRow)
         {

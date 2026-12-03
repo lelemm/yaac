@@ -590,7 +590,7 @@ public partial class MainWindow : Window
     {
         var gutter = Metric("space.chatGutter");
         if (AgentsPane.Visibility == Visibility.Visible && !AgentsPane.IsDocked)
-            gutter = Math.Max(gutter, TryFindResource("Design.shell.pillGutter") as double? ?? 64);
+            gutter = Math.Max(gutter, Metric("shell.pillGutter"));
         return Math.Max(0, Math.Min(Metric("shell.columnMax"), viewport - 2 * gutter));
     }
 

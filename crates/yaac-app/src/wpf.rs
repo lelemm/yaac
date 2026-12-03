@@ -743,8 +743,13 @@ fn view(
 /// The design tokens for a renderer that is not Rust: the metrics, and the colour roles of
 /// the two built-in themes (a custom theme's roles travel in `customPalette`).
 fn design_view() -> Value {
+    let mut metrics = yaac_core::design::metrics();
+    metrics["timeline"] = json!({
+        "margin": yaac_core::timeline::MARGIN,
+        "itemMargin": yaac_core::timeline::ITEM_MARGIN,
+    });
     json!({
-        "metrics": yaac_core::design::metrics(),
+        "metrics": metrics,
         "colors": { "dark": crate::theme::Palette::DARK.wpf_colors(), "light": crate::theme::Palette::LIGHT.wpf_colors() },
     })
 }
