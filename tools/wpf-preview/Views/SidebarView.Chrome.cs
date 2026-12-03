@@ -30,7 +30,7 @@ public partial class SidebarView
         _ when element == GroupButton => "sidebar.search.group",
         _ when element == SettingsButton => "sidebar.footer.settings",
         _ when element == StatusButton => "sidebar.footer.status",
-        _ when element == SelectionContent && selected.Count > 0 => "sidebar.bulk",
+        _ when element == SelectionBar && selected.Count > 0 => "sidebar.bulk",
         _ => null,
     };
 

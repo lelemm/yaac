@@ -198,11 +198,11 @@ internal sealed class TranscriptActivity : StackPanel
             title.Margin = new Thickness();
             title.ToolTip = lead;
             labels.Children.Add(title);
-            var counts = kind == "changes" ? new OptionalMetadata { Gap = InteractionSurface.Metric("space.xs") } : labels;
+            var counts = new OptionalMetadata { Gap = InteractionSurface.Metric("space.xs") };
             AddLabel(counts, data.Value("added").Text(), TranscriptColors.Success);
             AddLabel(counts, data.Value("removed").Text(), TranscriptColors.Error);
             disclosure.Margin = new Thickness();
-            if (kind == "changes")
+            if (counts.Children.Count > 0)
             {
                 labels.Gap = InteractionSurface.Metric("space.s");
                 foreach (TextBlock count in counts.Children)

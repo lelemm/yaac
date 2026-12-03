@@ -648,7 +648,8 @@ internal sealed class TranscriptText : ContentControl
             var hasHeaderRule = isHeader && rows.Length > 1;
             var top = i == 0 ? 0 : y;
             var bottom = i == rows.Length - 1 ? 0 : y;
-            if (hasHeaderRule) bottom -= hairline;
+            // The header rule starts halfway through the inter-row gap.
+            if (i == 1 && hasHeader) top -= hairline;
             for (var column = 0; column < columns; column++)
             {
                 var paragraph = new Paragraph
@@ -732,6 +733,16 @@ internal sealed class TranscriptText : ContentControl
             Padding = new Thickness(InteractionSurface.Metric("space.m")),
         };
         var button = CopyButton(() => copyText, copyLabel);
+        button.Name = "CodeCopy";
+        var copiedText = new FormattedText("Copied", CultureInfo.CurrentUICulture, button.FlowDirection,
+            new Typeface(YaacFonts.Ui, FontStyles.Normal, FontWeights.Normal, FontStretches.Normal),
+            button.FontSize, Brushes.Black, VisualTreeHelper.GetDpi(button).PixelsPerDip);
+        button.MinWidth = Math.Ceiling(copiedText.Width + button.Padding.Left + button.Padding.Right);
+        button.HorizontalContentAlignment = HorizontalAlignment.Left;
+        // The document reserves space for Copy. Its hit area sits 8 inside the plate
+        // while text starts at the 12-unit code inset.
+        var copyOffset = section.Padding.Top - InteractionSurface.Metric("space.s");
+        button.RenderTransform = new TranslateTransform(copyOffset, -copyOffset);
         // Opacity preserves the layout slot and keyboard access when the block is at rest.
         var visible = new Style(typeof(Button), button.Style);
         visible.Setters.Add(new Setter(OpacityProperty, 0.0));
@@ -747,7 +758,7 @@ internal sealed class TranscriptText : ContentControl
         var copy = new Floater
         {
             HorizontalAlignment = HorizontalAlignment.Right,
-            Width = InteractionSurface.Metric("space.xxl") + InteractionSurface.Metric("space.xl"),
+            Width = button.MinWidth,
             Padding = new Thickness(0),
             Margin = new Thickness(0),
         };
@@ -820,9 +831,13 @@ internal sealed class TranscriptText : ContentControl
                 var end = paragraph.ContentEnd.GetCharacterRect(LogicalDirection.Backward);
                 if (start.IsEmpty || end.IsEmpty) continue;
                 var top = start.Top - section.Padding.Top;
-                var bottom = Math.Max(end.Bottom, start.Top + InteractionSurface.Metric("control.heightSmall"))
-                    + section.Padding.Bottom;
-                surfaces.Add(new Rect(RichTextInset, top, Math.Max(0, ActualWidth - 2 * RichTextInset), bottom - top));
+                // The first inline is the floating Copy button. Measure wrapped code lines
+                // from the text carets, independently of the button's 24-unit hit area.
+                var firstText = paragraph.Inlines.FirstInline?.NextInline?.ContentStart;
+                var firstLine = firstText?.GetCharacterRect(LogicalDirection.Forward) ?? end;
+                var extraLines = firstLine.IsEmpty ? 0 : Math.Max(0, Math.Round((end.Top - firstLine.Top) / paragraph.LineHeight));
+                var height = section.Padding.Top + (1 + extraLines) * paragraph.LineHeight + section.Padding.Bottom;
+                surfaces.Add(new Rect(RichTextInset, top, Math.Max(0, ActualWidth - 2 * RichTextInset), height));
             }
             for (var at = Document.ContentStart; at != null; at = at.GetNextContextPosition(LogicalDirection.Forward))
             {
@@ -873,27 +888,16 @@ internal sealed class TranscriptText : ContentControl
                 run.Foreground = paragraph.Foreground;
                 if (span.Value("bold").Flag()) run.FontWeight = FontWeights.Bold;
                 if (span.Value("italic").Flag()) run.FontStyle = FontStyles.Italic;
-                Inline inline = run is InlineCodeRun ? InlineCode(run) : run;
+                if (run is InlineCodeRun)
+                {
+                    run.SetResourceReference(TextElement.FontFamilyProperty, YaacFonts.CodeResource);
+                    run.SetResourceReference(TextElement.FontSizeProperty, typeRole == "caption" ? "Design.type.caption.size" : "Design.type.mono.size");
+                    run.Foreground = TranscriptColors.Text;
+                }
                 var target = span.Value("link").OptionalText();
-                paragraph.Inlines.Add(target is null ? inline : Link(inline, target));
+                paragraph.Inlines.Add(target is null ? run : Link(run, target));
             }
         }
-    }
-
-    private Span InlineCode(Run text)
-    {
-        text.SetResourceReference(TextElement.FontFamilyProperty, YaacFonts.CodeResource);
-        text.SetResourceReference(TextElement.FontSizeProperty, typeRole == "caption" ? "Design.type.caption.size" : "Design.type.mono.size");
-        text.Foreground = TranscriptColors.Text;
-
-        // A half-em space at 4 DIP reserves 2 DIP. Word joiners keep it with the code
-        // at a wrap, and the tag excludes all three layout characters when copying.
-        static Run Padding() => new("\u2060\u2002\u2060") { FontSize = 2 * InteractionSurface.Metric("space.hair"), Tag = CodePadding };
-        var code = new Span();
-        code.Inlines.Add(Padding());
-        code.Inlines.Add(text);
-        code.Inlines.Add(Padding());
-        return code;
     }
 
     private static Inline Link(Inline label, string target)

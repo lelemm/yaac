@@ -51,6 +51,7 @@ public partial class MainWindow
             if (captureMenu is not (null or "keyboard") && !await OpenSideMenuForCapture(captureMenu))
                 ComposerPane.OpenMenuForCapture(captureMenu);
             await Dispatcher.InvokeAsync(() => {}, DispatcherPriority.ApplicationIdle);
+            PoseCodeCopyButtons(TranscriptPane);
             if (captureMenu != "keyboard")
                 foreach (var flyout in RootMenuLayer.Children.OfType<WindowFlyout>())
                     if (flyout.Content is FlatMenu menu) menu.ShowKeyboardCursor(false);
@@ -98,6 +99,17 @@ public partial class MainWindow
             await Task.Delay(32);
         } while (elapsed.Elapsed < TimeSpan.FromSeconds(5));
         throw new InvalidOperationException($"The transcript controls for scene {captureScene} were not realized.");
+    }
+
+    private static void PoseCodeCopyButtons(DependencyObject parent)
+    {
+        // The shared screenshot fixture reveals Copy as if each code surface were hovered.
+        for (int i = 0; i < VisualTreeHelper.GetChildrenCount(parent); i++)
+        {
+            var child = VisualTreeHelper.GetChild(parent, i);
+            if (child is Button { Name: "CodeCopy" } button) button.Opacity = 1;
+            else PoseCodeCopyButtons(child);
+        }
     }
 
     private static void SaveVisual(Visual visual, Size size, string path)
