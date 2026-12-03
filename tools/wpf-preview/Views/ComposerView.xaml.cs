@@ -73,6 +73,7 @@ public partial class ComposerView : UserControl
         if (nextKey.Length == 0)
         {
             CloseOptionMenus();
+            RenderProject(default);
             key = "";
             pendingEdits.Clear();
             messageHistoryIndex = -1;

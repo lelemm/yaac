@@ -26,6 +26,12 @@
         </DataTrigger>
       </Style.Triggers>
     </Style>
+    <Style x:Key="ComposerDraftSelector" TargetType="Button" BasedOn="{StaticResource ComposerSelector}">
+      <Setter Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
+      <Setter Property="MinHeight" Value="{DynamicResource Design.control.heightSmall}" />
+      <Setter Property="Margin" Value="0" />
+      <Setter Property="Padding" Value="0" />
+    </Style>
     <Style x:Key="ComposerIconButton" TargetType="Button" BasedOn="{StaticResource ComposerButton}">
       <Setter Property="Width" Value="{DynamicResource Design.row.iconHit}" />
       <Setter Property="Padding" Value="0" />
