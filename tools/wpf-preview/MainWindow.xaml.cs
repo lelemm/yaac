@@ -372,6 +372,8 @@ public partial class MainWindow : Window
             }
             Send("shell.focusSearchDone");
         }
+        if (captureScene?.StartsWith("ux-states-") == true && views.TryGetProperty("designSheet", out var sheet))
+            RenderStateSheet(sheet);
         if (captureFile is not null && !captureQueued && hasShell && views.TryGetProperty("transcript", out _))
         {
             captureQueued = true;

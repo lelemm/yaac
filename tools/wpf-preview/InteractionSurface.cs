@@ -39,7 +39,11 @@ public sealed class InteractionSurface : Border
         MouseEnter += (_, _) => InvalidateVisual();
         MouseLeave += (_, _) => InvalidateVisual();
         IsKeyboardFocusWithinChanged += (_, _) => InvalidateVisual();
-        IsEnabledChanged += (_, _) => InvalidateVisual();
+        IsEnabledChanged += (_, _) =>
+        {
+            SetCurrentValue(OpacityProperty, IsEnabled ? 1d : .58d);
+            InvalidateVisual();
+        };
         AddHandler(Mouse.PreviewMouseDownEvent, new MouseButtonEventHandler((_, _) => InvalidateVisual()), true);
         AddHandler(Mouse.PreviewMouseUpEvent, new MouseButtonEventHandler((_, _) => InvalidateVisual()), true);
     }
@@ -48,6 +52,13 @@ public sealed class InteractionSurface : Border
     {
         base.OnRender(dc);
         string? pose = GetPose(this);
+        if (pose is not null)
+            for (var parent = VisualTreeHelper.GetParent(this); parent is not null; parent = VisualTreeHelper.GetParent(parent))
+            {
+                // One forced row focus belongs to the row, not each action inside it.
+                if (parent is InteractionSurface) { pose = ""; break; }
+                if (parent.ReadLocalValue(PoseProperty) != DependencyProperty.UnsetValue) break;
+            }
         bool StateIs(string state, bool live) => pose is null ? live : pose.Split('+').Contains(state);
         bool enabled = IsEnabled && !StateIs("disabled", false);
         bool hover = enabled && StateIs("hover", IsMouseOver);

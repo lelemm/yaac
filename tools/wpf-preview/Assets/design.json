@@ -77,10 +77,16 @@
   },
   "metrics": {
     "control": {
+      "check": 16.0,
+      "checkRadius": 4.0,
       "height": 28.0,
       "inputPadX": 12.0,
       "inputPadY": 8.0,
-      "padX": 12.0
+      "meterH": 4.0,
+      "meterW": 64.0,
+      "padX": 12.0,
+      "toggleH": 18.0,
+      "toggleW": 32.0
     },
     "depth": {
       "dialog": {
@@ -108,6 +114,11 @@
       "focus": 2.0,
       "hairline": 1.0,
       "multi": 3.0
+    },
+    "menu": {
+      "header": 24.0,
+      "pad": 4.0,
+      "width": 280.0
     },
     "radius": {
       "card": 8.0,

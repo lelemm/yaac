@@ -348,6 +348,7 @@
     <views:ImageViewer x:Name="ImageOverlay" Panel.ZIndex="6" Visibility="Collapsed"
                        shell:WindowChrome.IsHitTestVisibleInChrome="True" />
     </Grid>
+    <Canvas x:Name="StateSheet" Panel.ZIndex="9" Background="{DynamicResource YaacCanvas}" Visibility="Collapsed" />
     <Grid x:Name="ModalLayer" Visibility="Collapsed" Panel.ZIndex="8"
           shell:WindowChrome.IsHitTestVisibleInChrome="True">
       <Border x:Name="ModalScrim" Background="Black" Opacity="{DynamicResource Design.depth.scrim}" />

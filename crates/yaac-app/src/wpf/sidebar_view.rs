@@ -309,7 +309,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
                 actions.push(action("section.discovery", label, true));
             }
             json!({
-                "label": h.left, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| s),
+                "label": h.left, "count": s.count, "machine": h.machine, "connection": h.connection.as_ref().map(|(_, s)| s),
                 "tone": h.connection.as_ref().map(|(mark, _)| tone(*mark)), "temporary": h.temporary,
                 "olderDaemon": h.older_daemon, "toggle": toggle, "primary": retry, "actions": actions,
             })

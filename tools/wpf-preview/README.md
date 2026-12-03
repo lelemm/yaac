@@ -52,3 +52,30 @@ same scene to `yaac --wpf-controller <id> <theme>`. Capture mode realizes the wi
 virtualized lists, popups and asynchronous file/terminal frames. Application dialogs are rendered on the scrim inside the main window. Native popup placement
 is constrained by the actual monitor.
 The older `--capture-ui` invocation without a scene retains its offscreen path.
+
+The capture-only scenes in `design::sheet::PAGES` (currently rows, dock, controls and disclosure)
+use the prefix `ux-states-`. They
+read their cell rectangles, copy and forced interaction states from the controller.
+Each scene PNG has a sibling `.anchors.json` with measured element bounds in logical units.
+Capture each scene with both `--theme dark` and `--theme light`.
+
+The WPF process reads its initial metrics and built-in palettes from `Assets/design.json`.
+The first live design frame replaces these resources. To regenerate the embedded snapshot
+from a freshly built controller, run this at the repository root with its executable on PATH.
+
+```python
+import json
+import pathlib
+import subprocess
+
+with subprocess.Popen(["yaac", "--wpf-controller", "fleet", "dark"],
+                      stdin=subprocess.PIPE, stdout=subprocess.PIPE) as controller:
+    try:
+        design = json.loads(controller.stdout.readline())["views"]["shell"]["design"]
+        output = pathlib.Path("tools/wpf-preview/Assets/design.json")
+        output.write_text(json.dumps(design, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+    finally:
+        controller.terminate()
+```
+
+The Rust test `wpf_bootstrap_matches_controller_design` checks the snapshot against the live frame.

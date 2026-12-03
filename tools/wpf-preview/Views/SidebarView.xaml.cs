@@ -952,6 +952,12 @@ public partial class SidebarView : UserControl
     private void OnOrder(object sender, RoutedEventArgs e) =>
         ShowMenu(OrderButton, () => ordering.Items, choice => InvokeAction(choice, []), keepChecksOpen: true);
 
+    private void OnRowActions(object sender, RoutedEventArgs e)
+    {
+        if (sender is Button { DataContext: SidebarItem row } button)
+            OpenItemMenu(row, button, PlacementMode.Bottom);
+    }
+
     private void OnHeaderToggle(object sender, RoutedEventArgs e)
     {
         if (sender is FrameworkElement { DataContext: SidebarItem item })

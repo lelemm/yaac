@@ -83,8 +83,11 @@
     <ControlTemplate.Triggers>
       <Trigger Property="IsEnabled" Value="False">
         <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
-        <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}" />
+        <Setter TargetName="Plate" Property="Background" Value="Transparent" />
       </Trigger>
+      <MultiTrigger><MultiTrigger.Conditions><Condition Property="IsEnabled" Value="False"/><Condition Property="FontWeight" Value="Bold"/></MultiTrigger.Conditions>
+        <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}"/>
+      </MultiTrigger>
       <Trigger Property="FontWeight" Value="Bold">
         <Setter TargetName="Plate" Property="Emphasis" Value="True" />
       </Trigger>
@@ -178,8 +181,8 @@
     <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
     <Setter Property="Template"><Setter.Value>
       <ControlTemplate TargetType="TextBox">
-        <ux:InteractionSurface Background="{TemplateBinding Background}" Focused="{TemplateBinding IsKeyboardFocusWithin}" Padding="{TemplateBinding Padding}">
-          <ScrollViewer x:Name="PART_ContentHost" Focusable="False"/>
+        <ux:InteractionSurface Background="{TemplateBinding Background}" Focused="{TemplateBinding IsKeyboardFocusWithin}" >
+          <ScrollViewer x:Name="PART_ContentHost" Focusable="False" Margin="0" Padding="0"/>
         </ux:InteractionSurface>
       </ControlTemplate>
     </Setter.Value></Setter>
@@ -190,7 +193,7 @@
     <Setter Property="Template"><Setter.Value>
       <ControlTemplate TargetType="CheckBox">
         <ux:InteractionSurface Background="Transparent" Padding="0,4" Focused="{TemplateBinding IsKeyboardFocused}">
-          <DockPanel><Border x:Name="Box" DockPanel.Dock="Left" CornerRadius="4" Width="16" Height="16" Margin="0,0,8,0"
+          <DockPanel><Border x:Name="Box" DockPanel.Dock="Left" CornerRadius="{DynamicResource Design.control.checkRadius.corners}" Width="{DynamicResource Design.control.check}" Height="{DynamicResource Design.control.check}" Margin="0,0,8,0"
                  Background="{DynamicResource YaacSelected}">
               <Path x:Name="Check" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed"
                     Data="M0,4 L3,7 L10,0" Stroke="{DynamicResource YaacOnAccent}" StrokeThickness="2"/>
@@ -214,9 +217,9 @@
       <Setter.Value>
         <ControlTemplate TargetType="CheckBox">
           <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Background="Transparent">
-            <Border x:Name="Track" Width="31" Height="17" CornerRadius="9" Padding="2"
-                    Background="{DynamicResource YaacRaised}" BorderBrush="{DynamicResource YaacRule}" BorderThickness="1">
-              <Ellipse x:Name="Thumb" Fill="{DynamicResource YaacMuted}" Width="11" Height="11"
+            <Border x:Name="Track" Width="{DynamicResource Design.control.toggleW}" Height="{DynamicResource Design.control.toggleH}" CornerRadius="9" Padding="2"
+                    Background="{DynamicResource YaacSelected}">
+              <Ellipse x:Name="Thumb" Fill="{DynamicResource YaacMuted}" Width="14" Height="14"
                        HorizontalAlignment="Left" />
             </Border>
             <ContentPresenter Margin="7,0,0,0" VerticalAlignment="Center" RecognizesAccessKey="True" />

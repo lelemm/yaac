@@ -80,7 +80,7 @@ public partial class ComposerView
         if (button is not OptionButton { SpeedBolt: not null })
             button.Content = showShortcut
                 ? $"{action.Label}  {(shortcut == "Enter" ? "↵" : shortcut)}"
-                : action.Children.Length > 0 ? action.Label + "  ▾" : action.Label;
+                : action.Children.Length > 0 ? SelectorFace(action.Label) : action.Label;
         AutomationProperties.SetName(button, action.Label);
         AutomationProperties.SetAcceleratorKey(button, shortcut ?? "");
         var tip = action.Detail.Length == 0 ? action.Label : action.Detail;
@@ -179,7 +179,20 @@ public partial class ComposerView
             });
     }
 
-    private static readonly Geometry SpeedChevron = Geometry.Parse("M0,0 L3,3 6,0");
+    internal static TextBlock SelectorFace(string fullLabel)
+    {
+        var split = fullLabel.Split([" · ", ": "], 2, StringSplitOptions.None);
+        return SelectorFace(split.Length == 2 ? split[0] : "", split[^1]);
+    }
+
+    internal static TextBlock SelectorFace(string label, string value)
+    {
+        var text = new TextBlock { VerticalAlignment = VerticalAlignment.Center, Foreground = Palette.Brush("YaacText") };
+        if (label.Length > 0)
+            text.Inlines.Add(new System.Windows.Documents.Run(label + " ") { Foreground = Palette.Brush("YaacMuted") });
+        text.Inlines.Add(new System.Windows.Documents.Run(value));
+        return text;
+    }
 
     private void SetSpeedIcon(OptionButton button, bool menu)
     {
@@ -191,13 +204,6 @@ public partial class ComposerView
         };
         var content = new StackPanel { Orientation = Orientation.Horizontal, IsHitTestVisible = false };
         content.Children.Add(bolt);
-        if (menu)
-            content.Children.Add(new Path
-            {
-                Data = SpeedChevron, Stroke = Palette.Brush("YaacMuted"), StrokeThickness = 1.2,
-                StrokeLineJoin = PenLineJoin.Round, Margin = new Thickness(5, 0, 0, 0),
-                VerticalAlignment = VerticalAlignment.Center,
-            });
         button.SpeedBolt = bolt;
         button.Content = content;
         button.MinWidth = menu ? 40 : 28;
@@ -244,6 +250,20 @@ public partial class ComposerView
 
     private void RenderMenu(ItemsControl owner, ComposerAction[] actions)
     {
+        static IEnumerable<ComposerAction> Flatten(ComposerAction[] entries, bool enabled = true)
+        {
+            foreach (var entry in entries)
+            {
+                if (entry.Children.Length == 0)
+                    yield return entry with { Enabled = enabled && entry.Enabled };
+                else
+                {
+                    yield return entry with { Enabled = false, Children = [] };
+                    foreach (var child in Flatten(entry.Children, enabled && entry.Enabled)) yield return child;
+                }
+            }
+        }
+        actions = Flatten(actions).ToArray();
         Reconcile<OptionMenuItem, ComposerAction>(
             owner.Items, actions, action => action.Id, CreateMenuItem,
             (item, action) =>
@@ -255,7 +275,7 @@ public partial class ComposerView
                 item.ToolTip = action.Detail.Length == 0 ? null : action.Detail;
                 AutomationProperties.SetHelpText(item, action.Detail);
                 item.Option = action;
-                RenderMenu(item, action.Children);
+
             });
     }
 

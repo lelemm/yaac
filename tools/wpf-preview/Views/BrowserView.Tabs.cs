@@ -12,6 +12,12 @@ public partial class BrowserView
 {
     private readonly Dictionary<ulong, long> terminalBells = new();
 
+    internal static InteractionSurface TabSurface(bool selected) => new()
+    {
+        Selected = selected, Background = Brushes.Transparent, ClipToBounds = true,
+        Height = InteractionSurface.Metric("row.one"), VerticalAlignment = VerticalAlignment.Center,
+    };
+
     private void RenderTabs(JsonElement tabs, string reason)
     {
         var signature = JsonSerializer.Serialize(new { thread, active, full, chat, chatTitle, chatLogo, chatLogoColor, chatMarked, chatTone,
@@ -58,9 +64,7 @@ public partial class BrowserView
                 position++;
                 return;
             }
-            var row = new Border { ClipToBounds = true, Height = 32, VerticalAlignment = VerticalAlignment.Bottom,
-                CornerRadius = new CornerRadius(5, 5, 0, 0), BorderThickness = new Thickness(1, 1, 1, 0),
-                BorderBrush = selected ? Palette.Brush("YaacRule") : Brushes.Transparent };
+            var row = TabSurface(selected);
             var body = new DockPanel();
             row.Child = body;
             var close = new Button { VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 2,0) };
@@ -194,7 +198,7 @@ public partial class BrowserView
             {
                 close.Visibility = selected || row.IsMouseOver || row.IsKeyboardFocusWithin
                     ? Visibility.Visible : Visibility.Collapsed;
-                row.Background = selected ? Palette.Brush("YaacCanvas") : row.IsMouseOver ? Palette.Brush("YaacHover") : Brushes.Transparent;
+
             }
             row.MouseEnter += (_, _) => Update();
             row.MouseLeave += (_, _) => Update();

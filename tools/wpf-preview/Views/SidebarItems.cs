@@ -78,7 +78,7 @@ internal sealed class SidebarItem(SidebarItemKind kind, string id) : INotifyProp
     public SidebarItemKind Kind { get; } = kind;
     public string SectionId { get; private set; } = "";
     public bool GappedHeader { get; private set; }
-    public double Height => Kind == SidebarItemKind.Header ? (GappedHeader ? 38 : 26)
+    public double Height => Kind == SidebarItemKind.Header ? (InteractionSurface.Metric("row.one") + (GappedHeader ? 8 : 0))
         : InteractionSurface.Metric(State.HasLine2 ? "row.two" : "row.one");
     public SidebarItemState State { get; private set; } = new();
     public bool IsMulti => multi;
@@ -156,7 +156,13 @@ internal sealed class SidebarItemState
             OlderDaemon = value.Flag("olderDaemon");
             Toggle = SidebarAction.Read(value.Get("toggle"));
             Primary = SidebarAction.Read(value.Get("primary"));
-            HeaderGlyph = Toggle is not null ? (collapsed ? "▸" : "▾") : Temporary ? "◌" : "";
+            HeaderGlyph = Temporary ? "◌" : "";
+            if (Toggle is not null && value.Get("count") is { ValueKind: JsonValueKind.Number } count && count.GetInt32() > 0)
+            {
+                string n = count.GetInt32().ToString();
+                if (Title.EndsWith(" · " + n, StringComparison.Ordinal)) Title = Title[..^(3 + n.Length)];
+                GroupCount = value.Text("style") == "G2" ? $"{n} {(collapsed ? "+" : "−")}" : collapsed ? $"· {n}" : "";
+            }
             TemporaryGlyph = Toggle is not null && Temporary ? "◌" : "";
             return;
         }
@@ -232,8 +238,10 @@ internal sealed class SidebarItemState
     public string Connection { get; } = "";
     public bool Temporary { get; }
     public bool OlderDaemon { get; }
+    public string GroupCount { get; } = "";
     public string HeaderGlyph { get; } = "";
     public string TemporaryGlyph { get; } = "";
+    public bool HasActions => Actions.Count > 0;
     public bool HasToggle => Toggle is not null;
     public SidebarAction? Toggle { get; }
     public SidebarAction? Primary { get; }

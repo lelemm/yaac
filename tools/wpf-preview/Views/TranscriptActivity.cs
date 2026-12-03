@@ -9,7 +9,8 @@ namespace Yaac.WpfPreview.Views;
 
 internal sealed class TranscriptActivity : StackPanel
 {
-    private readonly DockPanel line = new() { MinHeight = 22, ClipToBounds = true };
+    private readonly DockPanel line = new() { MinHeight = 28, ClipToBounds = true, LastChildFill = false };
+    private readonly InteractionSurface linePlate = new() { Background = Brushes.Transparent };
     private readonly DockPanel expandedArea = new() { Margin = new Thickness(0, 2, 8, 6) };
     private readonly StackPanel expanded = new();
     private readonly WrapPanel peers = new();
@@ -42,7 +43,16 @@ internal sealed class TranscriptActivity : StackPanel
         this.call = call;
         this.open = open;
         this.showDetails = showDetails;
-        Children.Add(line);
+        linePlate.Child = line;
+        linePlate.KeyDown += (_, e) =>
+        {
+            if (e.OriginalSource == linePlate && e.Key is Key.Enter or Key.Space && canExpand)
+            {
+                Toggle();
+                e.Handled = true;
+            }
+        };
+        Children.Add(linePlate);
         Children.Add(groupError);
         Children.Add(expandedArea);
         line.Background = Brushes.Transparent;
@@ -51,12 +61,12 @@ internal sealed class TranscriptActivity : StackPanel
         line.MouseLeftButtonUp += (_, _) => Toggle();
         disclosure = new Button
         {
-            Style = (Style)FindResource("YaacTranscriptChevron"),
-            Width = 22,
+            Style = (Style)FindResource("YaacQuietButton"), Padding = new Thickness(0),
+            FontSize = InteractionSurface.Metric("type.caption.size"), Margin = new Thickness(6, 0, 0, 0),
         };
         disclosure.Click += (_, _) => Toggle();
         disclosure.IsKeyboardFocusWithinChanged += (_, _) => UpdateMark();
-        staticMark.Width = 22;
+        staticMark.Width = 24;
         staticMark.Margin = new Thickness(0);
         staticMark.TextAlignment = TextAlignment.Center;
         staticMark.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.UiResource);
@@ -113,20 +123,12 @@ internal sealed class TranscriptActivity : StackPanel
             || new[] { "detail", "message", "result", "receipt" }.Any(field => data.Value(field).OptionalText() is not null);
         disclosure.Foreground = markerTone;
         staticMark.Foreground = markerTone;
-        staticMark.Text = mark;
-        staticMark.FontSize = mark == "•" ? 9 : 12;
+        staticMark.Text = mark is "•" or "›" or "▾" or "⌄" ? "" : mark;
         line.Cursor = canExpand ? Cursors.Hand : null;
-        var marker = canExpand ? (UIElement)disclosure : staticMark;
-        if (line.Children.Count > 0 && line.Children[0] == marker)
-        {
-            if (line.Children.Count > 1)
-                line.Children.RemoveRange(1, line.Children.Count - 1);
-        }
-        else
-        {
-            line.Children.Clear();
-            line.Children.Add(marker);
-        }
+        line.Children.Clear();
+        bool worked = data.Value("kind").Text() == "worked";
+        bool step = data.Value("step").Flag() || data.Value("run").OptionalText() != null;
+        if (step || staticMark.Text.Length > 0) line.Children.Add(staticMark);
         var tail = data.Value("tail").OptionalText();
         if (tail is not null)
         {
@@ -136,7 +138,9 @@ internal sealed class TranscriptActivity : StackPanel
             DockPanel.SetDock(status, Dock.Right);
             line.Children.Add(status);
         }
-        AddLabel(line, data.Value("lead").Text(), tone);
+        string lead = data.Value("lead").Text();
+        if (worked && data.Value("stepsLabel").OptionalText() is { } steps) lead += " · " + steps;
+        AddLabel(line, lead, tone);
         foreach (var pill in pills.Take(3))
             line.Children.Add(Pill(pill));
         if (pills.Length > 3)
@@ -152,9 +156,13 @@ internal sealed class TranscriptActivity : StackPanel
             AddLabel(counts, data.Value("added").Text(), TranscriptColors.Success);
             AddLabel(counts, data.Value("removed").Text(), TranscriptColors.Error);
             DockPanel.SetDock(counts, Dock.Right);
-            line.Children.Insert(1, counts);
+            line.Children.Add(counts);
         }
 
+        bool textToggle = worked && data.Value("stepsLabel").OptionalText() != null;
+        linePlate.Focusable = canExpand && textToggle;
+        if (linePlate.Focusable) AutomationProperties.SetName(linePlate, lead);
+        if (canExpand && !textToggle) line.Children.Add(disclosure);
         if (groupToggle.Value("enabled").Flag())
         {
             expandedArea.Visibility = Visibility.Collapsed;
@@ -243,14 +251,18 @@ internal sealed class TranscriptActivity : StackPanel
 
     private void UpdateMark()
     {
-        var active = canExpand && (line.IsMouseOver || disclosure.IsKeyboardFocusWithin || IsExpanded);
-        line.Background = current.Value("highlighted").Flag() ? Palette.Brush("YaacSelected")
-            : active ? Palette.Brush("YaacHover") : Brushes.Transparent;
-        var symbol = groupToggle.Value("enabled").Flag() && mark != "×"
-            ? groupOpen ? "⌄" : "›"
-            : !call && mark == "•" && active ? IsExpanded ? "⌄" : "›" : mark;
-        disclosure.Content = symbol;
-        disclosure.FontSize = symbol == "•" ? 9 : 12;
+        bool opened = groupToggle.Value("enabled").Flag() ? groupOpen : IsExpanded;
+        linePlate.Selected = current.Value("highlighted").Flag();
+        line.Background = opened ? Palette.Brush("YaacInput") : Brushes.Transparent;
+        var holds = current.Value("holds").OptionalText() ?? current.Value("disclosureName").Text() switch
+        {
+            "thought" => "reasoning", "file diff" => "diff", _ => "Details",
+        };
+        bool worked = current.Value("kind").Text() == "worked";
+        disclosure.Content = worked && current.Value("stepsLabel").OptionalText() is { } steps
+            ? "· " + steps : opened ? (current.Value("hide").OptionalText() ?? "Hide") : holds;
+        disclosure.Foreground = line.IsMouseOver || disclosure.IsKeyboardFocusWithin ? TranscriptColors.Text : TranscriptColors.Muted;
+
     }
 
     private FrameworkElement Pill(JsonElement data)
@@ -301,6 +313,6 @@ internal sealed class TranscriptActivity : StackPanel
     private static TextBlock Label(string text, Brush? tone = null) => new()
     {
         Text = text, Foreground = tone ?? TranscriptColors.Muted, TextTrimming = TextTrimming.CharacterEllipsis,
-        Margin = new Thickness(0, 0, 6, 0), VerticalAlignment = VerticalAlignment.Center, FontSize = 12,
+        Margin = new Thickness(0, 0, 6, 0), VerticalAlignment = VerticalAlignment.Center, FontSize = InteractionSurface.Metric("type.ui.size"),
     };
 }

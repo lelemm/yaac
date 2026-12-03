@@ -20,8 +20,8 @@ public sealed class ScrollGrip : FrameworkElement
     {
         dc.DrawRectangle(Brushes.Transparent, null, new Rect(RenderSize));
         var pose = InteractionSurface.GetPose(this);
-        bool drag = pose == null ? Dragging : pose is "drag" or "pressed";
-        bool hot = pose == null ? Hot : pose is "hover" or "gutterHover";
+        bool drag = pose == null ? Dragging : pose.Contains("pressed");
+        bool hot = pose == null ? Hot : pose.Contains("hover");
         var thickness = InteractionSurface.Metric(drag ? "scroll.thumbDrag" : hot ? "scroll.thumbHover" : "scroll.thumbRest");
         var r = Axis == Orientation.Vertical ? new Rect((ActualWidth - thickness) / 2, 0, thickness, ActualHeight)
             : new Rect(0, (ActualHeight - thickness) / 2, ActualWidth, thickness);

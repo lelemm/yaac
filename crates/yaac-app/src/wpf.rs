@@ -132,7 +132,8 @@ impl Frontend {
 }
 
 pub(super) fn controller_main(scenario: Option<&str>, theme: Option<&str>) -> ExitCode {
-    let scene = scenario.filter(|id| crate::screenshot::SCREENS.iter().any(|(key, _)| key == id));
+    let scene = scenario.filter(|id| crate::screenshot::SCREENS.iter().any(|(key, _)| key == id)
+        || id.strip_prefix("ux-states-").is_some_and(|page| yaac_core::design::sheet::PAGES.contains(&page)));
     let scenario = match scenario {
         Some("fleet") => Scenario::Fleet,
         _ if scene.is_some() => Scenario::Fleet,
@@ -414,6 +415,23 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                 .filter(|(key, value)| previous.get(*key) != Some(*value))
                 .map(|(key, value)| (key.clone(), value.clone()))
                 .collect();
+            if previous.is_empty()
+                && let Some(page) = scene.and_then(|id| id.strip_prefix("ux-states-"))
+            {
+                let mut sheet = yaac_core::design::sheet::view(page);
+                // WPF consumes the same provider glyph paths as the production sidebar.
+                if let Some(cells) = sheet["cells"].as_array_mut() {
+                    for cell in cells {
+                        if let Some(meta) = cell["component"]["meta"].as_object_mut()
+                            && let Some((logo, color)) = meta.get("provider").and_then(Value::as_str).and_then(crate::logos::for_kind)
+                        {
+                            meta.insert("logo".into(), json!(crate::logos::source(logo).0));
+                            meta.insert("logoColor".into(), json!(color.map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()))));
+                        }
+                    }
+                }
+                changes.insert("designSheet".into(), sheet);
+            }
             let history_loading = app.ui.composer_history_loading.is_some();
             if composer_history_loading != history_loading
                 || composer_history.as_ref().is_none_or(|old| !Arc::ptr_eq(old, &app.ui.composer_history))
@@ -708,7 +726,9 @@ fn design_view() -> Value {
 #[test]
 fn wpf_bootstrap_matches_controller_design() {
     let startup: Value = serde_json::from_str(include_str!("../../../tools/wpf-preview/Assets/design.json")).unwrap();
-    assert_eq!(startup, design_view(), "regenerate the startup design from the demo controller shell frame");
+    // Compare the decoded wire representation on both sides, including decimal f32 metrics.
+    let frame: Value = serde_json::from_slice(&serde_json::to_vec(&design_view()).unwrap()).unwrap();
+    assert_eq!(startup, frame, "regenerate the startup design from the demo controller shell frame");
 }
 
 fn requests_view(feed: &yaac_protocol::attach::RequestFeed) -> Value {

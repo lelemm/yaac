@@ -45,47 +45,47 @@
     </ItemsPanelTemplate>
 
     <DataTemplate x:Key="SidebarHeaderTemplate">
-      <Grid x:Name="Header" Height="26" Margin="2,0" Background="Transparent"
-            ToolTip="{Binding State.ToolTip}">
+      <preview:InteractionSurface x:Name="Header" Height="{DynamicResource Design.row.one}" Background="Transparent"
+              Focused="{Binding IsKeyboardFocused, ElementName=Toggle}" ToolTip="{Binding State.ToolTip}">
+        <Grid>
         <Grid.ColumnDefinitions>
           <ColumnDefinition Width="*" />
           <ColumnDefinition Width="Auto" />
         </Grid.ColumnDefinitions>
-        <DockPanel x:Name="StaticHeading" LastChildFill="True" Margin="3,0,4,0">
+        <DockPanel x:Name="StaticHeading" LastChildFill="True" Margin="12,0,4,0">
           <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
                      Style="{StaticResource SidebarOptionalLabel}" />
-          <TextBlock x:Name="HeaderTitle" Text="{Binding State.Title}" FontWeight="SemiBold"
+          <TextBlock x:Name="HeaderTitle" Text="{Binding State.Title}" FontWeight="Normal"
                      Style="{StaticResource SidebarQuietLabel}" />
         </DockPanel>
-        <Button x:Name="Toggle" Grid.Column="0" Background="Transparent" BorderBrush="Transparent"
-                Padding="0" HorizontalContentAlignment="Stretch"
+        <Button x:Name="Toggle" Grid.ColumnSpan="2" Background="Transparent" BorderBrush="Transparent"
+                Padding="0" HorizontalContentAlignment="Stretch" VerticalAlignment="Stretch"
                 Style="{StaticResource SidebarSmallButton}" Click="OnHeaderToggle"
                 IsEnabled="{Binding State.Toggle.Enabled}" ToolTip="{Binding State.Toggle.ToolTip}"
                 AutomationProperties.Name="{Binding State.Toggle.Label}"
                 Visibility="Collapsed">
-          <DockPanel Margin="3,0,4,0">
-            <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
-                       Style="{StaticResource SidebarOptionalLabel}" />
-            <TextBlock DockPanel.Dock="Left" Text="{Binding State.TemporaryGlyph}"
-                       Style="{StaticResource SidebarOptionalLabel}" />
-            <TextBlock Text="{Binding State.Title}" FontWeight="SemiBold"
-                       Style="{StaticResource SidebarQuietLabel}" />
-          </DockPanel>
+          <Button.Template><ControlTemplate TargetType="Button"><Border Background="Transparent"><ContentPresenter VerticalAlignment="Center"/></Border></ControlTemplate></Button.Template>
+          <StackPanel Orientation="Horizontal" Margin="12,0,4,0">
+            <TextBlock Text="{Binding State.TemporaryGlyph}" Style="{StaticResource SidebarOptionalLabel}"/>
+            <TextBlock Text="{Binding State.Title}" Style="{StaticResource SidebarQuietLabel}"/>
+            <TextBlock Text="{Binding State.GroupCount}" MinWidth="32" Margin="8,0,0,0" Style="{StaticResource SidebarQuietLabel}"/>
+          </StackPanel>
         </Button>
         <StackPanel Grid.Column="1" Orientation="Horizontal">
           <TextBlock Text="⚠" Style="{StaticResource SidebarQuietLabel}" Margin="0,0,5,0"
                      Visibility="{Binding State.OlderDaemon, Converter={StaticResource SidebarBooleanVisibility}}"
                      ToolTip="The daemon on this machine is older" />
-          <TextBlock Text="{Binding State.Machine}" MaxWidth="84" ToolTip="{Binding State.Machine}"
+          <TextBlock IsHitTestVisible="False" Text="{Binding State.Machine}" MaxWidth="84" ToolTip="{Binding State.Machine}"
                      Style="{StaticResource SidebarOptionalLabel}" />
           <TextBlock Text="{Binding State.Mark}" Style="{StaticResource SidebarOptionalLabel}" />
-          <TextBlock Text="{Binding State.Connection}" MaxWidth="108" ToolTip="{Binding State.Connection}"
+          <TextBlock IsHitTestVisible="False" Text="{Binding State.Connection}" MaxWidth="108" ToolTip="{Binding State.Connection}"
                      Style="{StaticResource SidebarOptionalLabel}" />
           <Button x:Name="HeaderAction" Style="{StaticResource SidebarSmallButton}"
                   Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
                   ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
         </StackPanel>
-      </Grid>
+        </Grid>
+      </preview:InteractionSurface>
       <DataTemplate.Triggers>
         <DataTrigger Binding="{Binding State.Temporary}" Value="True">
           <Setter TargetName="HeaderTitle" Property="FontStyle" Value="Italic" />
@@ -136,7 +136,7 @@
               <TextBlock Grid.Column="1" Text="&#xEA75;"
                          Style="{StaticResource SidebarQuietLabel}" Margin="0,0,5,0" ToolTip="Read-only"
                          Visibility="{Binding State.ReadOnly, Converter={StaticResource SidebarBooleanVisibility}}" />
-              <TextBlock x:Name="Title" Grid.Column="2" Text="{Binding State.Title}" FontWeight="Bold" FontSize="{DynamicResource Design.type.rowTitle.size}"
+              <TextBlock x:Name="Title" Grid.Column="2" Text="{Binding State.Title}" FontWeight="Normal" FontSize="{DynamicResource Design.type.rowTitle.size}"
                          Style="{StaticResource SidebarLabel}" />
               <TextBlock Grid.Column="3" Text="&#xEA63;"
                          Style="{StaticResource SidebarQuietLabel}" Margin="4,0,0,0" ToolTip="Forked thread"
@@ -145,6 +145,9 @@
                                       Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" Margin="4,0,0,0" />
               <TextBlock Grid.Column="5" x:Name="Right" Text="{Binding State.Right}"
                          Style="{StaticResource SidebarOptionalLabel}" Margin="6,0,0,0" />
+              <Button x:Name="RowActions" Grid.Column="5" Click="OnRowActions" Visibility="Collapsed"
+                  HorizontalAlignment="Right" Style="{StaticResource SidebarSmallButton}" Padding="0" MinWidth="16" MinHeight="0"
+                  Content="⋯" ToolTip="More actions" AutomationProperties.Name="More actions"/>
             </Grid>
             <DockPanel Grid.Row="1" Margin="24,0,0,0"
                        Visibility="{Binding State.HasLine2, Converter={StaticResource SidebarBooleanVisibility}}">
@@ -185,6 +188,19 @@
         </Grid>
       </preview:InteractionSurface>
       <DataTemplate.Triggers>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding State.HasActions}" Value="True"/>
+          <Condition Binding="{Binding IsMouseOver, ElementName=Plate}" Value="True"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding State.HasActions}" Value="True"/>
+          <Condition Binding="{Binding IsKeyboardFocusWithin, RelativeSource={RelativeSource AncestorType=ListBoxItem}}" Value="True"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
+        <MultiDataTrigger><MultiDataTrigger.Conditions>
+          <Condition Binding="{Binding State.HasActions}" Value="True"/>
+          <Condition Binding="{Binding Path=(preview:InteractionSurface.Pose), ElementName=Plate}" Value="hover"/>
+        </MultiDataTrigger.Conditions><Setter TargetName="RowActions" Property="Visibility" Value="Visible"/><Setter TargetName="Right" Property="Visibility" Value="Hidden"/></MultiDataTrigger>
+        <DataTrigger Binding="{Binding State.Unseen}" Value="True"><Setter TargetName="Title" Property="FontWeight" Value="Bold"/></DataTrigger>
         <DataTrigger Binding="{Binding State.ProviderLogo}" Value="{x:Null}">
           <Setter TargetName="ProviderInitial" Property="Visibility" Value="Visible"/>
         </DataTrigger>
@@ -304,16 +320,16 @@
                 Margin="0,0,5,0" VerticalAlignment="Center" FontSize="11" FontWeight="Bold"
                 AutomationProperties.Name="Switch hub" shell:WindowChrome.IsHitTestVisibleInChrome="True" />
         <TextBlock Text="YAAC" FontSize="17" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,10,0" />
-        <Button x:Name="BackButton" Content="‹" Width="24" Padding="0" FontSize="19"
+        <Button x:Name="BackButton" Content="←" Width="24" Padding="0" FontSize="19"
                 AutomationProperties.Name="Back" ToolTip="Back (Alt+Left)" shell:WindowChrome.IsHitTestVisibleInChrome="True" />
-        <Button x:Name="ForwardButton" Content="›" Width="24" Padding="0" FontSize="19"
+        <Button x:Name="ForwardButton" Content="→" Width="24" Padding="0" FontSize="19"
                 AutomationProperties.Name="Forward" ToolTip="Forward (Alt+Right)" shell:WindowChrome.IsHitTestVisibleInChrome="True" />
         <Button x:Name="NeedsButton" Foreground="{DynamicResource YaacFailure}" Padding="5,2"
                 AutomationProperties.Name="Needs you" ToolTip="Next thread that needs you (Ctrl+J)"
                 shell:WindowChrome.IsHitTestVisibleInChrome="True" />
       </StackPanel>
     </DockPanel>
-    <Border Grid.Row="1" Background="{DynamicResource YaacInput}" CornerRadius="6" Padding="5,1" Margin="0,6,0,8">
+    <Border x:Name="SearchPlate" Grid.Row="1" Background="{DynamicResource YaacInput}" CornerRadius="6" Padding="5,1" Margin="0,6,0,8">
     <Grid>
       <Grid.ColumnDefinitions>
         <ColumnDefinition Width="*" />
@@ -323,11 +339,11 @@
       </Grid.ColumnDefinitions>
       <TextBlock Grid.Column="0" Text="⌕" FontSize="19" Foreground="{DynamicResource YaacMuted}"
                  Margin="4,0,0,0" VerticalAlignment="Center" IsHitTestVisible="False" Panel.ZIndex="1" />
-      <TextBox x:Name="SearchBox" MinHeight="32" Padding="25,3,3,3" Background="Transparent"
+      <TextBox Style="{StaticResource YaacField}" x:Name="SearchBox" MinHeight="32" Padding="25,3,3,3" Background="Transparent"
                BorderThickness="0"
                VerticalContentAlignment="Center" AutomationProperties.Name="Search threads"
                TextChanged="OnSearchChanged" PreviewKeyDown="OnSearchKeyDown" />
-      <TextBlock Text="Search…" IsHitTestVisible="False" Margin="27,0,0,0">
+      <TextBlock x:Name="SearchPlaceholder" Text="Search…" IsHitTestVisible="False" Margin="27,0,0,0">
         <TextBlock.Style>
           <Style TargetType="TextBlock" BasedOn="{StaticResource SidebarQuietLabel}">
             <Setter Property="Visibility" Value="Collapsed" />
@@ -409,7 +425,7 @@
                 ToolTip="More selection actions" Click="OnMoreBulk" Visibility="Collapsed" />
         <ItemsControl x:Name="SelectionActions" DockPanel.Dock="Right"
                       ItemsPanel="{StaticResource SidebarActionPanel}" ItemTemplate="{StaticResource SidebarActionButton}" />
-        <TextBlock x:Name="SelectionLabel" Margin="3,0,4,0" Style="{StaticResource SidebarQuietLabel}" />
+        <TextBlock x:Name="SelectionLabel" Margin="12,0,4,0" Style="{StaticResource SidebarQuietLabel}" />
       </DockPanel>
     </Border>
 

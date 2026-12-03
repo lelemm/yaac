@@ -23,6 +23,18 @@ public partial class FilesTree : UserControl
         Tree.AddHandler(TreeViewItem.CollapsedEvent, new RoutedEventHandler(Expansion));
     }
 
+    internal TreeViewItem ReviewRow(string name, bool directory, bool expanded, string mark, int depth)
+    {
+        var node = new Node(string.Concat(Enumerable.Repeat("folder/", depth)) + name, name, directory);
+        node.Update(JsonSerializer.SerializeToElement(new { mark }), expanded, []);
+        return new TreeViewItem
+        {
+            Header = node, DataContext = node, HeaderTemplate = Tree.ItemTemplate,
+            Style = Tree.ItemContainerStyle, Padding = new Thickness(0),
+
+        };
+    }
+
     internal void Render(JsonElement state, string thread)
     {
         rendering = true;
@@ -127,13 +139,16 @@ public partial class FilesTree : UserControl
     {
         public string Path { get; } = path;
         public string Name { get; } = name;
+        public Thickness ContentInset => new(InteractionSurface.Metric("row.padX") +
+            Path.Count(c => c == '/') * InteractionSurface.Metric("row.indent"), 0, InteractionSurface.Metric("row.padX"), 0);
+        public string MarkLabelText => ChangedFolder ? "M" : Mark;
         public bool Directory { get; } = directory;
         public bool CanOpen => Path.Length > 0;
         public bool ChangedFolder { get; private set; }
         public bool Expanded { get; private set; }
         public bool Ignored { get; private set; }
         public string Mark { get; private set; } = "";
-        public Visibility MarkVisibility => Directory || Mark.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
+        public Visibility MarkVisibility => MarkLabelText.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
         public Brush MarkBrush => Palette.Brush(Ignored ? "YaacMuted" : Mark switch
         {
             "A" or "U" => "YaacSuccess",
@@ -141,7 +156,7 @@ public partial class FilesTree : UserControl
             "R" => "YaacUnread",
             _ => "YaacWarning",
         });
-        public string MarkLabel => Mark switch
+        public string MarkLabel => ChangedFolder ? "Contains changes" : Mark switch
         {
             "M" => "Modified · Open diff",
             "A" => "Added · Open diff",
