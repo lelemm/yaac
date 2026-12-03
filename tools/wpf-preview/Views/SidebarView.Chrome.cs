@@ -254,10 +254,13 @@ public partial class SidebarView
         menu.PlacementTarget = target;
         menu.Placement = placement;
         target.ContextMenu = menu;
-        menu.Closed += (_, _) =>
+        RoutedEventHandler? closed = null;
+        closed = (_, _) =>
         {
+            menu.Closed -= closed;
             if (target.ContextMenu == menu) target.ClearValue(ContextMenuProperty);
         };
+        menu.Closed += closed;
         menu.IsOpen = true;
     }
 }

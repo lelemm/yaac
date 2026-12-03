@@ -219,7 +219,7 @@ public partial class MainWindow
             Style = (Style)FindResource("RailButton"),
             Padding = pinned ? new Thickness() : new Thickness(0, padding, 0, padding),
             MinHeight = InteractionSurface.Metric("row.one"),
-            Content = pinned ? label : new Border { Child = label, LayoutTransform = new RotateTransform(-90) },
+            Content = pinned ? label : new Border { Child = label, LayoutTransform = new RotateTransform(-90), UseLayoutRounding = false },
         };
         heading.PreviewKeyDown += (_, e) =>
         {
@@ -242,7 +242,7 @@ public partial class MainWindow
             typeface, label.FontSize, Palette.Brush("YaacMuted"), VisualTreeHelper.GetDpi(heading).PixelsPerDip);
         // Measure the text before rotating it. The available width of the rail is only 48 DIP,
         // but after rotation it limits the text's line height, not the length of the name.
-        label.Width = Math.Min(label.MaxWidth, Math.Ceiling(measured.Width));
+        label.Width = Math.Min(label.MaxWidth, measured.Width);
         heading.Height = Math.Max(heading.MinHeight, label.Width + heading.Padding.Top + heading.Padding.Bottom);
     }
 
