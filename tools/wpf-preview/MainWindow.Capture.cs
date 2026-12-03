@@ -70,6 +70,8 @@ public partial class MainWindow
                     // A dialog's client tree or a native menu popup.
                     if (layer is Window window && window.Content is FrameworkElement content)
                         layer = content;
+                    else if (FindNamedElement<ContextMenu>(layer, "") is { IsOpen: true } menu)
+                        layer = menu;
                     if (!layer.IsVisible || layer.ActualWidth <= 0 || layer.ActualHeight <= 0) continue;
                     var origin = root.PointFromScreen(layer.PointToScreen(new Point()));
                     DrawCaptureLayer(context, layer, origin);

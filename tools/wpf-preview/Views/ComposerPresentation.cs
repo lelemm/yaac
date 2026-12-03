@@ -309,7 +309,7 @@ public partial class ComposerView
             .FirstOrDefault(option => option.Option?.Id == id && option.IsEnabled && option.IsVisible);
         if (button is not null)
         {
-            FitCapturePopupToMonitor(button);
+            FitCapturePopupToMonitor(button, above: !(draftSelectorsInHeader && button.Parent == ProjectActions));
             button.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
         }
         if (button?.ContextMenu is not { IsOpen: true } menu)
@@ -322,18 +322,23 @@ public partial class ComposerView
         return menu;
     }
 
-    private static void FitCapturePopupToMonitor(FrameworkElement trigger)
+    private static void FitCapturePopupToMonitor(FrameworkElement trigger, bool above)
     {
         if (Window.GetWindow(trigger) is not { } window
             || PresentationSource.FromVisual(trigger)?.CompositionTarget is not { } coordinates)
             return;
         var screen = System.Windows.Forms.Screen.FromHandle(new WindowInteropHelper(window).Handle);
-        if (coordinates.TransformToDevice.Transform(new Vector(window.ActualWidth, 0)).X <= screen.WorkingArea.Width)
-            return;
-        // The hidden capture window can be wider than the desktop. Move the window instead
-        // of letting Windows clamp the popup away from its trigger inside that viewport.
-        var shift = screen.WorkingArea.Left - trigger.PointToScreen(new Point()).X;
-        window.Left += coordinates.TransformFromDevice.Transform(new Vector(shift, 0)).X;
+        var work = screen.WorkingArea;
+        var size = coordinates.TransformToDevice.Transform(new Vector(window.ActualWidth, window.ActualHeight));
+        var topLeft = trigger.PointToScreen(new Point());
+        var bottomLeft = trigger.PointToScreen(new Point(0, trigger.ActualHeight));
+        // Give native placement room on a monitor smaller than the logical capture viewport.
+        var shift = new Vector(size.X > work.Width ? work.Left - topLeft.X : 0,
+            size.Y > work.Height ? (above ? work.Bottom - topLeft.Y : work.Top - bottomLeft.Y) : 0);
+        if (shift.X == 0 && shift.Y == 0) return;
+        var delta = coordinates.TransformFromDevice.Transform(shift);
+        window.Left += delta.X;
+        window.Top += delta.Y;
         window.UpdateLayout();
     }
 
