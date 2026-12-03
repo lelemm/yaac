@@ -20,7 +20,10 @@ public partial class MainWindow
         _ when element == MaximizeButton => "titlebar.maximize",
         _ when element == CloseButton => "titlebar.close",
         _ when element == CaptionUpdate => "titlebar.update",
+        _ when element == RailWordmark => "sidebar.bar.wordmark",
         _ when element == RailExpand => "sidebar.bar.expand",
+        _ when element == railPreview && RailHoverRow is { } preview => "sidebar.row." + preview.Id,
+        ScrollGrip grip when AgentsPane.DockRows.IsAncestorOf(grip) && grip.InkBounds.Height > 0 => "agents.scroll",
         _ when element == RailNew => "sidebar.bar.new",
         _ when element == RailBack => "sidebar.bar.back",
         _ when element == RailForward => "sidebar.bar.forward",
@@ -55,6 +58,7 @@ public partial class MainWindow
             FindNamedElement<TextBlock>(element, "ToggleTitle") is { IsVisible: true } toggle ? toggle :
             FindNamedElement<TextBlock>(element, "HeaderTitle") ?? FindSideLabel(element),
         _ when id.StartsWith("agents.section.", StringComparison.Ordinal) => FindNamedElement<TextBlock>(element, "Title"),
+        _ when id.StartsWith("sidebar.row.", StringComparison.Ordinal) => FindNamedElement<TextBlock>(element, "Title"),
         _ => null,
     };
 
