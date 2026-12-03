@@ -154,11 +154,11 @@ public sealed partial class TranscriptRowView
 
     private void StyleOriginLink(Button button, bool bold = false)
     {
-        button.Style = (Style)FindResource("YaacLinkButton");
+        button.Style = (Style)FindResource(bold ? "YaacLinkButton" : "YaacQuietButton");
         button.FontWeight = bold ? FontWeights.Bold : FontWeights.Normal;
         button.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
         button.SetResourceReference(MinHeightProperty, "Design.control.heightSmall");
-        button.SetResourceReference(PaddingProperty, "Design.space.xs.horizontal");
+        button.SetResourceReference(PaddingProperty, bold ? "Design.space.xs.horizontal" : "Design.control.padXSmall.horizontal");
         button.Margin = new Thickness(0);
     }
 
