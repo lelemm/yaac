@@ -53,7 +53,8 @@ public partial class MainWindow
             }
             if (captureScene is "28" or "131")
                 AgentsPane.OpenCardForCapture();
-            if (captureMenu is not null) ComposerPane.OpenMenuForCapture(captureMenu);
+            if (captureMenu is not null && !await OpenSideMenuForCapture(captureMenu))
+                ComposerPane.OpenMenuForCapture(captureMenu);
             await Dispatcher.InvokeAsync(() => {}, DispatcherPriority.ApplicationIdle);
             var size = root.RenderSize;
             var drawing = new DrawingVisual();

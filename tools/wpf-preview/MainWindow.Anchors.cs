@@ -32,17 +32,16 @@ public partial class MainWindow
 
         Rect LabelBounds(TextBlock? label)
         {
-            if (label == null || !label.IsVisible || label.Text.Length == 0) return Rect.Empty;
+            if (label == null || !label.IsVisible) return Rect.Empty;
             var ink = label.ContentStart.GetCharacterRect(LogicalDirection.Forward);
             ink.Union(label.ContentEnd.GetCharacterRect(LogicalDirection.Backward));
             // The rendered runs include the generated ellipsis and fractional glyph advances.
-            if (!ink.IsEmpty && label.TextTrimming != TextTrimming.None && label.TextWrapping == TextWrapping.NoWrap &&
+            if ((ink.IsEmpty || ink.Width == 0 || (label.TextTrimming != TextTrimming.None && label.TextWrapping == TextWrapping.NoWrap)) &&
                 VisualTreeHelper.GetDrawing(label) is { } drawing && GlyphRunBounds(drawing) is { IsEmpty: false } drawn)
             {
-                ink.X = drawn.Left;
-                ink.Width = drawn.Width;
+                ink = ink.IsEmpty || ink.Width == 0 ? drawn : new Rect(drawn.Left, ink.Top, drawn.Width, ink.Height);
             }
-            return ink.IsEmpty ? ink : Bounds(label, ink);
+            return ink.IsEmpty || ink.Width <= 0 ? Rect.Empty : Bounds(label, ink);
         }
 
         static double[] RectValues(Rect r) => [r.X, r.Y, r.Width, r.Height];
@@ -111,6 +110,9 @@ public partial class MainWindow
                         bool listRow = cell == null && (id.StartsWith("agents.row.", StringComparison.Ordinal)
                             || id.StartsWith("sidebar.row.", StringComparison.Ordinal));
                         if (element == ComposerPane.ContextMeter) label = ComposerPane.ContextLabel;
+                        if (cell == null && label == null && (id.StartsWith("menu.item.", StringComparison.Ordinal)
+                            || id.StartsWith("menu.header.", StringComparison.Ordinal)))
+                            label = FindSideLabel(element);
                         if (cell == null && id.StartsWith("transcript.card.", StringComparison.Ordinal) &&
                             element is Button && !id.Contains(".approval:", StringComparison.Ordinal))
                             label = FindSideLabel(element);
@@ -130,9 +132,11 @@ public partial class MainWindow
                             ink.Union(LabelBounds(model.Children[0] as TextBlock));
                         if (id == "sidebar.bar.needs")
                             ink.Union(LabelBounds(FindNamedElement<IconGlyph>(element, "")));
-                        if (listRow || id.StartsWith("transcript.row.", StringComparison.Ordinal)) ink.Intersect(visible);
+                        if (listRow || id.StartsWith("transcript.row.", StringComparison.Ordinal) ||
+                            id.StartsWith("menu.", StringComparison.Ordinal)) ink.Intersect(visible);
                         var text = ink.IsEmpty ? null : RectValues(ink);
-                        bool action = element is ButtonBase or MenuItem or TextBoxBase or ListBoxItem
+                        bool action = element is ButtonBase or TextBoxBase or ListBoxItem
+                            || element is MenuItem && !id.StartsWith("menu.header.", StringComparison.Ordinal)
                             || id == "sidebar.search" || id.StartsWith("sidebar.group.", StringComparison.Ordinal)
                             || element == railPreview;
                         var hit = cell == null && hitArea == visual && hitArea != element ? RectValues(visible) :

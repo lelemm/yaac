@@ -355,6 +355,7 @@ public partial class ComposerView
         }
         if (button.Option is not { } option) return;
         var menu = new FlatMenu(button, pointer);
+        MenuAnchors.Surface(menu, "composer." + option.Id);
         if (option.Id is "model" or "project")
         {
             menu.SetResourceReference(WidthProperty, "Design.menu.width");
@@ -413,7 +414,10 @@ public partial class ComposerView
                 AutomationProperties.SetItemStatus(item, action.Checked ? "Current" : "");
                 AutomationProperties.SetHelpText(item, detail);
                 var anchor = action.AnchorId.Length > 0 ? action.AnchorId : action.Id;
-                AutomationProperties.SetAutomationId(item, action.Section ? "" : "live.menu.item." + anchor);
+                var id = action.Section
+                    ? $"live.menu.header.composer.{trigger.Id}.{action.Id}"
+                    : "live.menu.item." + anchor;
+                AutomationProperties.SetAutomationId(item, id);
             });
     }
 
