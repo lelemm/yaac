@@ -1,0 +1,57 @@
+{
+    "pid":  10296,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x3df01ee",
+                       "focusedId":  "timeline.earlier",
+                       "focusedName":  "162 earlier prompts",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "162 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  null,
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1011a",
+                       "focusedId":  "1",
+                       "focusedName":  "FolderView",
+                       "elements":  {
+                                        "timeline":  null,
+                                        "timeline.earlier":  null,
+                                        "timeline.later":  null,
+                                        "transcript.row.pl191-u":  null,
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline.earlier",
+                                        "present":  [
+                                                        "timeline.earlier",
+                                                        "timeline.later",
+                                                        "transcript.row.pl191-u"
+                                                    ]
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x3df01ee",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Enter."
+}

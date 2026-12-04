@@ -1,0 +1,76 @@
+{
+  "focusId": "timeline.earlier",
+  "watchIds": [
+    "timeline",
+    "timeline.earlier",
+    "timeline.later",
+    "transcript.row.pl191-u",
+    "transcript.row.parser-1",
+    "transcript.jump"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "focused": "timeline.earlier",
+      "present": [
+        "timeline.earlier",
+        "timeline.later",
+        "transcript.row.pl191-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "timeline.later"
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "present": [
+        "timeline.earlier",
+        "transcript.row.pl191-u"
+      ],
+      "absent": [
+        "timeline.later"
+      ]
+    },
+    {
+      "key": "Home",
+      "focused": "timeline",
+      "present": [
+        "timeline.later",
+        "transcript.row.pl191-u"
+      ],
+      "absent": [
+        "timeline.earlier"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "present": [
+        "transcript.row.parser-1",
+        "transcript.jump"
+      ]
+    },
+    {
+      "key": "End",
+      "focused": "timeline",
+      "present": [
+        "timeline.earlier"
+      ],
+      "absent": [
+        "timeline.later"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "present": [
+        "transcript.row.pl191-u"
+      ],
+      "absent": [
+        "transcript.row.parser-1"
+      ]
+    }
+  ]
+}

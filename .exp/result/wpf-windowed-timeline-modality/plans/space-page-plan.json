@@ -1,0 +1,37 @@
+{
+  "focusId": "timeline.earlier",
+  "watchIds": [
+    "timeline",
+    "timeline.earlier",
+    "timeline.later",
+    "transcript.row.pl191-u",
+    "transcript.row.parser-1",
+    "transcript.jump"
+  ],
+  "steps": [
+    {
+      "key": "Space",
+      "focused": "timeline.earlier",
+      "present": [
+        "timeline.earlier",
+        "timeline.later",
+        "transcript.row.pl191-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "timeline.later"
+    },
+    {
+      "key": "Space",
+      "focused": "timeline",
+      "present": [
+        "timeline.earlier",
+        "transcript.row.pl191-u"
+      ],
+      "absent": [
+        "timeline.later"
+      ]
+    }
+  ]
+}
