@@ -1,0 +1,552 @@
+{
+    "pid":  7540,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.section.providerInstances.action",
+                       "focusedName":  "Add instance",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  null,
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  null,
+                                        "settings.flow.addInstance.field.socket":  null,
+                                        "settings.flow.addInstance.field.home":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.row.providerKind.choice",
+                       "focusedName":  "Kind",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.row.providerKind.choice",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "menu.item.settings.providerKind.codex",
+                       "focusedName":  "Codex",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  {
+                                                                                      "name":  "Codex",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "menu.item.settings.providerKind.claude":  {
+                                                                                       "name":  "Claude",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ],
+                                        "focused":  "menu.item.settings.providerKind.codex"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.row.providerKind.choice",
+                       "focusedName":  "Kind",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.providerKind.choice",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.flow.addInstance.field.name",
+                       "focusedName":  "Name",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.addInstance.field.name",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.flow.addInstance.field.socket",
+                       "focusedName":  "Socket",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.addInstance.field.socket",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.flow.addInstance.field.home",
+                       "focusedName":  "Harness home",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.addInstance.field.home",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.flow.addInstance.field.socket",
+                       "focusedName":  "Socket",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.addInstance.field.socket",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.section.providerInstances.action",
+                       "focusedName":  "Add instance",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  null,
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  null,
+                                        "settings.flow.addInstance.field.socket":  null,
+                                        "settings.flow.addInstance.field.home":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.section.providerInstances.action",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+                                                       "settings.row.providerKind.choice"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.row.providerKind.choice",
+                       "focusedName":  "Kind",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.row.providerKind.choice",
+                                        "present":  [
+                                                        "settings.flow.addInstance.field.home"
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "menu.item.settings.providerKind.codex",
+                       "focusedName":  "Codex",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  {
+                                                                                      "name":  "Codex",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "menu.item.settings.providerKind.claude":  {
+                                                                                       "name":  "Claude",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ],
+                                        "focused":  "menu.item.settings.providerKind.codex"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "menu.item.settings.providerKind.claude",
+                       "focusedName":  "Claude",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  {
+                                                                                      "name":  "Codex",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "menu.item.settings.providerKind.claude":  {
+                                                                                       "name":  "Claude",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  {
+                                                                                     "name":  "Harness home",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.settings.providerKind.claude",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.row.providerKind.choice",
+                       "focusedName":  "Kind",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  {
+                                                                                 "name":  "Kind",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  {
+                                                                                     "name":  "Name",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addInstance.field.socket":  {
+                                                                                       "name":  "Socket",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.addInstance.field.home":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.row.providerKind.choice",
+                                        "present":  [
+                                                        "settings.flow.addInstance.field.name",
+                                                        "settings.flow.addInstance.field.socket"
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.addInstance.field.home"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x3c00dc",
+                       "focusedId":  "settings.section.providerInstances.action",
+                       "focusedName":  "Add instance",
+                       "elements":  {
+                                        "settings.section.providerInstances.action":  {
+                                                                                          "name":  "Add instance",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.row.providerKind.choice":  null,
+                                        "menu.item.settings.providerKind.codex":  null,
+                                        "menu.item.settings.providerKind.claude":  null,
+                                        "settings.flow.addInstance.field.name":  null,
+                                        "settings.flow.addInstance.field.socket":  null,
+                                        "settings.flow.addInstance.field.home":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.section.providerInstances.action",
+                                        "absent":  [
+
+                                                   ],
+                                        "present":  [
+
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x3c00dc",
+    "title":  "YAAC · WPF demo"
+}

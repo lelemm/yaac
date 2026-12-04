@@ -1,0 +1,101 @@
+{
+  "focusId": "settings.section.providerInstances.action",
+  "watchIds": [
+    "settings.section.providerInstances.action",
+    "settings.row.providerKind.choice",
+    "menu.item.settings.providerKind.codex",
+    "menu.item.settings.providerKind.claude",
+    "settings.flow.addInstance.field.name",
+    "settings.flow.addInstance.field.socket",
+    "settings.flow.addInstance.field.home"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "focused": "settings.row.providerKind.choice",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Enter",
+      "present": [],
+      "absent": [],
+      "focused": "menu.item.settings.providerKind.codex"
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.row.providerKind.choice",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Tab",
+      "focused": "settings.flow.addInstance.field.name",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Tab",
+      "focused": "settings.flow.addInstance.field.socket",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Tab",
+      "focused": "settings.flow.addInstance.field.home",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "settings.flow.addInstance.field.socket",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.section.providerInstances.action",
+      "present": [],
+      "absent": [
+        "settings.row.providerKind.choice"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "settings.row.providerKind.choice",
+      "present": [
+        "settings.flow.addInstance.field.home"
+      ],
+      "absent": []
+    },
+    {
+      "key": "Enter",
+      "present": [],
+      "absent": [],
+      "focused": "menu.item.settings.providerKind.codex"
+    },
+    {
+      "key": "Down",
+      "focused": "menu.item.settings.providerKind.claude",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Enter",
+      "focused": "settings.row.providerKind.choice",
+      "present": [
+        "settings.flow.addInstance.field.name",
+        "settings.flow.addInstance.field.socket"
+      ],
+      "absent": [
+        "settings.flow.addInstance.field.home"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.section.providerInstances.action",
+      "absent": [],
+      "present": []
+    }
+  ]
+}
