@@ -1901,7 +1901,7 @@ impl Client {
                     t.prepend_history_at(r.items, rev, background);
                     if let Some(ids) = ids
                         && let Some(hints) = self.state.hints.get_mut(&key)
-                        && hints.position == Some(r.position)
+                        && hints.position.is_none_or(|position| position.epoch == r.position.epoch)
                     {
                         for id in ids {
                             if let Some(item) = t.item(&id) {
@@ -4876,15 +4876,59 @@ mod history_tests {
         json!({ "id": id, "turnId": turn, "status": "completed", "kind": "agentMessage", "text": text })
     }
 
-    #[test]
-    fn opening_preserves_delivery_hints_before_the_older_turn_is_visible() {
-        let (client, key) = opening_older_fixture(json!({
-            "id": "old-end", "turnId": "old", "status": "completed", "kind": "meshSent",
+    fn opening_queued_message(id: &str) -> Value {
+        json!({
+            "id": id, "turnId": "old", "status": "completed", "kind": "meshSent",
             "to": {"address": "local/peer"}, "receipt": {"status": "queued"},
             "message": {"id":"msg", "from":"local/chat", "to":"local/peer", "kind":"message", "text":"Queued message", "sentAt":"2026-01-01T00:00:00Z", "seq":1},
-        }));
+        })
+    }
+
+    #[test]
+    fn opening_preserves_delivery_hints_before_the_older_turn_is_visible() {
+        let (client, key) = opening_older_fixture(opening_queued_message("old-end"));
         assert!(client.state.transcripts[&key].item(&"old-end".into()).is_none());
         assert_eq!(client.state.hints[&key].sent[&ItemId::new("old-end")].receipt.status, yaac_protocol::ReceiptStatus::Queued);
+    }
+
+    #[test]
+    fn an_unrelated_live_event_does_not_discard_delivery_hints_from_the_older_turn() {
+        let (mut client, key) = opening_older_fixture(opening_message("old-end", "old", "Old"));
+        let event = ThreadEventParams {
+            thread_id: key.thread.clone(), epoch: Epoch(1), seq: Seq(6),
+            event: ThreadEvent::ItemDelta(yaac_protocol::ItemDeltaEvent {
+                item_id: "recent".into(), field: yaac_protocol::DeltaField::Text, delta: "!".into(),
+            }),
+        };
+        client.state.hints.get_mut(&key).unwrap().apply(&event, 20);
+        client.state.transcripts.get_mut(&key).unwrap().apply(&event, 20);
+        let older = client.pending.drain().next().unwrap().1;
+        client.on_result(older, json!({
+            "items": [opening_message("old-end", "old", "Old"), opening_queued_message("older-sent")],
+            "position": {"epoch": 1, "seq": 5}, "newerCursor": "history-newer:old-end",
+        }));
+        let hints = &client.state.hints[&key];
+        assert_eq!(hints.position, Some(event.position_after()));
+        assert_eq!(hints.sent[&ItemId::new("older-sent")].receipt.status, yaac_protocol::ReceiptStatus::Queued);
+    }
+
+    #[test]
+    fn the_opening_prefetch_deduplicates_delayed_deltas_covered_by_its_snapshot() {
+        let (mut client, key) = opening_older_fixture(opening_message("old-end", "old", "Old"));
+        let older = client.pending.drain().next().unwrap().1;
+        client.on_result(older, json!({
+            "items": [opening_message("old-end", "old", "Old!")],
+            "position": {"epoch": 1, "seq": 6}, "newerCursor": "history-newer:old-end",
+        }));
+        let event = ThreadEventParams {
+            thread_id: key.thread.clone(), epoch: Epoch(1), seq: Seq(6),
+            event: ThreadEvent::ItemDelta(yaac_protocol::ItemDeltaEvent {
+                item_id: "old-end".into(), field: yaac_protocol::DeltaField::Text, delta: "!".into(),
+            }),
+        };
+        let t = client.state.transcripts.get_mut(&key).unwrap();
+        assert!(!t.apply(&event, 20));
+        assert!(matches!(&t.item(&"old-end".into()).unwrap().body, ItemBody::AgentMessage(message) if message.text == "Old!"));
     }
 
     #[test]

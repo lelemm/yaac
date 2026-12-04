@@ -307,7 +307,6 @@ impl Transcript {
             && matches!(e.item.body, ItemBody::UserMessage(_) | ItemBody::AgentMessage(_))
             && !self.index.contains_key(&e.item.id)
             && self.opening_history.as_ref().is_none_or(|opening| opening.turn != e.item.turn_id)
-            && !self.pending.iter().any(|pending| pending.matches(&e.item))
         {
             self.message_arrivals += 1;
         }
@@ -559,6 +558,13 @@ impl Transcript {
                     && opening.covered.get(id).is_some_and(|&seq| event.position_after().seq > seq)
                 {
                     self.apply_body(&event.event, rev);
+                }
+            }
+            let shown = self.position.map_or(Seq(0), |pos| pos.seq);
+            for (id, seq) in opening.covered {
+                if seq > shown && inserted.contains(&id) {
+                    self.covered_items.insert(id, seq);
+                    self.covered_through = self.covered_through.max(seq);
                 }
             }
         }
