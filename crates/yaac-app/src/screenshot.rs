@@ -1120,7 +1120,7 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
             thread.summary.running_commands = Some((1..=18).map(|index| yaac_protocol::RunningCommand {
                 id: format!("footer-demo-{index}"),
                 command: format!("Synthetic process {index}"),
-                observed_at,
+                observed_at: observed_at.clone(),
                 can_stop: false,
                 controller: None,
             }).collect());
