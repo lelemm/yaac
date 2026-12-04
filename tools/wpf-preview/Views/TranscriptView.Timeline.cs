@@ -384,7 +384,7 @@ public partial class TranscriptView
 
     private void TimelineKey(object sender, KeyEventArgs args)
     {
-        if (Keyboard.Modifiers != ModifierKeys.None || railDashes.Length == 0) return;
+        if (!Timeline.IsKeyboardFocused || Keyboard.Modifiers != ModifierKeys.None || railDashes.Length == 0) return;
         var cursor = TimelineCursor();
         railKeyboard = true;
         var next = args.Key switch
