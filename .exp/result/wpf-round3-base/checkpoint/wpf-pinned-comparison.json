@@ -1,0 +1,4561 @@
+[
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-inputs",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 93507,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 66801
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 66801
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 18041
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25605
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1910
+      }
+    },
+    "sha256": {
+      "reference": "3a0b0ea59efd4f0c385c161fb7294dd9dc6c0547a6a33d902695b7b4e98f16b9",
+      "candidate": "7a8a7ad3586b6a658f01cac53e019e12c10a91d4643b95e07c3e7641e3440205"
+    },
+    "geometry": {
+      "commonRectangles": 139,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:dialog.inbox.field.canary:text",
+        "anchor:dialog.inbox.field.env:text",
+        "anchor:dialog.inbox.field.notify:text",
+        "anchor:dialog.inbox.field.replicas:text",
+        "anchor:dialog.inbox.help.replicas:text",
+        "anchor:dialog.inbox.help.replicas:visual",
+        "anchor:dialog.inbox.label.canary:text",
+        "anchor:dialog.inbox.label.canary:visual",
+        "anchor:dialog.inbox.label.env:text",
+        "anchor:dialog.inbox.label.env:visual",
+        "anchor:dialog.inbox.label.replicas:text",
+        "anchor:dialog.inbox.label.replicas:visual",
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox:visual": 4.0,
+        "anchor:dialog.inbox.action.b:go:hit": 2.0,
+        "anchor:dialog.inbox.action.b:go:text": 1.8999999999999773,
+        "anchor:dialog.inbox.action.b:go:visual": 2.0,
+        "anchor:dialog.inbox.action.dismiss:hit": 2.0,
+        "anchor:dialog.inbox.action.dismiss:text": 1.8999999999999773,
+        "anchor:dialog.inbox.action.dismiss:visual": 2.0,
+        "anchor:dialog.inbox.action.later:hit": 2.0,
+        "anchor:dialog.inbox.action.later:text": 1.8999999999999773,
+        "anchor:dialog.inbox.action.later:visual": 2.0,
+        "anchor:dialog.inbox.field.canary:hit": 2.0,
+        "anchor:dialog.inbox.field.canary:visual": 2.0,
+        "anchor:dialog.inbox.field.env:hit": 2.0,
+        "anchor:dialog.inbox.field.env:visual": 2.0,
+        "anchor:dialog.inbox.field.notify:hit": 2.0,
+        "anchor:dialog.inbox.field.notify:visual": 2.0,
+        "anchor:dialog.inbox.field.replicas:hit": 5.0,
+        "anchor:dialog.inbox.field.replicas:visual": 2.0,
+        "anchor:dialog.inbox.reason:text": 2.2000000000000455,
+        "anchor:dialog.inbox.reason:visual": 2.2000000000000455,
+        "anchor:dialog.inbox.title:text": 2.0,
+        "anchor:dialog.inbox.title:visual": 2.0,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "dialog.inbox": {
+          "compared": 22,
+          "beyond2Dip": 4
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-inputs",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 102407,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 75616
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 75616
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 23008
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25655
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1976
+      }
+    },
+    "sha256": {
+      "reference": "21ab58a34d7dcc6c78508b21b8378cb4e68d7fd1231c7aea97379d31d0092fbf",
+      "candidate": "9095b9bc50e01816ad09659ccc17a8500b7003820b395e6e7f59b2aa17170340"
+    },
+    "geometry": {
+      "commonRectangles": 139,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:dialog.inbox.field.canary:text",
+        "anchor:dialog.inbox.field.env:text",
+        "anchor:dialog.inbox.field.notify:text",
+        "anchor:dialog.inbox.field.replicas:text",
+        "anchor:dialog.inbox.help.replicas:text",
+        "anchor:dialog.inbox.help.replicas:visual",
+        "anchor:dialog.inbox.label.canary:text",
+        "anchor:dialog.inbox.label.canary:visual",
+        "anchor:dialog.inbox.label.env:text",
+        "anchor:dialog.inbox.label.env:visual",
+        "anchor:dialog.inbox.label.replicas:text",
+        "anchor:dialog.inbox.label.replicas:visual",
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox:visual": 4.0,
+        "anchor:dialog.inbox.action.b:go:hit": 2.0,
+        "anchor:dialog.inbox.action.b:go:text": 1.8999999999999773,
+        "anchor:dialog.inbox.action.b:go:visual": 2.0,
+        "anchor:dialog.inbox.action.dismiss:hit": 2.0,
+        "anchor:dialog.inbox.action.dismiss:text": 1.8999999999999773,
+        "anchor:dialog.inbox.action.dismiss:visual": 2.0,
+        "anchor:dialog.inbox.action.later:hit": 2.0,
+        "anchor:dialog.inbox.action.later:text": 1.8999999999999773,
+        "anchor:dialog.inbox.action.later:visual": 2.0,
+        "anchor:dialog.inbox.field.canary:hit": 2.0,
+        "anchor:dialog.inbox.field.canary:visual": 2.0,
+        "anchor:dialog.inbox.field.env:hit": 2.0,
+        "anchor:dialog.inbox.field.env:visual": 2.0,
+        "anchor:dialog.inbox.field.notify:hit": 2.0,
+        "anchor:dialog.inbox.field.notify:visual": 2.0,
+        "anchor:dialog.inbox.field.replicas:hit": 5.0,
+        "anchor:dialog.inbox.field.replicas:visual": 2.0,
+        "anchor:dialog.inbox.reason:text": 2.2000000000000455,
+        "anchor:dialog.inbox.reason:visual": 2.2000000000000455,
+        "anchor:dialog.inbox.title:text": 2.0,
+        "anchor:dialog.inbox.title:visual": 2.0,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "dialog.inbox": {
+          "compared": 22,
+          "beyond2Dip": 4
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-nested",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 99474,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 72962
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 72962
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 23740
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25411
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1910
+      }
+    },
+    "sha256": {
+      "reference": "0fa872f864f6027b4b0eb0f8021c876bd4ee772824c0972588f06384d56000e5",
+      "candidate": "3ec2b704bc5692b8765727cc1d95deb2b22e4347ba0cb24ce6b179f8492fe628"
+    },
+    "geometry": {
+      "commonRectangles": 143,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:dialog.inbox.field.branches.main:text",
+        "anchor:dialog.inbox.field.branches.release:text",
+        "anchor:dialog.inbox.field.lfs:text",
+        "anchor:dialog.inbox.field.repo:text",
+        "anchor:dialog.inbox.field.tags:text",
+        "anchor:dialog.inbox.label.branches:text",
+        "anchor:dialog.inbox.label.branches:visual",
+        "anchor:dialog.inbox.label.repo:text",
+        "anchor:dialog.inbox.label.repo:visual",
+        "anchor:dialog.inbox.label.token:text",
+        "anchor:dialog.inbox.label.token:visual",
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox:visual": 8.0,
+        "anchor:dialog.inbox.action.b:mirror:hit": 4.0,
+        "anchor:dialog.inbox.action.b:mirror:text": 3.8999999999999773,
+        "anchor:dialog.inbox.action.b:mirror:visual": 4.0,
+        "anchor:dialog.inbox.action.dismiss:hit": 4.0,
+        "anchor:dialog.inbox.action.dismiss:text": 3.8999999999999773,
+        "anchor:dialog.inbox.action.dismiss:visual": 4.0,
+        "anchor:dialog.inbox.action.later:hit": 4.0,
+        "anchor:dialog.inbox.action.later:text": 3.8999999999999773,
+        "anchor:dialog.inbox.action.later:visual": 4.0,
+        "anchor:dialog.inbox.field.branches.main:hit": 4.0,
+        "anchor:dialog.inbox.field.branches.main:visual": 4.0,
+        "anchor:dialog.inbox.field.branches.release:hit": 4.0,
+        "anchor:dialog.inbox.field.branches.release:visual": 4.0,
+        "anchor:dialog.inbox.field.lfs:hit": 0.3100000000000023,
+        "anchor:dialog.inbox.field.lfs:visual": 0.3100000000000023,
+        "anchor:dialog.inbox.field.repo:hit": 5.0,
+        "anchor:dialog.inbox.field.repo:visual": 4.0,
+        "anchor:dialog.inbox.field.tags:hit": 0.3100000000000023,
+        "anchor:dialog.inbox.field.tags:visual": 0.3100000000000023,
+        "anchor:dialog.inbox.field.token:hit": 5.0,
+        "anchor:dialog.inbox.field.token:visual": 1.0,
+        "anchor:dialog.inbox.reason:text": 4.2000000000000455,
+        "anchor:dialog.inbox.reason:visual": 4.2000000000000455,
+        "anchor:dialog.inbox.title:text": 4.0,
+        "anchor:dialog.inbox.title:visual": 4.0,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "dialog.inbox": {
+          "compared": 26,
+          "beyond2Dip": 21
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-nested",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 106261,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 79671
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 79671
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 25667
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25454
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1976
+      }
+    },
+    "sha256": {
+      "reference": "4e7db0e98e004548c4126feccf05f96c8e394c2e6fe2421c41df222b050c1bf0",
+      "candidate": "c63a636ec1f425df48dd692b1c196959bca4a3dcdbcd77d6037b9d888b464243"
+    },
+    "geometry": {
+      "commonRectangles": 143,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:dialog.inbox.field.branches.main:text",
+        "anchor:dialog.inbox.field.branches.release:text",
+        "anchor:dialog.inbox.field.lfs:text",
+        "anchor:dialog.inbox.field.repo:text",
+        "anchor:dialog.inbox.field.tags:text",
+        "anchor:dialog.inbox.label.branches:text",
+        "anchor:dialog.inbox.label.branches:visual",
+        "anchor:dialog.inbox.label.repo:text",
+        "anchor:dialog.inbox.label.repo:visual",
+        "anchor:dialog.inbox.label.token:text",
+        "anchor:dialog.inbox.label.token:visual",
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox:visual": 8.0,
+        "anchor:dialog.inbox.action.b:mirror:hit": 4.0,
+        "anchor:dialog.inbox.action.b:mirror:text": 3.8999999999999773,
+        "anchor:dialog.inbox.action.b:mirror:visual": 4.0,
+        "anchor:dialog.inbox.action.dismiss:hit": 4.0,
+        "anchor:dialog.inbox.action.dismiss:text": 3.8999999999999773,
+        "anchor:dialog.inbox.action.dismiss:visual": 4.0,
+        "anchor:dialog.inbox.action.later:hit": 4.0,
+        "anchor:dialog.inbox.action.later:text": 3.8999999999999773,
+        "anchor:dialog.inbox.action.later:visual": 4.0,
+        "anchor:dialog.inbox.field.branches.main:hit": 4.0,
+        "anchor:dialog.inbox.field.branches.main:visual": 4.0,
+        "anchor:dialog.inbox.field.branches.release:hit": 4.0,
+        "anchor:dialog.inbox.field.branches.release:visual": 4.0,
+        "anchor:dialog.inbox.field.lfs:hit": 0.3100000000000023,
+        "anchor:dialog.inbox.field.lfs:visual": 0.3100000000000023,
+        "anchor:dialog.inbox.field.repo:hit": 5.0,
+        "anchor:dialog.inbox.field.repo:visual": 4.0,
+        "anchor:dialog.inbox.field.tags:hit": 0.3100000000000023,
+        "anchor:dialog.inbox.field.tags:visual": 0.3100000000000023,
+        "anchor:dialog.inbox.field.token:hit": 5.0,
+        "anchor:dialog.inbox.field.token:visual": 1.0,
+        "anchor:dialog.inbox.reason:text": 4.2000000000000455,
+        "anchor:dialog.inbox.reason:visual": 4.2000000000000455,
+        "anchor:dialog.inbox.title:text": 4.0,
+        "anchor:dialog.inbox.title:visual": 4.0,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "dialog.inbox": {
+          "compared": 26,
+          "beyond2Dip": 21
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-table",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 85016,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 58000
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 58000
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 7873
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25915
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1910
+      }
+    },
+    "sha256": {
+      "reference": "4770e94ff7dacb640bfd79696e6c0a3b2ed17278a9839a6dfbc7d67f2ffd12ed",
+      "candidate": "b534188d91088e9a111ff53f88b915fdaf94f1cef206c202558816b982ef2017"
+    },
+    "geometry": {
+      "commonRectangles": 132,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox.action.b:first:text": 0.20000000000004547,
+        "anchor:dialog.inbox.action.b:run:text": 0.32166666666665833,
+        "anchor:dialog.inbox.action.dismiss:hit": 1.0,
+        "anchor:dialog.inbox.action.dismiss:text": 0.49833333333333485,
+        "anchor:dialog.inbox.action.dismiss:visual": 1.0,
+        "anchor:dialog.inbox.action.later:hit": 1.0,
+        "anchor:dialog.inbox.action.later:text": 1.0699999999999363,
+        "anchor:dialog.inbox.action.later:visual": 1.0,
+        "anchor:dialog.inbox.title:text": 0.08999999999997499,
+        "anchor:dialog.inbox.title:visual": 0.08999999999997499,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-table",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 92780,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 65683
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 65683
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 8402
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25961
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1976
+      }
+    },
+    "sha256": {
+      "reference": "330d7cf6947c6650b8e47c32abc40d5239324e332d5a4fead445e31f4b83bf16",
+      "candidate": "7545e9639843ff8fdd67e89c1f109a4e305d91d98c7a5f6f7e422302e71bd12b"
+    },
+    "geometry": {
+      "commonRectangles": 132,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox.action.b:first:text": 0.20000000000004547,
+        "anchor:dialog.inbox.action.b:run:text": 0.32166666666665833,
+        "anchor:dialog.inbox.action.dismiss:hit": 1.0,
+        "anchor:dialog.inbox.action.dismiss:text": 0.49833333333333485,
+        "anchor:dialog.inbox.action.dismiss:visual": 1.0,
+        "anchor:dialog.inbox.action.later:hit": 1.0,
+        "anchor:dialog.inbox.action.later:text": 1.0699999999999363,
+        "anchor:dialog.inbox.action.later:visual": 1.0,
+        "anchor:dialog.inbox.title:text": 0.08999999999997499,
+        "anchor:dialog.inbox.title:visual": 0.08999999999997499,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-long",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 87284,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 61119
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 61119
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 7362
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25064
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1910
+      }
+    },
+    "sha256": {
+      "reference": "83e4502e3b950067f8b4fd677ecc740c7f99e68089aa3a45d5efdb15aecf815d",
+      "candidate": "040554d30b6c34f6562b4ec957fc1208204903934ee148fc4ba46e71d05fea23"
+    },
+    "geometry": {
+      "commonRectangles": 132,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox.action.b:hold:text": 0.19999999999998863,
+        "anchor:dialog.inbox.action.b:ship:hit": 3.0,
+        "anchor:dialog.inbox.action.b:ship:text": 23.19999999999999,
+        "anchor:dialog.inbox.action.b:ship:visual": 3.0,
+        "anchor:dialog.inbox.action.dismiss:hit": 1.0,
+        "anchor:dialog.inbox.action.dismiss:text": 0.49833333333333485,
+        "anchor:dialog.inbox.action.dismiss:visual": 1.0,
+        "anchor:dialog.inbox.action.later:hit": 1.0,
+        "anchor:dialog.inbox.action.later:text": 1.0699999999999363,
+        "anchor:dialog.inbox.action.later:visual": 1.0,
+        "anchor:dialog.inbox.title:text": 0.46999999999999886,
+        "anchor:dialog.inbox.title:visual": 0.46999999999999886,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "dialog.inbox": {
+          "compared": 15,
+          "beyond2Dip": 3
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-long",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 94620,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 68378
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 68378
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 7368
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 25106
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1976
+      }
+    },
+    "sha256": {
+      "reference": "f105351b5ddfe328afca6b969e48cc1ecd0096058b794cfb93614748a56e4e50",
+      "candidate": "a5df8912eb0417711d78305aa014e2e17e4f8aa9b775419592ee917b58f9c6d3"
+    },
+    "geometry": {
+      "commonRectangles": 132,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:sidebar.list.viewport:visual",
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.row.f2:hit",
+        "anchor:transcript.row.f2:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.309999999999945,
+        "anchor:composer.controls.agents:visual": 18.309999999999945,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox.action.b:hold:text": 0.19999999999998863,
+        "anchor:dialog.inbox.action.b:ship:hit": 3.0,
+        "anchor:dialog.inbox.action.b:ship:text": 23.19999999999999,
+        "anchor:dialog.inbox.action.b:ship:visual": 3.0,
+        "anchor:dialog.inbox.action.dismiss:hit": 1.0,
+        "anchor:dialog.inbox.action.dismiss:text": 0.49833333333333485,
+        "anchor:dialog.inbox.action.dismiss:visual": 1.0,
+        "anchor:dialog.inbox.action.later:hit": 1.0,
+        "anchor:dialog.inbox.action.later:text": 1.0699999999999363,
+        "anchor:dialog.inbox.action.later:visual": 1.0,
+        "anchor:dialog.inbox.title:text": 0.46999999999999886,
+        "anchor:dialog.inbox.title:visual": 0.46999999999999886,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:hit": 12.0,
+        "anchor:sidebar.group.archived:text": 12.200000000000045,
+        "anchor:sidebar.group.archived:visual": 12.0,
+        "anchor:sidebar.group.discovered-projects:hit": 12.0,
+        "anchor:sidebar.group.discovered-projects:text": 12.200000000000045,
+        "anchor:sidebar.group.discovered-projects:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 106.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 12.600000000000023,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit": 12.0,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit": 12.0,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 12.199999999999989,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual": 12.0,
+        "anchor:sidebar.group.muted:hit": 12.0,
+        "anchor:sidebar.group.muted:text": 12.200000000000045,
+        "anchor:sidebar.group.muted:visual": 12.0,
+        "anchor:sidebar.group.pinned:hit": 12.0,
+        "anchor:sidebar.group.pinned:text": 12.199999999999989,
+        "anchor:sidebar.group.pinned:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-ci:text": 11.400000000000006,
+        "anchor:sidebar.row.devbox/t-ci:visual": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:hit": 12.0,
+        "anchor:sidebar.row.devbox/t-fix:text": 11.399999999999977,
+        "anchor:sidebar.row.devbox/t-fix:visual": 12.0,
+        "anchor:sidebar.row.local/t-orch:hit": 12.0,
+        "anchor:sidebar.row.local/t-orch:text": 11.400000000000006,
+        "anchor:sidebar.row.local/t-orch:visual": 12.0,
+        "anchor:sidebar.row.staging/t-notes:hit": 12.0,
+        "anchor:sidebar.row.staging/t-notes:text": 11.399999999999977,
+        "anchor:sidebar.row.staging/t-notes:visual": 12.0,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 73.0,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.card.r-fix:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 1.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 1.0,
+        "anchor:transcript.card.r-fix.title:text": 1.009999999999991,
+        "anchor:transcript.card.r-fix.title:visual": 1.009999999999991,
+        "anchor:transcript.row.f3:hit": 21.0,
+        "anchor:transcript.row.f3:visual": 21.0,
+        "anchor:transcript.row.f4:visual": 4.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "dialog.inbox": {
+          "compared": 15,
+          "beyond2Dip": 3
+        },
+        "sidebar.group": {
+          "compared": 24,
+          "beyond2Dip": 24
+        },
+        "sidebar.row": {
+          "compared": 12,
+          "beyond2Dip": 12
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.row": {
+          "compared": 3,
+          "beyond2Dip": 3
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-many28@min",
+    "referenceSize": [
+      960,
+      600
+    ],
+    "candidateSize": [
+      960,
+      600
+    ],
+    "changedRgbPixels": 89331,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 83032
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 83032
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 8613
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 5140
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 1257
+      }
+    },
+    "sha256": {
+      "reference": "980d927f0ca15c8bfbef7e2286f2f1ab1bba7e2558dd2fa08bfbf3c2ef5338c0",
+      "candidate": "e8fcd730d3018a82a0d1a257a94a5aa2fe9ea8dada34819ca7ab6da76b8237ec"
+    },
+    "geometry": {
+      "commonRectangles": 108,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.expand:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.bar.search:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual",
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit",
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual",
+        "anchor:sidebar.group.pinned:hit",
+        "anchor:sidebar.group.pinned:visual",
+        "anchor:sidebar.row.devbox/t-ci:hit",
+        "anchor:sidebar.row.devbox/t-ci:visual",
+        "anchor:sidebar.row.devbox/t-fix:hit",
+        "anchor:sidebar.row.devbox/t-fix:visual",
+        "anchor:sidebar.row.local/t-orch:hit",
+        "anchor:sidebar.row.local/t-orch:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.jump:hit",
+        "anchor:transcript.jump:text",
+        "anchor:transcript.jump:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.310000000000002,
+        "anchor:composer.controls.agents:visual": 18.310000000000002,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox.action.b:a1:text": 0.19999999999998863,
+        "anchor:dialog.inbox.action.b:a2:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a3:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a4:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a5:text": 0.34833333333332916,
+        "anchor:dialog.inbox.action.b:a6:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a7:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a8:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.dismiss:hit": 1.0,
+        "anchor:dialog.inbox.action.dismiss:text": 0.49833333333333485,
+        "anchor:dialog.inbox.action.dismiss:visual": 1.0,
+        "anchor:dialog.inbox.action.later:hit": 1.0,
+        "anchor:dialog.inbox.action.later:text": 1.0699999999999932,
+        "anchor:dialog.inbox.action.later:visual": 1.0,
+        "anchor:dialog.inbox.title:text": 0.46999999999999886,
+        "anchor:dialog.inbox.title:visual": 0.46999999999999886,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.needs:text": 0.6000000000000227,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.6999999999999993,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 29.0,
+        "anchor:thread.transcript:visual": 48.0,
+        "anchor:transcript.card.r-fix:visual": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 28.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 28.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 28.0,
+        "anchor:transcript.card.r-fix.title:text": 27.989999999999995,
+        "anchor:transcript.card.r-fix.title:visual": 27.989999999999995,
+        "anchor:transcript.row.f4:visual": 35.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.card": {
+          "compared": 9,
+          "beyond2Dip": 9
+        },
+        "transcript.row": {
+          "compared": 1,
+          "beyond2Dip": 1
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-many28@min",
+    "referenceSize": [
+      960,
+      600
+    ],
+    "candidateSize": [
+      960,
+      600
+    ],
+    "changedRgbPixels": 96336,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 90012
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 90012
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 15065
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 5185
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 1239
+      }
+    },
+    "sha256": {
+      "reference": "5941ed6611c6bd2cb410de32cfcd79cf47512b1339192bbe6ecb113e08e07988",
+      "candidate": "ed5368d3f38c74d8231620c0aa1cb77cc9203becc5516e7202797d02b0d76af1"
+    },
+    "geometry": {
+      "commonRectangles": 108,
+      "referenceOnly": [
+        "anchor:composer.controls.agents:text",
+        "anchor:composer.controls.effort:text",
+        "anchor:composer.controls.mode:text",
+        "anchor:composer.controls.model:text",
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.expand:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.bar.search:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:visual",
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:hit",
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:visual",
+        "anchor:sidebar.group.pinned:hit",
+        "anchor:sidebar.group.pinned:visual",
+        "anchor:sidebar.row.devbox/t-ci:hit",
+        "anchor:sidebar.row.devbox/t-ci:visual",
+        "anchor:sidebar.row.devbox/t-fix:hit",
+        "anchor:sidebar.row.devbox/t-fix:visual",
+        "anchor:sidebar.row.local/t-orch:hit",
+        "anchor:sidebar.row.local/t-orch:visual",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text",
+        "anchor:transcript.card.f5.command.fold:hit",
+        "anchor:transcript.card.f5.command.fold:visual"
+      ],
+      "candidateOnly": [
+        "anchor:transcript.card.r-fix.approval:allow-thread:text",
+        "anchor:transcript.card.r-fix.approval:allow:text",
+        "anchor:transcript.card.r-fix.approval:deny:text",
+        "anchor:transcript.card.r-fix.command.copy:hit",
+        "anchor:transcript.card.r-fix.command.copy:text",
+        "anchor:transcript.card.r-fix.command.copy:visual",
+        "anchor:transcript.card.r-fix.command.fold:hit",
+        "anchor:transcript.card.r-fix.command.fold:text",
+        "anchor:transcript.card.r-fix.command.fold:visual",
+        "anchor:transcript.card.r-fix.command:text",
+        "anchor:transcript.card.r-fix.command:visual",
+        "anchor:transcript.card.r-fix.metadata:visual",
+        "anchor:transcript.jump:hit",
+        "anchor:transcript.jump:text",
+        "anchor:transcript.jump:visual",
+        "anchor:transcript.row.f5:visual",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:composer.action.queue:visual": 9.0,
+        "anchor:composer.action.stop:hit": 1.0,
+        "anchor:composer.action.stop:visual": 1.0,
+        "anchor:composer.actions:visual": 5.0,
+        "anchor:composer.attach.pick:hit": 9.0,
+        "anchor:composer.attach.pick:visual": 9.0,
+        "anchor:composer.controls:visual": 171.40999999999997,
+        "anchor:composer.controls.agents:hit": 18.310000000000002,
+        "anchor:composer.controls.agents:visual": 18.310000000000002,
+        "anchor:composer.controls.context:text": 16.190000000000055,
+        "anchor:composer.controls.context:visual": 16.190000000000055,
+        "anchor:composer.controls.effort:hit": 4.029999999999973,
+        "anchor:composer.controls.effort:visual": 4.029999999999973,
+        "anchor:composer.controls.fork:hit": 28.590000000000032,
+        "anchor:composer.controls.fork:visual": 28.590000000000032,
+        "anchor:composer.controls.mode:hit": 10.879999999999995,
+        "anchor:composer.controls.mode:visual": 10.879999999999995,
+        "anchor:composer.controls.model:hit": 0.030000000000001137,
+        "anchor:composer.controls.model:visual": 0.030000000000001137,
+        "anchor:dialog.inbox.action.b:a1:text": 0.19999999999998863,
+        "anchor:dialog.inbox.action.b:a2:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a3:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a4:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a5:text": 0.34833333333332916,
+        "anchor:dialog.inbox.action.b:a6:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a7:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.b:a8:text": 0.3483333333333576,
+        "anchor:dialog.inbox.action.dismiss:hit": 1.0,
+        "anchor:dialog.inbox.action.dismiss:text": 0.49833333333333485,
+        "anchor:dialog.inbox.action.dismiss:visual": 1.0,
+        "anchor:dialog.inbox.action.later:hit": 1.0,
+        "anchor:dialog.inbox.action.later:text": 1.0699999999999932,
+        "anchor:dialog.inbox.action.later:visual": 1.0,
+        "anchor:dialog.inbox.title:text": 0.46999999999999886,
+        "anchor:dialog.inbox.title:visual": 0.46999999999999886,
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.needs:text": 0.6000000000000227,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.6999999999999993,
+        "anchor:thread.subtitle:text": 0.060000000000002274,
+        "anchor:thread.subtitle:visual": 0.060000000000002274,
+        "anchor:thread.title:text": 0.25,
+        "anchor:thread.title:visual": 0.25,
+        "anchor:thread.transcript:hit": 29.0,
+        "anchor:thread.transcript:visual": 48.0,
+        "anchor:transcript.card.r-fix:visual": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow:hit": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow:visual": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:hit": 28.0,
+        "anchor:transcript.card.r-fix.approval:allow-thread:visual": 28.0,
+        "anchor:transcript.card.r-fix.approval:deny:hit": 28.0,
+        "anchor:transcript.card.r-fix.approval:deny:visual": 28.0,
+        "anchor:transcript.card.r-fix.title:text": 27.989999999999995,
+        "anchor:transcript.card.r-fix.title:visual": 27.989999999999995,
+        "anchor:transcript.row.f4:visual": 35.0
+      },
+      "familiesBeyond2Dip": {
+        "composer.action": {
+          "compared": 3,
+          "beyond2Dip": 1
+        },
+        "composer.actions": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "composer.attach": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "composer.controls": {
+          "compared": 13,
+          "beyond2Dip": 11
+        },
+        "thread.transcript": {
+          "compared": 2,
+          "beyond2Dip": 2
+        },
+        "transcript.card": {
+          "compared": 9,
+          "beyond2Dip": 9
+        },
+        "transcript.row": {
+          "compared": 1,
+          "beyond2Dip": 1
+        }
+      },
+      "maxDip": 171.40999999999997
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "17@target",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 44074,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 44074
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 939
+      }
+    },
+    "sha256": {
+      "reference": "7e833c3afd4f46825b738fb089e39f71f48d33bf27545202535c7343dac4be11",
+      "candidate": "8bce652ef3db946a179bfa2861bce0fab522283cc24bf75caf81d49b332a46da"
+    },
+    "geometry": {
+      "commonRectangles": 175,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [],
+      "changedByDip": {
+        "anchor:menu.item.settings.providerTarget.devbox:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.gpu-box:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.legacy:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.local:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.staging:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.wsl-ubuntu:text": 0.19999999999998863,
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.claude:text": 0.10000000000002274,
+        "anchor:settings.row.provider.devbox.claude:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.claude.action.refresh:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.claude.status:text": 0.10000000000002274,
+        "anchor:settings.row.provider.devbox.claude.status:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work.action.edit:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.action.refresh:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex-work.caption:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work.home:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.home.action.change:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.home.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex-work.modelGuidance:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.status:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.status:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work.tools:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.tools.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex-work.trust:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.trust.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.action.refresh:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.caption:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex.home:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.home.action.change:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex.home.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.modelGuidance:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex.status:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.status:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex.tools:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.tools.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.trust:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.trust.caption:text": 0.39999999999997726,
+        "anchor:settings.row.providerDiscovery:text": 0.19999999999998863,
+        "anchor:settings.row.providerDiscovery.caption:text": 0.4000000000000057,
+        "anchor:settings.row.providerTarget:text": 0.19999999999998863,
+        "anchor:settings.row.providerTarget.choice:hit": 0.19000000000005457,
+        "anchor:settings.row.providerTarget.choice:text": 0.19999999999998863,
+        "anchor:settings.row.providerTarget.choice:visual": 0.19000000000005457,
+        "anchor:settings.scroll:visual": 0.0003212851405578476,
+        "anchor:settings.section.providerInstances:text": 0.19999999999998863,
+        "anchor:settings.section.providerInstances.action:text": 0.6000000000000227,
+        "anchor:settings.section.providerTarget:text": 0.20000000000001705,
+        "anchor:settings.section.providerTarget.action:text": 0.5999999999999943,
+        "anchor:settings.title:text": 2.842170943040401e-14
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0.6000000000000227
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "17@target",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 44948,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 44948
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 959
+      }
+    },
+    "sha256": {
+      "reference": "f64ff7e9835a85491ec2be3bc9f48bd65ef64265b3ed1f0e324b36c26bb40fda",
+      "candidate": "f6ec1414c6438230a91fdfaf9792fdeac2cb744a4b812e5b211fa378878876d7"
+    },
+    "geometry": {
+      "commonRectangles": 175,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [],
+      "changedByDip": {
+        "anchor:menu.item.settings.providerTarget.devbox:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.gpu-box:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.legacy:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.local:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.staging:text": 0.19999999999998863,
+        "anchor:menu.item.settings.providerTarget.wsl-ubuntu:text": 0.19999999999998863,
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.claude:text": 0.10000000000002274,
+        "anchor:settings.row.provider.devbox.claude:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.claude.action.refresh:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.claude.status:text": 0.10000000000002274,
+        "anchor:settings.row.provider.devbox.claude.status:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work.action.edit:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.action.refresh:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex-work.caption:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work.home:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.home.action.change:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex-work.home.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex-work.modelGuidance:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.status:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.status:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex-work.tools:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.tools.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex-work.trust:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex-work.trust.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.action.refresh:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.caption:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex.home:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.home.action.change:text": 0.6000000000000227,
+        "anchor:settings.row.provider.devbox.codex.home.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.modelGuidance:text": 0.20000000000004547,
+        "anchor:settings.row.provider.devbox.codex.status:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.status:visual": 0.060000000000002274,
+        "anchor:settings.row.provider.devbox.codex.tools:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.tools.caption:text": 0.39999999999997726,
+        "anchor:settings.row.provider.devbox.codex.trust:text": 0.19999999999998863,
+        "anchor:settings.row.provider.devbox.codex.trust.caption:text": 0.39999999999997726,
+        "anchor:settings.row.providerDiscovery:text": 0.19999999999998863,
+        "anchor:settings.row.providerDiscovery.caption:text": 0.4000000000000057,
+        "anchor:settings.row.providerTarget:text": 0.19999999999998863,
+        "anchor:settings.row.providerTarget.choice:hit": 0.19000000000005457,
+        "anchor:settings.row.providerTarget.choice:text": 0.19999999999998863,
+        "anchor:settings.row.providerTarget.choice:visual": 0.19000000000005457,
+        "anchor:settings.scroll:visual": 0.0003212851405578476,
+        "anchor:settings.section.providerInstances:text": 0.19999999999998863,
+        "anchor:settings.section.providerInstances.action:text": 0.6000000000000227,
+        "anchor:settings.section.providerTarget:text": 0.20000000000001705,
+        "anchor:settings.section.providerTarget.action:text": 0.5999999999999943,
+        "anchor:settings.title:text": 2.842170943040401e-14
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0.6000000000000227
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "13d@menu",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 72362,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 72362
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 939
+      }
+    },
+    "sha256": {
+      "reference": "2ead49badf16ce8f70ad7d1f5a296150d472f8cfa3346adc47ea4d4bab06401f",
+      "candidate": "535b0ad3823f2721c93aba0bd890b53ad28ab94da1f891ed6a3c2a334029278f"
+    },
+    "geometry": {
+      "commonRectangles": 167,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:menu.surface.settings.wsl:visual",
+        "anchor:settings.row.ssh:devbox.caption:text",
+        "anchor:settings.row.ssh:devbox.caption:visual",
+        "anchor:settings.row.ssh:gpu-box.caption:text",
+        "anchor:settings.row.ssh:gpu-box.caption:visual",
+        "anchor:settings.row.ssh:legacy.caption:text",
+        "anchor:settings.row.ssh:legacy.caption:visual",
+        "anchor:settings.row.ssh:staging.caption:text",
+        "anchor:settings.row.ssh:staging.caption:visual",
+        "anchor:settings.row.wsl:wsl-debian.caption:text",
+        "anchor:settings.row.wsl:wsl-debian.caption:visual",
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy.caption:text",
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy.caption:visual",
+        "anchor:settings.row.wsl:wsl-ubuntu.caption:text",
+        "anchor:settings.row.wsl:wsl-ubuntu.caption:visual"
+      ],
+      "changedByDip": {
+        "anchor:menu.item.settings.wsl.Debian:hit": 53.0,
+        "anchor:menu.item.settings.wsl.Debian:text": 53.0,
+        "anchor:menu.item.settings.wsl.Debian:visual": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu:hit": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu:text": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu:visual": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu-24.04:hit": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu-24.04:text": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu-24.04:visual": 53.0,
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.flow.addDistro.action.addDistro:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.action.close:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.action.refresh:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.field.distro:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.reason:text": 17.600000000000023,
+        "anchor:settings.flow.addDistro.reason:visual": 0.18999999999999773,
+        "anchor:settings.flow.addDistro.title:text": 0.20000000000004547,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:devbox:text": 0.20000000000000284,
+        "anchor:settings.row.ssh:devbox.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:devbox.action.revoke:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:devbox.status:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:gpu-box:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:gpu-box.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:gpu-box.status:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:legacy:text": 0.20000000000001705,
+        "anchor:settings.row.ssh:legacy.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.ssh:legacy.action.setUp:text": 0.6000000000000227,
+        "anchor:settings.row.ssh:legacy.status:text": 0.20000000000001705,
+        "anchor:settings.row.ssh:staging:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:staging.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:staging.action.retry:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:staging.action.revoke:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:staging.status:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:wsl-debian:text": 0.20000000000004547,
+        "anchor:settings.row.wsl:wsl-debian.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.wsl:wsl-ubuntu:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.wsl:wsl-ubuntu.action.remove:text": 0.6000000000000227,
+        "anchor:settings.scroll:visual": 0.0017748917748576787,
+        "anchor:settings.section.ssh:text": 0.19999999999999574,
+        "anchor:settings.section.ssh.action.addSsh:text": 0.5999999999999943,
+        "anchor:settings.section.ssh.action.import:text": 0.5999999999999943,
+        "anchor:settings.section.wsl:text": 0.19999999999998863,
+        "anchor:settings.section.wsl.action.openDistro:text": 0.6000000000000227
+      },
+      "familiesBeyond2Dip": {
+        "menu.item": {
+          "compared": 9,
+          "beyond2Dip": 9
+        },
+        "settings.flow": {
+          "compared": 19,
+          "beyond2Dip": 1
+        }
+      },
+      "maxDip": 53.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "13d@menu",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 73247,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 73247
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 959
+      }
+    },
+    "sha256": {
+      "reference": "2b5aaf632be260fb58068a580de2eed66b4851529f6dcebe1f0de1803f33de80",
+      "candidate": "a4ac9dcbaa4575eb6e7daf80f4dca7ce954954069201635e0b4dbab4313aadcb"
+    },
+    "geometry": {
+      "commonRectangles": 167,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:menu.surface.settings.wsl:visual",
+        "anchor:settings.row.ssh:devbox.caption:text",
+        "anchor:settings.row.ssh:devbox.caption:visual",
+        "anchor:settings.row.ssh:gpu-box.caption:text",
+        "anchor:settings.row.ssh:gpu-box.caption:visual",
+        "anchor:settings.row.ssh:legacy.caption:text",
+        "anchor:settings.row.ssh:legacy.caption:visual",
+        "anchor:settings.row.ssh:staging.caption:text",
+        "anchor:settings.row.ssh:staging.caption:visual",
+        "anchor:settings.row.wsl:wsl-debian.caption:text",
+        "anchor:settings.row.wsl:wsl-debian.caption:visual",
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy.caption:text",
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy.caption:visual",
+        "anchor:settings.row.wsl:wsl-ubuntu.caption:text",
+        "anchor:settings.row.wsl:wsl-ubuntu.caption:visual"
+      ],
+      "changedByDip": {
+        "anchor:menu.item.settings.wsl.Debian:hit": 53.0,
+        "anchor:menu.item.settings.wsl.Debian:text": 53.0,
+        "anchor:menu.item.settings.wsl.Debian:visual": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu:hit": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu:text": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu:visual": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu-24.04:hit": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu-24.04:text": 53.0,
+        "anchor:menu.item.settings.wsl.Ubuntu-24.04:visual": 53.0,
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.flow.addDistro.action.addDistro:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.action.close:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.action.refresh:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.field.distro:text": 0.20000000000004547,
+        "anchor:settings.flow.addDistro.reason:text": 17.600000000000023,
+        "anchor:settings.flow.addDistro.reason:visual": 0.18999999999999773,
+        "anchor:settings.flow.addDistro.title:text": 0.20000000000004547,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:devbox:text": 0.20000000000000284,
+        "anchor:settings.row.ssh:devbox.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:devbox.action.revoke:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:devbox.status:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:gpu-box:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:gpu-box.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:gpu-box.status:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:legacy:text": 0.20000000000001705,
+        "anchor:settings.row.ssh:legacy.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.ssh:legacy.action.setUp:text": 0.6000000000000227,
+        "anchor:settings.row.ssh:legacy.status:text": 0.20000000000001705,
+        "anchor:settings.row.ssh:staging:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:staging.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:staging.action.retry:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:staging.action.revoke:text": 0.5999999999999943,
+        "anchor:settings.row.ssh:staging.status:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:wsl-debian:text": 0.20000000000004547,
+        "anchor:settings.row.wsl:wsl-debian.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.wsl:wsl-ubuntu:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy:text": 0.19999999999998863,
+        "anchor:settings.row.wsl:wsl-ubuntu-deploy.action.remove:text": 0.6000000000000227,
+        "anchor:settings.row.wsl:wsl-ubuntu.action.remove:text": 0.6000000000000227,
+        "anchor:settings.scroll:visual": 0.0017748917748576787,
+        "anchor:settings.section.ssh:text": 0.19999999999999574,
+        "anchor:settings.section.ssh.action.addSsh:text": 0.5999999999999943,
+        "anchor:settings.section.ssh.action.import:text": 0.5999999999999943,
+        "anchor:settings.section.wsl:text": 0.19999999999998863,
+        "anchor:settings.section.wsl.action.openDistro:text": 0.6000000000000227
+      },
+      "familiesBeyond2Dip": {
+        "menu.item": {
+          "compared": 9,
+          "beyond2Dip": 9
+        },
+        "settings.flow": {
+          "compared": 19,
+          "beyond2Dip": 1
+        }
+      },
+      "maxDip": 53.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "34",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 45003,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 27861
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 27861
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          52
+        ],
+        "candidateSize": [
+          800,
+          47
+        ],
+        "changedRgbPixels": null
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 15968
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 1981
+      }
+    },
+    "sha256": {
+      "reference": "3b504d956f3334d5ee8673e5f5a8a57a28769afaedd1e7d97f64a8d5c66cfa5d",
+      "candidate": "160089d05c5f268442a04c3a4b421a57fccdeb98d55ffd5d3fcfcf60cbd58fee"
+    },
+    "geometry": {
+      "commonRectangles": 90,
+      "referenceOnly": [
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:thread.connection.start:hit",
+        "anchor:thread.connection.start:visual",
+        "anchor:thread.transcript:hit",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:agents.floating.pill:visual",
+        "anchor:composer.notice.startWsl:hit",
+        "anchor:composer.notice.startWsl:visual",
+        "anchor:sidebar.list.viewport:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:text": 0.39999999999997726,
+        "anchor:sidebar.group.discovered-projects:text": 0.39999999999997726,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 126.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 0.39999999999997726,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 0.5900000000000034,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 1.9966666666666804,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 0.5900000000000034,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 0.4000000000000057,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 0.39999999999997726,
+        "anchor:sidebar.group.g|t:wsl-ubuntu:/home/dev/docs|m:wsl-ubuntu:text": 13.490000000000009,
+        "anchor:sidebar.group.muted:text": 0.39999999999997726,
+        "anchor:sidebar.group.pinned:text": 0.4000000000000057,
+        "anchor:sidebar.row.devbox/t-ci:text": 0.5999999999999943,
+        "anchor:sidebar.row.devbox/t-fix:text": 0.6000000000000227,
+        "anchor:sidebar.row.local/t-orch:text": 1.0600000000000023,
+        "anchor:sidebar.row.staging/t-notes:text": 0.6000000000000227,
+        "anchor:sidebar.row.wsl-ubuntu/t-wsl-build:text": 0.6000000000000227,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.12000000000000455,
+        "anchor:thread.subtitle:visual": 0.12000000000000455,
+        "anchor:thread.title:text": 0.46999999999999886,
+        "anchor:thread.title:visual": 0.46999999999999886,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.row.n0:visual": 21.0,
+        "anchor:transcript.row.n0b:visual": 19.0,
+        "region:composer:rect": 5.0
+      },
+      "familiesBeyond2Dip": {
+        "region.composer": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "sidebar.group": {
+          "compared": 27,
+          "beyond2Dip": 2
+        },
+        "thread.transcript": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "transcript.row": {
+          "compared": 2,
+          "beyond2Dip": 2
+        }
+      },
+      "maxDip": 136.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "34",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 45219,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 27990
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 27990
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          52
+        ],
+        "candidateSize": [
+          800,
+          47
+        ],
+        "changedRgbPixels": null
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 16021
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 2048
+      }
+    },
+    "sha256": {
+      "reference": "9d8a08a5c6c781e0760c91b297475102b5bb80d0a4742d8d2b650e9e924e0412",
+      "candidate": "d51b1507a645fe27b2a4803cf3ef1fa50a027f7c68e4050456c63bda5e54d45d"
+    },
+    "geometry": {
+      "commonRectangles": 90,
+      "referenceOnly": [
+        "anchor:sidebar.bar.back:text",
+        "anchor:sidebar.bar.collapse:text",
+        "anchor:sidebar.bar.forward:text",
+        "anchor:sidebar.bar.needs:text",
+        "anchor:sidebar.bar.new:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:hit",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:text",
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.older.fetch:visual",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:hit",
+        "anchor:sidebar.group.g|p:staging/p1|m:staging.retry:visual",
+        "anchor:thread.connection.start:hit",
+        "anchor:thread.connection.start:visual",
+        "anchor:thread.transcript:hit",
+        "anchor:titlebar.add-pane:text",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:agents.floating.pill:visual",
+        "anchor:composer.notice.startWsl:hit",
+        "anchor:composer.notice.startWsl:visual",
+        "anchor:sidebar.list.viewport:visual",
+        "region:sidebar-list:rect",
+        "region:transcript.viewport:rect"
+      ],
+      "changedByDip": {
+        "anchor:shell.divider.sidebar:visual": 1.0,
+        "anchor:sidebar.bar.back:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.back:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.forward:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:hit": 0.030000000000001137,
+        "anchor:sidebar.bar.needs:visual": 0.030000000000001137,
+        "anchor:sidebar.bar.wordmark:text": 0.6000000000000014,
+        "anchor:sidebar.bar.wordmark:visual": 0.5,
+        "anchor:sidebar.footer.settings:text": 0.39999999999997726,
+        "anchor:sidebar.group.archived:text": 0.39999999999997726,
+        "anchor:sidebar.group.discovered-projects:text": 0.39999999999997726,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:hit": 126.59,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox:text": 0.39999999999997726,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:hit": 0.5900000000000034,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:text": 1.9966666666666804,
+        "anchor:sidebar.group.g|p:devbox/p1|m:devbox.discovered:visual": 0.5900000000000034,
+        "anchor:sidebar.group.g|p:devbox/p2|m:devbox:text": 0.4000000000000057,
+        "anchor:sidebar.group.g|p:staging/p1|m:staging:text": 0.39999999999997726,
+        "anchor:sidebar.group.g|t:wsl-ubuntu:/home/dev/docs|m:wsl-ubuntu:text": 13.490000000000009,
+        "anchor:sidebar.group.muted:text": 0.39999999999997726,
+        "anchor:sidebar.group.pinned:text": 0.4000000000000057,
+        "anchor:sidebar.row.devbox/t-ci:text": 0.5999999999999943,
+        "anchor:sidebar.row.devbox/t-fix:text": 0.6000000000000227,
+        "anchor:sidebar.row.local/t-orch:text": 1.0600000000000023,
+        "anchor:sidebar.row.staging/t-notes:text": 0.6000000000000227,
+        "anchor:sidebar.row.wsl-ubuntu/t-wsl-build:text": 0.6000000000000227,
+        "anchor:sidebar.search:text": 0.1999999999999993,
+        "anchor:sidebar.search.group:text": 0.20000000000000284,
+        "anchor:sidebar.search.order:text": 0.20000000000000284,
+        "anchor:thread.subtitle:text": 0.12000000000000455,
+        "anchor:thread.subtitle:visual": 0.12000000000000455,
+        "anchor:thread.title:text": 0.46999999999999886,
+        "anchor:thread.title:visual": 0.46999999999999886,
+        "anchor:thread.transcript:visual": 136.0,
+        "anchor:transcript.row.n0:visual": 21.0,
+        "anchor:transcript.row.n0b:visual": 19.0,
+        "region:composer:rect": 5.0
+      },
+      "familiesBeyond2Dip": {
+        "region.composer": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "sidebar.group": {
+          "compared": 27,
+          "beyond2Dip": 2
+        },
+        "thread.transcript": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "transcript.row": {
+          "compared": 2,
+          "beyond2Dip": 2
+        }
+      },
+      "maxDip": 136.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "49",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 20833,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 20833
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 939
+      }
+    },
+    "sha256": {
+      "reference": "a08ada9947aa48a46534eee3291dd5aa18c8f3a15ddb74f0d5769ec02b134a13",
+      "candidate": "100908cc8996a1ea4cca77a37c4df489db4b16139715e39b62901413dcef7a65"
+    },
+    "geometry": {
+      "commonRectangles": 82,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [],
+      "changedByDip": {
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.renderer:text": 0.19999999999998863,
+        "anchor:settings.row.renderer.caption:text": 0.39999999999997726,
+        "anchor:settings.row.renderer.caption:visual": 0.4700000000000273,
+        "anchor:settings.row.renderer.choice:hit": 0.4700000000000273,
+        "anchor:settings.row.renderer.choice:text": 0.19999999999998863,
+        "anchor:settings.row.renderer.choice:visual": 0.4700000000000273,
+        "anchor:settings.row.rendererInUse:text": 0.19999999999998863,
+        "anchor:settings.row.rendererInUse.status:text": 0.19999999999998863,
+        "anchor:settings.row.rendererInUse.status:visual": 0.4700000000000273,
+        "anchor:settings.row.tray:text": 0.19999999999998863,
+        "anchor:settings.row.tray.caption:text": 0.4000000000000057,
+        "anchor:settings.row.voiceLanguage:text": 0.19999999999998863,
+        "anchor:settings.row.voiceLanguage.caption:text": 0.39999999999997726,
+        "anchor:settings.row.voiceLanguage.caption:visual": 0.40999999999996817,
+        "anchor:settings.row.voiceLanguage.choice:hit": 0.4099999999999966,
+        "anchor:settings.row.voiceLanguage.choice:text": 0.40999999999996817,
+        "anchor:settings.row.voiceLanguage.choice:visual": 0.4099999999999966,
+        "anchor:settings.section.closing:text": 0.20000000000001705,
+        "anchor:settings.section.display:text": 0.19999999999998863,
+        "anchor:settings.section.voice:text": 0.20000000000001705,
+        "anchor:settings.title:text": 0.009999999999990905
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0.5999999999999996
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "49",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 20956,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 20956
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 959
+      }
+    },
+    "sha256": {
+      "reference": "fefd30e1457a32054ca412e6178fc56aadf0f4a0d17004598398f1dcf16c69a8",
+      "candidate": "e89aaedfa5c372d759b6ec9846dba6f564b81f688858c605d0845cc601515b3e"
+    },
+    "geometry": {
+      "commonRectangles": 82,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [],
+      "changedByDip": {
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.renderer:text": 0.19999999999998863,
+        "anchor:settings.row.renderer.caption:text": 0.39999999999997726,
+        "anchor:settings.row.renderer.caption:visual": 0.4700000000000273,
+        "anchor:settings.row.renderer.choice:hit": 0.4700000000000273,
+        "anchor:settings.row.renderer.choice:text": 0.19999999999998863,
+        "anchor:settings.row.renderer.choice:visual": 0.4700000000000273,
+        "anchor:settings.row.rendererInUse:text": 0.19999999999998863,
+        "anchor:settings.row.rendererInUse.status:text": 0.19999999999998863,
+        "anchor:settings.row.rendererInUse.status:visual": 0.4700000000000273,
+        "anchor:settings.row.tray:text": 0.19999999999998863,
+        "anchor:settings.row.tray.caption:text": 0.4000000000000057,
+        "anchor:settings.row.voiceLanguage:text": 0.19999999999998863,
+        "anchor:settings.row.voiceLanguage.caption:text": 0.39999999999997726,
+        "anchor:settings.row.voiceLanguage.caption:visual": 0.40999999999996817,
+        "anchor:settings.row.voiceLanguage.choice:hit": 0.4099999999999966,
+        "anchor:settings.row.voiceLanguage.choice:text": 0.40999999999996817,
+        "anchor:settings.row.voiceLanguage.choice:visual": 0.4099999999999966,
+        "anchor:settings.section.closing:text": 0.20000000000001705,
+        "anchor:settings.section.display:text": 0.19999999999998863,
+        "anchor:settings.section.voice:text": 0.20000000000001705,
+        "anchor:settings.title:text": 0.009999999999990905
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0.5999999999999996
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "settings-appearance@limits",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 178350,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          960,
+          600
+        ],
+        "changedRgbPixels": null
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": null
+      }
+    },
+    "sha256": {
+      "reference": "b42fec14d38fbd88c840fabb947b853f699ce4fbcfdb45ebd5a5b1af7f5cbc90",
+      "candidate": "96cb487e8ff3fd5f6f751f82615a9ce8831fabcf32ee247fe5fd0378b5c79c2e"
+    },
+    "geometry": {
+      "commonRectangles": 106,
+      "referenceOnly": [
+        "anchor:settings.row.codeFont.sample:text",
+        "anchor:settings.row.fontSize.action.larger.reason:text",
+        "anchor:settings.row.fontSize.action.larger.reason:visual",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:settings.scroll:hit",
+        "anchor:settings.scroll:visual"
+      ],
+      "changedByDip": {
+        "anchor:settings.action.importTheme:hit": 108.0,
+        "anchor:settings.action.importTheme:text": 108.0,
+        "anchor:settings.action.importTheme:visual": 108.0,
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.codeFont:text": 17.899999999999977,
+        "anchor:settings.row.codeFont:visual": 108.0,
+        "anchor:settings.row.codeFont.action.import:hit": 108.27999999999997,
+        "anchor:settings.row.codeFont.action.import:text": 108.27999999999997,
+        "anchor:settings.row.codeFont.action.import:visual": 108.27999999999997,
+        "anchor:settings.row.codeFont.choice:hit": 108.27999999999997,
+        "anchor:settings.row.codeFont.choice:text": 108.27999999999997,
+        "anchor:settings.row.codeFont.choice:visual": 108.27999999999997,
+        "anchor:settings.row.codeFont.sample:visual": 52.0,
+        "anchor:settings.row.fontSize:text": 0.19999999999998863,
+        "anchor:settings.row.fontSize:visual": 108.0,
+        "anchor:settings.row.fontSize.action.larger:hit": 108.0,
+        "anchor:settings.row.fontSize.action.larger:text": 108.0,
+        "anchor:settings.row.fontSize.action.larger:visual": 108.0,
+        "anchor:settings.row.fontSize.action.reset:hit": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.reset:text": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.reset:visual": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.smaller:hit": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.smaller:text": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.smaller:visual": 107.97000000000003,
+        "anchor:settings.row.fontSize.caption:text": 0.39999999999997726,
+        "anchor:settings.row.fontSize.caption:visual": 107.97000000000003,
+        "anchor:settings.row.fontSize.value:text": 108.0,
+        "anchor:settings.row.fontSize.value:visual": 107.97000000000003,
+        "anchor:settings.row.normalFont:text": 17.899999999999977,
+        "anchor:settings.row.normalFont:visual": 108.0,
+        "anchor:settings.row.normalFont.action.import:hit": 108.27999999999997,
+        "anchor:settings.row.normalFont.action.import:text": 108.27999999999997,
+        "anchor:settings.row.normalFont.action.import:visual": 108.27999999999997,
+        "anchor:settings.row.normalFont.choice:hit": 108.27999999999997,
+        "anchor:settings.row.normalFont.choice:text": 108.27999999999997,
+        "anchor:settings.row.normalFont.choice:visual": 108.27999999999997,
+        "anchor:settings.row.normalFont.sample:text": 17.899999999999977,
+        "anchor:settings.row.normalFont.sample:visual": 18.0,
+        "anchor:settings.row.theme.Harbour Blue:hit": 108.0,
+        "anchor:settings.row.theme.Harbour Blue:text": 0.20000000000001705,
+        "anchor:settings.row.theme.Harbour Blue:visual": 108.0,
+        "anchor:settings.row.theme.Harbour Blue.status:visual": 108.0,
+        "anchor:settings.row.themeMode:text": 0.19999999999998863,
+        "anchor:settings.row.themeMode:visual": 108.0,
+        "anchor:settings.row.themeMode.choice:hit": 107.52999999999997,
+        "anchor:settings.row.themeMode.choice:text": 108.0,
+        "anchor:settings.row.themeMode.choice:visual": 107.52999999999997,
+        "anchor:settings.section.customThemes:text": 0.20000000000001705,
+        "anchor:settings.section.customThemes:visual": 108.0,
+        "anchor:settings.section.fontSize:text": 0.19999999999998863,
+        "anchor:settings.section.fontSize:visual": 108.0,
+        "anchor:settings.section.fonts:text": 0.19999999999998863,
+        "anchor:settings.section.fonts:visual": 108.0,
+        "anchor:settings.section.theme:text": 0.20000000000001705,
+        "anchor:settings.section.theme:visual": 108.0,
+        "anchor:settings.title:text": 0.010000000000019327,
+        "anchor:settings.title:visual": 108.0,
+        "region:settings:rect": 320.0,
+        "region:titlebar:rect": 320.0
+      },
+      "familiesBeyond2Dip": {
+        "region.settings": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "region.titlebar": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "settings.action": {
+          "compared": 3,
+          "beyond2Dip": 3
+        },
+        "settings.row": {
+          "compared": 43,
+          "beyond2Dip": 39
+        },
+        "settings.section": {
+          "compared": 8,
+          "beyond2Dip": 4
+        },
+        "settings.title": {
+          "compared": 2,
+          "beyond2Dip": 1
+        }
+      },
+      "maxDip": 320.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "settings-appearance@limits",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 186215,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          960,
+          600
+        ],
+        "changedRgbPixels": null
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": null
+      }
+    },
+    "sha256": {
+      "reference": "8bb994fd82afac65e1cf4fdf566fd4a6da2bb7934578095c7ed5e7154e703ab2",
+      "candidate": "9ea7f27a8c870e2fa0a5a654d2270bb8e13a50bfa4bf84774f87972bffb1a104"
+    },
+    "geometry": {
+      "commonRectangles": 106,
+      "referenceOnly": [
+        "anchor:settings.row.codeFont.sample:text",
+        "anchor:settings.row.fontSize.action.larger.reason:text",
+        "anchor:settings.row.fontSize.action.larger.reason:visual",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:settings.scroll:hit",
+        "anchor:settings.scroll:visual"
+      ],
+      "changedByDip": {
+        "anchor:settings.action.importTheme:hit": 108.0,
+        "anchor:settings.action.importTheme:text": 108.0,
+        "anchor:settings.action.importTheme:visual": 108.0,
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.codeFont:text": 0.20000000000004547,
+        "anchor:settings.row.codeFont:visual": 108.0,
+        "anchor:settings.row.codeFont.action.import:hit": 108.27999999999997,
+        "anchor:settings.row.codeFont.action.import:text": 108.27999999999997,
+        "anchor:settings.row.codeFont.action.import:visual": 108.27999999999997,
+        "anchor:settings.row.codeFont.choice:hit": 108.27999999999997,
+        "anchor:settings.row.codeFont.choice:text": 108.27999999999997,
+        "anchor:settings.row.codeFont.choice:visual": 108.27999999999997,
+        "anchor:settings.row.codeFont.sample:visual": 52.0,
+        "anchor:settings.row.fontSize:text": 0.19999999999998863,
+        "anchor:settings.row.fontSize:visual": 108.0,
+        "anchor:settings.row.fontSize.action.larger:hit": 108.0,
+        "anchor:settings.row.fontSize.action.larger:text": 108.0,
+        "anchor:settings.row.fontSize.action.larger:visual": 108.0,
+        "anchor:settings.row.fontSize.action.reset:hit": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.reset:text": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.reset:visual": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.smaller:hit": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.smaller:text": 107.97000000000003,
+        "anchor:settings.row.fontSize.action.smaller:visual": 107.97000000000003,
+        "anchor:settings.row.fontSize.caption:text": 0.39999999999997726,
+        "anchor:settings.row.fontSize.caption:visual": 107.97000000000003,
+        "anchor:settings.row.fontSize.value:text": 108.0,
+        "anchor:settings.row.fontSize.value:visual": 107.97000000000003,
+        "anchor:settings.row.normalFont:text": 0.19999999999998863,
+        "anchor:settings.row.normalFont:visual": 108.0,
+        "anchor:settings.row.normalFont.action.import:hit": 108.27999999999997,
+        "anchor:settings.row.normalFont.action.import:text": 108.27999999999997,
+        "anchor:settings.row.normalFont.action.import:visual": 108.27999999999997,
+        "anchor:settings.row.normalFont.choice:hit": 108.27999999999997,
+        "anchor:settings.row.normalFont.choice:text": 108.27999999999997,
+        "anchor:settings.row.normalFont.choice:visual": 108.27999999999997,
+        "anchor:settings.row.normalFont.sample:text": 0.20000000000004547,
+        "anchor:settings.row.theme.Harbour Blue:hit": 108.0,
+        "anchor:settings.row.theme.Harbour Blue:text": 0.20000000000001705,
+        "anchor:settings.row.theme.Harbour Blue:visual": 108.0,
+        "anchor:settings.row.theme.Harbour Blue.status:visual": 108.0,
+        "anchor:settings.row.themeMode:text": 0.19999999999998863,
+        "anchor:settings.row.themeMode:visual": 108.0,
+        "anchor:settings.row.themeMode.choice:hit": 107.94000000000005,
+        "anchor:settings.row.themeMode.choice:text": 108.0,
+        "anchor:settings.row.themeMode.choice:visual": 107.94000000000005,
+        "anchor:settings.section.customThemes:text": 0.20000000000001705,
+        "anchor:settings.section.customThemes:visual": 108.0,
+        "anchor:settings.section.fontSize:text": 0.19999999999998863,
+        "anchor:settings.section.fontSize:visual": 108.0,
+        "anchor:settings.section.fonts:text": 0.19999999999998863,
+        "anchor:settings.section.fonts:visual": 108.0,
+        "anchor:settings.section.theme:text": 0.20000000000001705,
+        "anchor:settings.section.theme:visual": 108.0,
+        "anchor:settings.title:text": 0.010000000000019327,
+        "anchor:settings.title:visual": 108.0,
+        "region:settings:rect": 320.0,
+        "region:titlebar:rect": 320.0
+      },
+      "familiesBeyond2Dip": {
+        "region.settings": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "region.titlebar": {
+          "compared": 1,
+          "beyond2Dip": 1
+        },
+        "settings.action": {
+          "compared": 3,
+          "beyond2Dip": 3
+        },
+        "settings.row": {
+          "compared": 43,
+          "beyond2Dip": 35
+        },
+        "settings.section": {
+          "compared": 8,
+          "beyond2Dip": 4
+        },
+        "settings.title": {
+          "compared": 2,
+          "beyond2Dip": 1
+        }
+      },
+      "maxDip": 320.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "22k",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 92858,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 92858
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 939
+      }
+    },
+    "sha256": {
+      "reference": "b04559ab9342d0c6a8bd355b5f863daed17ccf4780b7b219547d5ba07d4372c9",
+      "candidate": "2632e1531e79ab9435ddc160b75ad128b7115a16b00dec424d31e2ef2de690f5"
+    },
+    "geometry": {
+      "commonRectangles": 134,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:settings.row.ssh:devbox.caption:text",
+        "anchor:settings.row.ssh:devbox.caption:visual",
+        "anchor:settings.row.ssh:gpu-box.caption:text",
+        "anchor:settings.row.ssh:gpu-box.caption:visual",
+        "anchor:settings.row.ssh:legacy.caption:text",
+        "anchor:settings.row.ssh:legacy.caption:visual",
+        "anchor:settings.row.ssh:staging.caption:text",
+        "anchor:settings.row.ssh:staging.caption:visual"
+      ],
+      "changedByDip": {
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.flow.signIn:visual": 15.0,
+        "anchor:settings.flow.signIn.action.browse:text": 0.20000000000004547,
+        "anchor:settings.flow.signIn.action.close:text": 0.20000000000004547,
+        "anchor:settings.flow.signIn.action.connect:text": 0.20000000000004547,
+        "anchor:settings.flow.signIn.action.keyFile:text": 0.3400000000000034,
+        "anchor:settings.flow.signIn.action.password:text": 0.28000000000000114,
+        "anchor:settings.flow.signIn.action.reveal:hit": 1.0,
+        "anchor:settings.flow.signIn.action.reveal:text": 0.38000000000000256,
+        "anchor:settings.flow.signIn.action.reveal:visual": 1.0,
+        "anchor:settings.flow.signIn.title:text": 15.100000000000023,
+        "anchor:settings.flow.signIn.title:visual": 15.0,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:devbox:text": 16.900000000000006,
+        "anchor:settings.row.ssh:devbox:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:devbox.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:devbox.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.action.revoke:hit": 17.0,
+        "anchor:settings.row.ssh:devbox.action.revoke:text": 16.400000000000006,
+        "anchor:settings.row.ssh:devbox.action.revoke:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:devbox.status:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.toggle:hit": 17.0,
+        "anchor:settings.row.ssh:devbox.toggle:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box:text": 16.900000000000006,
+        "anchor:settings.row.ssh:gpu-box:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:gpu-box.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:hit": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:text": 16.400000000000006,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:gpu-box.status:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.toggle:hit": 17.0,
+        "anchor:settings.row.ssh:gpu-box.toggle:visual": 17.0,
+        "anchor:settings.row.ssh:legacy:text": 16.900000000000006,
+        "anchor:settings.row.ssh:legacy:visual": 17.0,
+        "anchor:settings.row.ssh:legacy.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:legacy.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:legacy.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:legacy.action.setUp:hit": 17.0,
+        "anchor:settings.row.ssh:legacy.action.setUp:text": 16.400000000000006,
+        "anchor:settings.row.ssh:legacy.action.setUp:visual": 17.0,
+        "anchor:settings.row.ssh:legacy.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:legacy.status:visual": 17.0,
+        "anchor:settings.row.ssh:staging:text": 16.900000000000006,
+        "anchor:settings.row.ssh:staging:visual": 17.0,
+        "anchor:settings.row.ssh:staging.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:staging.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:staging.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:staging.action.retry:hit": 17.0,
+        "anchor:settings.row.ssh:staging.action.retry:text": 16.400000000000006,
+        "anchor:settings.row.ssh:staging.action.retry:visual": 17.0,
+        "anchor:settings.row.ssh:staging.action.revoke:hit": 17.0,
+        "anchor:settings.row.ssh:staging.action.revoke:text": 16.400000000000006,
+        "anchor:settings.row.ssh:staging.action.revoke:visual": 17.0,
+        "anchor:settings.row.ssh:staging.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:staging.status:visual": 17.0,
+        "anchor:settings.row.ssh:staging.toggle:hit": 17.0,
+        "anchor:settings.row.ssh:staging.toggle:visual": 17.0,
+        "anchor:settings.scroll:visual": 11.193068783068753,
+        "anchor:settings.section.ssh:text": 17.1,
+        "anchor:settings.section.ssh:visual": 12.0,
+        "anchor:settings.section.ssh.action.addSsh:hit": 12.0,
+        "anchor:settings.section.ssh.action.addSsh:text": 16.4,
+        "anchor:settings.section.ssh.action.addSsh:visual": 12.0,
+        "anchor:settings.section.ssh.action.import:hit": 12.0,
+        "anchor:settings.section.ssh.action.import:text": 16.4,
+        "anchor:settings.section.ssh.action.import:visual": 12.0
+      },
+      "familiesBeyond2Dip": {
+        "settings.flow": {
+          "compared": 25,
+          "beyond2Dip": 3
+        },
+        "settings.row": {
+          "compared": 49,
+          "beyond2Dip": 49
+        },
+        "settings.scroll": {
+          "compared": 2,
+          "beyond2Dip": 1
+        },
+        "settings.section": {
+          "compared": 8,
+          "beyond2Dip": 8
+        }
+      },
+      "maxDip": 17.1
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "22k",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 92870,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 92870
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 959
+      }
+    },
+    "sha256": {
+      "reference": "a8cc4c02084e56392d920e7023574c413b880e3d7cb26abc6a7f1d12066b7e86",
+      "candidate": "7b55450587ca6822f5a3de889c50ee677f3e0223b9bc3ed090ef0993d5aae567"
+    },
+    "geometry": {
+      "commonRectangles": 134,
+      "referenceOnly": [
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:settings.row.ssh:devbox.caption:text",
+        "anchor:settings.row.ssh:devbox.caption:visual",
+        "anchor:settings.row.ssh:gpu-box.caption:text",
+        "anchor:settings.row.ssh:gpu-box.caption:visual",
+        "anchor:settings.row.ssh:legacy.caption:text",
+        "anchor:settings.row.ssh:legacy.caption:visual",
+        "anchor:settings.row.ssh:staging.caption:text",
+        "anchor:settings.row.ssh:staging.caption:visual"
+      ],
+      "changedByDip": {
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.flow.signIn:visual": 15.0,
+        "anchor:settings.flow.signIn.action.browse:text": 0.20000000000004547,
+        "anchor:settings.flow.signIn.action.close:text": 0.20000000000004547,
+        "anchor:settings.flow.signIn.action.connect:text": 0.20000000000004547,
+        "anchor:settings.flow.signIn.action.keyFile:text": 0.3400000000000034,
+        "anchor:settings.flow.signIn.action.password:text": 0.28000000000000114,
+        "anchor:settings.flow.signIn.action.reveal:hit": 1.0,
+        "anchor:settings.flow.signIn.action.reveal:text": 0.38000000000000256,
+        "anchor:settings.flow.signIn.action.reveal:visual": 1.0,
+        "anchor:settings.flow.signIn.title:text": 15.100000000000023,
+        "anchor:settings.flow.signIn.title:visual": 15.0,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.ssh:devbox:text": 16.900000000000006,
+        "anchor:settings.row.ssh:devbox:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:devbox.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:devbox.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.action.revoke:hit": 17.0,
+        "anchor:settings.row.ssh:devbox.action.revoke:text": 16.400000000000006,
+        "anchor:settings.row.ssh:devbox.action.revoke:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:devbox.status:visual": 17.0,
+        "anchor:settings.row.ssh:devbox.toggle:hit": 17.0,
+        "anchor:settings.row.ssh:devbox.toggle:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box:text": 16.900000000000006,
+        "anchor:settings.row.ssh:gpu-box:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:gpu-box.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:hit": 17.0,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:text": 16.400000000000006,
+        "anchor:settings.row.ssh:gpu-box.action.revoke:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:gpu-box.status:visual": 17.0,
+        "anchor:settings.row.ssh:gpu-box.toggle:hit": 17.0,
+        "anchor:settings.row.ssh:gpu-box.toggle:visual": 17.0,
+        "anchor:settings.row.ssh:legacy:text": 16.900000000000006,
+        "anchor:settings.row.ssh:legacy:visual": 17.0,
+        "anchor:settings.row.ssh:legacy.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:legacy.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:legacy.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:legacy.action.setUp:hit": 17.0,
+        "anchor:settings.row.ssh:legacy.action.setUp:text": 16.400000000000006,
+        "anchor:settings.row.ssh:legacy.action.setUp:visual": 17.0,
+        "anchor:settings.row.ssh:legacy.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:legacy.status:visual": 17.0,
+        "anchor:settings.row.ssh:staging:text": 16.900000000000006,
+        "anchor:settings.row.ssh:staging:visual": 17.0,
+        "anchor:settings.row.ssh:staging.action.remove:hit": 17.0,
+        "anchor:settings.row.ssh:staging.action.remove:text": 16.400000000000006,
+        "anchor:settings.row.ssh:staging.action.remove:visual": 17.0,
+        "anchor:settings.row.ssh:staging.action.retry:hit": 17.0,
+        "anchor:settings.row.ssh:staging.action.retry:text": 16.400000000000006,
+        "anchor:settings.row.ssh:staging.action.retry:visual": 17.0,
+        "anchor:settings.row.ssh:staging.action.revoke:hit": 17.0,
+        "anchor:settings.row.ssh:staging.action.revoke:text": 16.400000000000006,
+        "anchor:settings.row.ssh:staging.action.revoke:visual": 17.0,
+        "anchor:settings.row.ssh:staging.status:text": 16.900000000000006,
+        "anchor:settings.row.ssh:staging.status:visual": 17.0,
+        "anchor:settings.row.ssh:staging.toggle:hit": 17.0,
+        "anchor:settings.row.ssh:staging.toggle:visual": 17.0,
+        "anchor:settings.scroll:visual": 11.193068783068753,
+        "anchor:settings.section.ssh:text": 17.1,
+        "anchor:settings.section.ssh:visual": 12.0,
+        "anchor:settings.section.ssh.action.addSsh:hit": 12.0,
+        "anchor:settings.section.ssh.action.addSsh:text": 16.4,
+        "anchor:settings.section.ssh.action.addSsh:visual": 12.0,
+        "anchor:settings.section.ssh.action.import:hit": 12.0,
+        "anchor:settings.section.ssh.action.import:text": 16.4,
+        "anchor:settings.section.ssh.action.import:visual": 12.0
+      },
+      "familiesBeyond2Dip": {
+        "settings.flow": {
+          "compared": 25,
+          "beyond2Dip": 3
+        },
+        "settings.row": {
+          "compared": 49,
+          "beyond2Dip": 49
+        },
+        "settings.scroll": {
+          "compared": 2,
+          "beyond2Dip": 1
+        },
+        "settings.section": {
+          "compared": 8,
+          "beyond2Dip": 8
+        }
+      },
+      "maxDip": 17.1
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "settings-hubs@rename",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 68807,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 68807
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 939
+      }
+    },
+    "sha256": {
+      "reference": "f356f0f41ab6bee1a713785d9817cdd91dedae12075419df838b49b6b91d4eb8",
+      "candidate": "0937097fe5788a3b983cacf59baf6d1a74804b0e3dda58db028d76125ea8f301"
+    },
+    "geometry": {
+      "commonRectangles": 107,
+      "referenceOnly": [
+        "anchor:settings.flow.renameHub.action.submit:hit",
+        "anchor:settings.flow.renameHub.action.submit:text",
+        "anchor:settings.flow.renameHub.action.submit:visual",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:settings.flow.renameHub.action.save:hit",
+        "anchor:settings.flow.renameHub.action.save:text",
+        "anchor:settings.flow.renameHub.action.save:visual"
+      ],
+      "changedByDip": {
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.flow.renameHub:visual": 23.0,
+        "anchor:settings.flow.renameHub.action.cancel:hit": 29.0,
+        "anchor:settings.flow.renameHub.action.cancel:text": 28.399999999999977,
+        "anchor:settings.flow.renameHub.action.cancel:visual": 29.0,
+        "anchor:settings.flow.renameHub.field.label:hit": 588.0,
+        "anchor:settings.flow.renameHub.field.label:visual": 588.0,
+        "anchor:settings.flow.renameHub.title:text": 0.19999999999998863,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.hub.lab.example.test:9876:text": 38.89999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.remove:hit": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.remove:text": 38.39999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.action.remove:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.rename:hit": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.rename:text": 38.39999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.action.rename:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.switch:hit": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.switch:text": 38.39999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.action.switch:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.caption:text": 39.19999999999999,
+        "anchor:settings.row.hub.lab.example.test:9876.caption:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.status:text": 38.89999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.status:visual": 39.0,
+        "anchor:settings.row.hub.local:text": 0.19999999999998863,
+        "anchor:settings.row.hub.local:visual": 0.410000000000025,
+        "anchor:settings.row.hub.local.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.hub.local.action.rename:text": 0.5999999999999943,
+        "anchor:settings.row.hub.local.caption:text": 0.4000000000000057,
+        "anchor:settings.row.hub.local.caption:visual": 0.410000000000025,
+        "anchor:settings.row.hub.local.status:text": 0.19999999999998863,
+        "anchor:settings.row.hub.local.status:visual": 0.4099999999999966,
+        "anchor:settings.row.hub.workstation.example.test:9876:text": 0.19999999999998863,
+        "anchor:settings.row.hub.workstation.example.test:9876:visual": 0.410000000000025,
+        "anchor:settings.row.hub.workstation.example.test:9876.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.hub.workstation.example.test:9876.action.rename:text": 0.5999999999999943,
+        "anchor:settings.row.hub.workstation.example.test:9876.action.switch:text": 0.5999999999999943,
+        "anchor:settings.row.hub.workstation.example.test:9876.caption:text": 0.39999999999997726,
+        "anchor:settings.row.hub.workstation.example.test:9876.caption:visual": 0.410000000000025,
+        "anchor:settings.row.hub.workstation.example.test:9876.status:text": 0.19999999999998863,
+        "anchor:settings.row.hub.workstation.example.test:9876.status:visual": 0.4099999999999966,
+        "anchor:settings.section.savedHubs:text": 0.20000000000001705,
+        "anchor:settings.section.savedHubs:visual": 92.0,
+        "anchor:settings.section.savedHubs.action.add:hit": 12.0,
+        "anchor:settings.section.savedHubs.action.add:text": 12.0,
+        "anchor:settings.section.savedHubs.action.add:visual": 12.0,
+        "anchor:settings.title:text": 0.00999999999999801
+      },
+      "familiesBeyond2Dip": {
+        "settings.flow": {
+          "compared": 8,
+          "beyond2Dip": 6
+        },
+        "settings.row": {
+          "compared": 42,
+          "beyond2Dip": 15
+        },
+        "settings.section": {
+          "compared": 5,
+          "beyond2Dip": 4
+        }
+      },
+      "maxDip": 588.0
+    },
+    "sameSourceGeometry": null
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "settings-hubs@rename",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 68962,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 68962
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 959
+      }
+    },
+    "sha256": {
+      "reference": "5e89f28cf38c286546a730f88d18eceff5cf754748d5535cf0b1168a5de43c16",
+      "candidate": "6a929b5612f0a8fdf9ad48340ccda31730a0c82efd7517cf95053346ef50e373"
+    },
+    "geometry": {
+      "commonRectangles": 107,
+      "referenceOnly": [
+        "anchor:settings.flow.renameHub.action.submit:hit",
+        "anchor:settings.flow.renameHub.action.submit:text",
+        "anchor:settings.flow.renameHub.action.submit:visual",
+        "anchor:titlebar.close:text",
+        "anchor:titlebar.maximize:text",
+        "anchor:titlebar.minimize:text"
+      ],
+      "candidateOnly": [
+        "anchor:settings.flow.renameHub.action.save:hit",
+        "anchor:settings.flow.renameHub.action.save:text",
+        "anchor:settings.flow.renameHub.action.save:visual"
+      ],
+      "changedByDip": {
+        "anchor:settings.back:text": 0.5999999999999996,
+        "anchor:settings.flow.renameHub:visual": 23.0,
+        "anchor:settings.flow.renameHub.action.cancel:hit": 29.0,
+        "anchor:settings.flow.renameHub.action.cancel:text": 28.399999999999977,
+        "anchor:settings.flow.renameHub.action.cancel:visual": 29.0,
+        "anchor:settings.flow.renameHub.field.label:hit": 588.0,
+        "anchor:settings.flow.renameHub.field.label:visual": 588.0,
+        "anchor:settings.flow.renameHub.title:text": 0.19999999999998863,
+        "anchor:settings.nav.about:text": 0.19999999999998863,
+        "anchor:settings.nav.advanced:text": 0.19999999999998863,
+        "anchor:settings.nav.android:text": 0.20000000000001705,
+        "anchor:settings.nav.appearance:text": 0.19999999999998863,
+        "anchor:settings.nav.approvals:text": 0.19999999999998863,
+        "anchor:settings.nav.hubs:text": 0.19999999999998863,
+        "anchor:settings.nav.keyboard:text": 0.19999999999998863,
+        "anchor:settings.nav.notifications:text": 0.19999999999998863,
+        "anchor:settings.nav.providers:text": 0.20000000000000284,
+        "anchor:settings.nav.skills:text": 0.19999999999998863,
+        "anchor:settings.nav.targets:text": 0.19999999999999574,
+        "anchor:settings.nav.terminal:text": 0.19999999999998863,
+        "anchor:settings.nav.window:text": 0.19999999999998863,
+        "anchor:settings.row.hub.lab.example.test:9876:text": 38.89999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.remove:hit": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.remove:text": 38.39999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.action.remove:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.rename:hit": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.rename:text": 38.39999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.action.rename:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.switch:hit": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.action.switch:text": 38.39999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.action.switch:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.caption:text": 39.19999999999999,
+        "anchor:settings.row.hub.lab.example.test:9876.caption:visual": 39.0,
+        "anchor:settings.row.hub.lab.example.test:9876.status:text": 38.89999999999998,
+        "anchor:settings.row.hub.lab.example.test:9876.status:visual": 39.0,
+        "anchor:settings.row.hub.local:text": 0.19999999999998863,
+        "anchor:settings.row.hub.local:visual": 0.410000000000025,
+        "anchor:settings.row.hub.local.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.hub.local.action.rename:text": 0.5999999999999943,
+        "anchor:settings.row.hub.local.caption:text": 0.4000000000000057,
+        "anchor:settings.row.hub.local.caption:visual": 0.410000000000025,
+        "anchor:settings.row.hub.local.status:text": 0.19999999999998863,
+        "anchor:settings.row.hub.local.status:visual": 0.4099999999999966,
+        "anchor:settings.row.hub.workstation.example.test:9876:text": 0.19999999999998863,
+        "anchor:settings.row.hub.workstation.example.test:9876:visual": 0.410000000000025,
+        "anchor:settings.row.hub.workstation.example.test:9876.action.remove:text": 0.5999999999999943,
+        "anchor:settings.row.hub.workstation.example.test:9876.action.rename:text": 0.5999999999999943,
+        "anchor:settings.row.hub.workstation.example.test:9876.action.switch:text": 0.5999999999999943,
+        "anchor:settings.row.hub.workstation.example.test:9876.caption:text": 0.39999999999997726,
+        "anchor:settings.row.hub.workstation.example.test:9876.caption:visual": 0.410000000000025,
+        "anchor:settings.row.hub.workstation.example.test:9876.status:text": 0.19999999999998863,
+        "anchor:settings.row.hub.workstation.example.test:9876.status:visual": 0.4099999999999966,
+        "anchor:settings.section.savedHubs:text": 0.20000000000001705,
+        "anchor:settings.section.savedHubs:visual": 92.0,
+        "anchor:settings.section.savedHubs.action.add:hit": 12.0,
+        "anchor:settings.section.savedHubs.action.add:text": 12.0,
+        "anchor:settings.section.savedHubs.action.add:visual": 12.0,
+        "anchor:settings.title:text": 0.00999999999999801
+      },
+      "familiesBeyond2Dip": {
+        "settings.flow": {
+          "compared": 8,
+          "beyond2Dip": 6
+        },
+        "settings.row": {
+          "compared": 42,
+          "beyond2Dip": 15
+        },
+        "settings.section": {
+          "compared": 5,
+          "beyond2Dip": 4
+        }
+      },
+      "maxDip": 588.0
+    },
+    "sameSourceGeometry": null
+  }
+]

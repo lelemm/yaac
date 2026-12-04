@@ -1,0 +1,25 @@
+Area	Scene	Theme	Pinned size	WPF size	Shared rects	Outside 2 DIP	Max DIP	Pinned only	WPF only	Families outside 2 DIP
+inbox	d-inbox-inputs	dark	1280x800	1280x800	139	60	171.410	20	30	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), dialog.inbox (4), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-inputs	light	1280x800	1280x800	139	60	171.410	20	30	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), dialog.inbox (4), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-nested	dark	1280x800	1280x800	143	77	171.410	20	29	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), dialog.inbox (21), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-nested	light	1280x800	1280x800	143	77	171.410	20	29	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), dialog.inbox (21), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-table	dark	1280x800	1280x800	132	56	171.410	20	18	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-table	light	1280x800	1280x800	132	56	171.410	20	18	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-long	dark	1280x800	1280x800	132	59	171.410	20	18	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), dialog.inbox (3), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-long	light	1280x800	1280x800	132	59	171.410	20	18	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), dialog.inbox (3), sidebar.group (24), sidebar.row (12), thread.transcript (2), transcript.row (3)
+inbox	d-inbox-many28@min	dark	960x600	960x600	108	27	171.410	29	17	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), thread.transcript (2), transcript.card (9), transcript.row (1)
+inbox	d-inbox-many28@min	light	960x600	960x600	108	27	171.410	29	17	composer.action (1), composer.actions (1), composer.attach (2), composer.controls (11), thread.transcript (2), transcript.card (9), transcript.row (1)
+settings	17@target	dark	1280x800	1280x800	175	0	0.600	3	0	None
+settings	17@target	light	1280x800	1280x800	175	0	0.600	3	0	None
+settings	13d@menu	dark	1280x800	1280x800	167	10	53.000	3	15	menu.item (9), settings.flow (1)
+settings	13d@menu	light	1280x800	1280x800	167	10	53.000	3	15	menu.item (9), settings.flow (1)
+settings	34	dark	1280x800	1280x800	90	6	136.000	17	6	region.composer (1), sidebar.group (2), thread.transcript (1), transcript.row (2)
+settings	34	light	1280x800	1280x800	90	6	136.000	17	6	region.composer (1), sidebar.group (2), thread.transcript (1), transcript.row (2)
+settings	49	dark	1280x800	1280x800	82	0	0.600	3	0	None
+settings	49	light	1280x800	1280x800	82	0	0.600	3	0	None
+settings	settings-appearance@limits	dark	1280x800	1280x800	106	49	320.000	6	2	region.settings (1), region.titlebar (1), settings.action (3), settings.row (39), settings.section (4), settings.title (1)
+settings	settings-appearance@limits	light	1280x800	1280x800	106	45	320.000	6	2	region.settings (1), region.titlebar (1), settings.action (3), settings.row (35), settings.section (4), settings.title (1)
+settings	22k	dark	1280x800	1280x800	134	61	17.100	3	8	settings.flow (3), settings.row (49), settings.scroll (1), settings.section (8)
+settings	22k	light	1280x800	1280x800	134	61	17.100	3	8	settings.flow (3), settings.row (49), settings.scroll (1), settings.section (8)
+settings	settings-hubs@rename	dark	1280x800	1280x800	107	25	588.000	6	3	settings.flow (6), settings.row (15), settings.section (4)
+settings	settings-hubs@rename	light	1280x800	1280x800	107	25	588.000	6	3	settings.flow (6), settings.row (15), settings.section (4)
