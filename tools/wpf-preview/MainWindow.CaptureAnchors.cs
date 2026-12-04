@@ -161,6 +161,8 @@ public partial class MainWindow
             foreach (var element in CaptureControls(SidebarPane.ListHost))
             {
                 var id = AutomationProperties.GetAutomationId(element);
+                if (id.StartsWith("sidebar.group.control.", StringComparison.Ordinal) && element.DataContext is Views.SidebarItem header)
+                    id = header.AutomationId + id[id.LastIndexOf('.')..];
                 if ((!id.StartsWith("sidebar.row.", StringComparison.Ordinal) &&
                      !id.StartsWith("sidebar.group.", StringComparison.Ordinal)) || !IsIncludedInCapture(element, root))
                     continue;

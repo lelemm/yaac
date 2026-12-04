@@ -136,7 +136,7 @@
                 Style="{StaticResource SidebarSmallButton}" Click="OnHeaderToggle"
                 IsEnabled="{Binding State.Toggle.Enabled}" ToolTip="{Binding State.Toggle.ToolTip}"
                 AutomationProperties.Name="{Binding State.Toggle.Label}"
-                AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.toggle}"
+                AutomationProperties.AutomationId="{Binding HeaderControlId, StringFormat={}{0}.toggle}"
                 Visibility="Collapsed">
           <DockPanel Margin="{DynamicResource Design.row.padX.left}">
             <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
@@ -150,7 +150,7 @@
         <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="{DynamicResource Design.row.padX.right}">
           <Button x:Name="HeaderEye" Height="{DynamicResource Design.row.one}" Margin="{DynamicResource Design.space.s.right}"
                   FocusVisualStyle="{x:Null}"
-                  AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.discovered}"
+                  AutomationProperties.AutomationId="{Binding HeaderControlId, StringFormat={}{0}.discovered}"
                   AutomationProperties.Name="{Binding State.SessionLabel}" ToolTip="{Binding State.SessionLabel}"
                   Click="OnHeaderSessions" Visibility="{Binding State.HasSessions, Converter={StaticResource SidebarBooleanVisibility}}">
             <Button.Template>
@@ -226,7 +226,7 @@
                 Visibility="{Binding State.HasHeaderMore, Converter={StaticResource SidebarBooleanVisibility}}"
                 FocusVisualStyle="{x:Null}" Foreground="{DynamicResource YaacMuted}"
                 AutomationProperties.Name="{Binding State.MoreLabel}" ToolTip="{Binding State.MoreLabel}"
-                AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.more}"
+                AutomationProperties.AutomationId="{Binding HeaderControlId, StringFormat={}{0}.more}"
                 Click="OnHeaderMore">
           <Button.Template>
             <ControlTemplate TargetType="Button">
