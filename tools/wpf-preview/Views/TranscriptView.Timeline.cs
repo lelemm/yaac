@@ -45,7 +45,7 @@ public partial class TranscriptView
     private int railStart, railEnd;
     private Button? earlierPage, laterPage;
     private Button? pointerFocusedPage;
-    private (string Direction, int Start)? keyboardPageRequest;
+    private (string Direction, int Start)? pageFocusRequest;
     private TimelineScrollbar? railTrack;
     private Border? railThumb;
     private bool railBrowsing;
@@ -119,7 +119,7 @@ public partial class TranscriptView
             railBrowsing = false;
             pendingRailReveal = false;
             pendingRailGroup = null;
-            keyboardPageRequest = null;
+            pageFocusRequest = null;
             pointerFocusedPage = null;
             if (railGrab.HasValue) Timeline.ReleaseMouseCapture();
         }
@@ -130,7 +130,7 @@ public partial class TranscriptView
             : !switched && laterPage?.IsKeyboardFocused == true && laterPage != pointerFocusedPage ? "later" : null;
         var previousStart = railStart;
         var previousViewport = projectedRailViewport;
-        if (keyboardPageRequest?.Direction != focusedPage) keyboardPageRequest = null;
+        if (pageFocusRequest?.Direction != focusedPage) pageFocusRequest = null;
         Timeline.Children.Clear();
         earlierPage = laterPage = null;
         railTrack = null;
@@ -232,12 +232,12 @@ public partial class TranscriptView
         if (focusedPage is not null)
         {
             var replacement = focusedPage == "earlier" ? earlierPage : laterPage;
-            var reachedKeyboardPage = keyboardPageRequest?.Start == railStart
+            var reachedFocusPage = pageFocusRequest?.Start == railStart
                 && previousStart != railStart && previousViewport == projectedRailViewport;
             if (replacement is null || previousStart != railStart || previousViewport != projectedRailViewport)
-                keyboardPageRequest = null;
+                pageFocusRequest = null;
             if (replacement is not null) replacement.Focus();
-            else if (reachedKeyboardPage && Timeline.Focus())
+            else if (reachedFocusPage && Timeline.Focus())
                 SetTimelineCursor(focusedPage == "earlier" ? railStart : railEnd - 1);
         }
         if (pendingRailReveal && Array.FindIndex(railEntries, marker => marker.Id == railCursor) is var cursor
@@ -257,13 +257,13 @@ public partial class TranscriptView
     {
         if (!railBrowsing) return;
         railBrowsing = false;
-        keyboardPageRequest = null;
+        pageFocusRequest = null;
         RailInput("follow");
     }
 
-    private void BrowseRail(string action, double? value = null, int? keyboardPageStart = null)
+    private void BrowseRail(string action, double? value = null, int? focusPageStart = null)
     {
-        keyboardPageRequest = keyboardPageStart is { } start ? (action, start) : null;
+        pageFocusRequest = focusPageStart is { } start ? (action, start) : null;
         railBrowsing = true;
         RailInput(action, value);
     }
@@ -286,6 +286,7 @@ public partial class TranscriptView
     {
         if (data.ValueKind != JsonValueKind.Object) return null;
         var label = data.Value("label").Text();
+        var start = RailIndex(data.Value("start"));
         var button = new Button { Style = (Style)FindResource("TimelinePage"), Content = more, ToolTip = label };
         AutomationProperties.SetAutomationId(button, "timeline." + direction);
         AutomationProperties.SetName(button, label);
@@ -293,20 +294,21 @@ public partial class TranscriptView
         button.PreviewMouseLeftButtonDown += (_, _) =>
         {
             pointerFocusedPage = button;
-            keyboardPageRequest = null;
+            pageFocusRequest = null;
         };
         button.LostKeyboardFocus += (_, _) =>
         {
             if (pointerFocusedPage == button) pointerFocusedPage = null;
         };
-        button.Click += (_, _) => BrowseRail(direction);
+        button.Click += (_, _) => BrowseRail(direction,
+            focusPageStart: button.IsKeyboardFocused && pointerFocusedPage != button ? start : null);
         button.PreviewKeyDown += (_, args) =>
         {
             if (args.Key is not (Key.Enter or Key.Space) || Keyboard.Modifiers != ModifierKeys.None) return;
             args.Handled = true;
             if (args.IsRepeat) return;
             pointerFocusedPage = null;
-            BrowseRail(direction, keyboardPageStart: RailIndex(data.Value("start")));
+            BrowseRail(direction, focusPageStart: start);
         };
         PositionRailPart(button, RailBounds(data.Value("bounds")));
         Timeline.Children.Add(button);
