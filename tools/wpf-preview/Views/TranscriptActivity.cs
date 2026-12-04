@@ -137,7 +137,16 @@ internal sealed class TranscriptActivity : StackPanel
         if (!canExpand && !HasRaw)
             staticMark.Content = Marker(mark, markerTone);
         line.Cursor = canExpand ? Cursors.Hand : null;
-        var marker = canExpand || HasRaw ? (UIElement)disclosure : staticMark;
+        var quietNotice = data.Value("quietNotice").Flag();
+        var marker = canExpand || HasRaw ? (FrameworkElement)disclosure : staticMark;
+        if (quietNotice)
+        {
+            // Same leading slot and gap as the shared transcript activity line.
+            marker.Width = DesignResources.Number("space.s") + DesignResources.Number("row.slot")
+                + DesignResources.Number("row.gap");
+        }
+        else
+            marker.Width = 22;
         if (line.Children.Count > 0 && line.Children[0] == marker)
         {
             if (line.Children.Count > 1)
@@ -157,7 +166,17 @@ internal sealed class TranscriptActivity : StackPanel
             DockPanel.SetDock(status, Dock.Right);
             line.Children.Add(status);
         }
-        AddLabel(line, data.Value("lead").Text(), tone);
+        var lead = data.Value("lead").Text();
+        if (quietNotice && lead.Length > 0)
+        {
+            var caption = Label(lead, tone);
+            caption.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.ui.size");
+            caption.SetResourceReference(TextBlock.FontWeightProperty, "Design.type.ui.bold");
+            caption.SetResourceReference(TextBlock.MinHeightProperty, "Design.type.ui.line");
+            line.Children.Add(caption);
+        }
+        else
+            AddLabel(line, lead, tone);
         foreach (var pill in pills.Take(3))
             line.Children.Add(AgentPill(pill, open, anchor: pill.Value("anchor").OptionalText()));
         if (pills.Length > 3)

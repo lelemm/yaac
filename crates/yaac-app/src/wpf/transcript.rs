@@ -479,9 +479,10 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
             let mark = match line.mark {
                 yaac_core::activity::LineMark::Interrupted => "▪",
                 _ if line.failed => "×",
-                _ => "ⓘ",
+                _ => "",
             };
             json!({ "kind": "activity", "mark": mark, "lead": line.text, "detail": activity::notice_detail(n),
+                "quietNotice": line.mark == activity::LineMark::Notice && !line.failed,
                 "tone": if line.failed { "error" } else { "muted" },
                 "disclosureName": "notice", "copyText": line.text })
         }
