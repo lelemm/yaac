@@ -1,0 +1,99 @@
+{
+  "focusId": "dialog.inbox.field.repo",
+  "watchIds": [
+    "dialog.inbox.field.repo",
+    "dialog.inbox.field.notes",
+    "dialog.inbox.field.disabled",
+    "dialog.inbox.field.token",
+    "dialog.inbox.action.later",
+    "sidebar.inbox.local.inbox-edit-proof"
+  ],
+  "steps": [
+    {
+      "key": "Ctrl+A",
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "InsertRepo",
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "CheckRepo",
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "Ctrl+A",
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "Ctrl+C",
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.notes"
+    },
+    {
+      "key": "InsertNoteFirst",
+      "focused": "dialog.inbox.field.notes"
+    },
+    {
+      "key": "Enter",
+      "focused": "dialog.inbox.field.notes"
+    },
+    {
+      "key": "InsertNoteSecond",
+      "focused": "dialog.inbox.field.notes"
+    },
+    {
+      "key": "CheckNotes",
+      "focused": "dialog.inbox.field.notes"
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.token"
+    },
+    {
+      "key": "CheckPassword",
+      "focused": "dialog.inbox.field.token"
+    },
+    {
+      "key": "InsertPassword",
+      "focused": "dialog.inbox.field.token"
+    },
+    {
+      "key": "Ctrl+A",
+      "focused": "dialog.inbox.field.token"
+    },
+    {
+      "key": "Ctrl+C",
+      "focused": "dialog.inbox.field.token"
+    },
+    {
+      "key": "Later",
+      "absent": [
+        "dialog.inbox.action.later",
+        "dialog.inbox.field.repo"
+      ],
+      "present": [
+        "sidebar.inbox.local.inbox-edit-proof"
+      ]
+    },
+    {
+      "key": "Reopen",
+      "present": [
+        "dialog.inbox.action.later",
+        "dialog.inbox.field.repo"
+      ],
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "CheckRepo",
+      "focused": "dialog.inbox.field.repo"
+    },
+    {
+      "key": "CheckNotes",
+      "focused": "dialog.inbox.field.repo"
+    }
+  ]
+}

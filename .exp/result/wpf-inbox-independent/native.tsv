@@ -1,0 +1,5 @@
+Proof	Theme	Session	Job	Steps passed	Foreground matched	Clipboard restored	Exact key sequence
+validation	dark	2	ebb70b1f6fdf46278d36b43c28c6ac7e	16	True	n/a	True
+validation	light	2	ebb70b1f6fdf46278d36b43c28c6ac7e	16	True	n/a	True
+edit	dark	2	473cddc8296c4a3aac0ee829ae8e0ad4	19	True	True	True
+edit	light	2	473cddc8296c4a3aac0ee829ae8e0ad4	19	True	True	True

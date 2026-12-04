@@ -1,0 +1,17 @@
+d336e443d4d4fd1f4767c4adfe21a876f8a438425238093723edd26245c7ffff  native/edit/dark--d-inbox-edit-proof.probe.json
+e8aaea872fe7b29627eb99b3cb7dc7083a51579bd1aea5248eb3eaefd261878d  native/edit/light--d-inbox-edit-proof.probe.json
+c7bd447668a99871bc479d611e790614893f711a540a8e7f87a7701ada191bf6  native/edit/receipt.json
+e1d2de4ff356a89ed0e5cd7d3affb751eb60840933bf27ae5b9bd545ce9d94b0  native/validation/dark--d-inbox-inputs.probe.json
+1fd0b38ba7a22d599e1b88d1da6f01fba5afe5442abee609394bd2c7c11f3697  native/validation/light--d-inbox-inputs.probe.json
+4d6a17109aaca14cb09bf363c931e26e2b41af27329847b91d46b1c3f8dca4b7  native/validation/receipt.json
+37aa75672e878520b6314ef835292d1616b6b8f9f2804c5c8a3d1d0327615aaa  wpf/dark--d-inbox-inputs.anchors.json
+7836a42f77a53daa7860c89ba040a1c12e35b60fec60945e95cd465bb056b3e1  wpf/dark--d-inbox-long.anchors.json
+6b4da57b53f76ba45d9ff42f7cf8f73e0eff46dd163b134670bc8ac2bba89d7f  wpf/dark--d-inbox-many28@min.anchors.json
+a0f888ea76a7940c60102a69d9d2d8f5032c6512c6dc3880bb427040efe42a76  wpf/dark--d-inbox-nested.anchors.json
+cb444cc7a893041f246b70bfc524f1d2bde3184bf59a73ff41f549fa76e8c4cf  wpf/dark--d-inbox-table.anchors.json
+37aa75672e878520b6314ef835292d1616b6b8f9f2804c5c8a3d1d0327615aaa  wpf/light--d-inbox-inputs.anchors.json
+7836a42f77a53daa7860c89ba040a1c12e35b60fec60945e95cd465bb056b3e1  wpf/light--d-inbox-long.anchors.json
+6b4da57b53f76ba45d9ff42f7cf8f73e0eff46dd163b134670bc8ac2bba89d7f  wpf/light--d-inbox-many28@min.anchors.json
+a0f888ea76a7940c60102a69d9d2d8f5032c6512c6dc3880bb427040efe42a76  wpf/light--d-inbox-nested.anchors.json
+cb444cc7a893041f246b70bfc524f1d2bde3184bf59a73ff41f549fa76e8c4cf  wpf/light--d-inbox-table.anchors.json
+5a47d5154aeef45d6597bd59db8aaca52b6c84e33174026ec3d763e6437196dd  wpf/receipt.json

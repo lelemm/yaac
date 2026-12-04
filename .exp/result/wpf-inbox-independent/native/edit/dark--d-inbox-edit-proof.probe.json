@@ -1,0 +1,443 @@
+{
+    "pid":  2156,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    }
+                   },
+                   {
+                       "key":  "Ctrl+A",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Ctrl+A",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "InsertRepo",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "InsertRepo",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "CheckRepo",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "valueMatched":  true,
+                       "expected":  {
+                                        "key":  "CheckRepo",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Ctrl+A",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Ctrl+A",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Ctrl+C",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "clipboardMatched":  true,
+                       "expected":  {
+                                        "key":  "Ctrl+C",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.notes",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.notes"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "InsertNoteFirst",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.notes",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "InsertNoteFirst",
+                                        "focused":  "dialog.inbox.field.notes"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.notes",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "dialog.inbox.field.notes"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "InsertNoteSecond",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.notes",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "InsertNoteSecond",
+                                        "focused":  "dialog.inbox.field.notes"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "CheckNotes",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.notes",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "valueMatched":  true,
+                       "expected":  {
+                                        "key":  "CheckNotes",
+                                        "focused":  "dialog.inbox.field.notes"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.token",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.token"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "CheckPassword",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.token",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "isPassword":  true,
+                       "expected":  {
+                                        "key":  "CheckPassword",
+                                        "focused":  "dialog.inbox.field.token"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "InsertPassword",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.token",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "InsertPassword",
+                                        "focused":  "dialog.inbox.field.token"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Ctrl+A",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.token",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Ctrl+A",
+                                        "focused":  "dialog.inbox.field.token"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Ctrl+C",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.token",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "clipboardMatched":  true,
+                       "expected":  {
+                                        "key":  "Ctrl+C",
+                                        "focused":  "dialog.inbox.field.token"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Later",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  {
+
+                                     },
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  false,
+                                        "dialog.inbox.field.notes":  false,
+                                        "dialog.inbox.field.disabled":  false,
+                                        "dialog.inbox.field.token":  false,
+                                        "dialog.inbox.action.later":  false,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Later",
+                                        "absent":  [
+                                                       "dialog.inbox.action.later",
+                                                       "dialog.inbox.field.repo"
+                                                   ],
+                                        "present":  [
+                                                        "sidebar.inbox.local.inbox-edit-proof"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Reopen",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "expected":  {
+                                        "key":  "Reopen",
+                                        "present":  [
+                                                        "dialog.inbox.action.later",
+                                                        "dialog.inbox.field.repo"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "CheckRepo",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "valueMatched":  true,
+                       "expected":  {
+                                        "key":  "CheckRepo",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "CheckNotes",
+                       "foregroundHwnd":  "0x29a004e",
+                       "focusedId":  "dialog.inbox.field.repo",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "dialog.inbox.field.repo":  true,
+                                        "dialog.inbox.field.notes":  true,
+                                        "dialog.inbox.field.disabled":  true,
+                                        "dialog.inbox.field.token":  true,
+                                        "dialog.inbox.action.later":  true,
+                                        "sidebar.inbox.local.inbox-edit-proof":  true
+                                    },
+                       "valueMatched":  true,
+                       "expected":  {
+                                        "key":  "CheckNotes",
+                                        "focused":  "dialog.inbox.field.repo"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x29a004e",
+    "clipboardRestored":  true
+}

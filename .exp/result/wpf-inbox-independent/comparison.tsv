@@ -1,0 +1,11 @@
+Case	Exact scoped anchors	Exact scoped regions	Exact editor routing	Scoped anchor count	Scoped region count	Card RGB pixels changed	Full-frame RGB pixels changed	Exact source PNG	Scored component differences / shared	Scored egui differences / shared
+dark--d-inbox-inputs	True	True	True	14	2	0	1003	False	0/36	5/22
+dark--d-inbox-long	True	True	True	6	3	0	1003	False	0/18	6/15
+dark--d-inbox-many28@min	True	True	True	13	3	0	1002	False	0/38	4/35
+dark--d-inbox-nested	True	True	True	15	10	0	1003	False	0/47	5/26
+dark--d-inbox-table	True	True	True	6	5	0	1003	False	0/20	4/15
+light--d-inbox-inputs	True	True	True	14	2	0	1002	False	0/36	5/22
+light--d-inbox-long	True	True	True	6	3	0	1002	False	0/18	6/15
+light--d-inbox-many28@min	True	True	True	13	3	0	1003	False	0/38	4/35
+light--d-inbox-nested	True	True	True	15	10	0	1002	False	0/47	5/26
+light--d-inbox-table	True	True	True	6	5	0	1002	False	0/20	4/15

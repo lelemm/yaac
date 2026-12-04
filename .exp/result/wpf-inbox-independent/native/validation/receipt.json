@@ -1,0 +1,24 @@
+{
+    "job":  "ebb70b1f6fdf46278d36b43c28c6ac7e",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  true,
+                         "controllerToRendererBytes":  140810,
+                         "rendererToControllerBytes":  2579,
+                         "seconds":  53.873
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  true,
+                         "controllerToRendererBytes":  184643,
+                         "rendererToControllerBytes":  2579,
+                         "seconds":  45.401
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  102.282
+}

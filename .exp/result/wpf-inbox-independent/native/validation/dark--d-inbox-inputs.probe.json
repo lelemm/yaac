@@ -1,0 +1,765 @@
+{
+    "pid":  5316,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    }
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.env",
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.action.b:go",
+                                                           "value":  "Choose an environment"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "menu.item.dialog.select.env.staging",
+                       "focusedName":  "Staging",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.staging":  {
+                                                                                    "name":  "Staging",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.prod":  {
+                                                                                 "name":  "Production",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "dialog.inbox.action.later",
+                                                        "menu.surface.dialog.inbox.field.env"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.dialog.inbox.field.env"
+                                                   ],
+                                        "focused":  "dialog.inbox.field.env",
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.field.env",
+                                                           "value":  "Choose…"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.dialog.inbox.field.env"
+                                                   ],
+                                        "focused":  "dialog.inbox.field.env"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "menu.item.dialog.select.env.staging",
+                       "focusedName":  "Staging",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.staging":  {
+                                                                                    "name":  "Staging",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.prod":  {
+                                                                                 "name":  "Production",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.dialog.inbox.field.env"
+                                                    ],
+                                        "focused":  "menu.item.dialog.select.env.staging"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "menu.item.dialog.select.env.prod",
+                       "focusedName":  "Production",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.staging":  {
+                                                                                    "name":  "Staging",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.prod":  {
+                                                                                 "name":  "Production",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.dialog.select.env.prod"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Up",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "menu.item.dialog.select.env.staging",
+                       "focusedName":  "Staging",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.staging":  {
+                                                                                    "name":  "Staging",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.prod":  {
+                                                                                 "name":  "Production",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Up",
+                                        "focused":  "menu.item.dialog.select.env.staging"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.dialog.inbox.field.env"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.field.env",
+                                                           "value":  "Staging"
+                                                       },
+                                        "focused":  "dialog.inbox.field.env"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.replicas",
+                       "focusedName":  "Replicas",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.replicas",
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.action.b:go",
+                                                           "value":  ""
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "dialog.inbox.field.env"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.replicas",
+                       "focusedName":  "Replicas",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.replicas"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.canary",
+                       "focusedName":  "Canary share",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.canary"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Right",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.canary",
+                       "focusedName":  "Canary share",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Right",
+                                        "focused":  "dialog.inbox.field.canary"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "InboxSliderReadout",
+                       "focusedName":  "Canary share value",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.notify",
+                       "focusedName":  "Tell the release channel",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.notify"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x1c500f6",
+                       "focusedId":  "dialog.inbox.field.notify",
+                       "focusedName":  "Tell the release channel",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "dialog.inbox.field.notify"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1c500f6",
+    "title":  "YAAC · WPF demo"
+}

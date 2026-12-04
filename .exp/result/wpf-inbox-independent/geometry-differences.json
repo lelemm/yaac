@@ -1,0 +1,52 @@
+{
+  "dark--d-inbox-inputs": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "dark--d-inbox-long": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "dark--d-inbox-many28@min": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "dark--d-inbox-nested": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "dark--d-inbox-table": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "light--d-inbox-inputs": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "light--d-inbox-long": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "light--d-inbox-many28@min": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "light--d-inbox-nested": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  },
+  "light--d-inbox-table": {
+    "anchors": {},
+    "regions": {},
+    "editorRouting": {}
+  }
+}
