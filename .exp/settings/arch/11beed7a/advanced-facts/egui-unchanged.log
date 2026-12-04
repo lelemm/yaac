@@ -1,0 +1,21 @@
+settings-advanced-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@clear-cache-settings-clear-cache-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@clear-cache-settings-clear-cache-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@min-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@min-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@offer-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@offer-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@ready-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@ready-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@retry-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@retry-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@send-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@send-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@target-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@target-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@transfer-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@transfer-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+settings-advanced@wsl-error-settings-advanced-dark.png pixels=True anchors/regions/foreground=True
+settings-advanced@wsl-error-settings-advanced-light.png pixels=True anchors/regions/foreground=True
+20/20 unchanged

@@ -1,0 +1,47 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-advanced@target dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-advanced@target-settings-advanced-dark.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-advanced@target-dark.png
+54 comparable anchors, 10 residual rows
+settings.row.diagnostic.0.value	visual	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.0.value	text	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.1.value	visual	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.1.value	text	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.2.value	visual	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.2.value	text	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.3.value	visual	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.3.value	text	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4.value	visual	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4.value	text	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+whole	3.72% changed pixels	RGB mean abs. difference (2.14, 2.17, 2.21)
+region pixels	settings	3.72% changed pixels	RGB mean abs. difference (2.14, 2.17, 2.21)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-skills@long dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-skills@long-settings-skills-dark.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-skills@long-dark.png
+28 comparable anchors, 0 residual rows
+whole	12.53% changed pixels	RGB mean abs. difference (8.51, 8.57, 8.59)
+region pixels	settings	12.53% changed pixels	RGB mean abs. difference (8.51, 8.57, 8.59)
+region pixels	titlebar	2.45% changed pixels	RGB mean abs. difference (1.1, 1.13, 1.17)
+
+settings-advanced@target light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-advanced@target-settings-advanced-light.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-advanced@target-light.png
+54 comparable anchors, 10 residual rows
+settings.row.diagnostic.0.value	visual	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.0.value	text	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.1.value	visual	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.1.value	text	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.2.value	visual	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.2.value	text	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.3.value	visual	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.3.value	text	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4.value	visual	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4.value	text	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+whole	3.80% changed pixels	RGB mean abs. difference (2.24, 2.18, 2.09)
+region pixels	settings	3.80% changed pixels	RGB mean abs. difference (2.24, 2.18, 2.09)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-skills@long light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-skills@long-settings-skills-light.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-skills@long-light.png
+28 comparable anchors, 0 residual rows
+whole	12.52% changed pixels	RGB mean abs. difference (8.1, 7.93, 7.61)
+region pixels	settings	12.52% changed pixels	RGB mean abs. difference (8.1, 7.93, 7.61)
+region pixels	titlebar	2.50% changed pixels	RGB mean abs. difference (1.17, 1.12, 1.05)

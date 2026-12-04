@@ -1,0 +1,55 @@
+{
+  "focusId": "settings.row.transferStart.action.activate",
+  "watchIds": [
+    "settings.row.transferStart.action.activate",
+    "dialog.hubTransfer.action.confirm",
+    "dialog.hubTransfer.action.cancel"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "focused": "dialog.hubTransfer.action.cancel",
+      "present": [
+        "dialog.hubTransfer.action.confirm"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.hubTransfer.action.confirm",
+      "present": [
+        "dialog.hubTransfer.action.cancel"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "dialog.hubTransfer.action.cancel"
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.hubTransfer.action.confirm"
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.row.transferStart.action.activate",
+      "absent": [
+        "dialog.hubTransfer.action.confirm",
+        "dialog.hubTransfer.action.cancel"
+      ]
+    },
+    {
+      "key": "Space",
+      "focused": "dialog.hubTransfer.action.cancel",
+      "present": [
+        "dialog.hubTransfer.action.confirm"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.row.transferStart.action.activate",
+      "absent": [
+        "dialog.hubTransfer.action.confirm",
+        "dialog.hubTransfer.action.cancel"
+      ]
+    }
+  ]
+}

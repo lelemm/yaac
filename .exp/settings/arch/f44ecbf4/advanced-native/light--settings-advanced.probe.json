@@ -1,0 +1,203 @@
+{
+    "pid":  7480,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "settings.row.transferStart.action.activate",
+                       "focusedName":  "Transfer hub…",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  null,
+                                        "dialog.hubTransfer.action.cancel":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "dialog.hubTransfer.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "dialog.hubTransfer.action.cancel",
+                                        "present":  [
+                                                        "dialog.hubTransfer.action.confirm"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "dialog.hubTransfer.action.confirm",
+                       "focusedName":  "Transfer",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.hubTransfer.action.confirm",
+                                        "present":  [
+                                                        "dialog.hubTransfer.action.cancel"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "dialog.hubTransfer.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "dialog.hubTransfer.action.cancel"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "dialog.hubTransfer.action.confirm",
+                       "focusedName":  "Transfer",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.hubTransfer.action.confirm"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "settings.row.transferStart.action.activate",
+                       "focusedName":  "Transfer hub…",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  null,
+                                        "dialog.hubTransfer.action.cancel":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.transferStart.action.activate",
+                                        "absent":  [
+                                                       "dialog.hubTransfer.action.confirm",
+                                                       "dialog.hubTransfer.action.cancel"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "dialog.hubTransfer.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "dialog.hubTransfer.action.cancel",
+                                        "present":  [
+                                                        "dialog.hubTransfer.action.confirm"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x7b00bc",
+                       "focusedId":  "settings.row.transferStart.action.activate",
+                       "focusedName":  "Transfer hub…",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  null,
+                                        "dialog.hubTransfer.action.cancel":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.transferStart.action.activate",
+                                        "absent":  [
+                                                       "dialog.hubTransfer.action.confirm",
+                                                       "dialog.hubTransfer.action.cancel"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x7b00bc",
+    "title":  "YAAC · WPF demo"
+}

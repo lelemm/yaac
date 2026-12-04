@@ -1,0 +1,78 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-advanced@target dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-advanced@target-settings-advanced-dark.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-advanced@target-dark.png
+54 comparable anchors, 27 residual rows
+settings.row.diagnostic.0	visual	[244.0, 604.0, 103.78, 20.0]	[244, 604, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.0.value	visual	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.0.value	text	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.1	visual	[244.0, 640.0, 103.78, 20.0]	[244, 640, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.1.value	visual	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.1.value	text	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.2	visual	[244.0, 676.0, 103.78, 20.0]	[244, 676, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.2.value	visual	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.2.value	text	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.3	visual	[244.0, 712.0, 103.78, 20.0]	[244, 712, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.3.value	visual	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.3.value	text	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4	visual	[244.0, 748.0, 103.78, 20.0]	[244, 748, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.4.value	visual	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4.value	text	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnosticTarget	visual	[244.0, 556.0, 754.78, 32.0]	[244, 556, 755, 32]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnosticTarget.choice	visual	[1006.78, 556.0, 45.22, 32.0]	[1007, 556, 45, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.diagnosticTarget.choice	hit	[1006.78, 556.0, 45.22, 32.0]	[1007, 556, 45, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.sendKey	visual	[244.0, 134.0, 749.63, 48.0]	[244, 134, 750, 48]	[0.0, 0.0, 0.37, 0.0]
+settings.row.sendKey.caption	visual	[244.0, 160.0, 749.63, 16.0]	[244, 160, 750, 16]	[0.0, 0.0, 0.37, 0.0]
+settings.row.sendKey.choice	visual	[1001.63, 142.0, 50.38, 32.0]	[1002, 142, 50, 32]	[0.37, 0.0, -0.38, 0.0]
+settings.row.sendKey.choice	hit	[1001.63, 142.0, 50.38, 32.0]	[1002, 142, 50, 32]	[0.37, 0.0, -0.38, 0.0]
+settings.row.transferStart	visual	[244.0, 380.0, 665.0, 32.0]	[244, 380, 666, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.row.transferStart.action.activate	visual	[925.0, 380.0, 119.0, 32.0]	[926, 380, 118, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.transferStart.action.activate	hit	[925.0, 380.0, 119.0, 32.0]	[926, 380, 118, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.transferTarget.choice	visual	[989.81, 348.0, 62.19, 32.0]	[990, 348, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.transferTarget.choice	hit	[989.81, 348.0, 62.19, 32.0]	[990, 348, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+settings-skills@long dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-skills@long-settings-skills-dark.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-skills@long-dark.png
+28 comparable anchors, 5 residual rows
+settings.row.skill.yaac.review-changes.caption	visual	[244.0, 40.0, 487.28, 14.0]	[244, 40, 487, 14]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.review-changes.status	visual	[747.28, 40.0, 123.72, 6.0]	[747, 40, 124, 6]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.skillActivation.choice	visual	[865.78, 316.0, 62.22, 32.0]	[866, 316, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.skillActivation.choice	hit	[865.78, 316.0, 62.22, 32.0]	[866, 316, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.scroll	visual	[952.0, 198.02, 4.0, 388.12]	[952, 198.51668726823237, 4, 387.6390605686032]	[0.0, 0.5, 0.0, -0.48]
+
+settings-advanced@target light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-advanced@target-settings-advanced-light.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-advanced@target-light.png
+54 comparable anchors, 27 residual rows
+settings.row.diagnostic.0	visual	[244.0, 604.0, 103.78, 20.0]	[244, 604, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.0.value	visual	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.0.value	text	[369.78, 604.0, 66.34, 17.0]	[370, 604, 70, 17]	[0.22, 0.0, 3.66, 0.0]
+settings.row.diagnostic.1	visual	[244.0, 640.0, 103.78, 20.0]	[244, 640, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.1.value	visual	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.1.value	text	[369.78, 640.0, 20.56, 17.0]	[370, 640, 25, 17]	[0.22, 0.0, 4.44, 0.0]
+settings.row.diagnostic.2	visual	[244.0, 676.0, 103.78, 20.0]	[244, 676, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.2.value	visual	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.2.value	text	[369.78, 676.0, 7.91, 17.0]	[370, 676, 12, 17]	[0.22, 0.0, 4.09, 0.0]
+settings.row.diagnostic.3	visual	[244.0, 712.0, 103.78, 20.0]	[244, 712, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.3.value	visual	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.3.value	text	[369.78, 712.0, 38.59, 17.0]	[370, 712, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4	visual	[244.0, 748.0, 103.78, 20.0]	[244, 748, 104, 20]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnostic.4.value	visual	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnostic.4.value	text	[369.78, 748.0, 38.59, 17.0]	[370, 748, 43, 17]	[0.22, 0.0, 4.41, 0.0]
+settings.row.diagnosticTarget	visual	[244.0, 556.0, 754.78, 32.0]	[244, 556, 755, 32]	[0.0, 0.0, 0.22, 0.0]
+settings.row.diagnosticTarget.choice	visual	[1006.78, 556.0, 45.22, 32.0]	[1007, 556, 45, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.diagnosticTarget.choice	hit	[1006.78, 556.0, 45.22, 32.0]	[1007, 556, 45, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.sendKey	visual	[244.0, 134.0, 749.63, 48.0]	[244, 134, 750, 48]	[0.0, 0.0, 0.37, 0.0]
+settings.row.sendKey.caption	visual	[244.0, 160.0, 749.63, 16.0]	[244, 160, 750, 16]	[0.0, 0.0, 0.37, 0.0]
+settings.row.sendKey.choice	visual	[1001.63, 142.0, 50.38, 32.0]	[1002, 142, 50, 32]	[0.37, 0.0, -0.38, 0.0]
+settings.row.sendKey.choice	hit	[1001.63, 142.0, 50.38, 32.0]	[1002, 142, 50, 32]	[0.37, 0.0, -0.38, 0.0]
+settings.row.transferStart	visual	[244.0, 380.0, 665.0, 32.0]	[244, 380, 666, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.row.transferStart.action.activate	visual	[925.0, 380.0, 119.0, 32.0]	[926, 380, 118, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.transferStart.action.activate	hit	[925.0, 380.0, 119.0, 32.0]	[926, 380, 118, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.transferTarget.choice	visual	[989.81, 348.0, 62.19, 32.0]	[990, 348, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.transferTarget.choice	hit	[989.81, 348.0, 62.19, 32.0]	[990, 348, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+settings-skills@long light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-skills@long-settings-skills-light.png | .exp/settings/arch/9f71dadc/settings-scroll/settings/settings-skills@long-light.png
+28 comparable anchors, 5 residual rows
+settings.row.skill.yaac.review-changes.caption	visual	[244.0, 40.0, 487.28, 14.0]	[244, 40, 487, 14]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.review-changes.status	visual	[747.28, 40.0, 123.72, 6.0]	[747, 40, 124, 6]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.skillActivation.choice	visual	[865.78, 316.0, 62.22, 32.0]	[866, 316, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.skillActivation.choice	hit	[865.78, 316.0, 62.22, 32.0]	[866, 316, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.scroll	visual	[952.0, 198.02, 4.0, 388.12]	[952, 198.51668726823237, 4, 387.6390605686032]	[0.0, 0.5, 0.0, -0.48]

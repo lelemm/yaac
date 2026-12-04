@@ -1,0 +1,7 @@
+dark-panel-fullchat.png pixels=True anchors/regions/foreground=True
+dark-panel-maximised.png pixels=True anchors/regions/foreground=True
+dark-panel-open.png pixels=True anchors/regions/foreground=True
+light-panel-fullchat.png pixels=True anchors/regions/foreground=True
+light-panel-maximised.png pixels=True anchors/regions/foreground=True
+light-panel-open.png pixels=True anchors/regions/foreground=True
+6/6 unchanged
