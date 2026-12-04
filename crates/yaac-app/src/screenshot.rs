@@ -24,6 +24,9 @@ mod discovery;
 /// Opt-in footer comparisons and native interaction proofs.
 const OPT_IN_SCREENS: &[(&str, &str)] = &[
     ("timeline-bottom", "timeline"),
+    ("timeline-earlier-proof", "timeline"),
+    ("narrow-720x600-timeline-earlier-proof", "timeline"),
+    ("narrow-720x600-timeline-short-proof", "timeline"),
     ("timeline-middle", "timeline"),
     ("timeline-short", "timeline"),
     ("notice-legacy-stop", "footer-legacy-stop"),
@@ -1173,6 +1176,13 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
 }
 
 pub(crate) fn setup(app: &mut YaacApp, id: &str) {
+    if matches!(id, "timeline-earlier-proof" | "narrow-720x600-timeline-earlier-proof" | "narrow-720x600-timeline-short-proof") {
+        let paged = id != "narrow-720x600-timeline-short-proof";
+        setup(app, if paged { "timeline-bottom" } else { "timeline-short" });
+        app.ui.timeline.capture_earlier = paged;
+        return;
+    }
+
     if composer_footer_fixture(id) {
         composer_footer(app, id);
         return;

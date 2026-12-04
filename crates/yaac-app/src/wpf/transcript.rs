@@ -986,7 +986,11 @@ fn project_timeline(app: &YaacApp, key: &ThreadKey, transcript: &yaac_core::tran
         at_start: native.at_start,
         at_end: native.at_end,
     };
-    let rail = native.window.describe(&markers, height, &view);
+    let rail = if app.ui.timeline.capture_earlier {
+        crate::timeline::capture_earlier(&markers, height, &view)
+    } else {
+        native.window.describe(&markers, height, &view)
+    };
     let layout = &rail.layout;
     let stamp = |i: usize| markers[i].at.map(|at| yaac_core::time::message_time(app.now(), at, app.zone));
     let entries: Vec<_> = markers.iter().map(|marker| {

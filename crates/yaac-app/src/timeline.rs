@@ -31,6 +31,7 @@ pub(crate) struct TimelineUi {
     pub settle: Option<(ItemId, u8)>,
     /// Screenshots: show this dash's card as if it were hovered.
     pub force_hover: Option<usize>,
+    pub(crate) capture_earlier: bool,
     pub force_group: Option<usize>,
     pub force_cursor: Option<usize>,
     /// Screenshots and tests: show this message's time as if it were hovered.
@@ -130,6 +131,17 @@ pub(crate) fn route_wheel(ctx: &egui::Context, input: &mut egui::RawInput) {
     }
 }
 
+pub(crate) fn capture_earlier(markers: &[Marker<'_>], height: f32, view: &tl::View) -> tl::Rail {
+    let mut picture = tl::Window::default();
+    let rail = picture.describe(markers, height, view);
+    if let Some(earlier) = &rail.earlier {
+        picture.browse(earlier.start);
+        picture.describe(markers, height, view)
+    } else {
+        rail
+    }
+}
+
 fn rail_rect(col: Rect, rect: tl::Rect) -> Rect {
     Rect::from_min_size(col.min + vec2(rect.x, rect.y), vec2(rect.width, rect.height))
 }
@@ -181,7 +193,11 @@ pub(crate) fn show(ui: &mut egui::Ui, state: &mut TimelineUi, p: &Palette, key: 
         state.group = None;
     }
     let (_, window) = state.window.as_mut().unwrap();
-    let mut rail = window.describe(markers, col.height(), view);
+    let mut rail = if state.capture_earlier {
+        capture_earlier(markers, col.height(), view)
+    } else {
+        window.describe(markers, col.height(), view)
+    };
     ui.data_mut(|data| {
         if rail.scrollbar.is_some() {
             data.insert_temp(wheel_area_id(), WheelArea { key: key.clone(), rect: col, layer: ui.layer_id() });
