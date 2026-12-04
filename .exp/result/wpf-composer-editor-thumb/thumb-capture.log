@@ -1,0 +1,77 @@
+Job 90e41634fc89476b8bd876f44caf8bbc
+{
+  "job": "90e41634fc89476b8bd876f44caf8bbc",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "narrow-540x480-attachments",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 103199,
+      "rendererToControllerBytes": 235,
+      "seconds": 9.485
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-720-composer-editor-overflow",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 111835,
+      "rendererToControllerBytes": 430,
+      "seconds": 2.872
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-editor-overflow",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 111843,
+      "rendererToControllerBytes": 430,
+      "seconds": 2.913
+    },
+    {
+      "theme": "light",
+      "scene": "narrow-540x480-attachments",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 103200,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.948
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-720-composer-editor-overflow",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 111836,
+      "rendererToControllerBytes": 430,
+      "seconds": 3.353
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-editor-overflow",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 111844,
+      "rendererToControllerBytes": 430,
+      "seconds": 2.909
+    }
+  ],
+  "type": "capture",
+  "seconds": 27.231
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-composer-editor-cap/target/proof/thumb-wpf
+Host elapsed: 34.883 s

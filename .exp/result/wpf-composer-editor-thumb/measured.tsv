@@ -1,0 +1,5 @@
+Theme	Client width	Before grip center coverage	After grip center coverage	Thumb slot	Thumb grip	Viewport	Caret visible
+dark	720	(491, 501, 11)	(474, 501, 28)	28	[636, 474, 4, 28]	87	True
+dark	1280	(790, 801, 12)	(774, 801, 28)	28	[936, 774, 4, 28]	87	True
+light	720	(491, 501, 11)	(474, 501, 28)	28	[636, 474, 4, 28]	87	True
+light	1280	(790, 801, 12)	(774, 801, 28)	28	[936, 774, 4, 28]	87	True

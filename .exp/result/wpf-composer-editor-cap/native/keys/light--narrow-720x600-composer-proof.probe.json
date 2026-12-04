@@ -1,0 +1,387 @@
+{
+    "pid":  3780,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.stop",
+                       "focusedName":  "Stop",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.stop",
+                       "focusedName":  "Stop",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "composer.action.stop"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.sendNow",
+                       "focusedName":  "Send now",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.action.sendNow"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.sendNow",
+                       "focusedName":  "Send now",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "composer.action.sendNow"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.queue",
+                       "focusedName":  "Queue",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.action.queue"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.queue",
+                       "focusedName":  "Queue",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "composer.action.queue"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "VoiceButton",
+                       "focusedName":  "Dictate",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "VoiceButton"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.attach.pick"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "composer.attach.pick"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "VoiceButton",
+                       "focusedName":  "Dictate",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "VoiceButton"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x18d004c",
+                       "focusedId":  "composer.action.queue",
+                       "focusedName":  "Queue",
+                       "elements":  {
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "composer.action.queue"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x18d004c",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

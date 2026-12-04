@@ -25,3 +25,7 @@ Both themes gave the same measurements. The long draft laid out to 38 native lin
 | 1280 light | [Pair](light--1280--short.png) | [Pair](light--1280--cap.png) | [Pair](light--1280--overflow.png) |
 
 The overflow capture places a fixed synthetic draft and moves the existing native caret to its end. The regular text-edit and paste handlers share the deferred caret-reveal path. Live IME, clipboard input and actual file browsing are outside this proof.
+
+## Native regression checks
+
+The 827a4e29 package passed both themes at 720×600 DIP and 96 DPI. The wrapped keyboard probe `baf6d96e804745bbad0c6a342204e6f2` accepted Stop, Send now, Queue and attachment in order in the inert sink. Focus followed the wrapped native tab order. Client capture `1160dadfd49547d0b17b3863571fd498` verified the editor focus stroke and uniform plate fill when focus moved between the editor and attachment button. These controls use the short draft, where the overflow thumb is absent. [Keys](native/keys/) · [Focused and unfocused client images](native/focus/) · [Verified paint](native/verified-focus.txt).

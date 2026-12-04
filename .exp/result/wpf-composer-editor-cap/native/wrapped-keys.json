@@ -1,0 +1,16 @@
+{
+  "focusId": "composer.action.stop",
+  "watchIds": ["composer.action.stop", "composer.action.sendNow", "composer.action.queue", "composer.attach.pick"],
+  "steps": [
+    {"key":"Space","focused":"composer.action.stop"},
+    {"key":"Tab","focused":"composer.action.sendNow"},
+    {"key":"Space","focused":"composer.action.sendNow"},
+    {"key":"Tab","focused":"composer.action.queue"},
+    {"key":"Space","focused":"composer.action.queue"},
+    {"key":"Tab","focused":"VoiceButton"},
+    {"key":"Tab","focused":"composer.attach.pick"},
+    {"key":"Space","focused":"composer.attach.pick"},
+    {"key":"Shift+Tab","focused":"VoiceButton"},
+    {"key":"Shift+Tab","focused":"composer.action.queue"}
+  ]
+}
