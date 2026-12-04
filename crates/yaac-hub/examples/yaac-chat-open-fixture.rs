@@ -92,6 +92,19 @@ fn seed(paths: &HubPaths) {
         JournalPosition { epoch: Epoch(1), seq: Seq(items.len() as u64) }, &LiveState::default()).unwrap();
 }
 
+fn fixture_port(ip: IpAddr) -> u16 {
+    // Ask the kernel for an ephemeral port without listening. If it chooses
+    // the product's well-known port, this fixture never opens a listener there.
+    loop {
+        let socket = socket2::Socket::new(socket2::Domain::IPV4, socket2::Type::STREAM, None).unwrap();
+        socket.bind(&SocketAddr::new(ip, 0).into()).unwrap();
+        let port = socket.local_addr().unwrap().as_socket().unwrap().port();
+        if port != yaac_hub::tailnet::TAILSCALE_ATTACH_PORT {
+            return port;
+        }
+    }
+}
+
 fn main() {
     let args: Vec<_> = std::env::args().collect();
     assert_eq!(args.len(), 4, "usage: yaac-chat-open-fixture BIND_IP GUEST_PEER_IP LOCAL_PEER_IP");
@@ -108,7 +121,7 @@ fn main() {
     let mut config = HubConfig::new(BUILD, paths, Arc::new(DefaultConnectors { local: local_config, wsl: Default::default() }));
     config.seed_local_target = false;
     config.handle_signals = false;
-    config.tailscale_port = 0;
+    config.tailscale_port = fixture_port(bind);
     config.tailnet = Arc::new(FixturePeer { bind, guest, local });
     let hub = std::thread::spawn(move || yaac_hub::run_hub(config));
     let deadline = Instant::now() + WAIT;
