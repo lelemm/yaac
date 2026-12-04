@@ -273,6 +273,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
         app.ui.layout_size = Some(crate::screenshot::scene_size(scene).unwrap_or([1280.0, 800.0]).into());
     }
     let composer_proof = app.demo.is_some() && scene == Some(crate::screenshot::COMPOSER_ACTION_PROOF);
+    let composer_footer_fixture = app.demo.is_some() && scene.is_some_and(crate::screenshot::composer_footer_fixture);
     let mut pane_focus = std::collections::HashMap::new();
     app.display.first_frame();
     app.images.use_wpf();
@@ -531,11 +532,13 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                 let payload = &frame["payload"];
                 // The fixed composer probe admits only window measurements and four inert
                 // composer commands. Everything else stops here, before ordinary dispatch.
-                if composer_proof && !matches!(command,
+                if (composer_proof || composer_footer_fixture) && !matches!(command,
                     "shell.windowGeometry" | "shell.viewport" | "shell.systemTheme" | "transcript.timelineViewport")
                 {
-                    if let Err(message) = composer::record_proof_command(&mut app, command, payload) {
-                        return Err(io::Error::other(message));
+                    if composer_proof {
+                        if let Err(message) = composer::record_proof_command(&mut app, command, payload) {
+                            return Err(io::Error::other(message));
+                        }
                     }
                     continue;
                 }

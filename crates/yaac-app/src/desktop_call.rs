@@ -288,7 +288,7 @@ pub(crate) fn view(app: &YaacApp, key: &ThreadKey) -> Option<Value> {
         .filter(|(k, _)| k == key)
         .map(|(_, error)| error.as_str());
     let consent = app.desktop_call.consent.as_ref() == Some(key);
-    if signal.is_none() && session.is_none() && error.is_none() {
+    if signal.is_none() && session.is_none() && error.is_none() && !proof_phone(app) {
         return None;
     }
     let mut view = signal.unwrap_or_else(|| json!({ "state": "idle" }));
@@ -307,8 +307,9 @@ pub(crate) fn view(app: &YaacApp, key: &ThreadKey) -> Option<Value> {
         .filter(|_| elapsed.is_some())
         .map(|session| if session.muted { "Unmute" } else { "Mute" });
     view["desktop"] = json!({
-        "phone": phone_offered(app, key),
-        "canStart": can_start(app, key) && !consent,
+        "phone": phone_offered(app, key) || proof_phone(app),
+        "canStart": proof_phone(app) || (can_start(app, key) && !consent),
+        "iconChrome": "compact",
         "reason": reason,
         "consent": consent.then_some(CONSENT),
         "status": status,
@@ -389,15 +390,19 @@ pub(crate) fn bar(ui: &mut egui::Ui, app: &mut YaacApp, key: &ThreadKey) {
 }
 
 pub(crate) fn phone(ui: &mut egui::Ui, app: &YaacApp, key: &ThreadKey, enabled: bool) -> bool {
-    if !phone_offered(app, key) {
+    let proof = proof_phone(app);
+    if !phone_offered(app, key) && !proof {
         return false;
     }
-    ui.add_enabled_ui(
-        enabled && can_start(app, key) && app.desktop_call.consent.as_ref() != Some(key),
-        |ui| crate::widgets::icon_button(ui, &app.p, 16.0, "Start voice call", crate::icons::phone),
-    )
-    .inner
-    .clicked()
+    let clicked = ui.add_enabled_ui(
+        enabled && (proof || (can_start(app, key) && app.desktop_call.consent.as_ref() != Some(key))),
+        |ui| crate::widgets::icon_button_at(ui, &app.p, yaac_core::design::row::ICON, "Start voice call", Some("composer.call"), crate::icons::phone),
+    ).inner.clicked();
+    clicked && !proof
+}
+
+fn proof_phone(app: &YaacApp) -> bool {
+    app.demo.is_some() && app.ui.forced.get("composer.call").is_some_and(|pose| pose.selected)
 }
 
 pub(crate) fn phone_offered(app: &YaacApp, key: &ThreadKey) -> bool {

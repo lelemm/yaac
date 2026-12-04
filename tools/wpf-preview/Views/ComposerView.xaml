@@ -6,12 +6,23 @@
              Visibility="Collapsed"
              Loaded="ComposerLoaded" Unloaded="ComposerUnloaded">
   <UserControl.Resources>
-    <DataTemplate x:Key="PermissionWarningLabel">
+    <DataTemplate x:Key="ComposerSelectorFace">
       <StackPanel Orientation="Horizontal">
-        <Path Data="F0 M7,0 L14,12 0,12 Z M6.3,4 H7.7 V7.5 H6.3 Z M6.3,8.7 H7.7 V10.1 H6.3 Z"
-              Fill="{DynamicResource YaacFailure}" VerticalAlignment="Center" Margin="0,0,5,0" />
-        <TextBlock Text="{Binding}" VerticalAlignment="Center" />
+        <TextBlock x:Name="Key" Text="{Binding Key}" Foreground="{DynamicResource YaacMuted}"
+                   Margin="{DynamicResource Design.space.xs.right}" VerticalAlignment="Center" />
+        <TextBlock x:Name="Warning" Text="{DynamicResource Design.icons.warning}" FontFamily="{DynamicResource YaacIconFont}"
+                   FontSize="{DynamicResource Design.row.icon}" Foreground="{DynamicResource YaacWarning}"
+                   Margin="{DynamicResource Design.space.xs.right}" VerticalAlignment="Center" Visibility="Collapsed" />
+        <TextBlock Text="{Binding Value}" VerticalAlignment="Center" />
       </StackPanel>
+      <DataTemplate.Triggers>
+        <DataTrigger Binding="{Binding Key}" Value="">
+          <Setter TargetName="Key" Property="Visibility" Value="Collapsed" />
+        </DataTrigger>
+        <DataTrigger Binding="{Binding Warning}" Value="True">
+          <Setter TargetName="Warning" Property="Visibility" Value="Visible" />
+        </DataTrigger>
+      </DataTemplate.Triggers>
     </DataTemplate>
 
     <Style x:Key="ComposerButton" TargetType="Button" BasedOn="{StaticResource YaacButtonBase}">
@@ -45,11 +56,106 @@
       <Setter Property="FontSize" Value="{DynamicResource Design.type.ui.size}" />
       <Setter Property="VerticalAlignment" Value="Center" />
     </Style>
-    <Style x:Key="ComposerIconButton" TargetType="Button" BasedOn="{StaticResource ComposerEditorButton}">
+    <Style x:Key="ComposerIconButton" TargetType="Button" BasedOn="{StaticResource YaacButtonBase}">
       <Setter Property="Width" Value="{DynamicResource Design.row.iconHit}" />
-      <Setter Property="Height" Value="{DynamicResource Design.control.height}" />
+      <Setter Property="Height" Value="{DynamicResource Design.row.iconHit}" />
       <Setter Property="Padding" Value="0" />
       <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="Plate" CornerRadius="{DynamicResource Design.radius.control.corners}"
+                    Background="{TemplateBinding Background}">
+              <Grid>
+                <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                <Border x:Name="FocusRing" CornerRadius="{DynamicResource Design.radius.control.corners}"
+                        BorderThickness="{DynamicResource Design.line.focus.thickness}" IsHitTestVisible="False" />
+              </Grid>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacHover}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <Trigger Property="views:ComposerView.CapturePose" Value="hover">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacHover}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <Trigger Property="IsPressed" Value="True">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacPressed}" />
+              </Trigger>
+              <Trigger Property="views:ComposerView.CapturePose" Value="pressed">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacPressed}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <Trigger Property="IsKeyboardFocused" Value="True">
+                <Setter TargetName="FocusRing" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+              </Trigger>
+              <Trigger Property="views:ComposerView.IconChrome" Value="compact">
+                <Setter TargetName="Plate" Property="CornerRadius" Value="{DynamicResource Design.radius.iconCompact.corners}" />
+                <Setter TargetName="Plate" Property="Background" Value="Transparent" />
+                <Setter TargetName="FocusRing" Property="BorderBrush" Value="Transparent" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+              </Trigger>
+              <MultiTrigger>
+                <MultiTrigger.Conditions>
+                  <Condition Property="views:ComposerView.IconChrome" Value="compact" />
+                  <Condition Property="IsKeyboardFocused" Value="True" />
+                </MultiTrigger.Conditions>
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}" />
+              </MultiTrigger>
+              <MultiTrigger>
+                <MultiTrigger.Conditions>
+                  <Condition Property="views:ComposerView.IconChrome" Value="compact" />
+                  <Condition Property="IsMouseOver" Value="True" />
+                </MultiTrigger.Conditions>
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </MultiTrigger>
+              <MultiTrigger>
+                <MultiTrigger.Conditions>
+                  <Condition Property="views:ComposerView.IconChrome" Value="compact" />
+                  <Condition Property="views:ComposerView.CapturePose" Value="hover" />
+                </MultiTrigger.Conditions>
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </MultiTrigger>
+              <MultiTrigger>
+                <MultiTrigger.Conditions>
+                  <Condition Property="views:ComposerView.IconChrome" Value="compact" />
+                  <Condition Property="views:ComposerView.CapturePose" Value="pressed" />
+                </MultiTrigger.Conditions>
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacInput}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </MultiTrigger>
+              <Trigger Property="IsEnabled" Value="False">
+                <Setter TargetName="Plate" Property="Background" Value="Transparent" />
+                <Setter TargetName="FocusRing" Property="BorderBrush" Value="Transparent" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
+              </Trigger>
+              <MultiTrigger>
+                <MultiTrigger.Conditions>
+                  <Condition Property="views:ComposerView.IconChrome" Value="passive" />
+                  <Condition Property="IsEnabled" Value="False" />
+                </MultiTrigger.Conditions>
+                <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+              </MultiTrigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+      <Style.Triggers>
+        <Trigger Property="views:ComposerView.IconChrome" Value="compact">
+          <Setter Property="Width" Value="{DynamicResource Design.row.iconCompactHit}" />
+          <Setter Property="MinHeight" Value="{DynamicResource Design.row.iconCompactHit}" />
+          <Setter Property="Height" Value="{DynamicResource Design.row.iconCompactHit}" />
+        </Trigger>
+        <Trigger Property="views:ComposerView.IconChrome" Value="passive">
+          <Setter Property="Width" Value="{DynamicResource Design.row.iconCompactHit}" />
+          <Setter Property="MinHeight" Value="{DynamicResource Design.row.iconCompactHit}" />
+          <Setter Property="Height" Value="{DynamicResource Design.row.iconCompactHit}" />
+        </Trigger>
+      </Style.Triggers>
     </Style>
     <DataTemplate x:Key="ComposerAttachIcon">
       <TextBlock Text="{DynamicResource Design.icons.attach}" FontFamily="{DynamicResource YaacIconFont}"
@@ -60,6 +166,13 @@
         <Path x:Name="Microphone" StrokeThickness="1.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
               Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
               Data="M 5.6,4.5 A 2.4,2.4 0 0 1 10.4,4.5 V 7.7 A 2.4,2.4 0 0 1 5.6,7.7 Z M 3.7,7 A 4.3,4.3 0 0 0 12.3,7 M 8,11.3 V 14.7" />
+        <Ellipse x:Name="RecordingHalo" Fill="{DynamicResource YaacFailure}"
+                 Opacity="{DynamicResource Design.dictation.alpha}" RenderTransformOrigin="0.5,0.5" Visibility="Collapsed">
+          <Ellipse.RenderTransform>
+            <ScaleTransform ScaleX="{Binding (views:ComposerView.VoicePulseScale), RelativeSource={RelativeSource AncestorType=Button}}"
+                            ScaleY="{Binding (views:ComposerView.VoicePulseScale), RelativeSource={RelativeSource AncestorType=Button}}" />
+          </Ellipse.RenderTransform>
+        </Ellipse>
         <Rectangle x:Name="RecordingStop" Width="8" Height="8" RadiusX="2" RadiusY="2"
                    Fill="{DynamicResource YaacFailure}" Visibility="Collapsed" />
         <Path x:Name="Finishing" StrokeThickness="1.4" StrokeStartLineCap="Round"
@@ -69,6 +182,7 @@
       <DataTemplate.Triggers>
         <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource AncestorType=Button}}" Value="recording">
           <Setter TargetName="Microphone" Property="Visibility" Value="Collapsed" />
+          <Setter TargetName="RecordingHalo" Property="Visibility" Value="Visible" />
           <Setter TargetName="RecordingStop" Property="Visibility" Value="Visible" />
         </DataTrigger>
         <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource AncestorType=Button}}" Value="stopping">
@@ -90,15 +204,14 @@
         </Trigger>
       </Style.Triggers>
     </Style>
-    <Style x:Key="ComposerEditorPrimaryButton" TargetType="Button" BasedOn="{StaticResource ComposerPrimaryButton}">
+    <Style x:Key="ComposerEditorPrimaryButton" TargetType="Button" BasedOn="{StaticResource YaacSettingsPanelPrimary}">
       <Setter Property="MinHeight" Value="{DynamicResource Design.control.height}" />
       <Setter Property="Padding" Value="{DynamicResource Design.control.padX.horizontal}" />
-      <Setter Property="Margin" Value="0" />
-      <Setter Property="FontSize" Value="{DynamicResource Design.type.ui.size}" />
-      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="FontSize" Value="{DynamicResource Design.type.boldUi.size}" />
+      <Setter Property="FontWeight" Value="{DynamicResource Design.type.boldUi.bold}" />
       <Style.Triggers>
-        <Trigger Property="IsEnabled" Value="False">
-          <Setter Property="FontWeight" Value="Bold" />
+        <Trigger Property="views:ComposerView.CapturePose" Value="hover">
+          <Setter Property="Background" Value="{DynamicResource YaacAccentHover}" />
         </Trigger>
       </Style.Triggers>
     </Style>
@@ -319,7 +432,12 @@
           <TextBlock x:Name="ControlNote" Style="{StaticResource ComposerQuietText}" VerticalAlignment="Center"
                      Margin="4,0,0,3" Visibility="Collapsed" />
           <WrapPanel x:Name="ForkActions" Margin="6,0,0,0" />
-          <Button x:Name="TerminalToggle" Visibility="Collapsed" Margin="2,0,0,0" AutomationProperties.AutomationId="composer.controls.terminal"/>
+          <Button x:Name="TerminalToggle" Visibility="Collapsed" Style="{StaticResource ComposerIconButton}"
+                  Margin="{DynamicResource Design.space.xs.left}" AutomationProperties.Name="Terminal"
+                  AutomationProperties.AutomationId="composer.controls.terminal">
+            <TextBlock Text="{DynamicResource Design.icons.terminal}" FontFamily="{DynamicResource YaacIconFont}"
+                       FontSize="{DynamicResource Design.row.icon}" />
+          </Button>
         </WrapPanel>
       </StackPanel>
     </Grid>

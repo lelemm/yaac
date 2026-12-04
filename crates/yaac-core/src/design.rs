@@ -105,6 +105,8 @@ pub mod text {
     /// Wrapped guidance uses the font's compact paragraph advance.
     pub const CAPTION_PARAGRAPH: Type = Type { line: 14.0, ..CAPTION };
     pub const UI: Type = Type { size: 14.0, line: 20.0, bold: false };
+    /// The label of a primary button.
+    pub const BOLD_UI: Type = Type { bold: true, ..UI };
     pub const ROW_TITLE: Type = Type { size: 14.0, line: 20.0, bold: true };
     pub const MESSAGE: Type = Type { size: 15.0, line: 22.0, bold: false };
     pub const SECTION: Type = Type { size: 16.0, line: 24.0, bold: true };
@@ -116,6 +118,8 @@ pub mod text {
 pub mod radius {
     /// Rows, buttons, inputs.
     pub const CONTROL: f32 = 6.0;
+    /// The compact icon plate.
+    pub const ICON_COMPACT: f32 = 4.0;
     /// Cards, menus, bubbles, code blocks.
     pub const CARD: f32 = 8.0;
     /// Dialogs.
@@ -145,6 +149,9 @@ pub mod row {
     /// An icon-only action: its hit area and its glyph.
     pub const ICON_HIT: f32 = 32.0;
     pub const ICON: f32 = 16.0;
+    /// The compact call and recording controls add this much to the glyph's extent.
+    pub const ICON_COMPACT_PAD: f32 = 8.0;
+    pub const ICON_COMPACT_HIT: f32 = ICON + ICON_COMPACT_PAD;
     pub const ICON_INSET: f32 = (ICON_HIT - ICON) / 2.0;
     /// The smaller icon hit within a sidebar group heading.
     pub const HEADER_MORE_HIT: f32 = ICON_HIT - super::space::S;
@@ -274,6 +281,16 @@ pub mod control {
     /// The composer's static context meter: its bar.
     pub const METER_W: f32 = 64.0;
     pub const METER_H: f32 = 4.0;
+}
+
+/// The recording microphone's failure-colored halo and pulse.
+pub mod dictation {
+    pub const PULSE_RATE: f32 = 6.0;
+    pub const PULSE_HALF_MS: f32 = std::f32::consts::FRAC_PI_2 / PULSE_RATE * 1000.0;
+    pub const PULSE_MIN: f32 = 0.55;
+    pub const PULSE_RANGE: f32 = 0.25;
+    pub const PULSE_RADIUS: f32 = 0.7;
+    pub const PULSE_ALPHA: f32 = 0.3;
 }
 
 /// The window's frame.
@@ -467,15 +484,15 @@ pub fn metrics() -> Value {
             },
         },
         "type": {
-            "caption": type_json(text::CAPTION), "ui": type_json(text::UI), "rowTitle": type_json(text::ROW_TITLE),
+            "caption": type_json(text::CAPTION), "ui": type_json(text::UI), "boldUi": type_json(text::BOLD_UI), "rowTitle": type_json(text::ROW_TITLE),
             "message": type_json(text::MESSAGE), "section": type_json(text::SECTION), "title": type_json(text::TITLE),
             "mono": type_json(text::MONO),
         },
-        "radius": { "control": radius::CONTROL, "card": radius::CARD, "modal": radius::MODAL },
+        "radius": { "iconCompact": radius::ICON_COMPACT, "control": radius::CONTROL, "card": radius::CARD, "modal": radius::MODAL },
         "row": {
             "one": row::ONE, "two": row::TWO, "three": row::THREE, "padY": row::PAD_Y, "padX": row::PAD_X,
             "slot": row::SLOT, "gap": row::GAP, "titleOffset": row::TITLE_OFFSET, "searchInset": row::TITLE_OFFSET,
-            "iconHit": row::ICON_HIT, "icon": row::ICON, "iconInset": row::ICON_INSET, "indent": row::INDENT,
+            "iconHit": row::ICON_HIT, "iconCompactHit": row::ICON_COMPACT_HIT, "icon": row::ICON, "iconInset": row::ICON_INSET, "indent": row::INDENT,
             "olderFetchInset": row::OLDER_FETCH_INSET, "headerMoreHit": row::HEADER_MORE_HIT, "headerMoreSlot": row::HEADER_MORE_SLOT,
             "inset": row::INSET, "activity": row::ACTIVITY, "unreadDot": row::UNREAD_DOT, "menuInset": menu::PAD,
         },
@@ -512,6 +529,8 @@ pub fn metrics() -> Value {
             "mutedDash": crate::timeline::MUTED_DASH, "mutedBoundary": crate::timeline::MUTED_BOUNDARY,
             "dash": crate::timeline::DASH, "dashLit": crate::timeline::DASH_LIT,
             "boundaryWidth": crate::timeline::BOUNDARY_WIDTH, "boundaryHeight": crate::timeline::BOUNDARY_HEIGHT },
+        "dictation": { "pulseHalfMs": dictation::PULSE_HALF_MS, "minScale": 2.0 * dictation::PULSE_RADIUS * dictation::PULSE_MIN,
+            "maxScale": 2.0 * dictation::PULSE_RADIUS * (dictation::PULSE_MIN + dictation::PULSE_RANGE), "alpha": dictation::PULSE_ALPHA },
         "composer": { "editorMinHeight": crate::compose::MIN_ROWS as f32 * text::MESSAGE.line,
             "editorMaxLines": crate::compose::MAX_ROWS, "chatReflowWidth": crate::shell_layout::CHAT_REFLOW_WIDTH },
         "agentsPill": { "width": crate::agents::PILL_WIDTH, "radius": crate::agents::PILL_WIDTH / 2.0,

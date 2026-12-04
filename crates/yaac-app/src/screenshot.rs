@@ -93,6 +93,11 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("feedback-960-compaction@hover", "context-compaction"),
     ("feedback-960-compaction@steps", "context-compaction"),
     ("feedback-1280-send-ready", "composer-send-ready"),
+    ("feedback-1280-composer-footer-idle", "composer-footer-idle"),
+    ("feedback-1280-composer-footer-ready", "composer-footer-ready"),
+    ("feedback-1280-composer-footer-hover", "composer-footer-hover"),
+    ("feedback-1280-composer-footer-pressed", "composer-footer-pressed"),
+    ("feedback-1280-composer-footer-recording", "composer-footer-recording"),
     ("feedback-720-composer-fence", "composer-fence"),
     ("feedback-960-composer-fence", "composer-fence"),
     ("feedback-1280-composer-fence", "composer-fence"),
@@ -1092,7 +1097,68 @@ pub(crate) fn scene_theme(id: &str, default: ThemeChoice) -> ThemeChoice {
     if id == "settings-appearance@custom" { ThemeChoice::Custom } else { default }
 }
 
+pub(crate) fn composer_footer_fixture(id: &str) -> bool {
+    matches!(id,
+        "feedback-1280-composer-footer-idle" | "feedback-1280-composer-footer-ready"
+        | "feedback-1280-composer-footer-hover" | "feedback-1280-composer-footer-pressed"
+        | "feedback-1280-composer-footer-recording")
+}
+
+fn composer_footer(app: &mut YaacApp, id: &str) {
+    setup(app, "03");
+    app.pump_demo();
+    let key = threads::billing();
+    let bypass = id.ends_with("-idle");
+    let hovered = id.ends_with("-hover") || id.ends_with("-pressed");
+    let pressed = id.ends_with("-pressed");
+    let recording = id.ends_with("-recording");
+    if let Some(transcript) = app.client.state.transcripts.get_mut(&key) {
+        transcript.active_turn = None;
+        transcript.context = None;
+        if bypass
+            && let Some(mode) = transcript.effective.as_ref()
+                .and_then(|effective| effective.modes.iter().find(|mode| mode.never_asks()))
+        {
+            app.client.state.next_settings.entry(key.clone()).or_default().mode = Some(mode.id.clone());
+        }
+    }
+    if bypass {
+        let observed_at = yaac_core::time::timestamp(STORY_NOW);
+        if let Some(target) = app.client.state.targets.iter_mut().find(|target| target.entry.id == key.target) {
+            target.commands_current = true;
+        }
+        if let Some(thread) = app.client.state.threads.get_mut(&key) {
+            thread.summary.agents = yaac_protocol::AgentsPolicy::Allow;
+            thread.summary.running_commands = Some((1..=18).map(|index| yaac_protocol::RunningCommand {
+                id: format!("footer-demo-{index}"),
+                command: format!("Synthetic process {index}"),
+                observed_at,
+                can_stop: false,
+                controller: None,
+            }).collect());
+        }
+    } else {
+        app.client.state.drafts.entry(key).or_default().text = "Review the billing test results.".into();
+    }
+    for anchor in ["composer.action.send", "composer.attach.pick", "composer.voice", "composer.call"] {
+        app.ui.forced.insert(anchor.into(), yaac_core::design::Interaction {
+            hovered: hovered && (anchor != "composer.action.send" || !pressed),
+            pressed: pressed && anchor != "composer.action.send",
+            selected: (anchor == "composer.call" && (hovered || recording)) || (anchor == "composer.voice" && recording),
+            ..Default::default()
+        });
+    }
+    app.ui.scroll_to = None;
+    app.ui.scroll_end = true;
+    app.ui.focus_composer = false;
+    app.ui.layout_size = scene_size(id).map(Into::into);
+}
+
 pub(crate) fn setup(app: &mut YaacApp, id: &str) {
+    if composer_footer_fixture(id) {
+        composer_footer(app, id);
+        return;
+    }
     if id == COMPOSER_ACTION_PROOF {
         setup(app, "narrow-720x600-chat");
         app.ui.chat_width = yaac_core::shell_layout::ChatWidth::Points(yaac_core::design::shell::COLUMN_MIN);

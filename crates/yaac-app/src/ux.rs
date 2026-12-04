@@ -152,7 +152,7 @@ pub(crate) fn mono() -> FontId {
     FontId::monospace(text::MONO.size)
 }
 
-const BOLD_UI: Type = Type { bold: true, ..text::UI };
+use text::BOLD_UI;
 const BOLD_CAPTION: Type = Type { bold: true, ..text::CAPTION };
 
 fn galley(ui: &Ui, s: &str, f: FontId, c: Color32) -> Arc<Galley> {
@@ -810,19 +810,23 @@ pub(crate) fn button(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool
 
 /// One line in a wrapping action strip. An abbreviated label keeps its full accessible name.
 pub(crate) fn button_elided(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool) -> Response {
+    button_elided_at(ui, p, b, enabled, None)
+}
+
+pub(crate) fn button_elided_at(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, anchor: Option<&str>) -> Response {
     let mut size = button_size(ui, b);
     size.x = size.x.min(ui.max_rect().width());
-    let response = measured_button(ui, p, b, enabled, None, (size, None));
+    let response = measured_button(ui, p, b, enabled, None, (size, None), anchor);
     response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, enabled, b.label));
     response
 }
 
 pub(crate) fn button_with_id(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, id: Option<egui::Id>) -> Response {
     let measured = button_in(ui, b, ui.max_rect().width());
-    measured_button(ui, p, b, enabled, id, measured)
+    measured_button(ui, p, b, enabled, id, measured, None)
 }
 
-fn measured_button(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, id: Option<egui::Id>, (size, wrap): (Vec2, Option<f32>)) -> Response {
+fn measured_button(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, id: Option<egui::Id>, (size, wrap): (Vec2, Option<f32>), anchor: Option<&str>) -> Response {
     let sense = if enabled { egui::Sense::click() } else { egui::Sense::hover() };
     let (rect, resp) = if let Some(id) = id {
         let (_, rect) = ui.allocate_space(size);
@@ -832,6 +836,9 @@ fn measured_button(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, 
     };
     let resp = scroll_control(ui, resp);
     let mut st = interaction(&resp);
+    if let Some(anchor) = anchor {
+        st = with_forced(ui.ctx(), anchor, st);
+    }
     st.disabled = !enabled;
     paint_button_wrapped(ui, p, rect, st, b, wrap);
     resp
@@ -880,7 +887,7 @@ pub(crate) fn action_group(ui: &mut Ui, p: &Palette, buttons: &[GroupButton<'_>]
             for i in row {
                 let mut b = buttons[i];
                 if tight { b.text.hint = None; }
-                let resp = measured_button(ui, p, &b.text, b.enabled, b.id, measured[i]);
+                let resp = measured_button(ui, p, &b.text, b.enabled, b.id, measured[i], None);
                 let resp = if tight { resp.on_hover_text(b.text.label) } else { resp };
                 resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, b.enabled, b.text.label));
                 out.decisions.push((i, resp));
@@ -904,10 +911,17 @@ pub(crate) fn action_group(ui: &mut Ui, p: &Palette, buttons: &[GroupButton<'_>]
 /// An icon action (spec-shell §2): a 32 × 32 hit area, the glyph at 16 in secondary ink
 /// (primary under the pointer), a hover plate, the focus ring; the tooltip names it.
 pub(crate) fn icon_action(ui: &mut Ui, p: &Palette, code: char, tip: &str, enabled: bool) -> Response {
+    icon_action_at(ui, p, code, tip, enabled, None)
+}
+
+pub(crate) fn icon_action_at(ui: &mut Ui, p: &Palette, code: char, tip: &str, enabled: bool, anchor: Option<&str>) -> Response {
     let sense = if enabled { egui::Sense::click() } else { egui::Sense::hover() };
     let (rect, resp) = ui.allocate_exact_size(Vec2::splat(row::ICON_HIT), sense);
     let resp = scroll_control(ui, resp);
     let mut st = interaction(&resp);
+    if let Some(anchor) = anchor {
+        st = with_forced(ui.ctx(), anchor, st);
+    }
     st.disabled = !enabled;
     let fill = if st.disabled { None } else if st.pressed { Some(p.pressed) } else if st.hovered { Some(p.hover) } else { None };
     if let Some(f) = fill {
