@@ -1,0 +1,98 @@
+{
+    "job":  "bbfcb11b2e4543108e3f5712a2717d3a",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "36@usage",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157514,
+                         "rendererToControllerBytes":  516,
+                         "seconds":  10.391
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "36@usage",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  152454,
+                         "rendererToControllerBytes":  516,
+                         "seconds":  2.714
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-720x600-chat",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161583,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.67
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-chat",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161584,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.717
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-960x600-browser",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157273,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.701
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-960x600-browser",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157274,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.765
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  false,
+                         "exitCode":  1,
+                         "png":  false,
+                         "anchors":  false,
+                         "error":  "The fixture renderer did not produce its PNG and anchors.",
+                         "controllerToRendererBytes":  160908,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  5.181
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  false,
+                         "exitCode":  1,
+                         "png":  false,
+                         "anchors":  false,
+                         "error":  "The fixture renderer did not produce its PNG and anchors.",
+                         "controllerToRendererBytes":  160909,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  5.001
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  36.953
+}

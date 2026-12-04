@@ -1,0 +1,96 @@
+{
+    "job":  "2d987323f6c84857bb05e31cd9efb7ad",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "36@usage",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  152892,
+                         "rendererToControllerBytes":  516,
+                         "seconds":  11.194
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "36@usage",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  152891,
+                         "rendererToControllerBytes":  516,
+                         "seconds":  2.859
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-720x600-chat",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161583,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.947
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-chat",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161584,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.918
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-960x600-browser",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157273,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.932
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-960x600-browser",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157274,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.914
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161618,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.754
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161619,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.749
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  34.065
+}

@@ -1,0 +1,7 @@
+Frame	Approved PNG SHA-256	Candidate PNG SHA-256	Anchors identical	Whole changed pixels	Changed bounds	Composer changed pixels
+36@usage-sidebar-wide-usage-dark.png	cbed73de89180c54ac288d94120882a770fe0ccb58bbdc581d7a1aa91a0b720a	cbed73de89180c54ac288d94120882a770fe0ccb58bbdc581d7a1aa91a0b720a	True	0		0
+36@usage-sidebar-wide-usage-light.png	b91c128d972eeabfa7326207c510797aa57c0ccb206336599896029d34c53b4a	b91c128d972eeabfa7326207c510797aa57c0ccb206336599896029d34c53b4a	True	0		0
+narrow-720x600-chat-conversation-dark.png	99c056a9408b59295fd38972d98e244db315d085fb8b7bed38b4a1a127b209e6	2bc2d1ffb89eae49d55a6588e3c0447068d5592857d321c6fa79ce427d0c58b4	True	149	(428, 68, 444, 84)	0
+narrow-720x600-chat-conversation-light.png	cc4e660fa6c5c5bbf40e063e71e9dbbb2b2022ff84d0b6c22950030fd36c807c	cc4e660fa6c5c5bbf40e063e71e9dbbb2b2022ff84d0b6c22950030fd36c807c	True	0		0
+narrow-960x600-browser-browser-split-dark.png	bd726df5f6ec4a710c4d2391ad1fcbf91ce673acefba93d405474dbe48f01473	ed0f6809d9dadf25a58b0928bbf6d19d9e1a91ab8a58fb1e0e56ed5f233d4f58	True	148	(583, 68, 598, 84)	0
+narrow-960x600-browser-browser-split-light.png	e9a718824f434befb1d6274019bdb7c166c3f0a4f811d6a9650f537090f26702	e9a718824f434befb1d6274019bdb7c166c3f0a4f811d6a9650f537090f26702	True	0		0

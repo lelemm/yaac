@@ -1,0 +1,101 @@
+Scene	Theme	Anchor	Kind	Reference	WPF base	WPF candidate	Delta candidate	Score
+36@usage	dark	composer	visual	[504.0, 624.0, 712.0, 130.0]	[504, 624, 712, 130]	[504, 624, 712, 130]	[0.0, 0.0, 0.0, 0.0]	match
+36@usage	dark	composer.editor	visual	[516.0, 636.0, 688.0, 66.0]	[516, 636, 688, 66]	[516, 636, 688, 66]	[0.0, 0.0, 0.0, 0.0]	match
+36@usage	dark	composer.editor	hit	[516.0, 636.0, 688.0, 66.0]	[516, 636, 688, 66]	[516, 636, 688, 66]	[0.0, 0.0, 0.0, 0.0]	match
+36@usage	dark	composer.actions	visual	[896.0, 710.0, 308.0, 32.0]	[897, 710, 307, 32]	[897, 710, 307, 32]	[1.0, 0.0, -1.0, 0.0]	difference
+36@usage	dark	composer.action.stop	visual	[1150.0, 710.0, 54.0, 32.0]	[1151, 710, 53, 32]	[1151, 710, 53, 32]	[1.0, 0.0, -1.0, 0.0]	difference
+36@usage	dark	composer.action.stop	hit	[1150.0, 710.0, 54.0, 32.0]	[1151, 710, 53, 32]	[1151, 710, 53, 32]	[1.0, 0.0, -1.0, 0.0]	difference
+36@usage	dark	composer.action.sendNow	visual	[1060.0, 710.0, 86.0, 32.0]	[1061, 710, 86, 32]	[1061, 710, 86, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	dark	composer.action.queue	visual	[968.0, 710.0, 88.0, 32.0]	[969, 710, 88, 32]	[969, 710, 88, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	dark	composer.attach.pick	visual	[896.0, 710.0, 32.0, 32.0]	[897, 710, 32, 32]	[897, 710, 32, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	dark	composer.attach.pick	hit	[896.0, 710.0, 32.0, 32.0]	[897, 710, 32, 32]	[897, 710, 32, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	dark	composer.hint	visual			[516, 719, 377, 14]		unpaired
+36@usage	dark	composer.hint	text			[516, 718.8, 203.8466666666667, 14.4]		unpaired
+36@usage	light	composer	visual	[504.0, 624.0, 712.0, 130.0]	[504, 624, 712, 130]	[504, 624, 712, 130]	[0.0, 0.0, 0.0, 0.0]	match
+36@usage	light	composer.editor	visual	[516.0, 636.0, 688.0, 66.0]	[516, 636, 688, 66]	[516, 636, 688, 66]	[0.0, 0.0, 0.0, 0.0]	match
+36@usage	light	composer.editor	hit	[516.0, 636.0, 688.0, 66.0]	[516, 636, 688, 66]	[516, 636, 688, 66]	[0.0, 0.0, 0.0, 0.0]	match
+36@usage	light	composer.actions	visual	[896.0, 710.0, 308.0, 32.0]	[897, 710, 307, 32]	[897, 710, 307, 32]	[1.0, 0.0, -1.0, 0.0]	difference
+36@usage	light	composer.action.stop	visual	[1150.0, 710.0, 54.0, 32.0]	[1151, 710, 53, 32]	[1151, 710, 53, 32]	[1.0, 0.0, -1.0, 0.0]	difference
+36@usage	light	composer.action.stop	hit	[1150.0, 710.0, 54.0, 32.0]	[1151, 710, 53, 32]	[1151, 710, 53, 32]	[1.0, 0.0, -1.0, 0.0]	difference
+36@usage	light	composer.action.sendNow	visual	[1060.0, 710.0, 86.0, 32.0]	[1061, 710, 86, 32]	[1061, 710, 86, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	light	composer.action.queue	visual	[968.0, 710.0, 88.0, 32.0]	[969, 710, 88, 32]	[969, 710, 88, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	light	composer.attach.pick	visual	[896.0, 710.0, 32.0, 32.0]	[897, 710, 32, 32]	[897, 710, 32, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	light	composer.attach.pick	hit	[896.0, 710.0, 32.0, 32.0]	[897, 710, 32, 32]	[897, 710, 32, 32]	[1.0, 0.0, 0.0, 0.0]	difference
+36@usage	light	composer.hint	visual			[516, 719, 377, 14]		unpaired
+36@usage	light	composer.hint	text			[516, 718.8, 203.8466666666667, 14.4]		unpaired
+narrow-720x600-chat	dark	composer	visual	[112.0, 388.0, 544.0, 130.0]	[112, 396, 544, 130]	[112, 396, 544, 130]	[0.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.editor	visual	[124.0, 400.0, 520.0, 66.0]	[124, 408, 520, 66]	[124, 408, 520, 66]	[0.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.editor	hit	[124.0, 400.0, 520.0, 66.0]	[124, 408, 520, 66]	[124, 408, 520, 66]	[0.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.actions	visual	[336.0, 474.0, 308.0, 32.0]	[337, 482, 307, 32]	[337, 482, 307, 32]	[1.0, 8.0, -1.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.action.stop	visual	[590.0, 474.0, 54.0, 32.0]	[591, 482, 53, 32]	[591, 482, 53, 32]	[1.0, 8.0, -1.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.action.stop	hit	[590.0, 474.0, 54.0, 32.0]	[591, 482, 53, 32]	[591, 482, 53, 32]	[1.0, 8.0, -1.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.action.sendNow	visual	[500.0, 474.0, 86.0, 32.0]	[501, 482, 86, 32]	[501, 482, 86, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.action.queue	visual	[408.0, 474.0, 88.0, 32.0]	[409, 482, 88, 32]	[409, 482, 88, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.attach.pick	visual	[336.0, 474.0, 32.0, 32.0]	[337, 482, 32, 32]	[337, 482, 32, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.attach.pick	hit	[336.0, 474.0, 32.0, 32.0]	[337, 482, 32, 32]	[337, 482, 32, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	dark	composer.hint	visual			[124, 491, 209, 14]		unpaired
+narrow-720x600-chat	dark	composer.hint	text			[124, 490.8, 203.8466666666667, 14.4]		unpaired
+narrow-720x600-chat	light	composer	visual	[112.0, 388.0, 544.0, 130.0]	[112, 396, 544, 130]	[112, 396, 544, 130]	[0.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.editor	visual	[124.0, 400.0, 520.0, 66.0]	[124, 408, 520, 66]	[124, 408, 520, 66]	[0.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.editor	hit	[124.0, 400.0, 520.0, 66.0]	[124, 408, 520, 66]	[124, 408, 520, 66]	[0.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.actions	visual	[336.0, 474.0, 308.0, 32.0]	[337, 482, 307, 32]	[337, 482, 307, 32]	[1.0, 8.0, -1.0, 0.0]	difference
+narrow-720x600-chat	light	composer.action.stop	visual	[590.0, 474.0, 54.0, 32.0]	[591, 482, 53, 32]	[591, 482, 53, 32]	[1.0, 8.0, -1.0, 0.0]	difference
+narrow-720x600-chat	light	composer.action.stop	hit	[590.0, 474.0, 54.0, 32.0]	[591, 482, 53, 32]	[591, 482, 53, 32]	[1.0, 8.0, -1.0, 0.0]	difference
+narrow-720x600-chat	light	composer.action.sendNow	visual	[500.0, 474.0, 86.0, 32.0]	[501, 482, 86, 32]	[501, 482, 86, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.action.queue	visual	[408.0, 474.0, 88.0, 32.0]	[409, 482, 88, 32]	[409, 482, 88, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.attach.pick	visual	[336.0, 474.0, 32.0, 32.0]	[337, 482, 32, 32]	[337, 482, 32, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.attach.pick	hit	[336.0, 474.0, 32.0, 32.0]	[337, 482, 32, 32]	[337, 482, 32, 32]	[1.0, 8.0, 0.0, 0.0]	difference
+narrow-720x600-chat	light	composer.hint	visual			[124, 491, 209, 14]		unpaired
+narrow-720x600-chat	light	composer.hint	text			[124, 490.8, 203.8466666666667, 14.4]		unpaired
+narrow-960x600-browser	dark	composer	visual	[112.0, 356.0, 320.0, 162.0]	[112, 360, 320, 162]	[112, 360, 320, 162]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.editor	visual	[124.0, 368.0, 296.0, 66.0]	[124, 372, 296, 66]	[124, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.editor	hit	[124.0, 368.0, 296.0, 66.0]	[124, 372, 296, 66]	[124, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.actions	visual	[148.0, 442.0, 272.0, 64.0]	[149, 446, 271, 64]	[149, 446, 271, 64]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.action.stop	visual	[366.0, 442.0, 54.0, 32.0]	[367, 446, 53, 32]	[367, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.action.stop	hit	[366.0, 442.0, 54.0, 32.0]	[367, 446, 53, 32]	[367, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.action.sendNow	visual	[276.0, 442.0, 86.0, 32.0]	[277, 446, 86, 32]	[277, 446, 86, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.action.queue	visual	[184.0, 442.0, 88.0, 32.0]	[185, 446, 88, 32]	[185, 446, 88, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.attach.pick	visual	[388.0, 474.0, 32.0, 32.0]	[388, 478, 32, 32]	[388, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.attach.pick	hit	[388.0, 474.0, 32.0, 32.0]	[388, 478, 32, 32]	[388, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	dark	composer.hint	visual			[124, 487, 260, 14]		unpaired
+narrow-960x600-browser	dark	composer.hint	text			[124, 486.8, 203.8466666666667, 14.4]		unpaired
+narrow-960x600-browser	light	composer	visual	[112.0, 356.0, 320.0, 162.0]	[112, 360, 320, 162]	[112, 360, 320, 162]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.editor	visual	[124.0, 368.0, 296.0, 66.0]	[124, 372, 296, 66]	[124, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.editor	hit	[124.0, 368.0, 296.0, 66.0]	[124, 372, 296, 66]	[124, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.actions	visual	[148.0, 442.0, 272.0, 64.0]	[149, 446, 271, 64]	[149, 446, 271, 64]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-960x600-browser	light	composer.action.stop	visual	[366.0, 442.0, 54.0, 32.0]	[367, 446, 53, 32]	[367, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-960x600-browser	light	composer.action.stop	hit	[366.0, 442.0, 54.0, 32.0]	[367, 446, 53, 32]	[367, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-960x600-browser	light	composer.action.sendNow	visual	[276.0, 442.0, 86.0, 32.0]	[277, 446, 86, 32]	[277, 446, 86, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.action.queue	visual	[184.0, 442.0, 88.0, 32.0]	[185, 446, 88, 32]	[185, 446, 88, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.attach.pick	visual	[388.0, 474.0, 32.0, 32.0]	[388, 478, 32, 32]	[388, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.attach.pick	hit	[388.0, 474.0, 32.0, 32.0]	[388, 478, 32, 32]	[388, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-960x600-browser	light	composer.hint	visual			[124, 487, 260, 14]		unpaired
+narrow-960x600-browser	light	composer.hint	text			[124, 486.8, 203.8466666666667, 14.4]		unpaired
+narrow-720x600-composer-proof	dark	composer	visual	[224.0, 356.0, 320.0, 162.0]		[224, 360, 320, 162]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.editor	visual	[236.0, 368.0, 296.0, 66.0]		[236, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.editor	hit	[236.0, 368.0, 296.0, 66.0]		[236, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.actions	visual	[260.0, 442.0, 272.0, 64.0]		[261, 446, 271, 64]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.action.stop	visual	[478.0, 442.0, 54.0, 32.0]		[479, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.action.stop	hit	[478.0, 442.0, 54.0, 32.0]		[479, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.action.sendNow	visual	[388.0, 442.0, 86.0, 32.0]		[389, 446, 86, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.action.sendNow	hit	[388.0, 442.0, 86.0, 32.0]		[389, 446, 86, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.action.queue	visual	[296.0, 442.0, 88.0, 32.0]		[297, 446, 88, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.action.queue	hit	[296.0, 442.0, 88.0, 32.0]		[297, 446, 88, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.attach.pick	visual	[500.0, 474.0, 32.0, 32.0]		[500, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.attach.pick	hit	[500.0, 474.0, 32.0, 32.0]		[500, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	dark	composer.hint	visual			[236, 487, 260, 14]		unpaired
+narrow-720x600-composer-proof	dark	composer.hint	text			[236, 486.8, 203.8466666666667, 14.4]		unpaired
+narrow-720x600-composer-proof	light	composer	visual	[224.0, 356.0, 320.0, 162.0]		[224, 360, 320, 162]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.editor	visual	[236.0, 368.0, 296.0, 66.0]		[236, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.editor	hit	[236.0, 368.0, 296.0, 66.0]		[236, 372, 296, 66]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.actions	visual	[260.0, 442.0, 272.0, 64.0]		[261, 446, 271, 64]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.action.stop	visual	[478.0, 442.0, 54.0, 32.0]		[479, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.action.stop	hit	[478.0, 442.0, 54.0, 32.0]		[479, 446, 53, 32]	[1.0, 4.0, -1.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.action.sendNow	visual	[388.0, 442.0, 86.0, 32.0]		[389, 446, 86, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.action.sendNow	hit	[388.0, 442.0, 86.0, 32.0]		[389, 446, 86, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.action.queue	visual	[296.0, 442.0, 88.0, 32.0]		[297, 446, 88, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.action.queue	hit	[296.0, 442.0, 88.0, 32.0]		[297, 446, 88, 32]	[1.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.attach.pick	visual	[500.0, 474.0, 32.0, 32.0]		[500, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.attach.pick	hit	[500.0, 474.0, 32.0, 32.0]		[500, 478, 32, 32]	[0.0, 4.0, 0.0, 0.0]	difference
+narrow-720x600-composer-proof	light	composer.hint	visual			[236, 487, 260, 14]		unpaired
+narrow-720x600-composer-proof	light	composer.hint	text			[236, 486.8, 203.8466666666667, 14.4]		unpaired

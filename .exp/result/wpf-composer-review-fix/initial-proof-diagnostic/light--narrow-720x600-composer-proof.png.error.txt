@@ -1,0 +1,2 @@
+System.InvalidOperationException: The controller did not project the measured timeline viewport.
+   at Yaac.WpfPreview.MainWindow.SaveDemoCapture()
