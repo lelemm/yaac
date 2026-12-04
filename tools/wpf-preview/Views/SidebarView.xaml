@@ -57,6 +57,31 @@
       <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
     </Style>
 
+    <ControlTemplate x:Key="SidebarOlderFetchFace" TargetType="Button">
+      <Grid>
+        <Border x:Name="Face" Background="Transparent"
+                CornerRadius="{DynamicResource Design.radius.control.corners}" />
+        <ContentPresenter Margin="{TemplateBinding Padding}" VerticalAlignment="Center" />
+        <Border x:Name="FocusRing" IsHitTestVisible="False"
+                BorderThickness="{DynamicResource Design.line.focus.thickness}"
+                CornerRadius="{DynamicResource Design.radius.control.corners}" />
+      </Grid>
+      <ControlTemplate.Triggers>
+        <Trigger Property="IsMouseOver" Value="True">
+          <Setter TargetName="Face" Property="Background" Value="{DynamicResource YaacHover}" />
+        </Trigger>
+        <Trigger Property="IsPressed" Value="True">
+          <Setter TargetName="Face" Property="Background" Value="{DynamicResource YaacPressed}" />
+        </Trigger>
+        <Trigger Property="IsKeyboardFocused" Value="True">
+          <Setter TargetName="FocusRing" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+        </Trigger>
+        <Trigger Property="IsEnabled" Value="False">
+          <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
+        </Trigger>
+      </ControlTemplate.Triggers>
+    </ControlTemplate>
+
     <DataTemplate x:Key="SidebarActionButton">
       <Button Style="{StaticResource SidebarSmallButton}" Margin="2,0,0,0"
               Content="{Binding Label}" IsEnabled="{Binding Enabled}" ToolTip="{Binding ToolTip}"
@@ -194,6 +219,7 @@
         <!-- A transparent face remains in the tab order. Hover and focus reveal its glyph. -->
         <Button x:Name="HeaderMore" Grid.ColumnSpan="2" HorizontalAlignment="Right" VerticalAlignment="Center"
                 Width="{DynamicResource Design.row.headerMoreHit}" Height="{DynamicResource Design.row.headerMoreHit}"
+                MinHeight="{DynamicResource Design.row.headerMoreHit}"
                 Margin="{DynamicResource Design.row.padX.right}" Opacity="0"
                 Visibility="{Binding State.HasHeaderMore, Converter={StaticResource SidebarBooleanVisibility}}"
                 FocusVisualStyle="{x:Null}" Foreground="{DynamicResource YaacMuted}"
@@ -487,7 +513,8 @@
         <DataTrigger Binding="{Binding State.IsOlderFetch}" Value="True">
           <Setter TargetName="MoreRow" Property="Margin" Value="{DynamicResource Design.row.olderFetchInset.left}" />
           <Setter TargetName="MoreAction" Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
-          <Setter TargetName="MoreAction" Property="Height" Value="{DynamicResource Design.control.heightSmall}" />
+          <Setter TargetName="MoreAction" Property="Height" Value="{DynamicResource Design.row.one}" />
+          <Setter TargetName="MoreAction" Property="Template" Value="{StaticResource SidebarOlderFetchFace}" />
           <Setter TargetName="MoreAction" Property="Padding" Value="{DynamicResource Design.control.padXSmall.horizontal}" />
         </DataTrigger>
       </DataTemplate.Triggers>
