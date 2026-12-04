@@ -491,11 +491,11 @@ public sealed partial class TranscriptRowView : UserControl
         return string.Join("\n", new[] { text }.Concat(extra).Where(value => value.Length > 0));
     }
 
-    private TranscriptText CreateText(string key)
+    private TranscriptText CreateText(string key, bool inUserBubble = false)
     {
         var bound = row;
         return new TranscriptText(key, state!, () => ReferenceEquals(bound, row) ? CopyMessage() : null,
-            descriptor => { if (ReferenceEquals(bound, row)) Submit(descriptor, false); });
+            descriptor => { if (ReferenceEquals(bound, row)) Submit(descriptor, false); }, inUserBubble);
     }
 
     private void UpdateDetails(JsonElement data, bool force = false)
@@ -679,7 +679,7 @@ public sealed partial class TranscriptRowView : UserControl
         if (kind == "code")
             label ??= part.Value("language").OptionalText();
 
-        var text = slot.Text ??= CreateText("part:" + slot.Id);
+        var text = slot.Text ??= CreateText("part:" + slot.Id, inUserBubble: row?.Kind == "user");
         if (row?.Kind == "user")
         {
             slot.Host.Margin = kind == "markdown" ? new Thickness(0) : new Thickness(0, 2, 0, 1);
