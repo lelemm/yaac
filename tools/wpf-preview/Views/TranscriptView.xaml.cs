@@ -305,6 +305,8 @@ public partial class TranscriptView : UserControl
             }
             loadedPrompts = loaded.ToArray();
             messages = items.Count(row => row.Kind is "user" or "agent");
+            if (switched)
+                seen = messages;
             UpdateTimeline();
         }
 
@@ -378,8 +380,6 @@ public partial class TranscriptView : UserControl
                     Focus = false,
                 };
             }
-            if (switched)
-                seen = messages;
             SetPin(pin, report: switched || removedAnchor);
         }
 
