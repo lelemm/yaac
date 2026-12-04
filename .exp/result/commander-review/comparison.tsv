@@ -1,0 +1,223 @@
+commander: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+64 dark: egui/wpf-parity/f60551cd/commander/64-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64-dark.png
+29 comparable anchors, 0 residual rows
+whole	8.00% changed pixels	RGB mean abs. difference (3.23, 3.29, 3.36)
+card	7.34% changed pixels	RGB mean abs. difference (4.25, 4.33, 4.41)
+outside card	8.42% changed pixels	RGB mean abs. difference (2.58, 2.62, 2.7)
+region pixels	chat	8.77% changed pixels	RGB mean abs. difference (3.83, 3.91, 4.0)
+region pixels	chat-surface	8.77% changed pixels	RGB mean abs. difference (3.83, 3.91, 4.0)
+region pixels	composer	7.19% changed pixels	RGB mean abs. difference (3.69, 3.77, 3.85)
+region pixels	sidebar	5.99% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.23% changed pixels	RGB mean abs. difference (1.23, 1.16, 1.19)
+
+64@hover dark: egui/wpf-parity/f60551cd/commander/64@hover-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@hover-dark.png
+29 comparable anchors, 0 residual rows
+whole	8.00% changed pixels	RGB mean abs. difference (3.23, 3.29, 3.36)
+card	7.34% changed pixels	RGB mean abs. difference (4.26, 4.34, 4.42)
+outside card	8.41% changed pixels	RGB mean abs. difference (2.57, 2.62, 2.69)
+region pixels	chat	8.77% changed pixels	RGB mean abs. difference (3.84, 3.91, 4.01)
+region pixels	chat-surface	8.77% changed pixels	RGB mean abs. difference (3.84, 3.91, 4.01)
+region pixels	composer	7.19% changed pixels	RGB mean abs. difference (3.69, 3.77, 3.85)
+region pixels	sidebar	5.98% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.20% changed pixels	RGB mean abs. difference (1.19, 1.13, 1.16)
+
+64@keyboard dark: egui/wpf-parity/f60551cd/commander/64@keyboard-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@keyboard-dark.png
+29 comparable anchors, 0 residual rows
+whole	8.00% changed pixels	RGB mean abs. difference (3.23, 3.29, 3.37)
+card	7.36% changed pixels	RGB mean abs. difference (4.27, 4.34, 4.42)
+outside card	8.42% changed pixels	RGB mean abs. difference (2.58, 2.62, 2.7)
+region pixels	chat	8.78% changed pixels	RGB mean abs. difference (3.84, 3.92, 4.01)
+region pixels	chat-surface	8.78% changed pixels	RGB mean abs. difference (3.84, 3.92, 4.01)
+region pixels	composer	7.19% changed pixels	RGB mean abs. difference (3.69, 3.77, 3.85)
+region pixels	sidebar	5.99% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.23% changed pixels	RGB mean abs. difference (1.22, 1.16, 1.19)
+
+64@min dark: egui/wpf-parity/f60551cd/commander/64@min-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@min-dark.png
+21 comparable anchors, 0 residual rows
+whole	7.25% changed pixels	RGB mean abs. difference (3.24, 3.24, 3.27)
+card	6.49% changed pixels	RGB mean abs. difference (3.8, 3.86, 3.92)
+outside card	7.96% changed pixels	RGB mean abs. difference (2.72, 2.66, 2.67)
+region pixels	chat	6.94% changed pixels	RGB mean abs. difference (3.34, 3.33, 3.36)
+region pixels	chat-surface	6.94% changed pixels	RGB mean abs. difference (3.34, 3.33, 3.36)
+region pixels	composer	8.70% changed pixels	RGB mean abs. difference (4.85, 4.92, 5.0)
+region pixels	sidebar	15.05% changed pixels	RGB mean abs. difference (4.38, 4.39, 4.55)
+region pixels	titlebar	5.41% changed pixels	RGB mean abs. difference (0.98, 1.0, 1.03)
+
+64@scrolled dark: egui/wpf-parity/f60551cd/commander/64@scrolled-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@scrolled-dark.png
+23 comparable anchors, 0 residual rows
+whole	7.41% changed pixels	RGB mean abs. difference (2.72, 2.78, 2.86)
+card	5.84% changed pixels	RGB mean abs. difference (2.94, 3.02, 3.13)
+outside card	8.42% changed pixels	RGB mean abs. difference (2.58, 2.62, 2.7)
+region pixels	chat	7.98% changed pixels	RGB mean abs. difference (3.14, 3.22, 3.33)
+region pixels	chat-surface	7.98% changed pixels	RGB mean abs. difference (3.14, 3.22, 3.33)
+region pixels	composer	5.91% changed pixels	RGB mean abs. difference (2.72, 2.78, 2.85)
+region pixels	sidebar	5.98% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.23% changed pixels	RGB mean abs. difference (1.22, 1.16, 1.18)
+
+65 dark: egui/wpf-parity/f60551cd/commander/65-commander-filtered-dark.png | wpf/parity/commander-final-6c511390/commander/65-dark.png
+8 comparable anchors, 0 residual rows
+whole	7.46% changed pixels	RGB mean abs. difference (2.65, 2.69, 2.75)
+card	6.99% changed pixels	RGB mean abs. difference (4.44, 4.5, 4.54)
+outside card	7.54% changed pixels	RGB mean abs. difference (2.36, 2.4, 2.45)
+region pixels	chat	8.05% changed pixels	RGB mean abs. difference (3.06, 3.11, 3.18)
+region pixels	chat-surface	8.05% changed pixels	RGB mean abs. difference (3.06, 3.11, 3.18)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.22, 2.26, 2.31)
+region pixels	sidebar	5.98% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.20% changed pixels	RGB mean abs. difference (1.19, 1.12, 1.15)
+
+65@empty dark: egui/wpf-parity/f60551cd/commander/65@empty-commander-filtered-dark.png | wpf/parity/commander-final-6c511390/commander/65@empty-dark.png
+3 comparable anchors, 0 residual rows
+whole	8.53% changed pixels	RGB mean abs. difference (3.13, 3.17, 3.22)
+card	2.90% changed pixels	RGB mean abs. difference (1.94, 1.96, 1.96)
+outside card	8.81% changed pixels	RGB mean abs. difference (3.19, 3.23, 3.29)
+region pixels	chat	9.49% changed pixels	RGB mean abs. difference (3.7, 3.75, 3.81)
+region pixels	chat-surface	9.49% changed pixels	RGB mean abs. difference (3.7, 3.75, 3.81)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.22, 2.26, 2.31)
+region pixels	sidebar	5.99% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.22% changed pixels	RGB mean abs. difference (1.22, 1.16, 1.19)
+
+66 dark: egui/wpf-parity/f60551cd/commander/66-commander-model-dark.png | wpf/parity/commander-final-6c511390/commander/66-dark.png
+8 comparable anchors, 0 residual rows
+whole	7.06% changed pixels	RGB mean abs. difference (2.37, 2.4, 2.45)
+card	4.11% changed pixels	RGB mean abs. difference (2.39, 2.42, 2.44)
+outside card	7.54% changed pixels	RGB mean abs. difference (2.36, 2.4, 2.46)
+region pixels	chat	7.50% changed pixels	RGB mean abs. difference (2.67, 2.72, 2.78)
+region pixels	chat-surface	7.50% changed pixels	RGB mean abs. difference (2.67, 2.72, 2.78)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.22, 2.26, 2.31)
+region pixels	sidebar	5.98% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.23% changed pixels	RGB mean abs. difference (1.22, 1.15, 1.18)
+
+66@back-hover dark: egui/wpf-parity/f60551cd/commander/66@back-hover-commander-model-dark.png | wpf/parity/commander-final-6c511390/commander/66@back-hover-dark.png
+8 comparable anchors, 0 residual rows
+whole	7.06% changed pixels	RGB mean abs. difference (2.36, 2.4, 2.45)
+card	4.14% changed pixels	RGB mean abs. difference (2.38, 2.41, 2.43)
+outside card	7.54% changed pixels	RGB mean abs. difference (2.36, 2.4, 2.46)
+region pixels	chat	7.51% changed pixels	RGB mean abs. difference (2.67, 2.72, 2.77)
+region pixels	chat-surface	7.51% changed pixels	RGB mean abs. difference (2.67, 2.72, 2.77)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.22, 2.26, 2.31)
+region pixels	sidebar	5.99% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.22% changed pixels	RGB mean abs. difference (1.23, 1.16, 1.19)
+
+66@disabled dark: egui/wpf-parity/f60551cd/commander/66@disabled-commander-model-dark.png | wpf/parity/commander-final-6c511390/commander/66@disabled-dark.png
+4 comparable anchors, 0 residual rows
+whole	8.24% changed pixels	RGB mean abs. difference (3.02, 3.05, 3.11)
+card	3.44% changed pixels	RGB mean abs. difference (2.29, 2.31, 2.32)
+outside card	8.53% changed pixels	RGB mean abs. difference (3.06, 3.1, 3.15)
+region pixels	chat	9.10% changed pixels	RGB mean abs. difference (3.55, 3.59, 3.66)
+region pixels	chat-surface	9.10% changed pixels	RGB mean abs. difference (3.55, 3.59, 3.66)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.22, 2.26, 2.31)
+region pixels	sidebar	5.99% changed pixels	RGB mean abs. difference (1.59, 1.6, 1.63)
+region pixels	titlebar	5.22% changed pixels	RGB mean abs. difference (1.23, 1.16, 1.19)
+
+64 light: egui/wpf-parity/f60551cd/commander/64-commander-light.png | wpf/parity/commander-final-6c511390/commander/64-light.png
+29 comparable anchors, 0 residual rows
+whole	8.50% changed pixels	RGB mean abs. difference (4.01, 3.88, 3.64)
+card	7.36% changed pixels	RGB mean abs. difference (4.78, 4.6, 4.33)
+outside card	9.22% changed pixels	RGB mean abs. difference (3.52, 3.42, 3.2)
+region pixels	chat	9.42% changed pixels	RGB mean abs. difference (4.75, 4.58, 4.29)
+region pixels	chat-surface	9.42% changed pixels	RGB mean abs. difference (4.75, 4.58, 4.29)
+region pixels	composer	7.80% changed pixels	RGB mean abs. difference (4.4, 4.24, 3.99)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.5, 1.58, 1.5)
+
+64@hover light: egui/wpf-parity/f60551cd/commander/64@hover-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@hover-light.png
+29 comparable anchors, 0 residual rows
+whole	8.50% changed pixels	RGB mean abs. difference (4.01, 3.89, 3.65)
+card	7.36% changed pixels	RGB mean abs. difference (4.79, 4.61, 4.34)
+outside card	9.22% changed pixels	RGB mean abs. difference (3.52, 3.43, 3.2)
+region pixels	chat	9.42% changed pixels	RGB mean abs. difference (4.75, 4.59, 4.29)
+region pixels	chat-surface	9.42% changed pixels	RGB mean abs. difference (4.75, 4.59, 4.29)
+region pixels	composer	7.80% changed pixels	RGB mean abs. difference (4.4, 4.24, 3.99)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.51, 1.59, 1.51)
+
+64@keyboard light: egui/wpf-parity/f60551cd/commander/64@keyboard-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@keyboard-light.png
+29 comparable anchors, 0 residual rows
+whole	8.50% changed pixels	RGB mean abs. difference (4.01, 3.89, 3.65)
+card	7.38% changed pixels	RGB mean abs. difference (4.79, 4.61, 4.35)
+outside card	9.22% changed pixels	RGB mean abs. difference (3.52, 3.43, 3.2)
+region pixels	chat	9.43% changed pixels	RGB mean abs. difference (4.76, 4.59, 4.3)
+region pixels	chat-surface	9.43% changed pixels	RGB mean abs. difference (4.76, 4.59, 4.3)
+region pixels	composer	7.80% changed pixels	RGB mean abs. difference (4.4, 4.24, 3.99)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.51, 1.59, 1.51)
+
+64@min light: egui/wpf-parity/f60551cd/commander/64@min-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@min-light.png
+21 comparable anchors, 0 residual rows
+whole	7.92% changed pixels	RGB mean abs. difference (3.84, 3.79, 3.61)
+card	6.51% changed pixels	RGB mean abs. difference (4.23, 4.08, 3.85)
+outside card	9.24% changed pixels	RGB mean abs. difference (3.48, 3.52, 3.39)
+region pixels	chat	7.69% changed pixels	RGB mean abs. difference (3.91, 3.86, 3.68)
+region pixels	chat-surface	7.69% changed pixels	RGB mean abs. difference (3.91, 3.86, 3.68)
+region pixels	composer	9.55% changed pixels	RGB mean abs. difference (5.55, 5.36, 5.08)
+region pixels	sidebar	15.28% changed pixels	RGB mean abs. difference (5.79, 5.86, 5.5)
+region pixels	titlebar	5.33% changed pixels	RGB mean abs. difference (1.33, 1.29, 1.23)
+
+64@scrolled light: egui/wpf-parity/f60551cd/commander/64@scrolled-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@scrolled-light.png
+23 comparable anchors, 0 residual rows
+whole	7.91% changed pixels	RGB mean abs. difference (3.52, 3.4, 3.18)
+card	5.86% changed pixels	RGB mean abs. difference (3.53, 3.36, 3.14)
+outside card	9.22% changed pixels	RGB mean abs. difference (3.52, 3.43, 3.2)
+region pixels	chat	8.63% changed pixels	RGB mean abs. difference (4.09, 3.94, 3.66)
+region pixels	chat-surface	8.63% changed pixels	RGB mean abs. difference (4.09, 3.94, 3.66)
+region pixels	composer	6.52% changed pixels	RGB mean abs. difference (3.35, 3.22, 3.03)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.51, 1.59, 1.51)
+
+65 light: egui/wpf-parity/f60551cd/commander/65-commander-filtered-light.png | wpf/parity/commander-final-6c511390/commander/65-light.png
+8 comparable anchors, 0 residual rows
+whole	7.90% changed pixels	RGB mean abs. difference (3.41, 3.32, 3.13)
+card	7.00% changed pixels	RGB mean abs. difference (4.92, 4.76, 4.52)
+outside card	8.04% changed pixels	RGB mean abs. difference (3.17, 3.09, 2.9)
+region pixels	chat	8.61% changed pixels	RGB mean abs. difference (3.95, 3.83, 3.6)
+region pixels	chat-surface	8.61% changed pixels	RGB mean abs. difference (3.95, 3.83, 3.6)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.92, 2.83, 2.69)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.51, 1.59, 1.51)
+
+65@empty light: egui/wpf-parity/f60551cd/commander/65@empty-commander-filtered-light.png | wpf/parity/commander-final-6c511390/commander/65@empty-light.png
+3 comparable anchors, 0 residual rows
+whole	8.83% changed pixels	RGB mean abs. difference (4.13, 4.04, 3.83)
+card	2.92% changed pixels	RGB mean abs. difference (2.09, 2.04, 1.96)
+outside card	9.12% changed pixels	RGB mean abs. difference (4.24, 4.14, 3.92)
+region pixels	chat	9.87% changed pixels	RGB mean abs. difference (4.92, 4.8, 4.54)
+region pixels	chat-surface	9.87% changed pixels	RGB mean abs. difference (4.92, 4.8, 4.54)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.92, 2.83, 2.69)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.48, 1.57, 1.49)
+
+66 light: egui/wpf-parity/f60551cd/commander/66-commander-model-light.png | wpf/parity/commander-final-6c511390/commander/66-light.png
+8 comparable anchors, 0 residual rows
+whole	7.49% changed pixels	RGB mean abs. difference (3.09, 3.01, 2.84)
+card	4.11% changed pixels	RGB mean abs. difference (2.65, 2.57, 2.44)
+outside card	8.04% changed pixels	RGB mean abs. difference (3.17, 3.09, 2.9)
+region pixels	chat	8.06% changed pixels	RGB mean abs. difference (3.52, 3.41, 3.2)
+region pixels	chat-surface	8.06% changed pixels	RGB mean abs. difference (3.52, 3.41, 3.2)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.92, 2.83, 2.69)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.43% changed pixels	RGB mean abs. difference (1.5, 1.58, 1.5)
+
+66@back-hover light: egui/wpf-parity/f60551cd/commander/66@back-hover-commander-model-light.png | wpf/parity/commander-final-6c511390/commander/66@back-hover-light.png
+8 comparable anchors, 0 residual rows
+whole	7.49% changed pixels	RGB mean abs. difference (3.09, 3.01, 2.83)
+card	4.14% changed pixels	RGB mean abs. difference (2.64, 2.56, 2.43)
+outside card	8.04% changed pixels	RGB mean abs. difference (3.16, 3.08, 2.9)
+region pixels	chat	8.06% changed pixels	RGB mean abs. difference (3.52, 3.41, 3.2)
+region pixels	chat-surface	8.06% changed pixels	RGB mean abs. difference (3.52, 3.41, 3.2)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.92, 2.83, 2.69)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.98, 1.98, 1.89)
+region pixels	titlebar	5.39% changed pixels	RGB mean abs. difference (1.45, 1.53, 1.45)
+
+66@disabled light: egui/wpf-parity/f60551cd/commander/66@disabled-commander-model-light.png | wpf/parity/commander-final-6c511390/commander/66@disabled-light.png
+4 comparable anchors, 0 residual rows
+whole	8.61% changed pixels	RGB mean abs. difference (3.98, 3.89, 3.68)
+card	3.44% changed pixels	RGB mean abs. difference (2.48, 2.42, 2.32)
+outside card	8.92% changed pixels	RGB mean abs. difference (4.07, 3.98, 3.76)
+region pixels	chat	9.57% changed pixels	RGB mean abs. difference (4.71, 4.59, 4.34)
+region pixels	chat-surface	9.57% changed pixels	RGB mean abs. difference (4.71, 4.59, 4.34)
+region pixels	composer	4.94% changed pixels	RGB mean abs. difference (2.92, 2.83, 2.69)
+region pixels	sidebar	6.02% changed pixels	RGB mean abs. difference (1.99, 1.98, 1.89)
+region pixels	titlebar	5.42% changed pixels	RGB mean abs. difference (1.5, 1.58, 1.5)

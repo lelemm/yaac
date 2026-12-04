@@ -1,0 +1,62 @@
+commander: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+64 dark: egui/wpf-parity/f60551cd/commander/64-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64-dark.png
+29 comparable anchors, 0 residual rows
+
+64@hover dark: egui/wpf-parity/f60551cd/commander/64@hover-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@hover-dark.png
+29 comparable anchors, 0 residual rows
+
+64@keyboard dark: egui/wpf-parity/f60551cd/commander/64@keyboard-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@keyboard-dark.png
+29 comparable anchors, 0 residual rows
+
+64@min dark: egui/wpf-parity/f60551cd/commander/64@min-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@min-dark.png
+21 comparable anchors, 0 residual rows
+
+64@scrolled dark: egui/wpf-parity/f60551cd/commander/64@scrolled-commander-dark.png | wpf/parity/commander-final-6c511390/commander/64@scrolled-dark.png
+23 comparable anchors, 0 residual rows
+
+65 dark: egui/wpf-parity/f60551cd/commander/65-commander-filtered-dark.png | wpf/parity/commander-final-6c511390/commander/65-dark.png
+8 comparable anchors, 0 residual rows
+
+65@empty dark: egui/wpf-parity/f60551cd/commander/65@empty-commander-filtered-dark.png | wpf/parity/commander-final-6c511390/commander/65@empty-dark.png
+3 comparable anchors, 0 residual rows
+
+66 dark: egui/wpf-parity/f60551cd/commander/66-commander-model-dark.png | wpf/parity/commander-final-6c511390/commander/66-dark.png
+8 comparable anchors, 0 residual rows
+
+66@back-hover dark: egui/wpf-parity/f60551cd/commander/66@back-hover-commander-model-dark.png | wpf/parity/commander-final-6c511390/commander/66@back-hover-dark.png
+8 comparable anchors, 0 residual rows
+
+66@disabled dark: egui/wpf-parity/f60551cd/commander/66@disabled-commander-model-dark.png | wpf/parity/commander-final-6c511390/commander/66@disabled-dark.png
+4 comparable anchors, 0 residual rows
+
+64 light: egui/wpf-parity/f60551cd/commander/64-commander-light.png | wpf/parity/commander-final-6c511390/commander/64-light.png
+29 comparable anchors, 0 residual rows
+
+64@hover light: egui/wpf-parity/f60551cd/commander/64@hover-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@hover-light.png
+29 comparable anchors, 0 residual rows
+
+64@keyboard light: egui/wpf-parity/f60551cd/commander/64@keyboard-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@keyboard-light.png
+29 comparable anchors, 0 residual rows
+
+64@min light: egui/wpf-parity/f60551cd/commander/64@min-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@min-light.png
+21 comparable anchors, 0 residual rows
+
+64@scrolled light: egui/wpf-parity/f60551cd/commander/64@scrolled-commander-light.png | wpf/parity/commander-final-6c511390/commander/64@scrolled-light.png
+23 comparable anchors, 0 residual rows
+
+65 light: egui/wpf-parity/f60551cd/commander/65-commander-filtered-light.png | wpf/parity/commander-final-6c511390/commander/65-light.png
+8 comparable anchors, 0 residual rows
+
+65@empty light: egui/wpf-parity/f60551cd/commander/65@empty-commander-filtered-light.png | wpf/parity/commander-final-6c511390/commander/65@empty-light.png
+3 comparable anchors, 0 residual rows
+
+66 light: egui/wpf-parity/f60551cd/commander/66-commander-model-light.png | wpf/parity/commander-final-6c511390/commander/66-light.png
+8 comparable anchors, 0 residual rows
+
+66@back-hover light: egui/wpf-parity/f60551cd/commander/66@back-hover-commander-model-light.png | wpf/parity/commander-final-6c511390/commander/66@back-hover-light.png
+8 comparable anchors, 0 residual rows
+
+66@disabled light: egui/wpf-parity/f60551cd/commander/66@disabled-commander-model-light.png | wpf/parity/commander-final-6c511390/commander/66@disabled-light.png
+4 comparable anchors, 0 residual rows
