@@ -45,7 +45,28 @@ pub(crate) struct TimelineUi {
     group: Option<ItemId>,
     cursor: Option<(ThreadKey, ItemId)>,
     window: Option<(ThreadKey, tl::Window)>,
-    pub(crate) native_viewport: Option<(f32, f32)>,
+    pub(crate) native: std::cell::RefCell<NativeTimeline>,
+}
+
+/// Native renderer input and the last descriptor, in transcript viewport coordinates.
+#[derive(Debug, Default)]
+pub(crate) struct NativeTimeline {
+    pub thread: Option<ThreadKey>,
+    pub size: Option<(f32, f32)>,
+    pub first: Option<ItemId>,
+    pub last: Option<ItemId>,
+    pub at_start: bool,
+    pub at_end: bool,
+    pub window: tl::Window,
+    pub rail: tl::Rail,
+}
+
+impl NativeTimeline {
+    pub fn select(&mut self, key: &ThreadKey) {
+        if self.thread.as_ref() != Some(key) {
+            *self = Self { thread: Some(key.clone()), ..Self::default() };
+        }
+    }
 }
 
 impl TimelineUi {

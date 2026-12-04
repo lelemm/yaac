@@ -969,35 +969,44 @@ pub(super) fn preview(app: &YaacApp, map: &AttentionMap, markdown: &mut super::m
     conversation(app, map, markdown, key, true)
 }
 
-fn project_timeline(app: &YaacApp, transcript: &yaac_core::transcript::Transcript, blocks: &[activity::Block]) -> Value {
+fn project_timeline(app: &YaacApp, key: &ThreadKey, transcript: &yaac_core::transcript::Transcript, blocks: &[activity::Block]) -> Value {
     use yaac_core::timeline as tl;
 
     let prompts = tl::entries(transcript, blocks);
     let markers = tl::markers(transcript, &prompts, blocks);
-    let bounds = app.ui.timeline.native_viewport;
+    let mut native = app.ui.timeline.native.borrow_mut();
+    native.select(key);
+    let bounds = native.size;
     let height = bounds.filter(|(width, _)| !yaac_core::shell_layout::reflow_chat(*width))
         .map_or(0.0, |(_, height)| height - 2.0 * tl::END_INSET);
-    let layout = tl::marker_layout(&markers, height);
-    let stamps: Vec<_> = markers.iter().map(|marker| marker.at.map(|at| yaac_core::time::message_time(app.now(), at, app.zone))).collect();
-    let entries: Vec<_> = markers.iter().zip(&stamps).map(|(marker, stamp)| {
-        json!({ "id": marker.item, "title": marker.title, "stamp": stamp, "boundary": marker.prompt.is_none() })
+    let ordinal = |item: Option<&ItemId>| markers.iter().find(|marker| Some(marker.item) == item).and_then(|marker| marker.prompt);
+    let view = tl::View {
+        prompts: ordinal(native.first.as_ref()).zip(ordinal(native.last.as_ref()))
+            .filter(|(first, last)| first <= last).map_or(0..0, |(first, last)| first..last + 1),
+        at_start: native.at_start,
+        at_end: native.at_end,
+    };
+    let rail = native.window.describe(&markers, height, &view);
+    let layout = &rail.layout;
+    let stamp = |i: usize| markers[i].at.map(|at| yaac_core::time::message_time(app.now(), at, app.zone));
+    let entries: Vec<_> = markers.iter().map(|marker| {
+        json!({ "id": marker.item, "title": marker.title, "boundary": marker.prompt.is_none() })
     }).collect();
-    let geometry = tl::cells(&layout, height);
-    let cells: Vec<_> = geometry.iter().map(|cell| {
+    let cells: Vec<_> = rail.cells.iter().map(|cell| {
         let mut group = vec![json!({ "type": "header", "label": tl::group_title(&markers[cell.prompts.clone()]) })];
         group.extend(cell.prompts.clone().map(|i| json!({
             "id": format!("timeline.prompt.{}", markers[i].item),
-            "label": markers[i].title, "trailing": stamps[i]
+            "label": markers[i].title, "trailing": stamp(i)
         })));
-        json!({ "first": cell.prompts.start, "end": cell.prompts.end, "top": cell.top, "group": group, "dashFirst": cell.dashes.start, "dashEnd": cell.dashes.end })
+        json!({ "first": cell.prompts.start, "end": cell.prompts.end, "top": cell.top, "height": cell.height, "group": group, "dashFirst": cell.dashes.start, "dashEnd": cell.dashes.end })
     }).collect();
     let dashes: Vec<_> = layout.dashes.iter().map(|dash| {
         let range = dash.first..=dash.last;
         let boundary = range.clone().find(|&i| markers[i].prompt.is_none());
         let has_prompt = range.clone().any(|i| markers[i].prompt.is_some());
-        let more = geometry.iter().find(|cell| cell.prompts.contains(&dash.first))
+        let more = rail.cells.iter().find(|cell| cell.prompts.contains(&dash.first))
             .map_or(dash.last - dash.first, |cell| cell.prompts.len() - 1);
-        let detail = |i: usize| tl::card_detail(stamps[i].as_deref(), more);
+        let detail = |i: usize| tl::card_detail(stamp(i).as_deref(), more);
         json!({
             "first": dash.first, "end": dash.last + 1, "y": dash.y, "prompt": has_prompt,
             "boundaries": range.filter(|&i| markers[i].prompt.is_none()).collect::<Vec<_>>(),
@@ -1008,10 +1017,19 @@ fn project_timeline(app: &YaacApp, transcript: &yaac_core::transcript::Transcrip
     let hover = app.ui.timeline.force_hover.and_then(|index| {
         let dash = layout.dashes.get(index)?;
         Some(json!({ "index": index,
-            "detail": tl::card_detail(stamps[dash.first].as_deref(), dash.last - dash.first) }))
+            "detail": tl::card_detail(stamp(dash.first).as_deref(), dash.last - dash.first) }))
     });
-    json!({ "label": tl::LABEL, "bounds": bounds, "entries": entries, "cells": cells, "dashes": dashes,
-        "cursor": app.ui.timeline.force_cursor, "group": app.ui.timeline.force_group, "hover": hover })
+    let rect = |r: tl::Rect| [r.x, r.y, r.width, r.height];
+    let page = |page: &tl::Page| json!({ "bounds": rect(page.bounds), "label": page.label });
+    let scrollbar = rail.scrollbar.map(|bar| json!({ "label": tl::SCROLL_LABEL, "track": rect(bar.track),
+        "thumb": rect(bar.thumb), "activeThumb": rect(bar.active_thumb) }));
+    let projected = json!({ "label": tl::LABEL, "more": tl::MORE, "bounds": bounds,
+        "entries": entries, "cells": cells, "dashes": dashes, "markWidth": rail.marks.width,
+        "start": rail.window.start, "end": rail.window.end,
+        "earlier": rail.earlier.as_ref().map(page), "later": rail.later.as_ref().map(page), "scrollbar": scrollbar,
+        "cursor": app.ui.timeline.force_cursor, "group": app.ui.timeline.force_group, "hover": hover });
+    native.rail = rail;
+    projected
 }
 
 fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdown_view::MarkdownView, key: &ThreadKey, preview: bool) -> Value {
@@ -1025,7 +1043,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
         let blocks = activity::blocks(state, map, key, expansion);
         let blocks = turns::collapse(t, key, &blocks, &app.ui.worked, expansion, work_focus(app, key));
         let blocks = yaac_core::copies::with_copies(state, key, blocks);
-        let timeline = (!preview).then(|| project_timeline(app, t, &blocks));
+        let timeline = (!preview).then(|| project_timeline(app, key, t, &blocks));
         let mut open_runs = activity::open_runs(state, map, key, expansion);
         let mut projection = Projection {
             app, map, key, transcript: t, markdown, rows: Vec::new(), hidden_runs: Vec::new(),
@@ -1170,11 +1188,45 @@ pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), St
     {
         return Ok(());
     }
-    if name == "transcript.timelineViewport" {
-        if let (Some(width), Some(height)) = (p["width"].as_f64(), p["height"].as_f64())
-            && (0.0..100_000.0).contains(&width) && (0.0..100_000.0).contains(&height)
-        {
-            app.ui.timeline.native_viewport = Some((width as f32, height as f32));
+    if matches!(name, "transcript.timelineViewport" | "transcript.timelineRail") {
+        let mut native = app.ui.timeline.native.borrow_mut();
+        native.select(&k);
+        if name == "transcript.timelineViewport" {
+            if let (Some(width), Some(height)) = (p["width"].as_f64(), p["height"].as_f64())
+                && (0.0..100_000.0).contains(&width) && (0.0..100_000.0).contains(&height)
+            {
+                native.size = Some((width as f32, height as f32));
+                native.first = p["first"].as_str().map(ItemId::from);
+                native.last = p["last"].as_str().map(ItemId::from);
+                native.at_start = p["atStart"].as_bool().unwrap_or(false);
+                native.at_end = p["atEnd"].as_bool().unwrap_or(false);
+            }
+        } else {
+            let crate::timeline::NativeTimeline { window, rail, .. } = &mut *native;
+            match string(p, "id") {
+                "follow" => { window.follow(); }
+                "earlier" | "later" => {
+                    let page = if p["id"] == "earlier" { &rail.earlier } else { &rail.later };
+                    if let Some(page) = page { window.browse(page.start); }
+                }
+                "wheel" => {
+                    if let Some(points) = p["value"].as_f64().filter(|p| p.abs() < 100_000.0) {
+                        window.wheel(rail, points as f32);
+                    }
+                }
+                "drag" => {
+                    if let Some((bar, top)) = rail.scrollbar.zip(p["value"].as_f64()).filter(|(_, top)| top.abs() < 100_000.0) {
+                        let start = bar.start_at(top as f32);
+                        if start != rail.window.start { window.browse(start); }
+                    }
+                }
+                "reveal" => {
+                    if let Some(marker) = p["value"].as_u64().and_then(|value| usize::try_from(value).ok()) {
+                        window.reveal(rail, marker.min(u32::MAX as usize));
+                    }
+                }
+                _ => {}
+            }
         }
         return Ok(());
     }
@@ -1476,6 +1528,10 @@ pub(super) fn diff(old: &Value, new: &mut Value) {
     }
     if old["timeline"] == new["timeline"] {
         new.as_object_mut().expect("transcript view").remove("timeline");
+    } else if old["timeline"]["entries"] == new["timeline"]["entries"]
+        && let Some(timeline) = new["timeline"].as_object_mut()
+    {
+        timeline.remove("entries");
     }
     if old["prompts"] == new["prompts"] {
         new.as_object_mut().expect("transcript view").remove("prompts");
@@ -1503,6 +1559,33 @@ pub(super) fn diff(old: &Value, new: &mut Value) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn native_rail_pages_without_leaving_the_transcript_and_navigation_resumes_following() {
+        let ctx = egui::Context::default();
+        let mut app = crate::app::tests::demo_app(&ctx);
+        crate::screenshot::setup(&mut app, "timeline-bottom");
+        app.pump_demo();
+        let map = AttentionMap::compute(&app.client.state);
+        let mut markdown = super::super::markdown_view::MarkdownView::default();
+        let describe = |app: &YaacApp, markdown: &mut _| view(app, &map, markdown)["timeline"].clone();
+        let viewport = json!({ "width": 1000, "height": 544, "first": "pl188-u", "last": "pl191-u", "atEnd": true });
+        let rail_input = |app: &mut YaacApp, id: &str| command(app, "transcript.timelineRail", &json!({ "id": id })).unwrap();
+        command(&mut app, "transcript.timelineViewport", &viewport).unwrap();
+        let bottom = describe(&app, &mut markdown);
+        assert!(bottom["earlier"]["label"].as_str().unwrap().ends_with(" earlier prompts"));
+        assert!(bottom["later"].is_null());
+        rail_input(&mut app, "earlier");
+        let browsed = describe(&app, &mut markdown);
+        assert!(browsed["start"].as_u64().unwrap() < bottom["start"].as_u64().unwrap());
+        assert!(!browsed["later"].is_null());
+        let remeasured = json!({ "width": 980, "height": 544, "first": "pl185-u", "last": "pl190-u" });
+        command(&mut app, "transcript.timelineViewport", &remeasured).unwrap();
+        assert_eq!(describe(&app, &mut markdown)["start"], browsed["start"]);
+        rail_input(&mut app, "follow");
+        assert!(describe(&app, &mut markdown)["start"].as_u64().unwrap() > browsed["start"].as_u64().unwrap());
+        assert!(app.ui.timeline.go_to.is_none(), "the rail did not move the transcript");
+    }
 
     #[test]
     fn artifact_cards_route_to_the_original_worker_from_each_ancestor() {

@@ -27,6 +27,32 @@
         </Setter.Value>
       </Setter>
     </Style>
+    <Style x:Key="TimelinePage" TargetType="Button">
+      <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+      <Setter Property="FontSize" Value="{DynamicResource Design.type.ui.size}" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="Focus" Background="Transparent"
+                    CornerRadius="{DynamicResource Design.radius.control.corners}"
+                    BorderThickness="{DynamicResource Design.line.focus.thickness}">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <Trigger Property="IsKeyboardFocused" Value="True">
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+                <Setter TargetName="Focus" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
     <Style x:Key="LatestPill" TargetType="Button" BasedOn="{StaticResource YaacButtonBase}">
       <Setter Property="Background" Value="{DynamicResource YaacRaised}" />
       <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
@@ -116,6 +142,8 @@
     </Grid>
     <Canvas x:Name="TimelineHost" Panel.ZIndex="1">
       <local:TimelineRail x:Name="Timeline" ClipToBounds="True" PreviewKeyDown="TimelineKey"
+              PreviewMouseWheel="TimelineWheel" MouseMove="TimelineDrag"
+              MouseLeftButtonUp="TimelineDragEnd" LostMouseCapture="TimelineLostCapture"
               MouseLeave="TimelineMouseLeave" GotKeyboardFocus="TimelineFocusChanged"
               LostKeyboardFocus="TimelineFocusChanged" AutomationProperties.AutomationId="timeline" />
     </Canvas>

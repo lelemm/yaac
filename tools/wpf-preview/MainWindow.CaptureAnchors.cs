@@ -272,6 +272,8 @@ public partial class MainWindow
             Record("transcript.jump", BoundsIn(TranscriptPane.Latest, root), true, text);
         }
         if (TranscriptPane.Timeline.Children.Count > 0) Surface("timeline", TranscriptPane.Timeline);
+        if (TranscriptPane.TimelineScrollbarCapture is { } railBar && IsIncludedInCapture(railBar.Track, root))
+            Record("timeline.scrollbar", BoundsIn(railBar.Thumb, root), true, hitBounds: BoundsIn(railBar.Track, root));
         foreach (var element in CaptureControls(TranscriptPane))
         {
             if (element is Views.TranscriptRowView { RequestCardForCapture: { } request }
@@ -304,7 +306,7 @@ public partial class MainWindow
                 foreach (var line in body.Children.OfType<TextBlock>()) text.Union(TextBounds(line, root));
                 Record(id, BoundsIn(element, root), text: text);
             }
-            else if (id.StartsWith("timeline.", StringComparison.Ordinal) || id.StartsWith("transcript.compaction.", StringComparison.Ordinal))
+            else if (id != "timeline.scrollbar" && (id.StartsWith("timeline.", StringComparison.Ordinal) || id.StartsWith("transcript.compaction.", StringComparison.Ordinal)))
                 Surface(id, element, element is Button, (element as Views.TranscriptRowView)?.CompactionCaptionForCapture);
             if (id.StartsWith("transcript.card.", StringComparison.Ordinal) && IsIncludedInCapture(element, root))
             {
