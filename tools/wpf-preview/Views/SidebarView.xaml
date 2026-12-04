@@ -125,7 +125,10 @@
           <ColumnDefinition Width="Auto" />
           <ColumnDefinition Width="Auto" />
         </Grid.ColumnDefinitions>
-        <DockPanel x:Name="StaticHeading" LastChildFill="True" Margin="{DynamicResource Design.row.padX.left}">
+        <Border x:Name="HeadingFace" Grid.ColumnSpan="3" IsHitTestVisible="False"
+                CornerRadius="{DynamicResource Design.radius.control.corners}" />
+        <DockPanel x:Name="StaticHeading" LastChildFill="True" Background="Transparent"
+                   Margin="{DynamicResource Design.row.padX.left}">
           <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
                      Style="{StaticResource SidebarOptionalLabel}" />
           <TextBlock x:Name="HeaderTitle" Text="{Binding State.Title}" FontSize="{DynamicResource Design.type.caption.size}"
@@ -133,11 +136,30 @@
         </DockPanel>
         <Button x:Name="Toggle" Grid.Column="0" Background="Transparent" BorderBrush="Transparent"
                 Padding="0" HorizontalContentAlignment="Stretch"
+                Height="{DynamicResource Design.row.one}"
                 Style="{StaticResource SidebarSmallButton}" Click="OnHeaderToggle"
                 IsEnabled="{Binding State.Toggle.Enabled}" ToolTip="{Binding State.Toggle.ToolTip}"
                 AutomationProperties.Name="{Binding State.Toggle.Label}"
                 AutomationProperties.AutomationId="{Binding HeaderControlId, StringFormat={}{0}.toggle}"
                 Visibility="Collapsed">
+          <Button.Template>
+            <ControlTemplate TargetType="Button">
+              <Grid Background="Transparent">
+                <ContentPresenter HorizontalAlignment="Stretch" VerticalAlignment="Center" />
+                <Border x:Name="ToggleRing" IsHitTestVisible="False"
+                        BorderThickness="{DynamicResource Design.line.focus.thickness}"
+                        CornerRadius="{DynamicResource Design.radius.control.corners}" />
+              </Grid>
+              <ControlTemplate.Triggers>
+                <Trigger Property="IsKeyboardFocused" Value="True">
+                  <Setter TargetName="ToggleRing" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+                </Trigger>
+                <DataTrigger Binding="{Binding State.CaptureHeadingFocus}" Value="True">
+                  <Setter TargetName="ToggleRing" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+                </DataTrigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Button.Template>
           <DockPanel Margin="{DynamicResource Design.row.padX.left}">
             <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
                        Style="{StaticResource SidebarOptionalLabel}" />
@@ -263,7 +285,6 @@
         </DataTrigger>
         <DataTrigger Binding="{Binding State.HasSessions}" Value="True">
           <Setter TargetName="Toggle" Property="Margin" Value="{DynamicResource Design.space.xs.right}" />
-          <Setter TargetName="Toggle" Property="Height" Value="{DynamicResource Design.row.one}" />
         </DataTrigger>
         <MultiDataTrigger>
           <MultiDataTrigger.Conditions>
@@ -275,12 +296,25 @@
         <Trigger SourceName="Header" Property="IsMouseOver" Value="True">
           <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
         </Trigger>
+        <Trigger SourceName="Toggle" Property="IsMouseOver" Value="True">
+          <Setter TargetName="HeadingFace" Property="Background" Value="{DynamicResource YaacHover}" />
+        </Trigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasHeaderMore}" Value="True" />
+            <Condition Binding="{Binding IsMouseOver, ElementName=StaticHeading}" Value="True" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeadingFace" Property="Background" Value="{DynamicResource YaacHover}" />
+        </MultiDataTrigger>
+        <Trigger SourceName="Toggle" Property="IsPressed" Value="True">
+          <Setter TargetName="HeadingFace" Property="Background" Value="{DynamicResource YaacPressed}" />
+        </Trigger>
         <Trigger SourceName="Header" Property="IsKeyboardFocusWithin" Value="True">
           <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
         </Trigger>
         <DataTrigger Binding="{Binding State.CaptureHeadingHover}" Value="True">
           <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
-          <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacHover}" />
+          <Setter TargetName="HeadingFace" Property="Background" Value="{DynamicResource YaacHover}" />
         </DataTrigger>
         <DataTrigger Binding="{Binding State.CaptureHeadingFocus}" Value="True">
           <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
@@ -289,7 +323,7 @@
           <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
         </DataTrigger>
         <DataTrigger Binding="{Binding IsMenuOpen}" Value="True">
-          <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacHover}" />
+          <Setter TargetName="HeadingFace" Property="Background" Value="{DynamicResource YaacHover}" />
           <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
           <Setter TargetName="HeaderMore" Property="Foreground" Value="{DynamicResource YaacText}" />
         </DataTrigger>
@@ -310,7 +344,7 @@
           <Setter TargetName="HeaderContext" Property="Visibility" Value="Collapsed" />
         </MultiDataTrigger>
         <DataTrigger Binding="{Binding IsDropTarget}" Value="True">
-          <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacSelected}" />
+          <Setter TargetName="HeadingFace" Property="Background" Value="{DynamicResource YaacSelected}" />
         </DataTrigger>
       </DataTemplate.Triggers>
     </DataTemplate>
