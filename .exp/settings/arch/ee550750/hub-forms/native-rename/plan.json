@@ -1,0 +1,11 @@
+{
+  "focusId": "settings.row.hub.workstation.example.test:9876.action.rename",
+  "watchIds": ["settings.flow.renameHub.field.label", "settings.flow.renameHub.action.submit", "settings.flow.renameHub.action.cancel"],
+  "steps": [
+    {"key":"Enter","focused":"settings.flow.renameHub.field.label"},
+    {"key":"Tab","focused":"settings.flow.renameHub.action.submit"},
+    {"key":"Tab","focused":"settings.flow.renameHub.action.cancel"},
+    {"key":"Shift+Tab","focused":"settings.flow.renameHub.action.submit"},
+    {"key":"Escape","focused":"settings.row.hub.workstation.example.test:9876.action.rename","absent":["settings.flow.renameHub.field.label"]}
+  ]
+}

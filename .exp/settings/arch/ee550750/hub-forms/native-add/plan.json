@@ -1,0 +1,10 @@
+{
+  "focusId": "settings.section.savedHubs.action.add",
+  "watchIds": ["settings.flow.addHub.field.address", "settings.flow.addHub.field.label", "settings.flow.addHub.action.submit"],
+  "steps": [
+    {"key":"Enter","focused":"settings.flow.addHub.field.address"},
+    {"key":"Tab","focused":"settings.flow.addHub.field.label"},
+    {"key":"Shift+Tab","focused":"settings.flow.addHub.field.address"},
+    {"key":"Escape","focused":"settings.section.savedHubs.action.add","absent":["settings.flow.addHub.field.address"]}
+  ]
+}

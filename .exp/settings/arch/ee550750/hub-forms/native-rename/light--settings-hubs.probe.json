@@ -1,0 +1,139 @@
+{
+    "pid":  10936,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x16600d6",
+                       "focusedId":  "settings.row.hub.workstation.example.test:9876.action.rename",
+                       "focusedName":  "Rename…",
+                       "elements":  {
+                                        "settings.flow.renameHub.field.label":  null,
+                                        "settings.flow.renameHub.action.submit":  null,
+                                        "settings.flow.renameHub.action.cancel":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x16600d6",
+                       "focusedId":  "settings.flow.renameHub.field.label",
+                       "focusedName":  "Label",
+                       "elements":  {
+                                        "settings.flow.renameHub.field.label":  {
+                                                                                    "name":  "Label",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.renameHub.action.submit":  {
+                                                                                      "name":  "Save",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "settings.flow.renameHub.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.flow.renameHub.field.label"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x16600d6",
+                       "focusedId":  "settings.flow.renameHub.action.submit",
+                       "focusedName":  "Save",
+                       "elements":  {
+                                        "settings.flow.renameHub.field.label":  {
+                                                                                    "name":  "Label",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.renameHub.action.submit":  {
+                                                                                      "name":  "Save",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "settings.flow.renameHub.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.renameHub.action.submit"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x16600d6",
+                       "focusedId":  "settings.flow.renameHub.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.flow.renameHub.field.label":  {
+                                                                                    "name":  "Label",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.renameHub.action.submit":  {
+                                                                                      "name":  "Save",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "settings.flow.renameHub.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.renameHub.action.cancel"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x16600d6",
+                       "focusedId":  "settings.flow.renameHub.action.submit",
+                       "focusedName":  "Save",
+                       "elements":  {
+                                        "settings.flow.renameHub.field.label":  {
+                                                                                    "name":  "Label",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.renameHub.action.submit":  {
+                                                                                      "name":  "Save",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "settings.flow.renameHub.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.renameHub.action.submit"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x16600d6",
+                       "focusedId":  "settings.row.hub.workstation.example.test:9876.action.rename",
+                       "focusedName":  "Rename…",
+                       "elements":  {
+                                        "settings.flow.renameHub.field.label":  null,
+                                        "settings.flow.renameHub.action.submit":  null,
+                                        "settings.flow.renameHub.action.cancel":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.hub.workstation.example.test:9876.action.rename",
+                                        "absent":  [
+                                                       "settings.flow.renameHub.field.label"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x16600d6",
+    "title":  "YAAC · WPF demo"
+}

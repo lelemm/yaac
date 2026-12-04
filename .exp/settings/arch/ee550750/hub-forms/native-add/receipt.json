@@ -1,0 +1,24 @@
+{
+    "job":  "700a4fd1eb5b45f193bdb521be955cbc",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "settings-hubs",
+                         "passed":  true,
+                         "controllerToRendererBytes":  165009,
+                         "rendererToControllerBytes":  1046,
+                         "seconds":  13.336
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "settings-hubs",
+                         "passed":  true,
+                         "controllerToRendererBytes":  154935,
+                         "rendererToControllerBytes":  1046,
+                         "seconds":  9.666
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  25.756
+}

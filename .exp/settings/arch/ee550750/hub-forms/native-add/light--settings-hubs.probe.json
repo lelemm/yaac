@@ -1,0 +1,114 @@
+{
+    "pid":  2196,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x10701ba",
+                       "focusedId":  "settings.section.savedHubs.action.add",
+                       "focusedName":  "Add a hub",
+                       "elements":  {
+                                        "settings.flow.addHub.field.address":  null,
+                                        "settings.flow.addHub.field.label":  null,
+                                        "settings.flow.addHub.action.submit":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x10701ba",
+                       "focusedId":  "settings.flow.addHub.field.address",
+                       "focusedName":  "Tailscale name or address",
+                       "elements":  {
+                                        "settings.flow.addHub.field.address":  {
+                                                                                   "name":  "Tailscale name or address",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.addHub.field.label":  {
+                                                                                 "name":  "Label (optional)",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.flow.addHub.action.submit":  {
+                                                                                   "name":  "Add hub",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.flow.addHub.field.address"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x10701ba",
+                       "focusedId":  "settings.flow.addHub.field.label",
+                       "focusedName":  "Label (optional)",
+                       "elements":  {
+                                        "settings.flow.addHub.field.address":  {
+                                                                                   "name":  "Tailscale name or address",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.addHub.field.label":  {
+                                                                                 "name":  "Label (optional)",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.flow.addHub.action.submit":  {
+                                                                                   "name":  "Add hub",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.addHub.field.label"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x10701ba",
+                       "focusedId":  "settings.flow.addHub.field.address",
+                       "focusedName":  "Tailscale name or address",
+                       "elements":  {
+                                        "settings.flow.addHub.field.address":  {
+                                                                                   "name":  "Tailscale name or address",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.addHub.field.label":  {
+                                                                                 "name":  "Label (optional)",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.flow.addHub.action.submit":  {
+                                                                                   "name":  "Add hub",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.addHub.field.address"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x10701ba",
+                       "focusedId":  "settings.section.savedHubs.action.add",
+                       "focusedName":  "Add a hub",
+                       "elements":  {
+                                        "settings.flow.addHub.field.address":  null,
+                                        "settings.flow.addHub.field.label":  null,
+                                        "settings.flow.addHub.action.submit":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.section.savedHubs.action.add",
+                                        "absent":  [
+                                                       "settings.flow.addHub.field.address"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x10701ba",
+    "title":  "YAAC · WPF demo"
+}
