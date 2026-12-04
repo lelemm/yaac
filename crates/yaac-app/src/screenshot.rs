@@ -34,10 +34,13 @@ const OPT_IN_SCREENS: &[(&str, &str)] = &[
     ("d-inbox-edit-proof", "integrator-edit-proof"),
 ];
 
+pub(crate) const COMPOSER_ACTION_PROOF: &str = "narrow-720x600-composer-proof";
+
 /// The screens, by brief number and file name.
 pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("narrow-720x1280-chat", "conversation-tall"),
     ("narrow-720x600-chat", "conversation"),
+    ("narrow-720x600-composer-proof", "composer-actions-proof"),
     ("narrow-864x600-files", "files-tab"),
     ("narrow-959x600-browser", "browser-tab"),
     ("narrow-960x600-browser", "browser-split"),
@@ -1076,6 +1079,15 @@ pub(crate) fn scene_theme(id: &str, default: ThemeChoice) -> ThemeChoice {
 }
 
 pub(crate) fn setup(app: &mut YaacApp, id: &str) {
+    if id == COMPOSER_ACTION_PROOF {
+        setup(app, "narrow-720x600-chat");
+        app.ui.chat_width = yaac_core::shell_layout::ChatWidth::Points(yaac_core::design::shell::COLUMN_MIN);
+        if let Some(key) = app.client.state.selected_thread().cloned() {
+            app.client.state.drafts.entry(key).or_default().text = "Synthetic draft for composer actions.".into();
+        }
+        return;
+    }
+
     if matches!(id, "36@usage-actions" | "112@usage-actions") {
         let (base, _) = id.split_once('@').expect("footer action fixture");
         setup(app, base);

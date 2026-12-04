@@ -272,6 +272,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
         app.ui.theme = crate::screenshot::scene_theme(scene, app.ui.theme);
         app.ui.layout_size = Some(crate::screenshot::scene_size(scene).unwrap_or([1280.0, 800.0]).into());
     }
+    let composer_proof = app.demo.is_some() && scene == Some(crate::screenshot::COMPOSER_ACTION_PROOF);
     let mut pane_focus = std::collections::HashMap::new();
     app.display.first_frame();
     app.images.use_wpf();
@@ -524,6 +525,14 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             Ok(Input::Command(frame)) => {
                 let command = string(&frame, "command");
                 let payload = &frame["payload"];
+                // The fixed composer probe admits only window measurements and four inert
+                // composer commands. Everything else stops here, before ordinary dispatch.
+                if composer_proof && !matches!(command, "shell.windowGeometry" | "shell.viewport" | "shell.systemTheme") {
+                    if let Err(message) = composer::record_proof_command(&mut app, command, payload) {
+                        return Err(io::Error::other(message));
+                    }
+                    continue;
+                }
                 if command == "commander.pick" && let Some(request) = payload["request"].as_u64() {
                     let action = navigation::command(&mut app, &ctx, command, payload).map_err(io::Error::other)?;
                     commander_reply = Some(json!({ "request": request, "action": action }));

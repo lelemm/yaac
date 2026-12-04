@@ -270,11 +270,10 @@
                            FontSize="{Binding FontSize, ElementName=Editor}"
                            IsHitTestVisible="False" TextTrimming="CharacterEllipsis" />
               </Grid>
-              <DockPanel Grid.Row="1" Margin="{DynamicResource Design.space.s.top}"
-                         MinHeight="{DynamicResource Design.control.height}">
-                <!-- Start at the right edge, in composer action order and native Tab order. -->
-                <views:RightAlignedWrapPanel x:Name="EditorActions" DockPanel.Dock="Right" VerticalAlignment="Center"
-                                             Gap="{DynamicResource Design.space.xs}" KeyboardNavigation.TabNavigation="Local">
+              <!-- Start at the right edge, in composer action order and native Tab order. -->
+              <views:RightAlignedWrapPanel x:Name="EditorActions" Grid.Row="1" Margin="{DynamicResource Design.space.s.top}"
+                                           MinHeight="{DynamicResource Design.control.height}"
+                                           Gap="{DynamicResource Design.space.xs}" KeyboardNavigation.TabNavigation="Local">
                   <Button x:Name="StopButton" Style="{StaticResource ComposerEditorButton}" Click="StopClicked" TabIndex="0"
                           AutomationProperties.AutomationId="composer.action.stop" />
                   <Button x:Name="SendNowButton" Style="{StaticResource ComposerEditorButton}" Click="SendNowClicked" TabIndex="1"
@@ -293,11 +292,10 @@
                   <Button x:Name="AttachButton" Style="{StaticResource ComposerIconButton}" Click="AttachClicked"
                           ContentTemplate="{StaticResource ComposerAttachIcon}" TabIndex="6"
                           AutomationProperties.AutomationId="composer.attach.pick" />
-                </views:RightAlignedWrapPanel>
-                <TextBlock x:Name="Hint" Style="{StaticResource ComposerQuietText}"
-                           FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"
-                           TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" />
-              </DockPanel>
+                  <TextBlock x:Name="Hint" Style="{StaticResource ComposerQuietText}"
+                             FontSize="{DynamicResource Design.type.caption.size}" VerticalAlignment="Center"
+                             TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" ClipToBounds="True" />
+              </views:RightAlignedWrapPanel>
             </Grid>
             <TextBlock x:Name="VoiceStatus" Style="{StaticResource ComposerQuietText}" Margin="0,3,0,0"
                        FontStyle="Italic" TextWrapping="Wrap" Visibility="Collapsed" />

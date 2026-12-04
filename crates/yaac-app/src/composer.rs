@@ -867,15 +867,9 @@ pub(crate) fn bottom(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMap, k
                 // The hint: the queue's, an edit's, `!` mode's, or why sending waits.
                 let hint = if editing {
                     Some("Editing a queued message".to_owned())
-                } else if let Some(h) = &dimmed_hint {
-                    Some(h.clone())
-                } else if let Some(sh) = &shell {
-                    Some(sh.hint.clone())
-                } else if let Some(why) = blocked.clone().filter(|_| !chip_views.is_empty()) {
-                    Some(why)
                 } else {
-                    // While a turn runs, what Queue does.
-                    running.then(|| "Delivered when the running turn ends".to_owned())
+                    let contextual = dimmed_hint.as_deref().or(shell.as_ref().map(|mode| mode.hint.as_str()));
+                    yaac_core::header::message_composer_hint(contextual, blocked.as_deref(), !chip_views.is_empty(), running).map(str::to_owned)
                 };
                 let mut buttons = |ui: &mut egui::Ui, submit: &mut Submit| {
                     ui.spacing_mut().item_spacing.x = space::XS;
@@ -928,7 +922,7 @@ pub(crate) fn bottom(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMap, k
                                 *submit = Submit::SendNow;
                             }
                         }
-                        let tip = "Delivered when the running turn ends";
+                        let tip = yaac_core::header::QUEUE_DELIVERY_HINT;
                         let r = composer_action(ui, &p, "action.queue", true, "Queue", Some(queue_key), has && blocked.is_none());
                         let r = match blocked.as_deref() {
                             Some(why) if has => r.on_hover_text(why),

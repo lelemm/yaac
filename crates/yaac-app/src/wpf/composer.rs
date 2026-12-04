@@ -426,10 +426,13 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                     } else {
                         &placeholder
                     });
+                    let pending = sending.then_some("The message before is still on its way.");
                     v["hint"] = json!(if editing {
                         Some("Editing a queued message")
                     } else {
-                        dimmed_hint.as_deref().or(blocked.as_deref())
+                        header::message_composer_hint(
+                            dimmed_hint.as_deref(), pending.or(blocked.as_deref()), !chip_views.is_empty(), running,
+                        )
                     });
                     v["send"] = action("send", label, allowed);
                     v["sendNow"] = json!(
@@ -680,6 +683,18 @@ fn follow_caret(app: &mut YaacApp, draft: &DraftRef, p: &Value) {
 }
 
 pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), String> {
+    dispatch_action(app, name, p, false)
+}
+
+pub(super) fn record_proof_command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), String> {
+    match (name, string(p, "id")) {
+        ("composer.send" | "composer.sendNow" | "composer.stop", "")
+        | ("composer.action", "attach") => dispatch_action(app, name, p, true),
+        _ => Ok(()),
+    }
+}
+
+fn dispatch_action(app: &mut YaacApp, name: &str, p: &Value, proof: bool) -> Result<(), String> {
     let Some(draft) = app
         .open_composer()
         .or_else(|| selected_thread(app).cloned().map(DraftRef::Thread))
@@ -997,7 +1012,18 @@ pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), St
         _ => return Err(format!("Unknown composer command {name}")),
     };
     if let Some(action) = action {
-        app.apply(vec![action]);
+        if proof {
+            let event = match action {
+                Action::Send(_) => "queue",
+                Action::SendNow(_) => "send-now",
+                Action::Stop(_) => "stop",
+                Action::AttachPick(_) => "attach",
+                _ => return Err("Unexpected composer action in proof".into()),
+            };
+            eprintln!("YAAC composer proof accepted {event}");
+        } else {
+            app.apply(vec![action]);
+        }
     }
     Ok(())
 }
