@@ -120,6 +120,37 @@ five times each with no reads. Inclusive row totals were 5.25 ms for the user bu
 The panel scope was 145.52 ms with the same 17 realized rows. This is a separate
 same-process measurement with more history present, as described above.
 
+## Profile on the newer combined base
+
+The older transcript used an Auto scrollbar in an Auto-width column. WPF's
+ScrollViewer first measures with the Auto scrollbar collapsed. It invalidates
+and measures the template again if the content overflows. The horizontal
+scrollbar is disabled here. On the newer combined base `6ca6cd86`, the transcript
+already reserves its scrollbar column. The chat uses a star-height row and an
+explicit reading-column width. [WPF ScrollViewer layout source](https://github.com/dotnet/wpf/blob/v10.0.0/src/Microsoft.DotNet.Wpf/src/PresentationFramework/System/Windows/Controls/ScrollViewer.cs#L1053-L1166)
+
+Both cold samples on the earlier base measured all four representative rows three
+times each. The valid newer-combined cold profile measured each once. The latter
+asserted that the observed row measure widths were positive and finite, remained
+within 0.001 DIP for each row, and paired with unconstrained height for natural
+wrapping. It reflected one page and 85,304 bytes in WPF and realized 17 rows.
+The WPF marker measured 290.49 ms wall, 250.00 ms UI CPU and 154.21 ms panel
+measure. The paired Arch egui marker measured 33.54 ms wall. The combined base
+contains several other rendering changes, so this sample does not isolate the
+change in total latency to the reserved column.
+
+| Newer combined representative row | Requests / actual overrides / unique rows | Row ms | Text ms | Editor setup ms |
+| --- | ---: | ---: | ---: | ---: |
+| User bubble, RichTextBox | 1 / 1 / 1 | 8.46 | 8.24 | 0.71 |
+| Collapsed Worked | 1 / 1 / 1 | 0.59 | 0 | 0 |
+| Markdown reply | 1 / 1 / 1 | 1.90 | 1.77 | 0.68 |
+| Fenced code reply | 1 / 1 / 1 | 7.47 | 7.34 | 0.68 |
+
+The second old-base representative warm run and the second newer-base detailed
+profile exited 1 in the Windows fixture before producing a timing record.
+The approved worker retained only the exit status. These runs contribute no
+Windows measurements.
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,
