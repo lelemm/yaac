@@ -25,7 +25,7 @@
     </ControlTemplate>
   </Window.Template>
   <Window.Resources>
-    <Style x:Key="CaptionButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
+    <Style x:Key="CaptionButton" TargetType="Button" BasedOn="{StaticResource YaacHeaderAction}">
       <Setter Property="Width" Value="{DynamicResource Design.row.iconHit}" />
       <Setter Property="Height" Value="{DynamicResource Design.row.iconHit}" />
       <Setter Property="Padding" Value="0" />
@@ -169,14 +169,14 @@
               <TextBlock x:Name="RailWordmark" Text="Y" HorizontalAlignment="Center" VerticalAlignment="Center"
                          FontWeight="Bold" FontSize="{DynamicResource Design.type.section.size}" />
             </Grid>
-            <Button x:Name="RailExpand" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.sidebar-off}" Click="SidebarClicked"
+            <Button x:Name="RailExpand" AutomationProperties.AutomationId="sidebar.rail.expand" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.sidebar-off}" Click="SidebarClicked"
                     AutomationProperties.Name="Expand sidebar" ToolTip="Expand the sidebar (Ctrl+B)" />
-            <Button x:Name="RailSearch" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.search}" Click="RailSearchClicked"
+            <Button x:Name="RailSearch" AutomationProperties.AutomationId="sidebar.rail.search" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.search}" Click="RailSearchClicked"
                     Visibility="Collapsed" AutomationProperties.Name="Search threads" ToolTip="Search threads (Ctrl+K)" />
-            <Button x:Name="RailNew" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.add}" Click="RailNewClicked"
+            <Button x:Name="RailNew" AutomationProperties.AutomationId="sidebar.rail.new" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.add}" Click="RailNewClicked"
                     AutomationProperties.Name="New thread" ToolTip="New thread (Ctrl+N)" />
-            <Button x:Name="RailBack" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.back}" Click="BackClicked" AutomationProperties.Name="Back" />
-            <Button x:Name="RailForward" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.forward}" Click="ForwardClicked" AutomationProperties.Name="Forward" />
+            <Button x:Name="RailBack" AutomationProperties.AutomationId="sidebar.rail.back" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.back}" Click="BackClicked" AutomationProperties.Name="Back" />
+            <Button x:Name="RailForward" AutomationProperties.AutomationId="sidebar.rail.forward" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.forward}" Click="ForwardClicked" AutomationProperties.Name="Forward" />
             <Button x:Name="RailAgents" AutomationProperties.AutomationId="agents.compact.strip" Style="{StaticResource CaptionButton}" Visibility="Collapsed"
                     ContentTemplate="{StaticResource CompactAgentsContent}" Click="CompactAgentsClicked"
                     PreviewKeyDown="CompactAgentsKeyDown" />
@@ -370,7 +370,7 @@
       <Button x:Name="CaptionAgents" AutomationProperties.AutomationId="agents.compact" Style="{StaticResource CaptionButton}" Visibility="Collapsed"
               ContentTemplate="{StaticResource CompactAgentsContent}" Click="CompactAgentsClicked"
               PreviewKeyDown="CompactAgentsKeyDown" />
-      <Button x:Name="CaptionAddPane" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.add}"
+      <Button x:Name="CaptionAddPane" AutomationProperties.AutomationId="titlebar.add-pane" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.add}"
               Click="CaptionAddClicked" AutomationProperties.Name="Add pane" ToolTip="Add pane" />
       <Button x:Name="MinimizeButton" Style="{StaticResource CaptionButton}" Content="{DynamicResource Design.icons.minimize}" Click="MinimizeClicked"
               AutomationProperties.Name="Minimize" ToolTip="Minimize" />
