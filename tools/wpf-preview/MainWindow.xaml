@@ -406,7 +406,8 @@
             <RowDefinition Height="*" />
           </Grid.RowDefinitions>
           <Grid>
-            <Border BorderBrush="{DynamicResource YaacRule}" BorderThickness="{DynamicResource Design.line.hairline.bottom}" />
+            <Border RenderOptions.EdgeMode="Aliased" BorderBrush="{DynamicResource YaacRule}"
+                    BorderThickness="{DynamicResource Design.line.hairline.bottom}" />
             <DockPanel Margin="{DynamicResource Design.commander.queryPad.horizontal}">
               <Button x:Name="CommanderBack" DockPanel.Dock="Left" Click="CommanderBackClicked"
                       AutomationProperties.AutomationId="commander.back"
@@ -461,7 +462,7 @@
                       <Border x:Name="Face" Background="Transparent" CornerRadius="{DynamicResource Design.radius.control.corners}">
                         <Grid>
                           <ContentPresenter />
-                          <Border IsHitTestVisible="False"
+                          <Border IsHitTestVisible="False" RenderOptions.EdgeMode="Aliased"
                                   BorderThickness="{TemplateBinding BorderThickness}"
                                   BorderBrush="{TemplateBinding BorderBrush}"
                                   CornerRadius="{DynamicResource Design.radius.control.corners}" />
