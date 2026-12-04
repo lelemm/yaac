@@ -1,0 +1,20 @@
+{
+  "focusId": "transcript.jump",
+  "watchIds": [
+    "transcript.jump",
+    "transcript.row.pl17-u",
+    "transcript.row.pl31-u"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "present": [
+        "transcript.row.pl31-u"
+      ],
+      "absent": [
+        "transcript.row.pl17-u",
+        "transcript.jump"
+      ]
+    }
+  ]
+}

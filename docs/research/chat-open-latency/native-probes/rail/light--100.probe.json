@@ -1,0 +1,223 @@
+{
+  "pid": 11224,
+  "session": 2,
+  "passed": true,
+  "events": [
+    {
+      "key": "Start",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "timeline",
+      "focusedName": "Message timeline",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Port the old config loader to the new parser."
+        },
+        "transcript.jump": {
+          "name": "Jump to bottom",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl0-u": null,
+        "transcript.row.pl31-u": null,
+        "menu.surface.timeline.group": null
+      }
+    },
+    {
+      "key": "Home",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "timeline",
+      "focusedName": "Message timeline",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Try the new parser on the sample files."
+        },
+        "transcript.jump": {
+          "name": "Jump to bottom",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl0-u": null,
+        "transcript.row.pl31-u": null,
+        "menu.surface.timeline.group": null
+      },
+      "expected": {
+        "key": "Home",
+        "focused": "timeline",
+        "present": [
+          "transcript.row.pl17-u",
+          "transcript.jump"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "key": "Space",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "menu.item.timeline.prompt.parser-1",
+      "focusedName": "Try the new parser on the sample files.",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Try the new parser on the sample files."
+        },
+        "transcript.jump": {
+          "name": "Jump to bottom",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl0-u": null,
+        "transcript.row.pl31-u": null,
+        "menu.surface.timeline.group": {
+          "name": "",
+          "itemStatus": ""
+        }
+      },
+      "expected": {
+        "key": "Space",
+        "focused": "menu.item.timeline.prompt.parser-1",
+        "present": [
+          "menu.surface.timeline.group"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "key": "Down",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "menu.item.timeline.prompt.pl0-u",
+      "focusedName": "Run the new parser over the sample files and tell me what breaks.",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Try the new parser on the sample files."
+        },
+        "transcript.jump": {
+          "name": "Jump to bottom",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl0-u": null,
+        "transcript.row.pl31-u": null,
+        "menu.surface.timeline.group": {
+          "name": "",
+          "itemStatus": ""
+        }
+      },
+      "expected": {
+        "key": "Down",
+        "focused": "menu.item.timeline.prompt.pl0-u"
+      },
+      "matched": true
+    },
+    {
+      "key": "Enter",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "timeline",
+      "focusedName": "Message timeline",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Run the new parser over the sample files and tell me what breaks."
+        },
+        "transcript.jump": {
+          "name": "Latest messages",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": null,
+        "transcript.row.pl0-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl31-u": null,
+        "menu.surface.timeline.group": null
+      },
+      "expected": {
+        "key": "Enter",
+        "focused": "timeline",
+        "present": [
+          "transcript.row.pl0-u",
+          "transcript.jump"
+        ],
+        "absent": [
+          "menu.surface.timeline.group"
+        ]
+      },
+      "matched": true
+    },
+    {
+      "key": "End",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "timeline",
+      "focusedName": "Message timeline",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Merge it when CI is green."
+        },
+        "transcript.jump": {
+          "name": "Latest messages",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": null,
+        "transcript.row.pl0-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl31-u": null,
+        "menu.surface.timeline.group": null
+      },
+      "expected": {
+        "key": "End",
+        "focused": "timeline"
+      },
+      "matched": true
+    },
+    {
+      "key": "Enter",
+      "foregroundHwnd": "0x2690224",
+      "focusedId": "timeline",
+      "focusedName": "Message timeline",
+      "elements": {
+        "timeline": {
+          "name": "Message timeline",
+          "itemStatus": "Merge it when CI is green."
+        },
+        "transcript.jump": null,
+        "transcript.row.pl17-u": null,
+        "transcript.row.pl0-u": null,
+        "transcript.row.pl31-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "menu.surface.timeline.group": null
+      },
+      "expected": {
+        "key": "Enter",
+        "focused": "timeline",
+        "present": [
+          "transcript.row.pl31-u"
+        ],
+        "absent": [
+          "transcript.row.pl0-u"
+        ]
+      },
+      "matched": true
+    }
+  ],
+  "hwnd": "0x2690224",
+  "title": "YAAC · WPF demo"
+}

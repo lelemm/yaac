@@ -54,7 +54,11 @@ the marker and counts realized ListBox containers after reading the end clocks.
 The controller and fixture binaries are identical for this diagnostic A/B. Each first
 WPF frame reflected one page and 85,072 bytes. The measured layout work went down and
 wall ranges overlapped. The prototype schedules one bounded overscan pass after the
-marker. The results cover work up to first content. Completion time and per-chunk
+marker. Native key probes in both themes kept the initial timeline anchor present, traversed
+the rail and prompt group with focus retained, navigated to the latest prompt, and used the
+Jump to bottom button. [Rail probe](native-probes/rail/receipt.json) · [Jump probe](native-probes/jump/receipt.json)
+
+The results cover work up to first content. Completion time and per-chunk
 buffer measurements remain a separate experiment.
 
 ## Existing implementation
