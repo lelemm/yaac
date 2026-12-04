@@ -130,6 +130,7 @@ internal sealed class FilesEditor : Grid
         gutter.SetResourceReference(TextElement.FontSizeProperty, "Design.type.caption.size");
         editor.Tag = gutter;
         var textView = editor.TextArea.TextView;
+        Track? horizontalTrack = null;
         textView.VisualLinesChanged += (_, _) => UpdateHorizontalThumb();
         editor.Loaded += (_, _) => UpdateHorizontalThumb();
         editor.AddHandler(ScrollViewer.ScrollChangedEvent, new ScrollChangedEventHandler((_, e) =>
@@ -145,14 +146,37 @@ internal sealed class FilesEditor : Grid
             if (viewer?.Template?.FindName("PART_HorizontalScrollBar", viewer) is not ScrollBar bar ||
                 bar.Template?.FindName("PART_Track", bar) is not Track track) return;
 
+            if (horizontalTrack != track)
+            {
+                if (horizontalTrack is not null) horizontalTrack.SizeChanged -= TrackResized;
+                horizontalTrack = track;
+                horizontalTrack.SizeChanged += TrackResized;
+            }
+
             double viewport = scroll.ViewportWidth;
-            // AvalonEdit measures the longest visible formatted line and reserves caret room.
-            // Count the fixed diff gutter on both sides of the thumb ratio. The Track's native
-            // range (extent minus viewport) and all ScrollViewer commands still use text offsets.
-            if (View(second)?.Rows is not null)
-                viewport += gutter.DesiredSize.Width;
+            double range = scroll.ExtentWidth - viewport;
+            double columnWidth = track.ActualWidth;
+            if (View(second)?.Rows is not null && textView.VisualLinesValid && range > 0 && columnWidth > 0)
+            {
+                double textWidth = 0;
+                foreach (var line in textView.VisualLines)
+                    foreach (var text in line.TextLines)
+                        textWidth = Math.Max(textWidth, text.WidthIncludingTrailingWhitespace);
+
+                // Size against the visible column and its formatted rows, including the fixed
+                // gutter. Retain AvalonEdit's caret room when the text barely overflows.
+                double overflow = Math.Max(textWidth + gutter.DesiredSize.Width - columnWidth,
+                    scroll.ExtentWidth - textWidth);
+                if (overflow > 0)
+                    viewport = columnWidth * range / overflow;
+            }
+
+            // Track uses this equivalent viewport only for its thumb ratio. Its native range
+            // and ScrollViewer commands still use AvalonEdit's text offsets.
             track.SetCurrentValue(Track.ViewportSizeProperty, viewport);
         }
+
+        void TrackResized(object sender, SizeChangedEventArgs e) => UpdateHorizontalThumb();
         editor.TextArea.TextView.ElementGenerators.Add(new DiffLineHeight(() => View(second)));
         editor.TextArea.TextView.LineTransformers.Add(new SyntaxColorizer(() => View(second)));
         editor.TextArea.TextView.BackgroundRenderers.Add(new DiffBackground(() => View(second)));
