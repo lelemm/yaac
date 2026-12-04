@@ -20,7 +20,6 @@ public partial class MainWindow
         var regions = new Dictionary<string, double[]>();
         var inboxEditorHitChecks = new Dictionary<string, object>();
         object? composerEditorHitChecks = null;
-        object? composerEditorScroll = null;
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -271,6 +270,7 @@ public partial class MainWindow
                 !id.EndsWith(".raw-trigger", StringComparison.Ordinal))
                 Surface(id, element, !id.EndsWith(".raw", StringComparison.Ordinal));
         }
+        object? composerEditorScroll = null;
         Surface("composer", ComposerPane.EditorPlate);
         var composerEditor = ComposerPane.Editor;
         Surface("composer.editor", composerEditor, composerEditor.IsHitTestVisible && composerEditor.IsEnabled);
@@ -731,8 +731,9 @@ public partial class MainWindow
         File.WriteAllText(Path.ChangeExtension(file, ".anchors.json"), JsonSerializer.Serialize(new
         {
             viewport = new[] { size.Width, size.Height }, anchors, regions,
-            composerEditorHitChecks, composerEditorScroll,
+            composerEditorHitChecks,
             inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
+            composerEditorScroll,
         }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
     }
 
