@@ -104,8 +104,8 @@ fn main() {
     let paths = HubPaths::under(root.path());
     seed(&paths);
     let socket = paths.socket();
-    let local = LocalConfig::from_lookup(root.path(), |_| None);
-    let mut config = HubConfig::new(BUILD, paths, Arc::new(DefaultConnectors { local, wsl: Default::default() }));
+    let local_config = LocalConfig::from_lookup(root.path(), |_| None);
+    let mut config = HubConfig::new(BUILD, paths, Arc::new(DefaultConnectors { local: local_config, wsl: Default::default() }));
     config.seed_local_target = false;
     config.handle_signals = false;
     config.tailscale_port = 0;
