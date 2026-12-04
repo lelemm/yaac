@@ -125,6 +125,8 @@ public partial class SidebarView : UserControl
     private void OnNavigationOverflow(object sender, RoutedEventArgs e)
     {
         if (Window.GetWindow(this) is not MainWindow window || headerNavigation.ValueKind != JsonValueKind.Array) return;
+        window.DismissDialogMenu();
+        NavigationOverflow.Tag = "menu-open";
         window.OpenDialogMenu(NavigationOverflow, "sidebar.overflow", headerNavigation, action =>
         {
             string? command = action switch
@@ -135,7 +137,7 @@ public partial class SidebarView : UserControl
                 _ => null,
             };
             if (command is not null) Command?.Invoke(command, null);
-        }, leadingCheck: false);
+        }, leadingCheck: false, onClose: () => NavigationOverflow.ClearValue(TagProperty));
     }
 
     private JsonElement hubs;
