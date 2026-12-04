@@ -462,6 +462,8 @@ pub fn metrics() -> Value {
         "line": { "hairline": line::HAIRLINE, "focus": line::FOCUS, "accent": line::ACCENT, "multi": line::MULTI },
         "scroll": {
             "gutter": scroll::GUTTER, "thumbRest": scroll::THUMB_REST, "thumbHover": scroll::THUMB_HOVER,
+            "thumbRestRadius": scroll::THUMB_REST / 2.0, "thumbHoverRadius": scroll::THUMB_HOVER / 2.0,
+            "thumbDragRadius": scroll::THUMB_DRAG / 2.0,
             "thumbDrag": scroll::THUMB_DRAG, "thumbMin": scroll::THUMB_MIN, "restAlpha": scroll::REST_ALPHA,
         },
         "depth": {
