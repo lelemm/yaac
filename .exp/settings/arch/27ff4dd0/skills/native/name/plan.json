@@ -1,0 +1,27 @@
+{
+  "focusId": "settings.row.skill.yaac.release-notes.action.edit",
+  "watchIds": [
+    "settings.row.skill.yaac.release-notes.action.edit",
+    "settings.flow.skillEditor.field.description"
+  ],
+  "steps": [
+    {
+      "key": "Shift+Tab",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Enter",
+      "focused": "settings.flow.skillEditor.field.description",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Escape",
+      "present": [],
+      "absent": [
+        "settings.flow.skillEditor.field.description"
+      ]
+    }
+  ]
+}

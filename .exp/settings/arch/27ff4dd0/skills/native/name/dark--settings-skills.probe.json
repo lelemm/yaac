@@ -1,0 +1,95 @@
+{
+    "pid":  10544,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x4001e0",
+                       "focusedId":  "settings.row.skill.yaac.release-notes.action.edit",
+                       "focusedName":  "Edit",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x4001e0",
+                       "focusedId":  "SettingNameAction",
+                       "focusedName":  "yaac.release-notes",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x4001e0",
+                       "focusedId":  "settings.flow.skillEditor.field.description",
+                       "focusedName":  "Description",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.flow.skillEditor.field.description",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x4001e0",
+                       "focusedId":  "SettingNameAction",
+                       "focusedName":  "yaac.release-notes",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.skillEditor.field.description"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x4001e0",
+    "title":  "YAAC · WPF demo"
+}
