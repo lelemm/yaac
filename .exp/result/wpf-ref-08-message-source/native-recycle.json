@@ -1,0 +1,10 @@
+{
+  "focusId": "timeline",
+  "watchIds": ["timeline", "transcript.source.pl31-u", "transcript.row.pl31-u", "transcript.source.pl30-u"],
+  "steps": [
+    {"key":"Home", "focused":"timeline", "present":["transcript.source.pl31-u"]},
+    {"key":"Enter", "focused":"timeline", "absent":["transcript.source.pl31-u","transcript.row.pl31-u"]},
+    {"key":"End", "focused":"timeline", "absent":["transcript.source.pl31-u"]},
+    {"key":"Enter", "focused":"timeline", "present":["transcript.source.pl31-u","transcript.row.pl31-u"], "absent":["transcript.source.pl30-u"], "itemStatus":{"id":"transcript.source.pl31-u","value":"14:53 · Sent from workstation"}}
+  ]
+}

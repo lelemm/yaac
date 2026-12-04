@@ -1,0 +1,10 @@
+{
+  "focusId": "sidebar.footer.status",
+  "watchIds": ["timeline", "transcript.row.pl31-u", "transcript.source.pl31-u"],
+  "steps": [
+    {"key":"Tab", "absent":["transcript.source.pl31-u"], "present":["transcript.row.pl31-u"]},
+    {"key":"Tab", "focused":"timeline", "absent":["transcript.source.pl31-u"]},
+    {"key":"Shift+Tab", "absent":["transcript.source.pl31-u"]},
+    {"key":"Shift+Tab", "focused":"sidebar.footer.status", "absent":["transcript.source.pl31-u"]}
+  ]
+}

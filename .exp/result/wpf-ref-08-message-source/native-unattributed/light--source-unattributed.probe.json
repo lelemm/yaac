@@ -1,0 +1,45 @@
+{
+    "pid":  1952,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x14f00a4",
+                       "focusedId":  "composer.editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    }
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x14f00a4",
+                       "focusedId":  "composer.editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ],
+                                        "present":  [
+                                                        "transcript.row.pl31-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x14f00a4",
+    "title":  "YAAC · WPF demo"
+}

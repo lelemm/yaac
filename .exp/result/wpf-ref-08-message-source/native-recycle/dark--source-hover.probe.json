@@ -1,0 +1,143 @@
+{
+    "pid":  7136,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1d7004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Summarise what changed for the release notes."
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    }
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x1d7004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.source.pl31-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1d7004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.row.pl31-u":  null,
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u",
+                                                       "transcript.row.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x1d7004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.row.pl31-u":  null,
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "timeline",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1d7004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.source.pl31-u",
+                                                        "transcript.row.pl31-u"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "transcript.source.pl31-u",
+                                                           "value":  "14:53 · Sent from workstation"
+                                                       }
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1d7004e",
+    "title":  "YAAC · WPF demo"
+}

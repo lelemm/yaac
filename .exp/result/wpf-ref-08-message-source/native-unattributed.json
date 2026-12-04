@@ -1,0 +1,18 @@
+{
+  "focusId": "composer.editor",
+  "watchIds": [
+    "transcript.source.pl31-u",
+    "transcript.row.pl31-u"
+  ],
+  "steps": [
+    {
+      "key": "Escape",
+      "absent": [
+        "transcript.source.pl31-u"
+      ],
+      "present": [
+        "transcript.row.pl31-u"
+      ]
+    }
+  ]
+}

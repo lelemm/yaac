@@ -1,0 +1,15 @@
+{
+  "focusId": "sidebar.footer.status",
+  "watchIds": ["timeline", "transcript.source.pl31-u", "transcript.source.pl30-u"],
+  "steps": [
+    {"key":"Tab"},
+    {"key":"Tab", "focused":"transcript.source.pl31-u", "absent":["transcript.source.pl30-u"]},
+    {"key":"Enter", "focused":"transcript.source.pl31-u"},
+    {"key":"Space", "focused":"transcript.source.pl31-u"},
+    {"key":"Enter", "focused":"transcript.source.pl31-u"},
+    {"key":"Tab", "focused":"timeline"},
+    {"key":"Shift+Tab", "focused":"transcript.source.pl31-u"},
+    {"key":"Shift+Tab"},
+    {"key":"Shift+Tab", "focused":"sidebar.footer.status"}
+  ]
+}

@@ -1,0 +1,353 @@
+{
+    "pid":  9828,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Pinned · 1",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "GroupButton",
+                       "focusedName":  "Group",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "OrderButton",
+                       "focusedName":  "Order",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "SearchBox",
+                       "focusedName":  "Search threads",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "NeedsButton",
+                       "focusedName":  "Next thread that needs you (2)",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "BackButton",
+                       "focusedName":  "Back",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "CollapseButton",
+                       "focusedName":  "Collapse sidebar",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1ea01ba",
+                       "focusedId":  "MaximizeButton",
+                       "focusedName":  "Restore",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1ea01ba",
+    "title":  "YAAC · WPF demo"
+}

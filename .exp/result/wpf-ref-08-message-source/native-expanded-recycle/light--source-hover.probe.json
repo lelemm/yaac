@@ -1,0 +1,249 @@
+{
+    "pid":  3724,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "itemStatus":  {
+                                                           "id":  "transcript.source.pl31-u",
+                                                           "value":  "14:53 · Sent from workstation (egui)"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "",
+                       "focusedName":  "Expand turn work",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Summarise what changed for the release notes."
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.source.pl31-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.row.pl31-u":  null,
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u",
+                                                       "transcript.row.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.row.pl31-u":  null,
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "timeline",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x257004e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.row.pl31-u"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "transcript.source.pl31-u",
+                                                           "value":  "14:53 · Sent from workstation (egui)"
+                                                       }
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x257004e",
+    "title":  "YAAC · WPF demo"
+}

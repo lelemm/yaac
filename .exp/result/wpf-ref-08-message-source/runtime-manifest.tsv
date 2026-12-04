@@ -1,0 +1,7 @@
+Artifact	Source commit	SHA-256	Local binary
+approved-main-egui	210f355bb3342cb57857b21726229d8212385724	6a8ecc041736e00f30b79297d75ce70e38f76a6281069ce28d6ac5214fbd9df6	/home/leandro-menezes/yaac-exp/.wt/egui-reference-210f355b/target/snapshot/yaac-egui
+yaac.exe	aa7369ba9189fc448574c5c63642c8dad546eaca	32c976ea81c59bcaa52836d451f05f6bc412f69e96ccc1ad356519b869ccd2da	/home/leandro-menezes/yaac-exp/.wt/wpf-ref-08-message-source/dist/wpf-capture/aa7369ba9189fc448574c5c63642c8dad546eaca/yaac.exe
+Yaac.WpfPreview.dll	aa7369ba9189fc448574c5c63642c8dad546eaca	1bce76fa0a7668a58c6c3edd38ab5a2d5d7d90dd7b184dec164e5908b0c1d777	/home/leandro-menezes/yaac-exp/.wt/wpf-ref-08-message-source/dist/wpf-capture/aa7369ba9189fc448574c5c63642c8dad546eaca/wpf/Yaac.WpfPreview.dll
+candidate-egui	aa7369ba9189fc448574c5c63642c8dad546eaca	3549e1de96e48a43a33031a55cec9ef16db51ab490bc4343e6c22e0094afa359	/home/leandro-menezes/yaac-exp/.wt/wpf-ref-08-message-source/target/verification/yaac-egui
+current-controller	aa7369ba9189fc448574c5c63642c8dad546eaca	32c976ea81c59bcaa52836d451f05f6bc412f69e96ccc1ad356519b869ccd2da	/home/leandro-menezes/yaac-exp/.wt/wpf-ref-08-message-source/dist/wpf-capture/58033641e078f1c6444f5772d44f923923babed8/yaac.exe
+current-wpf-renderer	58033641e078f1c6444f5772d44f923923babed8	30def5fe4bcc0529b33a4979f79fdc641c67b0d2ec1c37d6ff9e486a36abb807	/home/leandro-menezes/yaac-exp/.wt/wpf-ref-08-message-source/dist/wpf-capture/58033641e078f1c6444f5772d44f923923babed8/wpf/Yaac.WpfPreview.dll

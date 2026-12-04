@@ -1,0 +1,40 @@
+{
+    "job":  "e9c4032902994cd993078588facfcdf0",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "source-hover",
+                         "passed":  true,
+                         "controllerToRendererBytes":  139229,
+                         "rendererToControllerBytes":  2865,
+                         "seconds":  24.002
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "source-hover",
+                         "passed":  true,
+                         "controllerToRendererBytes":  139230,
+                         "rendererToControllerBytes":  2865,
+                         "seconds":  19.648
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "source-native-hover",
+                         "passed":  true,
+                         "controllerToRendererBytes":  139201,
+                         "rendererToControllerBytes":  2865,
+                         "seconds":  17.423
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "source-native-hover",
+                         "passed":  true,
+                         "controllerToRendererBytes":  139202,
+                         "rendererToControllerBytes":  2865,
+                         "seconds":  17.609
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  81.496
+}

@@ -1,0 +1,307 @@
+{
+    "pid":  5652,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "absent":  [
+                                                       "transcript.source.pl30-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "",
+                       "focusedName":  "Expand turn work",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "VoiceButton",
+                       "focusedName":  "Dictate",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.controls.model",
+                       "focusedName":  "Codex · gpt-6.2-sol",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.controls.effort",
+                       "focusedName":  "effort: high",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.controls.mode",
+                       "focusedName":  "mode: Ask",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.controls.agents",
+                       "focusedName":  "agents: ask",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "composer.controls.fork",
+                       "focusedName":  "Fork",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "CaptionAddPane",
+                       "focusedName":  "Add pane",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x173024c",
+                       "focusedId":  "MinimizeButton",
+                       "focusedName":  "Minimize",
+                       "elements":  {
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent outside YAAC (Codex)"
+                                                                     },
+                                        "transcript.source.pl30-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x173024c",
+    "title":  "YAAC · WPF demo"
+}

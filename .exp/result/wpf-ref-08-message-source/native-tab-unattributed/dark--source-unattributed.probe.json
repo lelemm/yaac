@@ -1,0 +1,127 @@
+{
+    "pid":  8064,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x2a701e0",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl31-u":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x2a701e0",
+                       "focusedId":  "",
+                       "focusedName":  "Expand turn work",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl31-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ],
+                                        "present":  [
+                                                        "transcript.row.pl31-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x2a701e0",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Summarise what changed for the release notes."
+                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl31-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "timeline",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x2a701e0",
+                       "focusedId":  "",
+                       "focusedName":  "Expand turn work",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Summarise what changed for the release notes."
+                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl31-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x2a701e0",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Summarise what changed for the release notes."
+                                                     },
+                                        "transcript.row.pl31-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "transcript.source.pl31-u":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.status",
+                                        "absent":  [
+                                                       "transcript.source.pl31-u"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x2a701e0",
+    "title":  "YAAC · WPF demo"
+}

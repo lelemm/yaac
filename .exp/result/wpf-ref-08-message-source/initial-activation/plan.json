@@ -1,0 +1,70 @@
+{
+  "focusId": "transcript.source.pl31-u",
+  "watchIds": [
+    "transcript.source.pl31-u",
+    "transcript.source.pl30-u"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "focused": "transcript.source.pl31-u",
+      "absent": [
+        "transcript.source.pl30-u"
+      ]
+    },
+    {
+      "key": "Space",
+      "focused": "transcript.source.pl31-u",
+      "absent": [
+        "transcript.source.pl30-u"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.source.pl31-u",
+      "absent": [
+        "transcript.source.pl30-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    }
+  ]
+}

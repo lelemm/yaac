@@ -1,0 +1,428 @@
+{
+  "wpf": {
+    "dark": {
+      "source-hover": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1032,
+            503.4,
+            146,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": [
+          1033,
+          504,
+          1178,
+          513
+        ],
+        "eguiReferenceSource": {
+          "hit": [
+            980.0,
+            464.0,
+            200.0,
+            38.0
+          ],
+          "visual": [
+            380.0,
+            464.0,
+            800.0,
+            54.0
+          ]
+        }
+      },
+      "source-expanded": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1001,
+            503.4,
+            176.98333333333335,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": [
+          1002,
+          504,
+          1177,
+          515
+        ],
+        "eguiReferenceSource": {
+          "hit": [
+            980.0,
+            464.0,
+            200.0,
+            38.0
+          ],
+          "visual": [
+            380.0,
+            464.0,
+            800.0,
+            54.0
+          ]
+        }
+      },
+      "source-native-hover": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1150,
+            503.4,
+            27.519999999999982,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": null
+      },
+      "source-native-expanded": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1010,
+            503.4,
+            167.83333333333326,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": [
+          1011,
+          504,
+          1177,
+          515
+        ]
+      },
+      "source-unattributed": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": null,
+        "changedPixelsBoundsVsUnattributed": null
+      }
+    },
+    "light": {
+      "source-hover": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1032,
+            503.4,
+            146,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": [
+          1033,
+          504,
+          1178,
+          513
+        ],
+        "eguiReferenceSource": {
+          "hit": [
+            980.0,
+            464.0,
+            200.0,
+            38.0
+          ],
+          "visual": [
+            380.0,
+            464.0,
+            800.0,
+            54.0
+          ]
+        }
+      },
+      "source-expanded": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1001,
+            503.4,
+            176.98333333333335,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": [
+          1002,
+          504,
+          1177,
+          515
+        ],
+        "eguiReferenceSource": {
+          "hit": [
+            980.0,
+            464.0,
+            200.0,
+            38.0
+          ],
+          "visual": [
+            380.0,
+            464.0,
+            800.0,
+            54.0
+          ]
+        }
+      },
+      "source-native-hover": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1150,
+            503.4,
+            27.519999999999982,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": null
+      },
+      "source-native-expanded": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": {
+          "visual": [
+            540,
+            458,
+            639,
+            58.60000000000002
+          ],
+          "hit": [
+            540,
+            458,
+            639,
+            43
+          ],
+          "text": [
+            1010,
+            503.4,
+            167.83333333333326,
+            13.200000000000045
+          ]
+        },
+        "changedPixelsBoundsVsUnattributed": [
+          1011,
+          504,
+          1177,
+          515
+        ]
+      },
+      "source-unattributed": {
+        "viewport": [
+          1280,
+          800
+        ],
+        "row": {
+          "visual": [
+            380,
+            458,
+            799,
+            59
+          ]
+        },
+        "source": null,
+        "changedPixelsBoundsVsUnattributed": null
+      }
+    }
+  },
+  "eguiComparison": {
+    "source-hover-message-source-hover-dark.png": {
+      "pngBytesEqual": true,
+      "decodedPixelsEqual": true,
+      "anchorBytesEqual": true
+    },
+    "source-expanded-message-source-expanded-dark.png": {
+      "pngBytesEqual": true,
+      "decodedPixelsEqual": true,
+      "anchorBytesEqual": true
+    },
+    "source-hover-message-source-hover-light.png": {
+      "pngBytesEqual": true,
+      "decodedPixelsEqual": true,
+      "anchorBytesEqual": true
+    },
+    "source-expanded-message-source-expanded-light.png": {
+      "pngBytesEqual": true,
+      "decodedPixelsEqual": true,
+      "anchorBytesEqual": true
+    }
+  }
+}
