@@ -1,0 +1,26 @@
+2026-12-04T17:50:31-03:00 pre-lock health
+               total        used        free      shared  buff/cache   available
+Mem:              31          14           3           0          13          16
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 4  0 16774336 4041128 186920 13863636 18 78 6798 10734 9478    7  7  2 88  3  0  0
+ 2  0 16774328 4011396 186948 13882352 4  0   180  1672 28090 32760 5 3 82  0  0  9
+ 1  1 16774328 3994752 186956 13894696 0  0    16 30640 24398 29315 5 2 81  4  0  7
+load1=4.38
+Post-lock health
+               total        used        free      shared  buff/cache   available
+Mem:              31          14           3           0          13          16
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  1 16774328 3994752 186956 13894696 18 78 6798 10734 9478    7  7  2 88  3  0  0
+ 2  0 16774328 3984336 186988 13894420 0  0     0   916 23603 26387 4 2 85  0  0  9
+ 4  0 16774320 3977368 186988 13900528 0  0     0     0 22147 24472 4 2 85  0  0  9
+load1=4.38
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-composer-editor-cap/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-composer-editor-cap/dist/wpf-capture/827a4e294ccb0a83e7579f1ca5e0013fe75b9ecf/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-composer-editor-cap/dist/wpf-capture/827a4e294ccb0a83e7579f1ca5e0013fe75b9ecf
+Controller source c3d0aaddd511f3c32692516ab08ff68f1bda01db

@@ -1,0 +1,13 @@
+Theme	Client width	Pose	Editor hit	Scroll host	Scrollbar	Native lines	Max rows	Extent	Viewport	Offset	Caret at end	Caret visible	Transcript viewport
+dark	720	short	[124, 436, 520, 66]	[124, 436, 520, 66]	None	1	5	17	66	0	False	True	[112, 88, 559, 328]
+dark	720	cap	[124, 415, 520, 87]	[124, 415, 520, 87]	None	5	5	87	87	0	False	True	[112, 88, 559, 307]
+dark	720	overflow	[124, 415, 520, 87]	[124, 415, 508, 87]	[632, 415, 12, 87]	38	5	661	87	574.1999999999996	True	True	[112, 88, 559, 307]
+dark	1280	short	[324, 736, 620, 66]	[324, 736, 620, 66]	None	1	5	17	66	0	False	True	[312, 88, 651, 628]
+dark	1280	cap	[324, 715, 620, 87]	[324, 715, 620, 87]	None	5	5	87	87	0	False	True	[312, 88, 651, 607]
+dark	1280	overflow	[324, 715, 620, 87]	[324, 715, 608, 87]	[932, 715, 12, 87]	36	5	626	87	539.3999999999996	True	True	[312, 88, 651, 607]
+light	720	short	[124, 436, 520, 66]	[124, 436, 520, 66]	None	1	5	17	66	0	False	True	[112, 88, 559, 328]
+light	720	cap	[124, 415, 520, 87]	[124, 415, 520, 87]	None	5	5	87	87	0	False	True	[112, 88, 559, 307]
+light	720	overflow	[124, 415, 520, 87]	[124, 415, 508, 87]	[632, 415, 12, 87]	38	5	661	87	574.1999999999996	True	True	[112, 88, 559, 307]
+light	1280	short	[324, 736, 620, 66]	[324, 736, 620, 66]	None	1	5	17	66	0	False	True	[312, 88, 651, 628]
+light	1280	cap	[324, 715, 620, 87]	[324, 715, 620, 87]	None	5	5	87	87	0	False	True	[312, 88, 651, 607]
+light	1280	overflow	[324, 715, 620, 87]	[324, 715, 608, 87]	[932, 715, 12, 87]	36	5	626	87	539.3999999999996	True	True	[312, 88, 651, 607]

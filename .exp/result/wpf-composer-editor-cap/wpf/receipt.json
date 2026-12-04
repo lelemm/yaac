@@ -1,0 +1,184 @@
+{
+    "job":  "28c04a8d8bd846d59c46ae161b0c17ca",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-720-composer-editor-short",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110666,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  11.622
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-720-composer-editor-cap",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110732,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.831
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-720-composer-editor-overflow",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  111835,
+                         "rendererToControllerBytes":  430,
+                         "seconds":  5.85
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-1280-composer-editor-short",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110674,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.912
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-1280-composer-editor-cap",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110740,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  3.097
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-1280-composer-editor-overflow",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  111843,
+                         "rendererToControllerBytes":  430,
+                         "seconds":  3.125
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-1280-composer-fence-long",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  114105,
+                         "rendererToControllerBytes":  397,
+                         "seconds":  3.059
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  162385,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.719
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-720-composer-editor-short",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110667,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.829
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-720-composer-editor-cap",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110733,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.945
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-720-composer-editor-overflow",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  111836,
+                         "rendererToControllerBytes":  430,
+                         "seconds":  2.944
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-1280-composer-editor-short",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110675,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  3.037
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-1280-composer-editor-cap",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  110741,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.913
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-1280-composer-editor-overflow",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  111844,
+                         "rendererToControllerBytes":  430,
+                         "seconds":  2.943
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-1280-composer-fence-long",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  114106,
+                         "rendererToControllerBytes":  397,
+                         "seconds":  3.066
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  162386,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.849
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  61.55
+}
