@@ -354,12 +354,23 @@ public partial class MainWindow
             Record("composer.editor.viewport", bounds);
             var caret = ComposerPane.EditorCaretBounds();
             var viewportOrigin = composerViewport.TranslatePoint(new Point(), composerEditor);
+            double? thumbSlotHeight = null;
             if (CaptureDescendant<ScrollBar>(composerEditor, "PART_VerticalScrollBar") is { } editorScrollbar &&
                 IsIncludedInCapture(editorScrollbar, root))
+            {
                 Surface("composer.editor.scroll", editorScrollbar, editorScrollbar.IsEnabled);
+                if (editorScrollbar.Template.FindName("PART_Track", editorScrollbar) is Track track &&
+                    CaptureDescendant<Border>(track.Thumb, "Grip") is { } grip)
+                {
+                    thumbSlotHeight = System.Windows.Controls.Primitives.LayoutInformation.GetLayoutSlot(track.Thumb).Height;
+                    var gripBounds = Rect.Intersect(BoundsIn(grip, root), BoundsIn(track, root));
+                    Record("composer.editor.scroll.thumb", gripBounds, true, null, BoundsIn(track.Thumb, root));
+                }
+            }
             composerEditorScroll = new
             {
                 maxRows = composerEditor.MaxLines,
+                thumbSlotHeight,
                 lineCount = composerEditor.LineCount,
                 extent = composerEditor.ExtentHeight,
                 viewport = composerEditor.ViewportHeight,

@@ -74,6 +74,10 @@ public partial class ComposerView : UserControl
 
     internal void ApplyViewport(double width, double height)
     {
+        // Track uses half this resource for its arranged thumb length. Scope it to this editor.
+        var thumbMinimum = SystemParameters.VerticalScrollBarButtonHeightKey;
+        if (!Editor.Resources.Contains(thumbMinimum))
+            Editor.Resources[thumbMinimum] = 2 * DesignResources.Number("scroll.thumbMin");
         var reflow = width < DesignResources.Number("composer.chatReflowWidth");
         var shortEditor = reflow || height > 0 && height < DesignResources.Number("shell.windowMinHeight");
         var padding = DesignResources.Number(reflow ? "space.xs" : "space.m");
