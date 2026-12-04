@@ -739,11 +739,8 @@ public partial class MainWindow : Window
         var composerMargin = ComposerColumn.Margin;
         ComposerColumn.Margin = new Thickness(left, composerMargin.Top, 0, composerMargin.Bottom);
         ComposerPane.ApplyViewport(width, Workspace.ActualHeight);
-        TranscriptPane.Width = width + leadingGutter + trailingGutter;
-        TranscriptPane.Margin = TranscriptPreviewPane.Margin = new Thickness(left - leadingGutter, 0, 0, 0);
-        TranscriptPane.SetChatGutters(leadingGutter, trailingGutter);
-        TranscriptPreviewPane.Width = TranscriptPane.Width;
-        TranscriptPreviewPane.SetChatGutters(leadingGutter, trailingGutter);
+        TranscriptPane.SetReadingColumn(left, width, leadingGutter, trailingGutter);
+        TranscriptPreviewPane.SetReadingColumn(left, width, leadingGutter, trailingGutter);
         var detailsMargin = HeaderDetails.Margin;
         HeaderDetails.Margin = new Thickness(left, detailsMargin.Top, right, detailsMargin.Bottom);
         if (BrowserChat.IsDescendantOf(ThreadContent))

@@ -67,53 +67,55 @@
     </Style>
   </UserControl.Resources>
   <Grid>
-    <Grid.ColumnDefinitions>
-      <ColumnDefinition x:Name="TimelineColumn" Width="28" />
-      <ColumnDefinition Width="*" />
-    </Grid.ColumnDefinitions>
+    <Grid x:Name="ReadingColumn" HorizontalAlignment="Left">
+      <Grid.ColumnDefinitions>
+        <ColumnDefinition x:Name="ReadingGutter" Width="28" />
+        <ColumnDefinition Width="*" />
+      </Grid.ColumnDefinitions>
+      <ListBox x:Name="Rows" Grid.Column="1" IsTabStop="False" FocusVisualStyle="{x:Null}"
+               Style="{StaticResource YaacVerticalList}"
+               Background="Transparent" BorderThickness="0" Padding="0,0,28,16"
+               Margin="{DynamicResource Design.space.l.top}"
+               ItemContainerStyle="{StaticResource TranscriptContainer}"
+               ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+               ScrollViewer.VerticalScrollBarVisibility="Auto"
+               ScrollViewer.CanContentScroll="True"
+               ScrollViewer.ScrollChanged="RowsScrolled"
+               VirtualizingPanel.IsVirtualizing="True"
+               VirtualizingPanel.ScrollUnit="Pixel"
+               VirtualizingPanel.VirtualizationMode="Recycling"
+               PreviewMouseWheel="ScrollInput" PreviewMouseDown="ScrollInput" PreviewKeyDown="ScrollKey"
+               AutomationProperties.Name="Transcript">
+        <ListBox.ItemsPanel>
+          <ItemsPanelTemplate>
+            <local:TranscriptPanel ClipToBounds="True" />
+          </ItemsPanelTemplate>
+        </ListBox.ItemsPanel>
+        <ListBox.ItemTemplate>
+          <DataTemplate>
+            <local:TranscriptRowView />
+          </DataTemplate>
+        </ListBox.ItemTemplate>
+      </ListBox>
+      <TextBlock x:Name="Empty" Grid.Column="1" Margin="16,24,44,0"
+                 HorizontalAlignment="Center" VerticalAlignment="Top" TextWrapping="Wrap"
+                 Foreground="{DynamicResource YaacMuted}" IsHitTestVisible="False" />
+      <Canvas x:Name="JumpOverlay" Grid.ColumnSpan="2" Panel.ZIndex="2" ClipToBounds="True">
+        <Button x:Name="Latest" Style="{StaticResource LatestPill}" Click="LatestClicked" Visibility="Collapsed"
+                AutomationProperties.AutomationId="transcript.jump">
+          <StackPanel Orientation="Horizontal">
+            <TextBlock x:Name="LatestLabel" />
+            <TextBlock x:Name="LatestHint" Foreground="{DynamicResource YaacMuted}"
+                       Margin="{DynamicResource Design.space.s.left}" />
+          </StackPanel>
+        </Button>
+      </Canvas>
+    </Grid>
     <Canvas x:Name="TimelineHost" Panel.ZIndex="1">
       <local:TimelineRail x:Name="Timeline" ClipToBounds="True" PreviewKeyDown="TimelineKey"
               MouseLeave="TimelineMouseLeave" GotKeyboardFocus="TimelineFocusChanged"
               LostKeyboardFocus="TimelineFocusChanged" AutomationProperties.AutomationId="timeline" />
     </Canvas>
-    <Canvas x:Name="TimelineCards" Grid.ColumnSpan="2" Panel.ZIndex="3" IsHitTestVisible="False" />
-    <ListBox x:Name="Rows" Grid.Column="1" IsTabStop="False" FocusVisualStyle="{x:Null}"
-             Style="{StaticResource YaacVerticalList}"
-             Background="Transparent" BorderThickness="0" Padding="0,0,28,16"
-             Margin="{DynamicResource Design.space.l.top}"
-             ItemContainerStyle="{StaticResource TranscriptContainer}"
-             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-             ScrollViewer.VerticalScrollBarVisibility="Auto"
-             ScrollViewer.CanContentScroll="True"
-             ScrollViewer.ScrollChanged="RowsScrolled"
-             VirtualizingPanel.IsVirtualizing="True"
-             VirtualizingPanel.ScrollUnit="Pixel"
-             VirtualizingPanel.VirtualizationMode="Recycling"
-             PreviewMouseWheel="ScrollInput" PreviewMouseDown="ScrollInput" PreviewKeyDown="ScrollKey"
-             AutomationProperties.Name="Transcript">
-      <ListBox.ItemsPanel>
-        <ItemsPanelTemplate>
-          <local:TranscriptPanel ClipToBounds="True" />
-        </ItemsPanelTemplate>
-      </ListBox.ItemsPanel>
-      <ListBox.ItemTemplate>
-        <DataTemplate>
-          <local:TranscriptRowView />
-        </DataTemplate>
-      </ListBox.ItemTemplate>
-    </ListBox>
-    <TextBlock x:Name="Empty" Grid.Column="1" Margin="16,24,44,0"
-               HorizontalAlignment="Center" VerticalAlignment="Top" TextWrapping="Wrap"
-               Foreground="{DynamicResource YaacMuted}" IsHitTestVisible="False" />
-    <Canvas x:Name="JumpOverlay" Grid.ColumnSpan="2" Panel.ZIndex="2" ClipToBounds="True">
-      <Button x:Name="Latest" Style="{StaticResource LatestPill}" Click="LatestClicked" Visibility="Collapsed"
-              AutomationProperties.AutomationId="transcript.jump">
-        <StackPanel Orientation="Horizontal">
-          <TextBlock x:Name="LatestLabel" />
-          <TextBlock x:Name="LatestHint" Foreground="{DynamicResource YaacMuted}"
-                     Margin="{DynamicResource Design.space.s.left}" />
-        </StackPanel>
-      </Button>
-    </Canvas>
+    <Canvas x:Name="TimelineCards" Panel.ZIndex="3" IsHitTestVisible="False" />
   </Grid>
 </UserControl>
