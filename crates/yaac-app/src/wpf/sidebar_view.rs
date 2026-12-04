@@ -483,7 +483,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
                 "action": action("section.discovered", &sessions.accessible_name, true),
                 "count": sessions.count, "revealed": sessions.revealed,
             }));
-            let more = (desktop && !rail).then(|| yaac_core::row_view::header_more_label(state, s)).flatten();
+            let more = (desktop && !rail).then(|| yaac_core::row_view::header_more(state, s)).flatten();
             let (capture_heading, capture_eye) = if crate::anchors::enabled() && !rail {
                 let anchor = format!("sidebar.group.{}", s.id);
                 (crate::ux_side::forced(&anchor), crate::ux_side::forced(&format!("{anchor}.discovered")))
@@ -495,7 +495,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
                 "tone": h.connection.as_ref().map(|(mark, _)| tone(*mark)), "temporary": h.temporary,
                 "olderDaemon": h.older_daemon, "toggle": toggle, "primary": retry, "actions": actions,
                 "inlineHeader": desktop && !rail, "targetLabel": metrics.target, "sessionToggle": session_toggle,
-                "moreLabel": more, "captureHeadingHover": capture_heading.hovered, "captureHeadingFocus": capture_heading.focused,
+                "more": more, "captureHeadingHover": capture_heading.hovered, "captureHeadingFocus": capture_heading.focused,
                 "captureEyeHover": capture_eye.hovered, "captureEyeFocus": capture_eye.focused, "captureEyePressed": capture_eye.pressed,
             })
         });

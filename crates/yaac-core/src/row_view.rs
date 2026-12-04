@@ -359,14 +359,22 @@ pub fn agent_row(state: &AppState, row: &AgentRow, now: i64) -> RowView {
 }
 
 /// The trailing button for the same context menu as right-click or Shift+F10.
-pub fn header_more_label(state: &AppState, section: &Section) -> Option<&'static str> {
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct HeaderMoreView {
+    pub label: &'static str,
+    /// Keep the eye in place as the trailing target is replaced by the dots.
+    pub reserve_at_rest: bool,
+}
+
+pub fn header_more(state: &AppState, section: &Section) -> Option<HeaderMoreView> {
     let h = section.header.as_ref()?;
     let has_sessions = section.discovery.as_ref().is_some_and(|d| d.count > 0);
     let has_actions = h.temporary || h.project.is_some() || state.header_discovery(h).is_some()
         || (section.kind == SectionKind::UnplacedWorkers && section.count > 0 && state.hub.thread_family_delete)
         || (matches!(section.kind, SectionKind::Group | SectionKind::Pinned)
             && (section.count > 0 || !section.visible_rows().is_empty() || has_sessions || !section.action_keys().is_empty()));
-    has_actions.then_some("More actions")
+    has_actions.then_some(HeaderMoreView { label: "More actions", reserve_at_rest: has_sessions })
 }
 
 /// A sidebar group header (G1), as every renderer paints it.

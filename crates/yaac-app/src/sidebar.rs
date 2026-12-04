@@ -1262,8 +1262,8 @@ fn header(ui: &mut egui::Ui, app: &mut YaacApp, s: &Section, rect: Rect, actions
     let has_rows = s.count > 0 || !s.visible_rows().is_empty();
     let can_toggle = can_toggle_section(app, s) && has_rows;
     let menu = Menu::Header(s.id.clone());
-    let more_label = yaac_core::row_view::header_more_label(&app.client.state, s);
-    let has_menu = more_label.is_some();
+    let more_action = yaac_core::row_view::header_more(&app.client.state, s);
+    let has_menu = more_action.is_some();
     let anchor = format!("sidebar.group.{}", s.id);
     let Some(view) = yaac_core::row_view::header(s, can_toggle) else { return };
     let name = view.name.as_str();
@@ -1279,7 +1279,8 @@ fn header(ui: &mut egui::Ui, app: &mut YaacApp, s: &Section, rect: Rect, actions
         retry: view.retry,
         menu: has_menu,
     };
-    let eye = view.sessions.as_ref().map(|sessions| ux_side::discovery_eye_hit(ui, rect, &g, sessions.count));
+    let eye = view.sessions.as_ref().map(|sessions|
+        ux_side::discovery_eye_hit(ui, rect, &g, sessions.count, more_action.is_some_and(|more| more.reserve_at_rest)));
     let group_hit = eye.map_or(rect, |eye| rect.with_max_x(eye.left() - space::XS));
     let id = if eye.is_some() || matches!(s.kind, SectionKind::DiscoveredProjects | SectionKind::DiscoveredSessions) {
         egui::Id::unique(("header-disclosure", s.id.as_str()))
@@ -1335,9 +1336,9 @@ fn header(ui: &mut egui::Ui, app: &mut YaacApp, s: &Section, rect: Rect, actions
             ui.ctx().accesskit_node_builder(id, |node| node.set_expanded(!s.collapsed));
         }
     }
-    let more = more_hit.zip(more_label).map(|(hit, label)| {
-        let response = ux::interact(ui, hit, more_id, Sense::click()).on_hover_text(label);
-        response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, label));
+    let more = more_hit.zip(more_action).map(|(hit, action)| {
+        let response = ux::interact(ui, hit, more_id, Sense::click()).on_hover_text(action.label);
+        response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, action.label));
         response
     });
     if let Some(response) = &more {

@@ -239,7 +239,7 @@
         <MultiDataTrigger>
           <MultiDataTrigger.Conditions>
             <Condition Binding="{Binding State.HasHeaderMore}" Value="True" />
-            <Condition Binding="{Binding State.HasSessions}" Value="True" />
+            <Condition Binding="{Binding State.ReserveMoreAtRest}" Value="True" />
           </MultiDataTrigger.Conditions>
           <Setter TargetName="HeaderContextSlot" Property="MinWidth" Value="{DynamicResource Design.row.headerMoreSlot}" />
         </MultiDataTrigger>
@@ -288,7 +288,7 @@
         <MultiDataTrigger>
           <MultiDataTrigger.Conditions>
             <Condition Binding="{Binding State.HasHeaderMore}" Value="True" />
-            <Condition Binding="{Binding State.HasSessions}" Value="False" />
+            <Condition Binding="{Binding State.ReserveMoreAtRest}" Value="False" />
             <Condition Binding="{Binding Opacity, ElementName=HeaderMore}" Value="1" />
           </MultiDataTrigger.Conditions>
           <Setter TargetName="HeaderContext" Property="Visibility" Value="Collapsed" />

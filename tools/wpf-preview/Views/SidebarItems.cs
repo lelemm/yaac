@@ -177,7 +177,9 @@ internal sealed class SidebarItemState
             Toggle = SidebarAction.Read(value.Get("toggle"));
             Primary = SidebarAction.Read(value.Get("primary"));
             TargetLabel = value.Text("targetLabel");
-            MoreLabel = value.Text("moreLabel");
+            var more = value.Get("more");
+            MoreLabel = more.Text("label");
+            ReserveMoreAtRest = more.Flag("reserveAtRest");
             CaptureHeadingHover = value.Flag("captureHeadingHover");
             CaptureHeadingFocus = value.Flag("captureHeadingFocus");
             CaptureEyeHover = value.Flag("captureEyeHover");
@@ -284,6 +286,7 @@ internal sealed class SidebarItemState
     public string TemporaryGlyph { get; } = "";
     public bool HasToggle => Toggle is not null;
     public string MoreLabel { get; } = "";
+    public bool ReserveMoreAtRest { get; }
     public bool HasHeaderMore => MoreLabel.Length > 0 && Actions.Any(action => !action.IsSeparator);
     public bool CaptureHeadingHover { get; }
     public bool CaptureHeadingFocus { get; }
