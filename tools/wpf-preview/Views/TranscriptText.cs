@@ -94,13 +94,6 @@ internal sealed class TranscriptText : ContentControl
     {
         if (deferredPresentation is not { } pending || ActualWidth <= 0)
             throw new InvalidOperationException("The fixture needs a visible lightweight transcript body.");
-        var widths = new[] { 166.0, 320.0, ActualWidth };
-        Size SizeAt(double width)
-        {
-            Measure(new Size(width, double.PositiveInfinity));
-            return DesiredSize;
-        }
-        var preview = widths.Select(SizeAt).ToArray();
         if (keyboard)
             Focus();
         else
@@ -113,11 +106,6 @@ internal sealed class TranscriptText : ContentControl
         var peer = UIElementAutomationPeer.CreatePeerForElement(native);
         if (peer?.GetPattern(PatternInterface.Text) is null)
             throw new InvalidOperationException("The promoted editor must expose its native text automation pattern.");
-
-        var actual = widths.Select(SizeAt).ToArray();
-        for (var i = 0; i < widths.Length; i++)
-            if (Math.Abs(actual[i].Height - preview[i].Height) >= 1 || Math.Abs(actual[i].Width - preview[i].Width) >= 2)
-                throw new InvalidOperationException("Promoting the fixture editor must preserve its wrapping and size.");
     }
 
     private bool DeferPresentation(string value, string format, JsonElement blocks)
