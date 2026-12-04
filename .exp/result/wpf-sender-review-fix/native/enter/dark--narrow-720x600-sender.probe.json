@@ -1,0 +1,135 @@
+{
+    "pid":  5372,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1300222",
+                       "focusedId":  "transcript.agent.b1.from",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.o5":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1300222",
+                       "focusedId":  "",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.o5":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.agent.b1.from"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1300222",
+                       "focusedId":  "transcript.agent.b1.from",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.o5":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.agent.b1.from"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1300222",
+                       "focusedId":  "Rows",
+                       "focusedName":  "Transcript",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  null,
+                                        "transcript.row.o5":  {
+                                                                  "name":  "",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "transcript.row.o5"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.agent.b1.from"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1300222",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

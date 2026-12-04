@@ -1,0 +1,11 @@
+{
+    "pid":  7004,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x19d00a6",
+    "title":  "YAAC · WPF demo",
+    "error":  "Dedicated window 0x19d00a6 (PID 7004) lacks foreground; actual 0x40020 (PID 5192)."
+}

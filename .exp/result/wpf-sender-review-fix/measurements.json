@@ -1,0 +1,446 @@
+[
+  {
+    "scene": "12",
+    "theme": "dark",
+    "eguiViewport": [
+      1280.0,
+      800.0
+    ],
+    "wpfViewport": [
+      1280,
+      800
+    ],
+    "wpfTranscriptViewport": [
+      380,
+      88,
+      815,
+      528
+    ],
+    "baseWpf": {
+      "changedPixels": 605,
+      "changeBounds": [
+        552,
+        57,
+        656,
+        68
+      ],
+      "anchorsEqual": true
+    },
+    "pinnedEgui": {
+      "changedPixels": 0,
+      "changeBounds": null,
+      "anchorsEqual": true
+    }
+  },
+  {
+    "scene": "12",
+    "theme": "light",
+    "eguiViewport": [
+      1280.0,
+      800.0
+    ],
+    "wpfViewport": [
+      1280,
+      800
+    ],
+    "wpfTranscriptViewport": [
+      380,
+      88,
+      815,
+      528
+    ],
+    "baseWpf": {
+      "changedPixels": 605,
+      "changeBounds": [
+        552,
+        57,
+        656,
+        68
+      ],
+      "anchorsEqual": true
+    },
+    "pinnedEgui": {
+      "changedPixels": 0,
+      "changeBounds": null,
+      "anchorsEqual": true
+    }
+  },
+  {
+    "scene": "03@from",
+    "theme": "dark",
+    "eguiViewport": [
+      1280.0,
+      800.0
+    ],
+    "wpfViewport": [
+      1280,
+      800
+    ],
+    "wpfTranscriptViewport": [
+      312,
+      88,
+      668,
+      528
+    ],
+    "pinnedEgui": {
+      "changedPixels": 0,
+      "changeBounds": null,
+      "anchorsEqual": true
+    },
+    "sender": [
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "visual",
+        "wpf": [
+          344.2366666666667,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          344.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "hit",
+        "wpf": [
+          344.2366666666667,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          344.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "text",
+        "wpf": [
+          362.2366666666667,
+          92.6,
+          220.97000000000003,
+          16.8
+        ],
+        "egui": [
+          362.25,
+          92.5,
+          220.97,
+          17.0
+        ],
+        "maxDip": 0.1999999999999993,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from.logo",
+        "metric": "visual",
+        "wpf": [
+          344.2366666666667,
+          94,
+          14,
+          14
+        ],
+        "egui": [
+          344.25,
+          94.0,
+          14.0,
+          14.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      }
+    ]
+  },
+  {
+    "scene": "03@from",
+    "theme": "light",
+    "eguiViewport": [
+      1280.0,
+      800.0
+    ],
+    "wpfViewport": [
+      1280,
+      800
+    ],
+    "wpfTranscriptViewport": [
+      312,
+      88,
+      668,
+      528
+    ],
+    "pinnedEgui": {
+      "changedPixels": 0,
+      "changeBounds": null,
+      "anchorsEqual": true
+    },
+    "sender": [
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "visual",
+        "wpf": [
+          344.2366666666667,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          344.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "hit",
+        "wpf": [
+          344.2366666666667,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          344.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "text",
+        "wpf": [
+          362.2366666666667,
+          92.6,
+          220.97000000000003,
+          16.8
+        ],
+        "egui": [
+          362.25,
+          92.5,
+          220.97,
+          17.0
+        ],
+        "maxDip": 0.1999999999999993,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from.logo",
+        "metric": "visual",
+        "wpf": [
+          344.2366666666667,
+          94,
+          14,
+          14
+        ],
+        "egui": [
+          344.25,
+          94.0,
+          14.0,
+          14.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      }
+    ]
+  },
+  {
+    "scene": "narrow-720x600-sender",
+    "theme": "dark",
+    "eguiViewport": [
+      720.0,
+      600.0
+    ],
+    "wpfViewport": [
+      720,
+      600
+    ],
+    "wpfTranscriptViewport": [
+      112,
+      88,
+      559,
+      328
+    ],
+    "sender": [
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "visual",
+        "wpf": [
+          144.23666666666668,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          144.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "hit",
+        "wpf": [
+          144.23666666666668,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          144.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "text",
+        "wpf": [
+          162.23666666666668,
+          92.6,
+          220.97000000000003,
+          16.8
+        ],
+        "egui": [
+          162.25,
+          92.5,
+          220.97,
+          17.0
+        ],
+        "maxDip": 0.1999999999999993,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from.logo",
+        "metric": "visual",
+        "wpf": [
+          144.23666666666668,
+          94,
+          14,
+          14
+        ],
+        "egui": [
+          144.25,
+          94.0,
+          14.0,
+          14.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      }
+    ]
+  },
+  {
+    "scene": "narrow-720x600-sender",
+    "theme": "light",
+    "eguiViewport": [
+      720.0,
+      600.0
+    ],
+    "wpfViewport": [
+      720,
+      600
+    ],
+    "wpfTranscriptViewport": [
+      112,
+      88,
+      559,
+      328
+    ],
+    "sender": [
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "visual",
+        "wpf": [
+          144.23666666666668,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          144.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "hit",
+        "wpf": [
+          144.23666666666668,
+          91,
+          238.97000000000003,
+          20
+        ],
+        "egui": [
+          144.25,
+          91.0,
+          238.97,
+          20.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from",
+        "metric": "text",
+        "wpf": [
+          162.23666666666668,
+          92.6,
+          220.97000000000003,
+          16.8
+        ],
+        "egui": [
+          162.25,
+          92.5,
+          220.97,
+          17.0
+        ],
+        "maxDip": 0.1999999999999993,
+        "matches": true
+      },
+      {
+        "anchor": "transcript.agent.b1.from.logo",
+        "metric": "visual",
+        "wpf": [
+          144.23666666666668,
+          94,
+          14,
+          14
+        ],
+        "egui": [
+          144.25,
+          94.0,
+          14.0,
+          14.0
+        ],
+        "maxDip": 0.013333333333321207,
+        "matches": true
+      }
+    ]
+  }
+]
