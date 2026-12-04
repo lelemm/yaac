@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Media;
 using System.Windows.Media.Animation;
 
 namespace Yaac.WpfPreview.Views;
@@ -13,11 +14,13 @@ public partial class ComposerView
     private ComposerAction? voiceAction;
     private string voiceState = "";
 
-    public static readonly DependencyProperty VoicePulseScaleProperty = DependencyProperty.RegisterAttached(
-        "VoicePulseScale", typeof(double), typeof(ComposerView), new FrameworkPropertyMetadata(1d));
+    private readonly ScaleTransform voicePulse = new();
 
-    public static double GetVoicePulseScale(DependencyObject control) => (double)control.GetValue(VoicePulseScaleProperty);
-    public static void SetVoicePulseScale(DependencyObject control, double value) => control.SetValue(VoicePulseScaleProperty, value);
+    public static readonly DependencyProperty VoicePulseTransformProperty = DependencyProperty.RegisterAttached(
+        "VoicePulseTransform", typeof(Transform), typeof(ComposerView));
+
+    public static Transform? GetVoicePulseTransform(DependencyObject control) => (Transform?)control.GetValue(VoicePulseTransformProperty);
+    public static void SetVoicePulseTransform(DependencyObject control, Transform value) => control.SetValue(VoicePulseTransformProperty, value);
 
     private void RenderVoice(JsonElement voice)
     {
@@ -34,11 +37,14 @@ public partial class ComposerView
             voiceState = state;
             var listening = state is "starting" or "listening";
             VoiceButton.Tag = listening ? "recording" : state;
+            voicePulse.BeginAnimation(ScaleTransform.ScaleXProperty, null);
+            voicePulse.BeginAnimation(ScaleTransform.ScaleYProperty, null);
             if (listening)
             {
                 var minimum = DesignResources.Number("dictation.minScale");
                 var maximum = DesignResources.Number("dictation.maxScale");
-                SetVoicePulseScale(VoiceButton, minimum);
+                voicePulse.ScaleX = minimum;
+                voicePulse.ScaleY = minimum;
                 if (!Field(voice, "captureRecording").ComposerFlag())
                 {
                     var pulse = new DoubleAnimation(minimum, maximum,
@@ -48,12 +54,9 @@ public partial class ComposerView
                         EasingFunction = new SineEase { EasingMode = EasingMode.EaseOut },
                         RepeatBehavior = RepeatBehavior.Forever,
                     };
-                    VoiceButton.BeginAnimation(VoicePulseScaleProperty, pulse);
+                    voicePulse.BeginAnimation(ScaleTransform.ScaleXProperty, pulse);
+                    voicePulse.BeginAnimation(ScaleTransform.ScaleYProperty, pulse);
                 }
-            }
-            else
-            {
-                VoiceButton.BeginAnimation(VoicePulseScaleProperty, null);
             }
         }
         var error = shown ? Field(voice, "error").String() : "";

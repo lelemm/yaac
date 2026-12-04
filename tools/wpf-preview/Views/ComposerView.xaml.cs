@@ -44,6 +44,7 @@ public partial class ComposerView : UserControl
     {
         InitializeComponent();
         Markdown.Attach(Editor);
+        SetVoicePulseTransform(VoiceButton, voicePulse);
         IsVisibleChanged += (_, _) =>
         {
             if (!IsVisible)

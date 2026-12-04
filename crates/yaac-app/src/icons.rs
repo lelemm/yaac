@@ -13,7 +13,7 @@ use crate::theme::Palette;
 /// the owner's choice, for every icon, mark and logo.
 use yaac_core::design::drawn::spinner as spin;
 
-pub(crate) const ICON_OPACITY: f32 = 0.87;
+pub(crate) use yaac_core::design::icon::PAINT_OPACITY as ICON_OPACITY;
 
 /// The painter an icon draws with: [`ICON_OPACITY`] applied once (an icon drawn by another
 /// icon, or on an already faded painter, is not faded twice).
