@@ -1,0 +1,20 @@
+{
+  "focusId": "pane.diff.fold.4.4",
+  "watchIds": [
+    "pane.diff.fold.4.4"
+  ],
+  "steps": [
+    {
+      "key": "Space",
+      "present": [
+        "pane.diff.fold.4.4"
+      ]
+    },
+    {
+      "key": "Space",
+      "present": [
+        "pane.diff.fold.4.4"
+      ]
+    }
+  ]
+}

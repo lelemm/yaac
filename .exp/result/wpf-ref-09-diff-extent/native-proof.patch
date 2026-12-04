@@ -1,0 +1,22 @@
+From db58c42429f114234bed8eef291fb5f03ad78789 Mon Sep 17 00:00:00 2001
+From: lelemm <lelemm@gmail.com>
+Date: Fri, 4 Dec 2026 14:45:21 -0300
+Subject: [PATCH] Instrument native diff keyboard proof
+
+
+diff --git a/tools/wpf-preview/Views/FilesEditor.cs b/tools/wpf-preview/Views/FilesEditor.cs
+index 8739ed69..19d3123f 100644
+--- a/tools/wpf-preview/Views/FilesEditor.cs
++++ b/tools/wpf-preview/Views/FilesEditor.cs
+@@ -132,6 +132,11 @@ internal sealed class FilesEditor : Grid
+         var textView = editor.TextArea.TextView;
+         Track? horizontalTrack = null;
+         textView.VisualLinesChanged += (_, _) => UpdateHorizontalThumb();
++        // Test-only UI Automation diagnostics for the guarded keyboard probe.
++        void ReportPan() => AutomationProperties.SetItemStatus(editor.TextArea,
++            textView.HorizontalOffset > 0 ? "panned" : "start");
++        ReportPan();
++        textView.ScrollOffsetChanged += (_, _) => ReportPan();
+         editor.Loaded += (_, _) => UpdateHorizontalThumb();
+         editor.AddHandler(ScrollViewer.ScrollChangedEvent, new ScrollChangedEventHandler((_, e) =>
+         {

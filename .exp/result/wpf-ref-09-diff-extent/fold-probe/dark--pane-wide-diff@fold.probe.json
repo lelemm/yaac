@@ -1,0 +1,59 @@
+{
+    "pid":  1376,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x15400a4",
+                       "focusedId":  "pane.diff.fold.4.4",
+                       "focusedName":  "Show 12 unchanged lines",
+                       "elements":  {
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    }
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x15400a4",
+                       "focusedId":  "pane.diff.fold.4.4",
+                       "focusedName":  "Hide 12 unchanged lines",
+                       "elements":  {
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Hide 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "pane.diff.fold.4.4"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x15400a4",
+                       "focusedId":  "pane.diff.fold.4.4",
+                       "focusedName":  "Show 12 unchanged lines",
+                       "elements":  {
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "pane.diff.fold.4.4"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x15400a4",
+    "title":  "YAAC · WPF demo"
+}

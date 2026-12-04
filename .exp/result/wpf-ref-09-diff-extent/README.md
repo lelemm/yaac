@@ -1,0 +1,57 @@
+# A01 split diff horizontal extent
+
+Source base `78903c21d024f65c0e198d5b73f0805f668aab88`.
+Production source `506ae61026411ee8504598b570e8b292edb52635`.
+All Windows packages use the guarded controller built from that exact base.
+Controller SHA-256 `ba492eeee856b6ec53cf83b51c04d81115f4b5c377727f6011577aad66db16e1`.
+Production renderer DLL SHA-256 `e58f6703f66a31353cd1f6c3f333ce3b5150e5477fc125995a15deb0fa6196ac`.
+
+The official Arch Windows queue captured the synthetic demo in dark and light
+for `pane-wide-diff@side`, `pane-wide-diff@fold`, and `pane-wide-diff@expanded`.
+The pinned egui binary was built from
+`210f355bb3342cb57857b21726229d8212385724`, SHA-256
+`6a8ecc041736e00f30b79297d75ce70e38f76a6281069ce28d6ac5214fbd9df6`.
+It rendered the same Windows fixture data offscreen on Arch with separate
+profile directories and zoom 1. Both split egui PNGs and anchor sidecars
+match the Round 3 pinned captures byte for byte.
+
+[Thumb widths and track rectangles](thumb-widths.tsv) report each theme and
+pane separately. [Comparison script](compare.py) compares the exact base,
+production and pinned egui captures. It checks the split thumb width delta
+against 2 DIP and compares the track hit rectangles, document pixels above the
+horizontal bar and all diff disclosure and line anchors with the exact WPF base.
+It also checks that each of the twelve lines hidden by the unified fold appears
+in the expanded fixture and is absent in the collapsed fixture.
+
+The first-pass package at `e654d3af795de6a75efb47630ec1e22ceab36992`
+added the gutter to AvalonEdit's native viewport. Both themes rendered split
+thumbs of 77.600 and 80.826 DIP. The right track is narrower than its native
+text viewport plus gutter. The production calculation uses the track's measured
+width and the longest formatted visible row plus gutter, then converts the
+ratio to WPF Track viewport units. This preserves the native range,
+value, hit region and scroll commands.
+[AvalonEdit visible-row measurement](https://github.com/icsharpcode/AvalonEdit/blob/v6.3.1/ICSharpCode.AvalonEdit/Rendering/TextView.cs#L831-L956)
+and [WPF native track mapping](https://github.com/dotnet/wpf/blob/main/src/Microsoft.DotNet.Wpf/src/PresentationFramework/System/Windows/Controls/Primitives/Track.cs#L541-L605).
+
+[Unified native probe](fold-probe/receipt.json) used the first-pass package
+through the standard foreground and process checks. The disclosure name in
+both themes changes from Show 12 unchanged lines to Hide 12 unchanged lines
+and back on two Space presses. The production diff geometry outside a paired
+editor uses the base sizing. The unified stock collapsed track remains 464
+DIP wide against 452 DIP in egui.
+
+The exact production split thumbs measure 77.969 and 77.040 DIP in both
+themes, against 78.020 and 77.090 DIP in approved egui. The left and right
+track hits are [496, 573, 222, 12] and [726, 573, 222, 12], respectively,
+matching the WPF base and egui. The six document viewports are pixel-identical
+to the exact WPF base above the scrollbar lane. Unified thumbs retain
+their base geometry, including the residual −6.420 DIP difference in the
+expanded case.
+
+The [initial left keyboard probe](left-probe/receipt.json) used detached
+diagnostic source `db58c42429f114234bed8eef291fb5f03ad78789`
+(renderer DLL SHA-256 `e2a69c7df6a884dc7a2f1962940211c93f3c789fe405c2068168b49d53ce1891`).
+The [instrumentation patch](native-proof.patch) exposes horizontal offset
+presence as UI Automation ItemStatus. The five Down presses and End key
+retained editor focus in both themes. The End assertion remained at the
+start offset, and this probe did not establish horizontal keyboard pan.

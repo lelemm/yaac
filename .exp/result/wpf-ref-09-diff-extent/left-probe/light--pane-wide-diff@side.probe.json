@@ -1,0 +1,209 @@
+{
+    "pid":  3776,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    }
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x153024c",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "pane.document.editor.left",
+                                        "itemStatus":  {
+                                                           "id":  "pane.document.editor.left",
+                                                           "value":  "panned"
+                                                       }
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x153024c",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after End."
+}
