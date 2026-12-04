@@ -15,7 +15,9 @@ public partial class ComposerView
     private enum RowKind { Notice, Queue, Command, Attachment }
 
     private sealed record ComposerAction(
-        string Id, string Label, bool Enabled, bool Checked, string Detail, string Tone, bool Warn, ComposerAction[] Children);
+        string Id, string Label, bool Enabled, bool Checked, string Detail, string Tone, SelectorFace? Face, ComposerAction[] Children);
+
+    private sealed record SelectorFace(string Key, string Value, bool Warning);
 
     private sealed class OptionButton : Button
     {
@@ -43,6 +45,7 @@ public partial class ComposerView
         if (id.Length == 0 || label.Length == 0)
             return null;
 
+        var face = Field(value, "face");
         return new ComposerAction(
             id,
             label,
@@ -50,7 +53,9 @@ public partial class ComposerView
             Field(value, "checked").ComposerFlag(),
             Field(value, "detail").String(),
             Field(value, "tone").String(),
-            Field(value, "warn").ComposerFlag(),
+            face.ValueKind == JsonValueKind.Object
+                ? new SelectorFace(Field(face, "key").String(), Field(face, "value").String(), Field(face, "warning").ComposerFlag())
+                : null,
             ReadActions(Field(value, "children")));
     }
 
@@ -114,8 +119,6 @@ public partial class ComposerView
         {
             if (button.Option is not { } option) continue;
             AutomationProperties.SetAutomationId(button, "composer.controls." + (option.Id == "fast" ? "speed" : option.Id));
-            if (option.Id is "model" or "effort" or "mode" or "agents")
-                button.Content = option.Label.Replace(": ", " ");
         }
 
         var percent = Field(view, "contextPercent");
@@ -140,18 +143,10 @@ public partial class ComposerView
                 SetButton(button, action, available);
                 AutomationProperties.SetItemStatus(button, action.Checked ? "On" : "");
                 button.FontWeight = action.Checked ? FontWeights.SemiBold : FontWeights.Normal;
-                if (action.Id == "mode")
+                if (action.Face is { } face)
                 {
-                    if (action.Warn)
-                    {
-                        button.SetResourceReference(ForegroundProperty, "YaacFailure");
-                        button.ContentTemplate ??= (DataTemplate)FindResource("PermissionWarningLabel");
-                    }
-                    else
-                    {
-                        button.ClearValue(ForegroundProperty);
-                        button.ClearValue(ContentControl.ContentTemplateProperty);
-                    }
+                    button.ContentTemplate ??= (DataTemplate)FindResource("ComposerSelectorFace");
+                    button.Content = face;
                 }
                 if (button.SpeedBolt is { } bolt)
                 {

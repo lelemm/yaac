@@ -13,6 +13,12 @@ public partial class ComposerView
     private ComposerAction? voiceAction;
     private string voiceState = "";
 
+    public static readonly DependencyProperty VoicePulseScaleProperty = DependencyProperty.RegisterAttached(
+        "VoicePulseScale", typeof(double), typeof(ComposerView), new FrameworkPropertyMetadata(1d));
+
+    public static double GetVoicePulseScale(DependencyObject control) => (double)control.GetValue(VoicePulseScaleProperty);
+    public static void SetVoicePulseScale(DependencyObject control, double value) => control.SetValue(VoicePulseScaleProperty, value);
+
     private void RenderVoice(JsonElement voice)
     {
         // Only when this controller records: a renderer that records itself (Android) is not WPF.
@@ -21,25 +27,32 @@ public partial class ComposerView
         SetButton(VoiceButton, voiceAction, editingEnabled && !shellMode);
         if (shellMode || cancelEditAction is not null)
             VoiceButton.Visibility = Visibility.Collapsed;
+        SetIconChrome(VoiceButton, Field(voice, "iconChrome").String());
         var state = shown ? Field(voice, "state").String() : "";
         if (state != voiceState)
         {
             voiceState = state;
             var listening = state is "starting" or "listening";
             VoiceButton.Tag = listening ? "recording" : state;
-            // Listening: the button pulses until the dictation stops.
             if (listening)
             {
-                var pulse = new DoubleAnimation(1, 0.55, TimeSpan.FromMilliseconds(700))
+                var minimum = DesignResources.Number("dictation.minScale");
+                var maximum = DesignResources.Number("dictation.maxScale");
+                SetVoicePulseScale(VoiceButton, minimum);
+                if (!Field(voice, "captureRecording").ComposerFlag())
                 {
-                    AutoReverse = true,
-                    RepeatBehavior = RepeatBehavior.Forever,
-                };
-                VoiceButton.BeginAnimation(OpacityProperty, pulse);
+                    var pulse = new DoubleAnimation(minimum, maximum,
+                        TimeSpan.FromMilliseconds(DesignResources.Number("dictation.pulseHalfMs")))
+                    {
+                        AutoReverse = true,
+                        RepeatBehavior = RepeatBehavior.Forever,
+                    };
+                    VoiceButton.BeginAnimation(VoicePulseScaleProperty, pulse);
+                }
             }
             else
             {
-                VoiceButton.BeginAnimation(OpacityProperty, null);
+                VoiceButton.BeginAnimation(VoicePulseScaleProperty, null);
             }
         }
         var error = shown ? Field(voice, "error").String() : "";

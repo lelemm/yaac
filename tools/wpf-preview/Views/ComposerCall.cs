@@ -9,6 +9,7 @@ public partial class ComposerView
     private void RenderCall(JsonElement call)
     {
         var desktop = Field(call, "desktop");
+        SetIconChrome(CallButton, Field(desktop, "iconChrome").String());
         CallButton.Visibility = VisibleWhen(!shellMode && cancelEditAction is null && Field(desktop, "phone").ComposerFlag());
         CallButton.IsEnabled = editingEnabled && Field(desktop, "canStart").ComposerFlag();
 

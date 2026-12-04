@@ -726,7 +726,7 @@ pub(crate) fn human_size(bytes: u64) -> String {
 fn attach_button(ui: &mut egui::Ui, app: &YaacApp, d: &DraftRef, actions: &mut Vec<Action>) {
     let p = app.p;
     let tip = if app.files.picking { "The file picker is open" } else { "Attach files (or drop them here, or paste)" };
-    let attach = crate::ux::icon_action(ui, &p, yaac_core::design::icon::ATTACH, tip, !app.files.picking);
+    let attach = crate::ux::icon_action_at(ui, &p, yaac_core::design::icon::ATTACH, tip, !app.files.picking, Some("composer.attach.pick"));
     crate::ux_side::record_visible(ui, "composer.attach.pick", crate::anchors::Anchor {
         visual: attach.rect, hit: (!app.files.picking).then_some(attach.rect), text: None,
     });
@@ -856,7 +856,7 @@ pub(crate) fn bottom(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMap, k
                 let mic = shell.is_none() && !editing && crate::voice_capture::AVAILABLE;
                 let mut voice_click = None;
                 #[cfg(feature = "desktop")]
-                let call = shell.is_none() && !editing && crate::desktop_call::phone_offered(app, key);
+                let call = shell.is_none() && !editing;
                 #[cfg(feature = "desktop")]
                 let mut call_click = false;
                 submit = text_column(ui, app, key, &d, id, &placeholder, dimmed, editing, actions);
@@ -900,7 +900,7 @@ pub(crate) fn bottom(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMap, k
                     let has = app.client.state.drafts.get(key).is_some_and(|x| !x.text.trim().is_empty() || !x.attachments.is_empty());
                     if !running {
                         if sending {
-                            composer_button(ui, &p, false, "Sending…", None, false);
+                            composer_button(ui, &p, false, "Sending…", None, false, None);
                         } else {
                             let r = composer_action(ui, &p, "action.send", true, "Send", Some("Enter"), has && blocked.is_none());
                             let r = match blocked.as_deref() {
@@ -1023,18 +1023,19 @@ const MENU_INNER: f32 = yaac_core::design::menu::WIDTH - 2.0 * yaac_core::design
 
 /// A composer button: the primary (filled) when it can act now, otherwise quiet; `enabled`
 /// false draws it disabled (muted, no hover).
-fn composer_button(ui: &mut egui::Ui, p: &Palette, primary: bool, label: &str, hint: Option<&str>, enabled: bool) -> egui::Response {
+fn composer_button(ui: &mut egui::Ui, p: &Palette, primary: bool, label: &str, hint: Option<&str>, enabled: bool, anchor: Option<&str>) -> egui::Response {
     let variant = if primary { yaac_core::design::sheet::ButtonVariant::Primary } else { yaac_core::design::sheet::ButtonVariant::Quiet };
     let mut text = crate::ux::ButtonText { variant, label, hint };
     if hint.is_some() && crate::ux::button_size(ui, &text).x > ui.max_rect().width() {
         text.hint = None;
     }
-    crate::ux::button_elided(ui, p, &text, enabled)
+    crate::ux::button_elided_at(ui, p, &text, enabled, anchor)
 }
 
 fn composer_action(ui: &mut egui::Ui, p: &Palette, id: &str, primary: bool, label: &str, hint: Option<&str>, enabled: bool) -> egui::Response {
-    let response = composer_button(ui, p, primary, label, hint, enabled);
-    crate::ux_side::record_visible(ui, format!("composer.{id}"), crate::anchors::Anchor {
+    let anchor = format!("composer.{id}");
+    let response = composer_button(ui, p, primary, label, hint, enabled, Some(&anchor));
+    crate::ux_side::record_visible(ui, anchor, crate::anchors::Anchor {
         visual: response.rect, hit: enabled.then_some(response.rect), text: None,
     });
     response
@@ -1169,17 +1170,21 @@ fn voice_button(ui: &mut egui::Ui, app: &YaacApp, key: &DraftRef, click: &mut Op
     let busy = app.client.dictation().is_some_and(|d| &d.key != key);
     #[cfg(feature = "desktop")]
     let busy = busy || crate::desktop_call::busy(app);
-    if state.active() {
+    let capture_recording = crate::ux::with_forced(ui.ctx(), "composer.voice", Default::default()).selected;
+    if state.active() || capture_recording {
         // Listening: a pulse behind the stop mark, swelling with the voice.
         #[allow(clippy::cast_possible_truncation, reason = "a pulse phase; precision does not matter")]
-        let t = ui.input(|i| i.time) as f32;
+        let t = if capture_recording { 0.0 } else { ui.input(|i| i.time) as f32 };
         let r = widgets::icon_button(ui, &p, 16.0, "Stop and put the words in the message (Esc drops them)", |pa, c, d, _| {
-            let swell = 0.55 + 0.25 * (t * 6.0).sin().abs() + 0.2 * app.voice.level;
-            pa.circle_filled(c, d * swell * 0.7, p.failed.gamma_multiply(0.3));
+            use yaac_core::design::dictation::*;
+            let swell = PULSE_MIN + PULSE_RANGE * (t * PULSE_RATE).sin().abs() + 0.2 * app.voice.level;
+            pa.circle_filled(c, d * swell * PULSE_RADIUS, p.failed.gamma_multiply(PULSE_ALPHA));
             icons::stop_square(pa, c, d, p.failed);
         });
-        ui.ctx().request_repaint_after(std::time::Duration::from_millis(50));
-        if r.clicked() {
+        if !capture_recording {
+            ui.ctx().request_repaint_after(std::time::Duration::from_millis(50));
+        }
+        if r.clicked() && !capture_recording {
             *click = Some(VoiceClick::Stop);
         }
     } else if state == crate::voice::State::Stopping {
@@ -1193,7 +1198,7 @@ fn voice_button(ui: &mut egui::Ui, app: &YaacApp, key: &DraftRef, click: &mut Op
             DraftRef::Thread(k) => crate::desktop_call::reason(app, k).map_or_else(|| tip.to_owned(), |r| format!("{tip}\n{r}")),
             DraftRef::New(_) => tip.to_owned(),
         };
-        let r = crate::ux::icon_action(ui, &p, yaac_core::design::icon::MIC, &tip, !busy);
+        let r = crate::ux::icon_action_at(ui, &p, yaac_core::design::icon::MIC, &tip, !busy, Some("composer.voice"));
         if r.clicked() && !busy {
             *click = Some(VoiceClick::Start);
         }
@@ -1620,8 +1625,8 @@ fn choice_menu<T: Clone + PartialEq>(
 ) {
     let p = app.p;
     let open_now = app.ui.menu.as_ref() == Some(menu);
-    let (name, value) = choice.parts();
-    let r = selector(ui, &p, name, value, open_now, choice.warn, true, anchor);
+    let face = choice.face();
+    let r = selector(ui, &p, face.key, face.value, open_now, face.warning, true, anchor);
     if r.clicked() {
         app.ui.toggle_menu(menu.clone());
     }
@@ -1700,7 +1705,8 @@ fn control_row(ui: &mut egui::Ui, app: &mut YaacApp, row: &ControlRow, target: &
         ui.add_space((space::M - space::S).max(0.0));
         if let Some(m) = &row.model {
             let enabled = m.changeable || !m.groups.is_empty();
-            let r = selector(ui, &p, &m.instance_label, &m.model_label, app.ui.menu == Some(Menu::Model), false, enabled, "model");
+            let face = m.face();
+            let r = selector(ui, &p, face.key, face.value, app.ui.menu == Some(Menu::Model), face.warning, enabled, "model");
             if r.clicked() {
                 app.ui.toggle_menu(Menu::Model);
             }
@@ -2065,9 +2071,9 @@ pub(crate) fn draft_view(ui: &mut egui::Ui, app: &mut YaacApp, id: u64, title_ri
                     let _ = start;
                     let why = if d.target.is_none() { Some("Choose a project to start the thread.") } else { blocked.as_deref() };
                     if starting {
-                        composer_button(ui, &p, false, "Starting…", None, false);
+                        composer_button(ui, &p, false, "Starting…", None, false, None);
                     } else {
-                        let r = composer_button(ui, &p, true, "Send", Some("Enter"), has && why.is_none());
+                        let r = composer_button(ui, &p, true, "Send", Some("Enter"), has && why.is_none(), Some("composer.action.send"));
                         let r = match why {
                             Some(w) if has => r.on_hover_text(w),
                             _ => r,

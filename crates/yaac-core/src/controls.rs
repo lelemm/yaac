@@ -59,6 +59,23 @@ pub struct ModelControl {
     pub groups: Vec<PickerGroup>,
 }
 
+/// Visible parts of a composer selector in their display order.
+pub struct SelectorFace<'a> {
+    /// The secondary key or provider.
+    pub key: &'a str,
+    /// The primary selected value.
+    pub value: &'a str,
+    /// A warning between the key and selected value.
+    pub warning: bool,
+}
+
+impl ModelControl {
+    /// Provider and model without a text separator.
+    pub fn face(&self) -> SelectorFace<'_> {
+        SelectorFace { key: &self.instance_label, value: &self.model_label, warning: false }
+    }
+}
+
 /// A selector with a current value.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Choice<T> {
@@ -69,11 +86,17 @@ pub struct Choice<T> {
     /// Options: id, label, is the default.
     pub options: Vec<(T, String, bool)>,
     /// The current value removes a safety net (a mode that bypasses approvals): drawn in the
-    /// failed colour with a warning icon.
+    /// usual text colours with a warning icon.
     pub warn: bool,
 }
 
 impl<T> Choice<T> {
+    /// The selector's visible face.
+    pub fn face(&self) -> SelectorFace<'_> {
+        let (key, value) = self.parts();
+        SelectorFace { key, value, warning: self.warn }
+    }
+
     /// The selector's two tones (S1): its name, secondary, and its value, primary —
     /// ("effort", "high") from "effort: high". A label without a name is all value.
     pub fn parts(&self) -> (&str, &str) {

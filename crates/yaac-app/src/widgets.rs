@@ -264,12 +264,17 @@ pub(crate) fn rich_inline(ui: &mut Ui, p: &Palette, text: &str, color: Color32, 
 
 /// A small icon button: no outline, a faint fill on hover; the hover text says what it does.
 pub(crate) fn icon_button(ui: &mut Ui, p: &Palette, d: f32, hover: &str, f: impl FnOnce(&egui::Painter, egui::Pos2, f32, Color32)) -> Response {
-    let (rect, resp) = ui.allocate_exact_size(Vec2::splat(d + 8.0), Sense::click());
+    icon_button_at(ui, p, d, hover, None, f)
+}
+
+pub(crate) fn icon_button_at(ui: &mut Ui, p: &Palette, d: f32, hover: &str, anchor: Option<&str>, f: impl FnOnce(&egui::Painter, egui::Pos2, f32, Color32)) -> Response {
+    let (rect, resp) = ui.allocate_exact_size(Vec2::splat(d + yaac_core::design::row::ICON_COMPACT_PAD), Sense::click());
     let resp = crate::ux::scroll_control(ui, resp).on_hover_text(hover);
-    if resp.hovered() || (resp.has_focus() && crate::ux::fully_visible(&resp)) {
-        ui.painter().rect_filled(rect, 4.0, p.faint);
+    let hovered = resp.hovered() || anchor.is_some_and(|a| crate::ux::with_forced(ui.ctx(), a, Default::default()).hovered);
+    if hovered || (resp.has_focus() && crate::ux::fully_visible(&resp)) {
+        ui.painter().rect_filled(rect, yaac_core::design::radius::ICON_COMPACT, p.faint);
     }
-    let col = if resp.hovered() { p.text } else { p.text2 };
+    let col = if hovered { p.text } else { p.text2 };
     f(ui.painter(), rect.center(), d, col);
     resp
 }

@@ -372,8 +372,11 @@ pub(crate) fn view(app: &YaacApp, key: &DraftRef) -> Value {
         State::Stopping => "Finishing…".to_owned(),
         State::Idle | State::Error => String::new(),
     };
+    let capture_recording = app.ui.forced.get("composer.voice").is_some_and(|pose| pose.selected);
     json!({
-        "state": state.id(),
+        "state": if capture_recording { State::Listening.id() } else { state.id() },
+        "captureRecording": capture_recording,
+        "iconChrome": if state.active() || capture_recording { "compact" } else if state == State::Stopping { "passive" } else { "action" },
         "partial": partial,
         "error": app.voice.error.as_ref().filter(|(k, _)| k == key).map(|(_, why)| why),
         "status": status,

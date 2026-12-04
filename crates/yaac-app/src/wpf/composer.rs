@@ -1,7 +1,7 @@
 use super::*;
 use yaac_core::attachments::{self, ChipStatus, ChipView, Source};
 use yaac_core::client::{DraftStart, START_UNKNOWN};
-use yaac_core::controls::{self, Choice, ControlRow, ControlRowView, Speed, ULTRAFAST_WARNING};
+use yaac_core::controls::{self, Choice, ControlRow, ControlRowView, SelectorFace, Speed, ULTRAFAST_WARNING};
 use yaac_core::header::{self, ComposerView};
 use yaac_core::images::ImageRoute;
 use yaac_core::mode_confirm::ModeTarget;
@@ -20,8 +20,13 @@ fn menu(id: &str, label: &str, enabled: bool, children: Vec<Value>) -> Value {
     json!({ "id": id, "label": label, "enabled": enabled, "children": Value::Array(children) })
 }
 
+fn with_face(mut action: Value, face: SelectorFace<'_>) -> Value {
+    action["face"] = json!({ "key": face.key, "value": face.value, "warning": face.warning });
+    action
+}
+
 fn choices<T: PartialEq>(id: &str, value: &Choice<T>, to_id: impl Fn(&T) -> String) -> Value {
-    menu(
+    with_face(menu(
         id,
         &value.label,
         !value.options.is_empty(),
@@ -39,7 +44,7 @@ fn choices<T: PartialEq>(id: &str, value: &Choice<T>, to_id: impl Fn(&T) -> Stri
                 )
             })
             .collect(),
-    )
+    ), value.face())
 }
 
 fn controls(row: &ControlRow) -> Vec<Value> {
@@ -67,20 +72,19 @@ fn controls(row: &ControlRow) -> Vec<Value> {
                 action
             })
             .collect();
-        v.push(menu(
+        let face = model.face();
+        v.push(with_face(menu(
             "model",
-            &format!("{} · {}", model.instance_label, model.model_label),
+            &format!("{} {}", face.key, face.value),
             model.changeable || !model.groups.is_empty(),
             groups,
-        ));
+        ), face));
     }
     if let Some(effort) = &row.effort {
         v.push(choices("effort", effort, ToString::to_string));
     }
     if let Some(mode) = &row.mode {
-        let mut selector = choices("mode", mode, ToString::to_string);
-        selector["warn"] = json!(mode.warn);
-        v.push(selector);
+        v.push(choices("mode", mode, ToString::to_string));
     }
     if let Some(agents) = &row.agents {
         v.push(choices("agents", agents, |policy| {
@@ -283,6 +287,11 @@ fn chips(app: &YaacApp, draft: &DraftRef, chips: &[ChipView]) -> Vec<Value> {
     uploads.chain(excerpts).collect()
 }
 
+fn capture_pose(app: &YaacApp, id: &str) -> Option<&'static str> {
+    let state = app.ui.forced.get(id)?;
+    if state.pressed { Some("pressed") } else if state.hovered { Some("hover") } else { None }
+}
+
 pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) -> Value {
     let Some(draft) = app
         .open_composer()
@@ -318,6 +327,12 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
     }
     let mut v = json!({
         "key": draft_key, "focus": app.ui.focus_composer,
+        "capturePose": {
+            "send": capture_pose(app, "composer.action.send"),
+            "attach": capture_pose(app, "composer.attach.pick"),
+            "voice": capture_pose(app, "composer.voice"),
+            "call": capture_pose(app, "composer.call"),
+        },
         "sendKey": if app.ui.send_key == SendKey::CtrlEnter { "ctrlEnter" } else { "enter" },
         "attach": action("attach", "Attach files…", !app.files.picking),
         "drop": action("attachPaths", "Attach files", true),

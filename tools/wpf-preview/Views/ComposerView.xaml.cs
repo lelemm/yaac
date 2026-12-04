@@ -193,6 +193,19 @@ public partial class ComposerView : UserControl
             ScheduleInsert(insertId, insertText);
     }
 
+    public static readonly DependencyProperty CapturePoseProperty = DependencyProperty.RegisterAttached(
+        "CapturePose", typeof(string), typeof(ComposerView), new FrameworkPropertyMetadata(""));
+
+    public static string GetCapturePose(DependencyObject control) => (string)control.GetValue(CapturePoseProperty);
+    public static void SetCapturePose(DependencyObject control, string value) => control.SetValue(CapturePoseProperty, value);
+
+    public static readonly DependencyProperty IconChromeProperty = DependencyProperty.RegisterAttached(
+        "IconChrome", typeof(string), typeof(ComposerView), new FrameworkPropertyMetadata("action"));
+
+    public static string GetIconChrome(DependencyObject control) => (string)control.GetValue(IconChromeProperty);
+    public static void SetIconChrome(DependencyObject control, string value) =>
+        control.SetValue(IconChromeProperty, value.Length == 0 ? "action" : value);
+
     private void RenderEditorActions(JsonElement view)
     {
         ctrlEnter = Field(view, "sendKey").String() == "ctrlEnter";
@@ -217,6 +230,11 @@ public partial class ComposerView : UserControl
         SetButton(CancelEditButton, cancelEditAction, editingEnabled, "Esc");
         RenderVoice(Field(view, "voice"));
         RenderCall(Field(view, "call"));
+        var pose = Field(view, "capturePose");
+        SetCapturePose(SendButton, Field(pose, "send").String());
+        SetCapturePose(AttachButton, Field(pose, "attach").String());
+        SetCapturePose(VoiceButton, Field(pose, "voice").String());
+        SetCapturePose(CallButton, Field(pose, "call").String());
         var ready = Field(view, "submitReady");
         submitReady = ready.ValueKind is JsonValueKind.True or JsonValueKind.False ? ready.GetBoolean() : null;
         submitWithoutText = Field(view, "submitWithoutText").ComposerFlag();
