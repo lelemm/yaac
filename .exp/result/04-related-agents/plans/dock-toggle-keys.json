@@ -1,0 +1,11 @@
+{
+  "focusId": "agents.undock",
+  "watchIds": ["agents.undock", "agents.dock.pin", "agents.card.title", "agents.more"],
+  "steps": [
+    {"key":"Enter","absent":["agents.undock"]},
+    {"key":"Down","focused":"agents.dock.pin","present":["agents.card.title"]},
+    {"key":"Escape","absent":["agents.card.title"]},
+    {"key":"Down","focused":"agents.dock.pin","present":["agents.card.title"]},
+    {"key":"Enter","focused":"agents.undock","absent":["agents.card.title"]}
+  ]
+}

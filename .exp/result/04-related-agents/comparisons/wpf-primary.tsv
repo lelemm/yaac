@@ -1,0 +1,45 @@
+reference	candidate	anchor	kind	reference-DIP	candidate-DIP	delta-DIP	within-2-DIP	changed-pixels
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	FRAME	dimensions	(360, 600)	(360, 600)		True	79257/216000
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	agents.compact	hit	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	agents.compact	text	[196.61, 21.0, 6.78, 14.0]	[193, 19.8, 6.7666666666666675, 14.4]	[-3.61, -1.2, -0.01, 0.4]	False	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	agents.compact	visual	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	221/1024
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	composer.controls.agents	hit	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	composer.controls.agents	text	[174.44, 569.5, 66.53, 17.0]	None	None	False	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	composer.controls.agents	visual	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	1289/2352
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	thread.title	text	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	thread.title	visual	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	414/2232
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	FRAME	dimensions	(720, 600)	(720, 600)		True	101671/432000
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.floating.pill	visual	[664.0, 251.0, 44.0, 194.0]	[664, 251, 44, 194]	[0.0, 0.0, 0.0, 0.0]	True	2164/8536
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.0	hit	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.0	visual	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	320/1024
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.1	hit	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.1	visual	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	636/1024
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.2	hit	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.2	visual	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	451/1024
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	composer.controls.agents	hit	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	composer.controls.agents	text	[438.03, 529.5, 66.53, 17.0]	None	None	False	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	composer.controls.agents	visual	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	945/2656
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1580/7944
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	FRAME	dimensions	(360, 600)	(360, 600)		True	78336/216000
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	agents.compact	hit	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	agents.compact	text	[196.61, 21.0, 6.78, 14.0]	[193, 19.8, 6.7666666666666675, 14.4]	[-3.61, -1.2, -0.01, 0.4]	False	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	agents.compact	visual	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	225/1024
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	composer.controls.agents	hit	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	composer.controls.agents	text	[174.44, 569.5, 66.53, 17.0]	None	None	False	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	composer.controls.agents	visual	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	679/2352
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	thread.title	text	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	thread.title	visual	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	438/2232
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	FRAME	dimensions	(720, 600)	(720, 600)		True	102268/432000
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.floating.pill	visual	[664.0, 251.0, 44.0, 194.0]	[664, 251, 44, 194]	[0.0, 0.0, 0.0, 0.0]	True	2239/8536
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.0	hit	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.0	visual	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	332/1024
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.1	hit	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.1	visual	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	644/1024
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.2	hit	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.2	visual	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	474/1024
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	composer.controls.agents	hit	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	composer.controls.agents	text	[438.03, 529.5, 66.53, 17.0]	None	None	False	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	composer.controls.agents	visual	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	945/2656
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1639/7944

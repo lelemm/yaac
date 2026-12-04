@@ -1,0 +1,9 @@
+{
+  "focusId": "composer.controls.agents",
+  "watchIds": ["composer.controls.agents"],
+  "steps": [
+    {"key":"Enter"},
+    {"key":"Down"},
+    {"key":"Escape","focused":"composer.controls.agents"}
+  ]
+}

@@ -1,0 +1,35 @@
+reference	candidate	anchor	kind	reference-DIP	candidate-DIP	delta-DIP	within-2-DIP	changed-pixels
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	FRAME	dimensions	(240, 600)	(240, 600)		True	54094/144000
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	agents.compact	hit	[8.0, 200.0, 32.0, 32.0]	[8, 200, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	agents.compact	text	[20.61, 217.0, 6.78, 14.0]	[21, 215.8, 6.7666666666666675, 14.4]	[0.39, -1.2, -0.01, 0.4]	True	-
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	agents.compact	visual	[8.0, 200.0, 32.0, 32.0]	[8, 200, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	220/1024
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	composer.controls.agents	hit	None	[80, 515, 80, 28]	None	False	-
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	composer.controls.agents	visual	None	[80, 515, 80, 28]	None	False	-
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	thread.title	text	None	[72, 8, 20, 24]	None	False	-
+narrow-240x600-update-agents-strip-dark.png	dark--narrow-240x600-update.png	thread.title	visual	None	[72, 8, 20, 24]	None	False	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	FRAME	dimensions	(360, 600)	(360, 600)		True	79256/216000
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	agents.compact	hit	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	agents.compact	text	[196.61, 21.0, 6.78, 14.0]	[197, 19.8, 6.7666666666666675, 14.4]	[0.39, -1.2, -0.01, 0.4]	True	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	agents.compact	visual	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	220/1024
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	composer.controls.agents	hit	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	composer.controls.agents	text	[174.44, 569.5, 66.53, 17.0]	None	None	False	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	composer.controls.agents	visual	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	1289/2352
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	thread.title	text	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	dark--narrow-360x600-details.png	thread.title	visual	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	414/2232
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	FRAME	dimensions	(240, 600)	(240, 600)		True	52897/144000
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	agents.compact	hit	[8.0, 200.0, 32.0, 32.0]	[8, 200, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	agents.compact	text	[20.61, 217.0, 6.78, 14.0]	[21, 215.8, 6.7666666666666675, 14.4]	[0.39, -1.2, -0.01, 0.4]	True	-
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	agents.compact	visual	[8.0, 200.0, 32.0, 32.0]	[8, 200, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	224/1024
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	composer.controls.agents	hit	None	[80, 515, 80, 28]	None	False	-
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	composer.controls.agents	visual	None	[80, 515, 80, 28]	None	False	-
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	thread.title	text	None	[72, 8, 20, 24]	None	False	-
+narrow-240x600-update-agents-strip-light.png	light--narrow-240x600-update.png	thread.title	visual	None	[72, 8, 20, 24]	None	False	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	FRAME	dimensions	(360, 600)	(360, 600)		True	78335/216000
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	agents.compact	hit	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	agents.compact	text	[196.61, 21.0, 6.78, 14.0]	[197, 19.8, 6.7666666666666675, 14.4]	[0.39, -1.2, -0.01, 0.4]	True	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	agents.compact	visual	[184.0, 4.0, 32.0, 32.0]	[184, 4, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	224/1024
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	composer.controls.agents	hit	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	composer.controls.agents	text	[174.44, 569.5, 66.53, 17.0]	None	None	False	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	composer.controls.agents	visual	[166.44, 562.0, 82.88, 28.0]	[159, 534, 80, 28]	[-7.44, -28.0, -2.88, 0.0]	False	679/2352
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	thread.title	text	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	light--narrow-360x600-details.png	thread.title	visual	[80.0, 8.0, 92.97, 24.0]	[80, 8, 94, 24]	[0.0, 0.0, 1.03, 0.0]	True	438/2232

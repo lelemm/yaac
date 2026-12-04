@@ -1,0 +1,224 @@
+{
+    "pid":  4232,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.compact",
+                       "focusedName":  "Related agents (5)",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  null,
+                                        "agents.dock.pin":  null
+                                    }
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "CardBudgetTime",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.compact",
+                       "focusedName":  "Related agents (5)",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  null,
+                                        "agents.dock.pin":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ],
+                                        "focused":  "agents.compact"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.compact",
+                       "focusedName":  "Related agents (5)",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  null,
+                                        "agents.dock.pin":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ],
+                                        "focused":  "agents.compact"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x8a0304",
+                       "focusedId":  "agents.compact",
+                       "focusedName":  "Related agents (5)",
+                       "elements":  {
+                                        "agents.compact":  {
+                                                               "name":  "Related agents (5)",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "agents.card.title":  null,
+                                        "agents.dock.pin":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ],
+                                        "focused":  "agents.compact"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x8a0304",
+    "title":  "YAAC · WPF demo"
+}

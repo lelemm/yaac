@@ -1,0 +1,75 @@
+{
+    "pid":  5920,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x5b00a6",
+                       "focusedId":  "agents.more",
+                       "focusedName":  "more (23 · 1 alive)",
+                       "elements":  {
+                                        "agents.more":  {
+                                                            "name":  "more (23 · 1 alive)",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "agents.card.title":  null,
+                                        "agents.dock.pin":  null,
+                                        "agents.card.row.local:t-many-cl03":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x5b00a6",
+                       "focusedId":  "agents.card.row.local:t-many-cl03",
+                       "focusedName":  "Wait for the review\nwaiting · read-only\nClaude subagent · general-purpose · opus-5.5 · local\nwaiting for billing-service",
+                       "elements":  {
+                                        "agents.more":  null,
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "agents.card.row.local:t-many-cl03":  {
+                                                                                  "name":  "Wait for the review\nwaiting · read-only\nClaude subagent · general-purpose · opus-5.5 · local\nwaiting for billing-service",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x5b00a6",
+                       "focusedId":  "agents.more",
+                       "focusedName":  "more (23 · 1 alive)",
+                       "elements":  {
+                                        "agents.more":  {
+                                                            "name":  "more (23 · 1 alive)",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "agents.card.title":  null,
+                                        "agents.dock.pin":  null,
+                                        "agents.card.row.local:t-many-cl03":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ],
+                                        "focused":  "agents.more"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x5b00a6",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,39 @@
+{
+  "focusId": "agents.dock.row.gpu-box:t-index",
+  "watchIds": [
+    "agents.dock.row.gpu-box:t-index",
+    "menu.surface.agents",
+    "agents.undock",
+    "menu.item.copyId",
+    "menu.item.rename",
+    "menu.item.move",
+    "menu.item.pin",
+    "menu.item.archive"
+  ],
+  "steps": [
+    {
+      "key": "Shift+F10",
+      "present": [
+        "menu.surface.agents",
+        "menu.item.copyId"
+      ]
+    },
+    {
+      "key": "Escape",
+      "absent": [
+        "menu.surface.agents"
+      ],
+      "focused": "agents.dock.row.gpu-box:t-index"
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "agents.undock"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "agents.dock.row.gpu-box:t-index"
+    }
+  ]
+}

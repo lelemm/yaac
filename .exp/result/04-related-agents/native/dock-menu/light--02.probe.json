@@ -1,0 +1,165 @@
+{
+    "pid":  4404,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x4a01ee",
+                       "focusedId":  "agents.dock.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.dock.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "menu.surface.agents":  null,
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "menu.item.copyId":  null,
+                                        "menu.item.rename":  null,
+                                        "menu.item.move":  null,
+                                        "menu.item.pin":  null,
+                                        "menu.item.archive":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x4a01ee",
+                       "focusedId":  "menu.item.copyId",
+                       "focusedName":  "Copy thread ID",
+                       "elements":  {
+                                        "agents.dock.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "menu.surface.agents":  {
+                                                                    "name":  "",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "menu.item.copyId":  {
+                                                                 "name":  "Copy thread ID",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "menu.item.rename":  {
+                                                                 "name":  "Rename",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "menu.item.move":  {
+                                                               "name":  "Move…",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "menu.item.pin":  {
+                                                              "name":  "Pin",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "menu.item.archive":  {
+                                                                  "name":  "Archive…",
+                                                                  "itemStatus":  ""
+                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "menu.surface.agents",
+                                                        "menu.item.copyId"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x4a01ee",
+                       "focusedId":  "agents.dock.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.dock.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "menu.surface.agents":  null,
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "menu.item.copyId":  null,
+                                        "menu.item.rename":  null,
+                                        "menu.item.move":  null,
+                                        "menu.item.pin":  null,
+                                        "menu.item.archive":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.agents"
+                                                   ],
+                                        "focused":  "agents.dock.row.gpu-box:t-index"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x4a01ee",
+                       "focusedId":  "Primary",
+                       "focusedName":  "Open pull request #33290",
+                       "elements":  {
+                                        "agents.dock.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "menu.surface.agents":  null,
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "menu.item.copyId":  null,
+                                        "menu.item.rename":  null,
+                                        "menu.item.move":  null,
+                                        "menu.item.pin":  null,
+                                        "menu.item.archive":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "agents.undock"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x4a01ee",
+                       "focusedId":  "agents.dock.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.dock.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "menu.surface.agents":  null,
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "menu.item.copyId":  null,
+                                        "menu.item.rename":  null,
+                                        "menu.item.move":  null,
+                                        "menu.item.pin":  null,
+                                        "menu.item.archive":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "agents.dock.row.gpu-box:t-index"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x4a01ee",
+    "title":  "YAAC · WPF demo"
+}

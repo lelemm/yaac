@@ -1,0 +1,137 @@
+{
+    "pid":  8176,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x4300a6",
+                       "focusedId":  "agents.undock",
+                       "focusedName":  "Undock",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x4300a6",
+                       "focusedId":  "agents.pill.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.undock":  null,
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "absent":  [
+                                                       "agents.undock"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x4300a6",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.undock":  null,
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.more":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "agents.dock.pin",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x4300a6",
+                       "focusedId":  "agents.pill.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.undock":  null,
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x4300a6",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.undock":  null,
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.more":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "agents.dock.pin",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x4300a6",
+                       "focusedId":  "agents.undock",
+                       "focusedName":  "Undock",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "agents.undock",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x4300a6",
+    "title":  "YAAC · WPF demo"
+}

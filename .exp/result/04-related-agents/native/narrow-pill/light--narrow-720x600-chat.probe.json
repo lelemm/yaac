@@ -1,0 +1,167 @@
+{
+    "pid":  9832,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x5100c6",
+                       "focusedId":  "agents.pill.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.pill.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  {
+                                                            "name":  "more (3)",
+                                                            "itemStatus":  ""
+                                                        }
+                                    }
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x5100c6",
+                       "focusedId":  "agents.dock.pin",
+                       "focusedName":  "Dock",
+                       "elements":  {
+                                        "agents.pill.row.gpu-box:t-index":  null,
+                                        "agents.dock.pin":  {
+                                                                "name":  "Dock",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "agents.card.title":  {
+                                                                  "name":  "Related agents",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "agents.more":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "agents.dock.pin",
+                                        "present":  [
+                                                        "agents.card.title"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x5100c6",
+                       "focusedId":  "agents.pill.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.pill.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  {
+                                                            "name":  "more (3)",
+                                                            "itemStatus":  ""
+                                                        }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "agents.pill.row.gpu-box:t-index",
+                                        "absent":  [
+                                                       "agents.card.title"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5100c6",
+                       "focusedId":  "agents.pill.row.gpu-box:t-search",
+                       "focusedName":  "search-service\nrunning · sending · Fast\nYAAC worker · Claude · opus-5.5 · gpu-box\nrebuilding the index",
+                       "elements":  {
+                                        "agents.pill.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  {
+                                                            "name":  "more (3)",
+                                                            "itemStatus":  ""
+                                                        }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "agents.more"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x5100c6",
+                       "focusedId":  "agents.pill.row.gpu-box:t-index",
+                       "focusedName":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                       "elements":  {
+                                        "agents.pill.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            },
+                                        "agents.dock.pin":  null,
+                                        "agents.card.title":  null,
+                                        "agents.more":  {
+                                                            "name":  "more (3)",
+                                                            "itemStatus":  ""
+                                                        }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "agents.pill.row.gpu-box:t-index"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x5100c6",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

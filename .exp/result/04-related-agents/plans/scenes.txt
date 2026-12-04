@@ -1,0 +1,12 @@
+02
+narrow-360x600-details
+narrow-720x600-chat
+narrow-960x600-browser
+feedback-1280-live-pill
+130
+131
+133
+term-panel-open
+narrow-240x600-update
+term-panel-fullchat
+term-panel-maximised

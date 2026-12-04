@@ -1,0 +1,70 @@
+{
+    "pid":  6800,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x65028e",
+                       "focusedId":  "composer.controls.agents",
+                       "focusedName":  "agents: ask",
+                       "elements":  {
+                                        "composer.controls.agents":  {
+                                                                         "name":  "agents: ask",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x65028e",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "composer.controls.agents":  {
+                                                                         "name":  "agents: ask",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x65028e",
+                       "focusedId":  "",
+                       "focusedName":  "Ask for permission",
+                       "elements":  {
+                                        "composer.controls.agents":  {
+                                                                         "name":  "agents: ask",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x65028e",
+                       "focusedId":  "composer.controls.agents",
+                       "focusedName":  "agents: ask",
+                       "elements":  {
+                                        "composer.controls.agents":  {
+                                                                         "name":  "agents: ask",
+                                                                         "itemStatus":  ""
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "composer.controls.agents"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x65028e",
+    "title":  "YAAC · WPF demo"
+}

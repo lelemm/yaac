@@ -1,0 +1,55 @@
+reference	candidate	anchor	kind	reference-DIP	candidate-DIP	delta-DIP	within-2-DIP	changed-pixels
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	FRAME	dimensions	(960, 587)	(960, 587)		True	133059/563520
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.floating.pill	visual	[904.0, 185.0, 44.0, 149.0]	[904, 182, 44, 149]	[0.0, -3.0, 0.0, 0.0]	False	2332/6556
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.0	hit	[910.0, 207.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.0	visual	[910.0, 207.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	345/1024
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.1	hit	[910.0, 239.0, 32.0, 32.0]	[910, 236, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.1	visual	[910.0, 239.0, 32.0, 32.0]	[910, 236, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	613/1024
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	composer.controls.agents	hit	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	composer.controls.agents	text	[438.03, 388.84, 66.53, 17.0]	None	None	False	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	composer.controls.agents	visual	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	581/2739
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1580/7944
+dark-panel-maximised.png	dark--term-panel-maximised.png	FRAME	dimensions	(960, 587)	(960, 587)		True	35469/563520
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.floating.pill	visual	[904.0, 191.0, 44.0, 245.0]	[904, 191, 44, 245]	[0.0, 0.0, 0.0, 0.0]	True	2960/10780
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.0	hit	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.0	visual	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	321/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.1	hit	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.1	visual	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	635/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.2	hit	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.2	visual	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	333/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.3	hit	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.3	visual	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	331/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.4	hit	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.4	visual	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	455/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.5	hit	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.5	visual	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	402/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[100, 8, 330.90000000000003, 24]	[-12.0, 0.0, -0.01, 0.0]	False	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[100, 8, 331, 24]	[-12.0, 0.0, 0.09, 0.0]	False	2915/7944
+light-panel-fullchat.png	light--term-panel-fullchat.png	FRAME	dimensions	(960, 587)	(960, 587)		True	135813/563520
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.floating.pill	visual	[904.0, 185.0, 44.0, 149.0]	[904, 182, 44, 149]	[0.0, -3.0, 0.0, 0.0]	False	2388/6556
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.0	hit	[910.0, 207.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.0	visual	[910.0, 207.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	359/1024
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.1	hit	[910.0, 239.0, 32.0, 32.0]	[910, 236, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.1	visual	[910.0, 239.0, 32.0, 32.0]	[910, 236, 32, 32]	[0.0, -3.0, 0.0, 0.0]	False	614/1024
+light-panel-fullchat.png	light--term-panel-fullchat.png	composer.controls.agents	hit	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	composer.controls.agents	text	[438.03, 388.84, 66.53, 17.0]	None	None	False	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	composer.controls.agents	visual	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	581/2739
+light-panel-fullchat.png	light--term-panel-fullchat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1639/7944
+light-panel-maximised.png	light--term-panel-maximised.png	FRAME	dimensions	(960, 587)	(960, 587)		True	36276/563520
+light-panel-maximised.png	light--term-panel-maximised.png	agents.floating.pill	visual	[904.0, 191.0, 44.0, 245.0]	[904, 191, 44, 245]	[0.0, 0.0, 0.0, 0.0]	True	3037/10780
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.0	hit	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.0	visual	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	335/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.1	hit	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.1	visual	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	644/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.2	hit	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.2	visual	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	334/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.3	hit	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.3	visual	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	333/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.4	hit	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.4	visual	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	470/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.5	hit	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.5	visual	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	402/1024
+light-panel-maximised.png	light--term-panel-maximised.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[100, 8, 330.90000000000003, 24]	[-12.0, 0.0, -0.01, 0.0]	False	-
+light-panel-maximised.png	light--term-panel-maximised.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[100, 8, 331, 24]	[-12.0, 0.0, 0.09, 0.0]	False	2940/7944

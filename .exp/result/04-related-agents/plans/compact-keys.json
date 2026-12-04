@@ -1,0 +1,14 @@
+{
+  "focusId": "agents.compact",
+  "watchIds": ["agents.compact", "agents.card.title", "agents.dock.pin"],
+  "steps": [
+    {"key":"Down","present":["agents.card.title"]},
+    {"key":"Tab","present":["agents.card.title"]},
+    {"key":"Shift+Tab","present":["agents.card.title"]},
+    {"key":"Escape","absent":["agents.card.title"],"focused":"agents.compact"},
+    {"key":"Enter","present":["agents.card.title"]},
+    {"key":"Escape","absent":["agents.card.title"],"focused":"agents.compact"},
+    {"key":"Space","present":["agents.card.title"]},
+    {"key":"Escape","absent":["agents.card.title"],"focused":"agents.compact"}
+  ]
+}

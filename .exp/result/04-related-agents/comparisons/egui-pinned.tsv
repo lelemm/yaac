@@ -1,0 +1,141 @@
+reference	candidate	anchor	kind	reference-DIP	candidate-DIP	delta-DIP	within-2-DIP	changed-pixels
+02-orchestrator-dark.png	02-orchestrator-dark.png	FRAME	dimensions	(1280, 800)	(1280, 800)		True	391/1024000
+02-orchestrator-dark.png	02-orchestrator-dark.png	ALL ANCHORS	0 different
+02-orchestrator-dark.png	02-orchestrator-dark.png	ANCHOR JSON	0 different sections
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.budget.time	hit	[1000.0, 91.0, 186.03, 32.0]	[1000.0, 91.0, 186.03, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.budget.time	text	[1000.0, 100.0, 178.03, 14.0]	[1000.0, 100.0, 178.03, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.budget.time	visual	[1000.0, 91.0, 186.03, 32.0]	[1000.0, 91.0, 186.03, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/5984
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.dock	visual	[980.0, 0.0, 300.0, 800.0]	[980.0, 0.0, 300.0, 800.0]	[0.0, 0.0, 0.0, 0.0]	True	68/240000
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.dock.resize	hit	[977.0, 40.0, 6.0, 760.0]	[977.0, 40.0, 6.0, 760.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.dock.resize	visual	[977.0, 40.0, 6.0, 760.0]	[977.0, 40.0, 6.0, 760.0]	[0.0, 0.0, 0.0, 0.0]	True	0/4560
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.devbox/t-billing	hit	[988.0, 332.0, 284.0, 68.0]	[988.0, 332.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.devbox/t-billing	text	[1024.0, 339.5, 86.0, 17.0]	[1024.0, 339.5, 86.0, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.devbox/t-billing	visual	[988.0, 332.0, 284.0, 68.0]	[988.0, 332.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.devbox/t-ci	hit	[988.0, 508.0, 284.0, 68.0]	[988.0, 508.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.devbox/t-ci	text	[1024.0, 515.5, 85.63, 17.0]	[1024.0, 515.5, 85.63, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.devbox/t-ci	visual	[988.0, 508.0, 284.0, 68.0]	[988.0, 508.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.gpu-box/t-index	hit	[988.0, 196.0, 284.0, 68.0]	[988.0, 196.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.gpu-box/t-index	text	[1024.0, 203.5, 82.91, 17.0]	[1024.0, 203.5, 82.91, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.gpu-box/t-index	visual	[988.0, 196.0, 284.0, 68.0]	[988.0, 196.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.gpu-box/t-search	hit	[988.0, 264.0, 284.0, 68.0]	[988.0, 264.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.gpu-box/t-search	text	[1024.0, 271.5, 88.44, 17.0]	[1024.0, 271.5, 88.44, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.gpu-box/t-search	visual	[988.0, 264.0, 284.0, 68.0]	[988.0, 264.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	68/19312
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.local/t-users	hit	[988.0, 400.0, 284.0, 68.0]	[988.0, 400.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.local/t-users	text	[1024.0, 407.5, 80.81, 17.0]	[1024.0, 407.5, 80.81, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.local/t-users	visual	[988.0, 400.0, 284.0, 68.0]	[988.0, 400.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.staging/t-notes	hit	[988.0, 576.0, 284.0, 68.0]	[988.0, 576.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.staging/t-notes	text	[1024.0, 583.5, 87.56, 17.0]	[1024.0, 583.5, 87.56, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.row.staging/t-notes	visual	[988.0, 576.0, 284.0, 68.0]	[988.0, 576.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.section.in-contact	text	[1000.0, 485.0, 89.38, 14.0]	[1000.0, 485.0, 89.38, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.section.in-contact	visual	[988.0, 476.0, 284.0, 32.0]	[988.0, 476.0, 284.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/9088
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.section.spawned-by	text	[1000.0, 133.0, 87.25, 14.0]	[1000.0, 133.0, 87.25, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.section.spawned-by	visual	[988.0, 124.0, 284.0, 32.0]	[988.0, 124.0, 284.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/9088
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.section.workers	text	[1000.0, 173.0, 54.63, 14.0]	[1000.0, 173.0, 54.63, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.section.workers	visual	[988.0, 164.0, 284.0, 32.0]	[988.0, 164.0, 284.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/9088
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.title	text	[1000.0, 50.5, 113.84, 19.0]	[1000.0, 50.5, 113.84, 19.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.title	visual	[1000.0, 50.5, 113.84, 19.0]	[1000.0, 50.5, 113.84, 19.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2280
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.undock	hit	[1200.0, 44.0, 72.0, 32.0]	[1200.0, 44.0, 72.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.undock	text	[1212.0, 51.5, 47.53, 17.0]	[1212.0, 51.5, 47.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	agents.undock	visual	[1200.0, 44.0, 72.0, 32.0]	[1200.0, 44.0, 72.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2304
+02-orchestrator-dark.png	02-orchestrator-dark.png	composer.controls.agents	hit	[630.03, 758.0, 82.88, 32.0]	[630.03, 758.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	composer.controls.agents	text	[638.03, 765.5, 66.53, 17.0]	[638.03, 765.5, 66.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	composer.controls.agents	visual	[630.03, 758.0, 82.88, 32.0]	[630.03, 758.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2656
+02-orchestrator-dark.png	02-orchestrator-dark.png	shell.divider.agents	visual	[980.0, 0.0, 1.0, 800.0]	[980.0, 0.0, 1.0, 800.0]	[0.0, 0.0, 0.0, 0.0]	True	0/800
+02-orchestrator-dark.png	02-orchestrator-dark.png	thread.title	text	[312.0, 8.0, 330.91, 24.0]	[312.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-dark.png	02-orchestrator-dark.png	thread.title	visual	[312.0, 8.0, 330.91, 24.0]	[312.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	0/7944
+02-orchestrator-light.png	02-orchestrator-light.png	FRAME	dimensions	(1280, 800)	(1280, 800)		True	549/1024000
+02-orchestrator-light.png	02-orchestrator-light.png	ALL ANCHORS	0 different
+02-orchestrator-light.png	02-orchestrator-light.png	ANCHOR JSON	0 different sections
+02-orchestrator-light.png	02-orchestrator-light.png	agents.budget.time	hit	[1000.0, 91.0, 186.03, 32.0]	[1000.0, 91.0, 186.03, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.budget.time	text	[1000.0, 100.0, 178.03, 14.0]	[1000.0, 100.0, 178.03, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.budget.time	visual	[1000.0, 91.0, 186.03, 32.0]	[1000.0, 91.0, 186.03, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/5984
+02-orchestrator-light.png	02-orchestrator-light.png	agents.dock	visual	[980.0, 0.0, 300.0, 800.0]	[980.0, 0.0, 300.0, 800.0]	[0.0, 0.0, 0.0, 0.0]	True	64/240000
+02-orchestrator-light.png	02-orchestrator-light.png	agents.dock.resize	hit	[977.0, 40.0, 6.0, 760.0]	[977.0, 40.0, 6.0, 760.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.dock.resize	visual	[977.0, 40.0, 6.0, 760.0]	[977.0, 40.0, 6.0, 760.0]	[0.0, 0.0, 0.0, 0.0]	True	0/4560
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.devbox/t-billing	hit	[988.0, 332.0, 284.0, 68.0]	[988.0, 332.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.devbox/t-billing	text	[1024.0, 339.5, 86.0, 17.0]	[1024.0, 339.5, 86.0, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.devbox/t-billing	visual	[988.0, 332.0, 284.0, 68.0]	[988.0, 332.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.devbox/t-ci	hit	[988.0, 508.0, 284.0, 68.0]	[988.0, 508.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.devbox/t-ci	text	[1024.0, 515.5, 85.63, 17.0]	[1024.0, 515.5, 85.63, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.devbox/t-ci	visual	[988.0, 508.0, 284.0, 68.0]	[988.0, 508.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.gpu-box/t-index	hit	[988.0, 196.0, 284.0, 68.0]	[988.0, 196.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.gpu-box/t-index	text	[1024.0, 203.5, 82.91, 17.0]	[1024.0, 203.5, 82.91, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.gpu-box/t-index	visual	[988.0, 196.0, 284.0, 68.0]	[988.0, 196.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.gpu-box/t-search	hit	[988.0, 264.0, 284.0, 68.0]	[988.0, 264.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.gpu-box/t-search	text	[1024.0, 271.5, 88.44, 17.0]	[1024.0, 271.5, 88.44, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.gpu-box/t-search	visual	[988.0, 264.0, 284.0, 68.0]	[988.0, 264.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	64/19312
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.local/t-users	hit	[988.0, 400.0, 284.0, 68.0]	[988.0, 400.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.local/t-users	text	[1024.0, 407.5, 80.81, 17.0]	[1024.0, 407.5, 80.81, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.local/t-users	visual	[988.0, 400.0, 284.0, 68.0]	[988.0, 400.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.staging/t-notes	hit	[988.0, 576.0, 284.0, 68.0]	[988.0, 576.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.staging/t-notes	text	[1024.0, 583.5, 87.56, 17.0]	[1024.0, 583.5, 87.56, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.row.staging/t-notes	visual	[988.0, 576.0, 284.0, 68.0]	[988.0, 576.0, 284.0, 68.0]	[0.0, 0.0, 0.0, 0.0]	True	0/19312
+02-orchestrator-light.png	02-orchestrator-light.png	agents.section.in-contact	text	[1000.0, 485.0, 89.38, 14.0]	[1000.0, 485.0, 89.38, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.section.in-contact	visual	[988.0, 476.0, 284.0, 32.0]	[988.0, 476.0, 284.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/9088
+02-orchestrator-light.png	02-orchestrator-light.png	agents.section.spawned-by	text	[1000.0, 133.0, 87.25, 14.0]	[1000.0, 133.0, 87.25, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.section.spawned-by	visual	[988.0, 124.0, 284.0, 32.0]	[988.0, 124.0, 284.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/9088
+02-orchestrator-light.png	02-orchestrator-light.png	agents.section.workers	text	[1000.0, 173.0, 54.63, 14.0]	[1000.0, 173.0, 54.63, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.section.workers	visual	[988.0, 164.0, 284.0, 32.0]	[988.0, 164.0, 284.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/9088
+02-orchestrator-light.png	02-orchestrator-light.png	agents.title	text	[1000.0, 50.5, 113.84, 19.0]	[1000.0, 50.5, 113.84, 19.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.title	visual	[1000.0, 50.5, 113.84, 19.0]	[1000.0, 50.5, 113.84, 19.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2280
+02-orchestrator-light.png	02-orchestrator-light.png	agents.undock	hit	[1200.0, 44.0, 72.0, 32.0]	[1200.0, 44.0, 72.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.undock	text	[1212.0, 51.5, 47.53, 17.0]	[1212.0, 51.5, 47.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	agents.undock	visual	[1200.0, 44.0, 72.0, 32.0]	[1200.0, 44.0, 72.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2304
+02-orchestrator-light.png	02-orchestrator-light.png	composer.controls.agents	hit	[630.03, 758.0, 82.88, 32.0]	[630.03, 758.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	composer.controls.agents	text	[638.03, 765.5, 66.53, 17.0]	[638.03, 765.5, 66.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	composer.controls.agents	visual	[630.03, 758.0, 82.88, 32.0]	[630.03, 758.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2656
+02-orchestrator-light.png	02-orchestrator-light.png	shell.divider.agents	visual	[980.0, 0.0, 1.0, 800.0]	[980.0, 0.0, 1.0, 800.0]	[0.0, 0.0, 0.0, 0.0]	True	0/800
+02-orchestrator-light.png	02-orchestrator-light.png	thread.title	text	[312.0, 8.0, 330.91, 24.0]	[312.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+02-orchestrator-light.png	02-orchestrator-light.png	thread.title	visual	[312.0, 8.0, 330.91, 24.0]	[312.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	0/7944
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	FRAME	dimensions	(360, 600)	(360, 600)		True	16/216000
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	ALL ANCHORS	0 different
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	ANCHOR JSON	0 different sections
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	agents.compact	hit	[184.0, 4.0, 32.0, 32.0]	[184.0, 4.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	agents.compact	text	[196.61, 21.0, 6.78, 14.0]	[196.61, 21.0, 6.78, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	agents.compact	visual	[184.0, 4.0, 32.0, 32.0]	[184.0, 4.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/1024
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	composer.controls.agents	hit	[166.44, 562.0, 82.88, 28.0]	[166.44, 562.0, 82.88, 28.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	composer.controls.agents	text	[174.44, 569.5, 66.53, 17.0]	[174.44, 569.5, 66.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	composer.controls.agents	visual	[166.44, 562.0, 82.88, 28.0]	[166.44, 562.0, 82.88, 28.0]	[0.0, 0.0, 0.0, 0.0]	True	2/2352
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	thread.title	text	[80.0, 8.0, 92.97, 24.0]	[80.0, 8.0, 92.97, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-dark.png	narrow-360x600-details-thread-details-dark.png	thread.title	visual	[80.0, 8.0, 92.97, 24.0]	[80.0, 8.0, 92.97, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2232
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	FRAME	dimensions	(360, 600)	(360, 600)		True	360/216000
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	ALL ANCHORS	0 different
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	ANCHOR JSON	0 different sections
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	agents.compact	hit	[184.0, 4.0, 32.0, 32.0]	[184.0, 4.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	agents.compact	text	[196.61, 21.0, 6.78, 14.0]	[196.61, 21.0, 6.78, 14.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	agents.compact	visual	[184.0, 4.0, 32.0, 32.0]	[184.0, 4.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/1024
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	composer.controls.agents	hit	[166.44, 562.0, 82.88, 28.0]	[166.44, 562.0, 82.88, 28.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	composer.controls.agents	text	[174.44, 569.5, 66.53, 17.0]	[174.44, 569.5, 66.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	composer.controls.agents	visual	[166.44, 562.0, 82.88, 28.0]	[166.44, 562.0, 82.88, 28.0]	[0.0, 0.0, 0.0, 0.0]	True	2/2352
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	thread.title	text	[80.0, 8.0, 92.97, 24.0]	[80.0, 8.0, 92.97, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-360x600-details-thread-details-light.png	narrow-360x600-details-thread-details-light.png	thread.title	visual	[80.0, 8.0, 92.97, 24.0]	[80.0, 8.0, 92.97, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2232
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	FRAME	dimensions	(720, 600)	(720, 600)		True	8/432000
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	ALL ANCHORS	0 different
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	ANCHOR JSON	0 different sections
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.floating.pill	visual	[664.0, 251.0, 44.0, 194.0]	[664.0, 251.0, 44.0, 194.0]	[0.0, 0.0, 0.0, 0.0]	True	4/8536
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.pill.row.0	hit	[670.0, 273.0, 32.0, 32.0]	[670.0, 273.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.pill.row.0	visual	[670.0, 273.0, 32.0, 32.0]	[670.0, 273.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	2/1024
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.pill.row.1	hit	[670.0, 305.0, 32.0, 32.0]	[670.0, 305.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.pill.row.1	visual	[670.0, 305.0, 32.0, 32.0]	[670.0, 305.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	2/1024
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.pill.row.2	hit	[670.0, 362.0, 32.0, 32.0]	[670.0, 362.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	agents.pill.row.2	visual	[670.0, 362.0, 32.0, 32.0]	[670.0, 362.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/1024
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	composer.controls.agents	hit	[430.03, 522.0, 82.88, 32.0]	[430.03, 522.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	composer.controls.agents	text	[438.03, 529.5, 66.53, 17.0]	[438.03, 529.5, 66.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	composer.controls.agents	visual	[430.03, 522.0, 82.88, 32.0]	[430.03, 522.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2656
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	narrow-720x600-chat-conversation-dark.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	0/7944
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	FRAME	dimensions	(720, 600)	(720, 600)		True	89/432000
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	ALL ANCHORS	0 different
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	ANCHOR JSON	0 different sections
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.floating.pill	visual	[664.0, 251.0, 44.0, 194.0]	[664.0, 251.0, 44.0, 194.0]	[0.0, 0.0, 0.0, 0.0]	True	7/8536
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.pill.row.0	hit	[670.0, 273.0, 32.0, 32.0]	[670.0, 273.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.pill.row.0	visual	[670.0, 273.0, 32.0, 32.0]	[670.0, 273.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	2/1024
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.pill.row.1	hit	[670.0, 305.0, 32.0, 32.0]	[670.0, 305.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.pill.row.1	visual	[670.0, 305.0, 32.0, 32.0]	[670.0, 305.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	2/1024
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.pill.row.2	hit	[670.0, 362.0, 32.0, 32.0]	[670.0, 362.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	agents.pill.row.2	visual	[670.0, 362.0, 32.0, 32.0]	[670.0, 362.0, 32.0, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/1024
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	composer.controls.agents	hit	[430.03, 522.0, 82.88, 32.0]	[430.03, 522.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	composer.controls.agents	text	[438.03, 529.5, 66.53, 17.0]	[438.03, 529.5, 66.53, 17.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	composer.controls.agents	visual	[430.03, 522.0, 82.88, 32.0]	[430.03, 522.0, 82.88, 32.0]	[0.0, 0.0, 0.0, 0.0]	True	0/2656
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	narrow-720x600-chat-conversation-light.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112.0, 8.0, 330.91, 24.0]	[0.0, 0.0, 0.0, 0.0]	True	0/7944

@@ -1,0 +1,10 @@
+{
+  "focusId": "agents.pill.row.gpu-box:t-index",
+  "watchIds": ["agents.pill.row.gpu-box:t-index", "agents.dock.pin", "agents.card.title", "agents.more"],
+  "steps": [
+    {"key":"Down","focused":"agents.dock.pin","present":["agents.card.title"]},
+    {"key":"Escape","focused":"agents.pill.row.gpu-box:t-index","absent":["agents.card.title"]},
+    {"key":"Tab","present":["agents.more"]},
+    {"key":"Shift+Tab","focused":"agents.pill.row.gpu-box:t-index"}
+  ]
+}

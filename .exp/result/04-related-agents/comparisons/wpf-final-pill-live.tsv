@@ -1,0 +1,59 @@
+reference	candidate	anchor	kind	reference-DIP	candidate-DIP	delta-DIP	within-2-DIP	changed-pixels
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	FRAME	dimensions	(1280, 900)	(1280, 900)		True	24941/1152000
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.floating.pill	visual	[1224.0, 360.0, 44.0, 220.0]	[1224, 360, 44, 220]	[0.0, 0.0, 0.0, 0.0]	True	3460/9680
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.0	hit	[1230.0, 382.0, 32.0, 32.0]	[1230, 382, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.0	visual	[1230.0, 382.0, 32.0, 32.0]	[1230, 382, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	355/1024
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.1	hit	[1230.0, 414.0, 32.0, 32.0]	[1230, 414, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.1	visual	[1230.0, 414.0, 32.0, 32.0]	[1230, 414, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	637/1024
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.2	hit	[1230.0, 446.0, 32.0, 32.0]	[1230, 446, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.2	visual	[1230.0, 446.0, 32.0, 32.0]	[1230, 446, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	469/1024
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.3	hit	[1230.0, 478.0, 32.0, 32.0]	[1230, 478, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.3	visual	[1230.0, 478.0, 32.0, 32.0]	[1230, 478, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	459/1024
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.4	hit	[1230.0, 510.0, 32.0, 32.0]	[1230, 510, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.4	visual	[1230.0, 510.0, 32.0, 32.0]	[1230, 510, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	759/1024
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.5	hit	[1230.0, 542.0, 32.0, 32.0]	[1230, 542, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	agents.pill.row.5	visual	[1230.0, 542.0, 32.0, 32.0]	[1230, 542, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	398/1024
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	thread.title	text	[380.0, 8.0, 330.91, 24.0]	[380, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+feedback-1280-live-pill-worker-states-dark.png	dark--feedback-1280-live-pill.png	thread.title	visual	[380.0, 8.0, 330.91, 24.0]	[380, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1459/7944
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	FRAME	dimensions	(720, 600)	(720, 600)		True	101671/432000
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.floating.pill	visual	[664.0, 251.0, 44.0, 194.0]	[664, 251, 44, 194]	[0.0, 0.0, 0.0, 0.0]	True	2164/8536
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.0	hit	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.0	visual	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	320/1024
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.1	hit	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.1	visual	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	636/1024
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.2	hit	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	agents.pill.row.2	visual	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	451/1024
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	composer.controls.agents	hit	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	composer.controls.agents	text	[438.03, 529.5, 66.53, 17.0]	None	None	False	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	composer.controls.agents	visual	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	945/2656
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+narrow-720x600-chat-conversation-dark.png	dark--narrow-720x600-chat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1580/7944
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	FRAME	dimensions	(1280, 900)	(1280, 900)		True	25660/1152000
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.floating.pill	visual	[1224.0, 360.0, 44.0, 220.0]	[1224, 360, 44, 220]	[0.0, 0.0, 0.0, 0.0]	True	3562/9680
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.0	hit	[1230.0, 382.0, 32.0, 32.0]	[1230, 382, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.0	visual	[1230.0, 382.0, 32.0, 32.0]	[1230, 382, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	374/1024
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.1	hit	[1230.0, 414.0, 32.0, 32.0]	[1230, 414, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.1	visual	[1230.0, 414.0, 32.0, 32.0]	[1230, 414, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	649/1024
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.2	hit	[1230.0, 446.0, 32.0, 32.0]	[1230, 446, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.2	visual	[1230.0, 446.0, 32.0, 32.0]	[1230, 446, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	481/1024
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.3	hit	[1230.0, 478.0, 32.0, 32.0]	[1230, 478, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.3	visual	[1230.0, 478.0, 32.0, 32.0]	[1230, 478, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	472/1024
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.4	hit	[1230.0, 510.0, 32.0, 32.0]	[1230, 510, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.4	visual	[1230.0, 510.0, 32.0, 32.0]	[1230, 510, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	760/1024
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.5	hit	[1230.0, 542.0, 32.0, 32.0]	[1230, 542, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	agents.pill.row.5	visual	[1230.0, 542.0, 32.0, 32.0]	[1230, 542, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	398/1024
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	thread.title	text	[380.0, 8.0, 330.91, 24.0]	[380, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+feedback-1280-live-pill-worker-states-light.png	light--feedback-1280-live-pill.png	thread.title	visual	[380.0, 8.0, 330.91, 24.0]	[380, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1548/7944
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	FRAME	dimensions	(720, 600)	(720, 600)		True	102268/432000
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.floating.pill	visual	[664.0, 251.0, 44.0, 194.0]	[664, 251, 44, 194]	[0.0, 0.0, 0.0, 0.0]	True	2239/8536
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.0	hit	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.0	visual	[670.0, 273.0, 32.0, 32.0]	[670, 273, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	332/1024
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.1	hit	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.1	visual	[670.0, 305.0, 32.0, 32.0]	[670, 305, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	644/1024
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.2	hit	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	agents.pill.row.2	visual	[670.0, 362.0, 32.0, 32.0]	[670, 362, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	474/1024
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	composer.controls.agents	hit	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	composer.controls.agents	text	[438.03, 529.5, 66.53, 17.0]	None	None	False	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	composer.controls.agents	visual	[430.03, 522.0, 82.88, 32.0]	[413, 532, 80, 28]	[-17.03, 10.0, -2.88, -4.0]	False	945/2656
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+narrow-720x600-chat-conversation-light.png	light--narrow-720x600-chat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1639/7944

@@ -1,0 +1,24 @@
+{
+  "focusId": "agents.more",
+  "watchIds": [
+    "agents.more",
+    "agents.card.title",
+    "agents.dock.pin",
+    "agents.card.row.local:t-many-cl03"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "present": [
+        "agents.card.title"
+      ]
+    },
+    {
+      "key": "Escape",
+      "absent": [
+        "agents.card.title"
+      ],
+      "focused": "agents.more"
+    }
+  ]
+}

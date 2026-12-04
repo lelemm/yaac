@@ -1,0 +1,167 @@
+reference	candidate	anchor	kind	reference-DIP	candidate-DIP	delta-DIP	within-2-DIP	changed-pixels
+131-many-agents-card-dark.png	dark--131.png	FRAME	dimensions	(1280, 800)	(1280, 800)		True	196883/1024000
+131-many-agents-card-dark.png	dark--131.png	agents.budget.time	hit	[988.0, 103.0, 186.03, 32.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.budget.time	text	[988.0, 112.0, 178.03, 14.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.budget.time	visual	[988.0, 103.0, 186.03, 32.0]	None	None	False	1742/5984
+131-many-agents-card-dark.png	dark--131.png	agents.dock-button	hit	[1204.0, 56.0, 56.0, 32.0]	[1205, 62, 53, 22]	[1.0, 6.0, -3.0, -10.0]	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.dock-button	text	[1216.0, 63.5, 31.66, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.dock-button	visual	[1204.0, 56.0, 56.0, 32.0]	[1205, 62, 53, 22]	[1.0, 6.0, -3.0, -10.0]	False	196/1792
+131-many-agents-card-dark.png	dark--131.png	agents.floating.card	visual	[968.0, 52.0, 300.0, 736.0]	[968, 52, 300, 736]	[0.0, 0.0, 0.0, 0.0]	True	64374/220800
+131-many-agents-card-dark.png	dark--131.png	agents.row.devbox/t-billing	hit	[976.0, 340.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.devbox/t-billing	text	[1012.0, 347.5, 86.0, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.devbox/t-billing	visual	[976.0, 340.0, 284.0, 68.0]	None	None	False	6011/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cl03	hit	[976.0, 136.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cl03	text	[1012.0, 143.5, 120.56, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cl03	visual	[976.0, 136.0, 284.0, 68.0]	None	None	False	7431/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx01	hit	[976.0, 204.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx01	text	[1012.0, 211.5, 122.56, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx01	visual	[976.0, 204.0, 284.0, 68.0]	None	None	False	5684/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx02	hit	[976.0, 272.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx02	text	[1012.0, 279.5, 143.84, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx02	visual	[976.0, 272.0, 284.0, 68.0]	None	None	False	6205/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx04	hit	[976.0, 408.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx04	text	[1012.0, 415.5, 153.09, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx04	visual	[976.0, 408.0, 284.0, 68.0]	None	None	False	6378/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx05	hit	[976.0, 476.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx05	text	[1012.0, 483.5, 148.94, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx05	visual	[976.0, 476.0, 284.0, 68.0]	None	None	False	5545/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx06	hit	[976.0, 544.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx06	text	[1012.0, 551.5, 154.94, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx06	visual	[976.0, 544.0, 284.0, 68.0]	None	None	False	6023/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx07	hit	[976.0, 612.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx07	text	[1012.0, 619.5, 153.94, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx07	visual	[976.0, 612.0, 284.0, 68.0]	None	None	False	5973/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx08	hit	[976.0, 680.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx08	text	[1012.0, 687.5, 144.03, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx08	visual	[976.0, 680.0, 284.0, 68.0]	None	None	False	6085/19312
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx09	hit	[976.0, 748.0, 284.0, 36.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx09	text	[1012.0, 755.5, 136.78, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-many-cx09	visual	[976.0, 748.0, 284.0, 36.0]	None	None	False	4683/10224
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-users	hit	[976.0, 132.0, 284.0, 4.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	agents.row.local/t-users	visual	[976.0, 132.0, 284.0, 4.0]	None	None	False	666/1136
+131-many-agents-card-dark.png	dark--131.png	composer.controls.agents	hit	[698.03, 758.0, 82.88, 32.0]	[681, 760, 80, 28]	[-17.03, 2.0, -2.88, -4.0]	False	-
+131-many-agents-card-dark.png	dark--131.png	composer.controls.agents	text	[706.03, 765.5, 66.53, 17.0]	None	None	False	-
+131-many-agents-card-dark.png	dark--131.png	composer.controls.agents	visual	[698.03, 758.0, 82.88, 32.0]	[681, 760, 80, 28]	[-17.03, 2.0, -2.88, -4.0]	False	511/2656
+131-many-agents-card-dark.png	dark--131.png	thread.title	text	[380.0, 8.0, 330.91, 24.0]	[380, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+131-many-agents-card-dark.png	dark--131.png	thread.title	visual	[380.0, 8.0, 330.91, 24.0]	[380, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1459/7944
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	FRAME	dimensions	(960, 587)	(960, 587)		True	132030/563520
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.floating.pill	visual	[904.0, 185.0, 44.0, 149.0]	[904, 185, 44, 149]	[0.0, 0.0, 0.0, 0.0]	True	1749/6556
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.0	hit	[910.0, 207.0, 32.0, 32.0]	[910, 207, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.0	visual	[910.0, 207.0, 32.0, 32.0]	[910, 207, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	317/1024
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.1	hit	[910.0, 239.0, 32.0, 32.0]	[910, 239, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	agents.pill.row.1	visual	[910.0, 239.0, 32.0, 32.0]	[910, 239, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	635/1024
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	composer.controls.agents	hit	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	composer.controls.agents	text	[438.03, 388.84, 66.53, 17.0]	None	None	False	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	composer.controls.agents	visual	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	581/2739
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+dark-panel-fullchat.png	dark--term-panel-fullchat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1580/7944
+dark-panel-maximised.png	dark--term-panel-maximised.png	FRAME	dimensions	(960, 587)	(960, 587)		True	35469/563520
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.floating.pill	visual	[904.0, 191.0, 44.0, 245.0]	[904, 191, 44, 245]	[0.0, 0.0, 0.0, 0.0]	True	2960/10780
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.0	hit	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.0	visual	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	321/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.1	hit	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.1	visual	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	635/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.2	hit	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.2	visual	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	333/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.3	hit	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.3	visual	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	331/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.4	hit	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.4	visual	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	455/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.5	hit	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	agents.pill.row.5	visual	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	402/1024
+dark-panel-maximised.png	dark--term-panel-maximised.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[100, 8, 330.90000000000003, 24]	[-12.0, 0.0, -0.01, 0.0]	False	-
+dark-panel-maximised.png	dark--term-panel-maximised.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[100, 8, 331, 24]	[-12.0, 0.0, 0.09, 0.0]	False	2915/7944
+dark-panel-open.png	dark--term-panel-open.png	FRAME	dimensions	(960, 587)	(960, 587)		True	130557/563520
+dark-panel-open.png	dark--term-panel-open.png	agents.floating.pill	visual	[904.0, 151.0, 44.0, 149.0]	[904, 150, 44, 149]	[0.0, -1.0, 0.0, 0.0]	True	2023/6556
+dark-panel-open.png	dark--term-panel-open.png	agents.pill.row.0	hit	[910.0, 173.0, 32.0, 32.0]	[910, 172, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	-
+dark-panel-open.png	dark--term-panel-open.png	agents.pill.row.0	visual	[910.0, 173.0, 32.0, 32.0]	[910, 172, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	329/1024
+dark-panel-open.png	dark--term-panel-open.png	agents.pill.row.1	hit	[910.0, 205.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	-
+dark-panel-open.png	dark--term-panel-open.png	agents.pill.row.1	visual	[910.0, 205.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	636/1024
+dark-panel-open.png	dark--term-panel-open.png	composer.controls.agents	hit	[430.03, 368.0, 82.88, 32.0]	[413, 365, 80, 28]	[-17.03, -3.0, -2.88, -4.0]	False	-
+dark-panel-open.png	dark--term-panel-open.png	composer.controls.agents	text	[438.03, 375.5, 66.53, 17.0]	None	None	False	-
+dark-panel-open.png	dark--term-panel-open.png	composer.controls.agents	visual	[430.03, 368.0, 82.88, 32.0]	[413, 365, 80, 28]	[-17.03, -3.0, -2.88, -4.0]	False	581/2656
+dark-panel-open.png	dark--term-panel-open.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+dark-panel-open.png	dark--term-panel-open.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1580/7944
+131-many-agents-card-light.png	light--131.png	FRAME	dimensions	(1280, 800)	(1280, 800)		True	200271/1024000
+131-many-agents-card-light.png	light--131.png	agents.budget.time	hit	[988.0, 103.0, 186.03, 32.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.budget.time	text	[988.0, 112.0, 178.03, 14.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.budget.time	visual	[988.0, 103.0, 186.03, 32.0]	None	None	False	1938/5984
+131-many-agents-card-light.png	light--131.png	agents.dock-button	hit	[1204.0, 56.0, 56.0, 32.0]	[1205, 62, 53, 22]	[1.0, 6.0, -3.0, -10.0]	False	-
+131-many-agents-card-light.png	light--131.png	agents.dock-button	text	[1216.0, 63.5, 31.66, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.dock-button	visual	[1204.0, 56.0, 56.0, 32.0]	[1205, 62, 53, 22]	[1.0, 6.0, -3.0, -10.0]	False	196/1792
+131-many-agents-card-light.png	light--131.png	agents.floating.card	visual	[968.0, 52.0, 300.0, 736.0]	[968, 52, 300, 736]	[0.0, 0.0, 0.0, 0.0]	True	66221/220800
+131-many-agents-card-light.png	light--131.png	agents.row.devbox/t-billing	hit	[976.0, 340.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.devbox/t-billing	text	[1012.0, 347.5, 86.0, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.devbox/t-billing	visual	[976.0, 340.0, 284.0, 68.0]	None	None	False	6007/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cl03	hit	[976.0, 136.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cl03	text	[1012.0, 143.5, 120.56, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cl03	visual	[976.0, 136.0, 284.0, 68.0]	None	None	False	7941/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx01	hit	[976.0, 204.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx01	text	[1012.0, 211.5, 122.56, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx01	visual	[976.0, 204.0, 284.0, 68.0]	None	None	False	5690/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx02	hit	[976.0, 272.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx02	text	[1012.0, 279.5, 143.84, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx02	visual	[976.0, 272.0, 284.0, 68.0]	None	None	False	6205/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx04	hit	[976.0, 408.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx04	text	[1012.0, 415.5, 153.09, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx04	visual	[976.0, 408.0, 284.0, 68.0]	None	None	False	6377/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx05	hit	[976.0, 476.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx05	text	[1012.0, 483.5, 148.94, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx05	visual	[976.0, 476.0, 284.0, 68.0]	None	None	False	5547/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx06	hit	[976.0, 544.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx06	text	[1012.0, 551.5, 154.94, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx06	visual	[976.0, 544.0, 284.0, 68.0]	None	None	False	6031/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx07	hit	[976.0, 612.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx07	text	[1012.0, 619.5, 153.94, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx07	visual	[976.0, 612.0, 284.0, 68.0]	None	None	False	5973/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx08	hit	[976.0, 680.0, 284.0, 68.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx08	text	[1012.0, 687.5, 144.03, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx08	visual	[976.0, 680.0, 284.0, 68.0]	None	None	False	6091/19312
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx09	hit	[976.0, 748.0, 284.0, 36.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx09	text	[1012.0, 755.5, 136.78, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-many-cx09	visual	[976.0, 748.0, 284.0, 36.0]	None	None	False	5523/10224
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-users	hit	[976.0, 132.0, 284.0, 4.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	agents.row.local/t-users	visual	[976.0, 132.0, 284.0, 4.0]	None	None	False	1111/1136
+131-many-agents-card-light.png	light--131.png	composer.controls.agents	hit	[698.03, 758.0, 82.88, 32.0]	[681, 760, 80, 28]	[-17.03, 2.0, -2.88, -4.0]	False	-
+131-many-agents-card-light.png	light--131.png	composer.controls.agents	text	[706.03, 765.5, 66.53, 17.0]	None	None	False	-
+131-many-agents-card-light.png	light--131.png	composer.controls.agents	visual	[698.03, 758.0, 82.88, 32.0]	[681, 760, 80, 28]	[-17.03, 2.0, -2.88, -4.0]	False	511/2656
+131-many-agents-card-light.png	light--131.png	thread.title	text	[380.0, 8.0, 330.91, 24.0]	[380, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+131-many-agents-card-light.png	light--131.png	thread.title	visual	[380.0, 8.0, 330.91, 24.0]	[380, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1548/7944
+light-panel-fullchat.png	light--term-panel-fullchat.png	FRAME	dimensions	(960, 587)	(960, 587)		True	134691/563520
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.floating.pill	visual	[904.0, 185.0, 44.0, 149.0]	[904, 185, 44, 149]	[0.0, 0.0, 0.0, 0.0]	True	1812/6556
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.0	hit	[910.0, 207.0, 32.0, 32.0]	[910, 207, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.0	visual	[910.0, 207.0, 32.0, 32.0]	[910, 207, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	332/1024
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.1	hit	[910.0, 239.0, 32.0, 32.0]	[910, 239, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	agents.pill.row.1	visual	[910.0, 239.0, 32.0, 32.0]	[910, 239, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	645/1024
+light-panel-fullchat.png	light--term-panel-fullchat.png	composer.controls.agents	hit	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	composer.controls.agents	text	[438.03, 388.84, 66.53, 17.0]	None	None	False	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	composer.controls.agents	visual	[430.03, 381.34, 82.88, 32.0]	[413, 378, 80, 28]	[-17.03, -3.34, -2.88, -4.0]	False	581/2739
+light-panel-fullchat.png	light--term-panel-fullchat.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+light-panel-fullchat.png	light--term-panel-fullchat.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1639/7944
+light-panel-maximised.png	light--term-panel-maximised.png	FRAME	dimensions	(960, 587)	(960, 587)		True	36276/563520
+light-panel-maximised.png	light--term-panel-maximised.png	agents.floating.pill	visual	[904.0, 191.0, 44.0, 245.0]	[904, 191, 44, 245]	[0.0, 0.0, 0.0, 0.0]	True	3037/10780
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.0	hit	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.0	visual	[910.0, 213.0, 32.0, 32.0]	[910, 213, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	335/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.1	hit	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.1	visual	[910.0, 245.0, 32.0, 32.0]	[910, 245, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	644/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.2	hit	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.2	visual	[910.0, 277.0, 32.0, 32.0]	[910, 277, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	334/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.3	hit	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.3	visual	[910.0, 309.0, 32.0, 32.0]	[910, 309, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	333/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.4	hit	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.4	visual	[910.0, 366.0, 32.0, 32.0]	[910, 366, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	470/1024
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.5	hit	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	-
+light-panel-maximised.png	light--term-panel-maximised.png	agents.pill.row.5	visual	[910.0, 398.0, 32.0, 32.0]	[910, 398, 32, 32]	[0.0, 0.0, 0.0, 0.0]	True	402/1024
+light-panel-maximised.png	light--term-panel-maximised.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[100, 8, 330.90000000000003, 24]	[-12.0, 0.0, -0.01, 0.0]	False	-
+light-panel-maximised.png	light--term-panel-maximised.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[100, 8, 331, 24]	[-12.0, 0.0, 0.09, 0.0]	False	2940/7944
+light-panel-open.png	light--term-panel-open.png	FRAME	dimensions	(960, 587)	(960, 587)		True	134399/563520
+light-panel-open.png	light--term-panel-open.png	agents.floating.pill	visual	[904.0, 151.0, 44.0, 149.0]	[904, 150, 44, 149]	[0.0, -1.0, 0.0, 0.0]	True	2169/6556
+light-panel-open.png	light--term-panel-open.png	agents.pill.row.0	hit	[910.0, 173.0, 32.0, 32.0]	[910, 172, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	-
+light-panel-open.png	light--term-panel-open.png	agents.pill.row.0	visual	[910.0, 173.0, 32.0, 32.0]	[910, 172, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	343/1024
+light-panel-open.png	light--term-panel-open.png	agents.pill.row.1	hit	[910.0, 205.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	-
+light-panel-open.png	light--term-panel-open.png	agents.pill.row.1	visual	[910.0, 205.0, 32.0, 32.0]	[910, 204, 32, 32]	[0.0, -1.0, 0.0, 0.0]	True	642/1024
+light-panel-open.png	light--term-panel-open.png	composer.controls.agents	hit	[430.03, 368.0, 82.88, 32.0]	[413, 365, 80, 28]	[-17.03, -3.0, -2.88, -4.0]	False	-
+light-panel-open.png	light--term-panel-open.png	composer.controls.agents	text	[438.03, 375.5, 66.53, 17.0]	None	None	False	-
+light-panel-open.png	light--term-panel-open.png	composer.controls.agents	visual	[430.03, 368.0, 82.88, 32.0]	[413, 365, 80, 28]	[-17.03, -3.0, -2.88, -4.0]	False	581/2656
+light-panel-open.png	light--term-panel-open.png	thread.title	text	[112.0, 8.0, 330.91, 24.0]	[112, 8, 330.90000000000003, 24]	[0.0, 0.0, -0.01, 0.0]	True	-
+light-panel-open.png	light--term-panel-open.png	thread.title	visual	[112.0, 8.0, 330.91, 24.0]	[112, 8, 331, 24]	[0.0, 0.0, 0.09, 0.0]	True	1639/7944
