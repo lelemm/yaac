@@ -50,6 +50,10 @@
         </Setter.Value>
       </Setter>
     </Style>
+    <ControlTemplate x:Key="ComposerTextInput" TargetType="TextBoxBase">
+      <ScrollViewer x:Name="PART_ContentHost" Focusable="False" Background="Transparent"
+                    Template="{StaticResource YaacVerticalViewport}" Tag="composer" />
+    </ControlTemplate>
     <Style x:Key="ComposerEditorButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
       <Setter Property="MinHeight" Value="{DynamicResource Design.control.height}" />
       <Setter Property="Padding" Value="{DynamicResource Design.control.padX.horizontal}" />
@@ -330,7 +334,7 @@
               <Grid TextOptions.TextRenderingMode="Grayscale">
                 <TextBox x:Name="Editor" FontSize="{DynamicResource Design.type.message.size}" AcceptsReturn="True" TextWrapping="Wrap"
                          Padding="0" BorderThickness="0" FocusVisualStyle="{x:Null}"
-                         Template="{StaticResource YaacTranscriptText}"
+                         Template="{StaticResource ComposerTextInput}"
                          Background="Transparent" Foreground="{DynamicResource YaacText}"
                          VerticalScrollBarVisibility="Auto"
                          HorizontalScrollBarVisibility="Disabled" InputMethod.IsInputMethodEnabled="True"
@@ -349,9 +353,6 @@
                       </Style.Triggers>
                     </Style>
                   </TextBox.Style>
-                  <TextBox.Resources>
-                    <Style TargetType="ScrollBar" BasedOn="{StaticResource YaacDocumentScrollbar}" />
-                  </TextBox.Resources>
                 </TextBox>
                 <views:ComposerMarkdown x:Name="Markdown" Panel.ZIndex="-1" IsHitTestVisible="False" Focusable="False"
                                         AccentBrush="{DynamicResource YaacMuted}" CodeBrush="{DynamicResource YaacRaised}" />

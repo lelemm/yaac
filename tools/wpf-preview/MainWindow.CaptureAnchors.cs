@@ -279,7 +279,7 @@ public partial class MainWindow
         {
             var bounds = Rect.Intersect(BoundsIn(composerViewport, root), new Rect(size));
             Record("composer.editor.viewport", bounds);
-            var caret = composerEditor.GetRectFromCharacterIndex(composerEditor.CaretIndex);
+            var caret = ComposerPane.EditorCaretBounds();
             var viewportOrigin = composerViewport.TranslatePoint(new Point(), composerEditor);
             if (CaptureDescendant<ScrollBar>(composerEditor, "PART_VerticalScrollBar") is { } editorScrollbar &&
                 IsIncludedInCapture(editorScrollbar, root))
@@ -292,8 +292,9 @@ public partial class MainWindow
                 viewport = composerEditor.ViewportHeight,
                 offset = composerEditor.VerticalOffset,
                 caretAtEnd = composerEditor.CaretIndex == composerEditor.Text.Length,
-                caretVisible = !caret.IsEmpty && caret.Top >= viewportOrigin.Y &&
-                    caret.Bottom <= viewportOrigin.Y + composerViewport.ActualHeight,
+                caretBounds = caret.IsEmpty ? null : new[] { caret.X, caret.Y, caret.Width, caret.Height },
+                caretVisible = !caret.IsEmpty && caret.Bottom > viewportOrigin.Y &&
+                    caret.Top < viewportOrigin.Y + composerViewport.ActualHeight,
             };
             if (composerEditor.IsEnabled && composerEditor.IsHitTestVisible && !bounds.IsEmpty && bounds.Width > 1)
             {
