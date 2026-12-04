@@ -599,6 +599,11 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
+    internal bool FixtureThreadOpen(string id) => threadId == id;
+
+    internal bool FixtureHistorySettled() => !page.Value("loading").Flag()
+        && !page.Value("opening").Flag() && panel?.FixtureBufferPending == false;
+
     internal string[] FixtureRowProfile() => ChatOpenRowTiming.Finish(RealizedContainers());
 
     internal int FixtureRealizedRows()

@@ -32,6 +32,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
     private int? openingBufferRows;
     private bool awaitingBufferFrame;
     private DispatcherOperation? bufferOperation;
+    internal bool FixtureBufferPending => openingBufferRows.HasValue;
 
     public TranscriptPanel()
     {
