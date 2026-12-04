@@ -31,6 +31,7 @@ const OPT_IN_SCREENS: &[(&str, &str)] = &[
     ("commander-reopen-proof", "commander-reopen-proof"),
     ("commander-type-enter-proof", "commander-type-enter-proof"),
     ("commander-pointer-back-proof", "commander-pointer-back-proof"),
+    ("sidebar-history-pointer-proof", "sidebar-history-pointer-proof"),
     ("d-inbox-edit-proof", "integrator-edit-proof"),
 ];
 
@@ -3235,6 +3236,11 @@ The target is offline. The hub retains its last provider list until the target r
                     app.ui.terminal.confirm_multiline_paste = false;
                 }
                 _ => {}
+            }
+        }
+        "sidebar-history-pointer-proof" => {
+            for thread in [threads::billing(), threads::ci(), threads::orchestrator()] {
+                app.open(&thread, None);
             }
         }
         "commander-open-proof" => {
