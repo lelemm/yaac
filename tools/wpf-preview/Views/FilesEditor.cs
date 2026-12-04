@@ -3,6 +3,7 @@ using System.Text.Json;
 using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
+using System.Windows.Controls.Primitives;
 using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Media;
@@ -112,7 +113,7 @@ internal sealed class FilesEditor : Grid
             VerticalScrollBarVisibility = ScrollBarVisibility.Auto,
             HorizontalScrollBarVisibility = ScrollBarVisibility.Auto,
         };
-        editor.Resources[typeof(System.Windows.Controls.Primitives.ScrollBar)] = FindResource("YaacDocumentScrollbar");
+        editor.Resources[typeof(ScrollBar)] = FindResource("YaacDocumentScrollbar");
         editor.SetResourceReference(Control.FontSizeProperty, "Design.type.mono.size");
         editor.SetResourceReference(Control.FontFamilyProperty, YaacFonts.CodeResource);
         editor.SetResourceReference(BackgroundProperty, "YaacCanvas");
@@ -128,6 +129,30 @@ internal sealed class FilesEditor : Grid
         gutter.SetResourceReference(TextElement.FontFamilyProperty, YaacFonts.UiResource);
         gutter.SetResourceReference(TextElement.FontSizeProperty, "Design.type.caption.size");
         editor.Tag = gutter;
+        var textView = editor.TextArea.TextView;
+        textView.VisualLinesChanged += (_, _) => UpdateHorizontalThumb();
+        editor.Loaded += (_, _) => UpdateHorizontalThumb();
+        editor.AddHandler(ScrollViewer.ScrollChangedEvent, new ScrollChangedEventHandler((_, e) =>
+        {
+            if (e.ViewportWidthChange != 0 || e.ExtentWidthChange != 0)
+                UpdateHorizontalThumb();
+        }));
+
+        void UpdateHorizontalThumb()
+        {
+            IScrollInfo scroll = textView;
+            var viewer = scroll.ScrollOwner;
+            if (viewer?.Template?.FindName("PART_HorizontalScrollBar", viewer) is not ScrollBar bar ||
+                bar.Template?.FindName("PART_Track", bar) is not Track track) return;
+
+            double viewport = scroll.ViewportWidth;
+            // AvalonEdit measures the longest visible formatted line and reserves caret room.
+            // Count the fixed diff gutter on both sides of the thumb ratio. The Track's native
+            // range (extent minus viewport) and all ScrollViewer commands still use text offsets.
+            if (View(second)?.Rows is not null)
+                viewport += gutter.DesiredSize.Width;
+            track.SetCurrentValue(Track.ViewportSizeProperty, viewport);
+        }
         editor.TextArea.TextView.ElementGenerators.Add(new DiffLineHeight(() => View(second)));
         editor.TextArea.TextView.LineTransformers.Add(new SyntaxColorizer(() => View(second)));
         editor.TextArea.TextView.BackgroundRenderers.Add(new DiffBackground(() => View(second)));
