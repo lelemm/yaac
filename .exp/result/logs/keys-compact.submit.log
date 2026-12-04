@@ -1,0 +1,27 @@
+Job d53b27275195446aad82a570958feb49
+{
+  "job": "d53b27275195446aad82a570958feb49",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "112@usage-actions",
+      "passed": true,
+      "controllerToRendererBytes": 215074,
+      "rendererToControllerBytes": 2600,
+      "seconds": 35.018
+    },
+    {
+      "theme": "light",
+      "scene": "112@usage-actions",
+      "passed": true,
+      "controllerToRendererBytes": 205001,
+      "rendererToControllerBytes": 2600,
+      "seconds": 27.274
+    }
+  ],
+  "type": "probe",
+  "seconds": 64.993
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/target/final-wpf/keys-compact
+Host elapsed: 72.450 s

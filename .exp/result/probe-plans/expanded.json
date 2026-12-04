@@ -1,0 +1,114 @@
+{
+  "focusId": "sidebar.footer.settings",
+  "watchIds": [
+    "sidebar.footer.settings",
+    "sidebar.footer.status",
+    "menu.surface.sidebar.usage",
+    "menu.surface.sidebar.demo",
+    "menu.item.status.components",
+    "menu.item.shell.story",
+    "settings.section.components.action.about.refresh"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.footer.settings"
+    },
+    {
+      "key": "Tab",
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.usage",
+        "menu.item.status.components",
+        "menu.item.shell.story"
+      ],
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "Tab",
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "Down",
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Down",
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "Up",
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Home",
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "End",
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Escape",
+      "absent": [
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Space",
+      "present": [
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "End",
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.demo"
+      ],
+      "absent": [
+        "menu.surface.sidebar.usage"
+      ]
+    },
+    {
+      "key": "Escape",
+      "absent": [
+        "menu.surface.sidebar.demo",
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "settings.section.components.action.about.refresh"
+      ],
+      "absent": [
+        "menu.surface.sidebar.usage"
+      ]
+    }
+  ]
+}

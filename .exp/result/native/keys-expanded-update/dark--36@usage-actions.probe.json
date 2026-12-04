@@ -1,0 +1,70 @@
+{
+    "pid":  6004,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x3c007e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c007e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.usage"
+                                                    ],
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3c007e",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  {
+                                                               "name":  "About",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.section.components.action.refresh":  {
+                                                                                           "name":  "Refresh",
+                                                                                           "itemStatus":  ""
+                                                                                       }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "settings.title",
+                                                        "settings.section.components.action.refresh"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.sidebar.usage"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x3c007e",
+    "title":  "YAAC · WPF demo"
+}

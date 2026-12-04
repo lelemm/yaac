@@ -1,0 +1,27 @@
+{
+  "focusId": "sidebar.footer.status",
+  "watchIds": [
+    "menu.surface.sidebar.usage",
+    "settings.title",
+    "settings.section.components.action.refresh"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "menu.item.status.components"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "settings.title",
+        "settings.section.components.action.refresh"
+      ],
+      "absent": [
+        "menu.surface.sidebar.usage"
+      ]
+    }
+  ]
+}

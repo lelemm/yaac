@@ -1,0 +1,27 @@
+Job 4f9fa91d79ec4258880a5c576c0e053b
+{
+  "job": "4f9fa91d79ec4258880a5c576c0e053b",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "36@usage-actions",
+      "passed": false,
+      "controllerToRendererBytes": 245009,
+      "rendererToControllerBytes": 2884,
+      "seconds": 123.32
+    },
+    {
+      "theme": "light",
+      "scene": "36@usage-actions",
+      "passed": false,
+      "controllerToRendererBytes": 210045,
+      "rendererToControllerBytes": 2884,
+      "seconds": 114.711
+    }
+  ],
+  "type": "probe",
+  "seconds": 240.938
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/target/final-wpf/keys-expanded
+Fixture failures: dark--36@usage-actions, light--36@usage-actions

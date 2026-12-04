@@ -1,0 +1,13 @@
+probe	fixture	session	renderer_pid	renderer_hwnd	keys	matched_keys	all_hwnds_match	passed	page_title	error
+keys-expanded	dark--36@usage-actions	2	10236	0x8b00dc	18	17	True	False	-	UI Automation expectation failed after Enter.
+keys-expanded	light--36@usage-actions	2	6480	0x3800bc	18	17	True	False	-	UI Automation expectation failed after Enter.
+keys-expanded-update	dark--36@usage-actions	2	6004	0x3c007e	2	2	True	True	About	-
+keys-expanded-update	light--36@usage-actions	2	8168	0x4500bc	2	2	True	True	About	-
+keys-compact	dark--112@usage-actions	2	10732	0x5d028e	17	17	True	True	About	-
+keys-compact	light--112@usage-actions	2	1132	0x6600a4	17	17	True	True	About	-
+keys-720x600	dark--narrow-720x600-chat	2	7836	0x53008c	7	7	True	True	-	-
+keys-720x600	light--narrow-720x600-chat	2	5268	0x9c01f4	7	7	True	True	-	-
+keys-settings	dark--112@usage-actions	2	10204	0x7f008c	1	1	True	True	-	-
+keys-settings	dark--36@usage-actions	2	1552	0xa6029e	1	1	True	True	-	-
+keys-settings	light--112@usage-actions	2	10944	0x7700bc	1	1	True	True	-	-
+keys-settings	light--36@usage-actions	2	4872	0x8401ba	1	1	True	True	-	-

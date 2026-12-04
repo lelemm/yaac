@@ -1,0 +1,17 @@
+scene	theme	same_size	changed_frame_pixels	same_regions	same_sidebar_fields	same_all_anchors
+discovery-baseline	dark	True	0	True	True	True
+discovery-baseline	light	True	0	True	True	True
+discovery@long	dark	True	0	True	True	True
+discovery@long	light	True	0	True	True	True
+01	dark	True	0	True	True	True
+01	light	True	0	True	True	True
+narrow-720x600-chat	dark	True	0	True	True	True
+narrow-720x600-chat	light	True	0	True	True	True
+narrow-720x600-drawer	dark	True	0	True	True	True
+narrow-720x600-drawer	light	True	0	True	True	True
+36@usage	dark	True	0	True	True	True
+36@usage	light	True	0	True	True	True
+narrow-720x600-usage	dark	True	0	True	True	True
+narrow-720x600-usage	light	True	0	True	True	True
+07	dark	True	0	True	True	True
+07	light	True	0	True	True	True

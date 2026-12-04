@@ -1,0 +1,15 @@
+{
+  "focusId": "sidebar.footer.settings",
+  "watchIds": [
+    "sidebar.footer.settings",
+    "settings.back"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "present": [
+        "settings.back"
+      ]
+    }
+  ]
+}

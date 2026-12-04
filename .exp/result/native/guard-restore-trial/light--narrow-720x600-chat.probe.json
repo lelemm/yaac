@@ -1,0 +1,35 @@
+{
+    "pid":  5652,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x28008c",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             1296,
+                                             768
+                                         ],
+                     "OuterPx":  [
+                                     -8,
+                                     -8,
+                                     1288,
+                                     760
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "restore failed"
+                 },
+    "error":  "720x600: restore failed."
+}

@@ -1,0 +1,55 @@
+Job 9ddea8ebb59c406db844049230b10590
+{
+  "job": "9ddea8ebb59c406db844049230b10590",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "36@usage-actions",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 147999,
+      "rendererToControllerBytes": 411,
+      "seconds": 7.13
+    },
+    {
+      "theme": "light",
+      "scene": "36@usage-actions",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 142963,
+      "rendererToControllerBytes": 411,
+      "seconds": 2.423
+    },
+    {
+      "theme": "dark",
+      "scene": "112@usage-actions",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 142959,
+      "rendererToControllerBytes": 407,
+      "seconds": 2.299
+    },
+    {
+      "theme": "light",
+      "scene": "112@usage-actions",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 142960,
+      "rendererToControllerBytes": 407,
+      "seconds": 2.411
+    }
+  ],
+  "type": "capture",
+  "seconds": 17.046
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/target/final-wpf/actions
+Host elapsed: 25.042 s

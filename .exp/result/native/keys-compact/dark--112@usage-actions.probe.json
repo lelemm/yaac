@@ -1,0 +1,429 @@
+{
+    "pid":  10732,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.footer.settings"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.usage",
+                                                        "menu.item.status.components",
+                                                        "menu.item.shell.story"
+                                                    ],
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Up",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Up",
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.usage"
+                                                   ],
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "menu.surface.sidebar.usage"
+                                                    ],
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.demo.scene.0",
+                       "focusedName":  "Every request state (Fix frame decoder)",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.demo"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.sidebar.usage"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.demo",
+                                                       "menu.surface.sidebar.usage"
+                                                   ],
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "menu.item.status.components",
+                       "focusedName":  "1 to update",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "settings.title":  null,
+                                        "settings.section.components.action.refresh":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.usage"
+                                                    ],
+                                        "focused":  "menu.item.status.components"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x5d028e",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "sidebar.footer.status":  null,
+                                        "menu.surface.sidebar.usage":  null,
+                                        "settings.title":  {
+                                                               "name":  "About",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.section.components.action.refresh":  {
+                                                                                           "name":  "Refresh",
+                                                                                           "itemStatus":  ""
+                                                                                       }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "settings.title",
+                                                        "settings.section.components.action.refresh"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.sidebar.usage"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x5d028e",
+    "title":  "YAAC · WPF demo"
+}

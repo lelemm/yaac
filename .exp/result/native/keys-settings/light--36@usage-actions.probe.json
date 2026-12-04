@@ -1,0 +1,42 @@
+{
+    "pid":  4872,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x8401ba",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "settings.back":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x8401ba",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "sidebar.footer.settings":  null,
+                                        "settings.back":  {
+                                                              "name":  "Back to threads",
+                                                              "itemStatus":  ""
+                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "settings.back"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x8401ba",
+    "title":  "YAAC · WPF demo"
+}

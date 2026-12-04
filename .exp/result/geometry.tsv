@@ -1,0 +1,1505 @@
+scene	theme	anchor	field	tolerance	reference	before	after	before_error	after_error
+discovery-baseline	dark	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery-baseline	dark	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery-baseline	dark	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery-baseline	dark	sidebar.bar.collapse	hit	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.bar.collapse	text	2	[249.02, 10.5, 13.97, 19.0]	-	-	-	-
+discovery-baseline	dark	sidebar.bar.collapse	visual	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery-baseline	dark	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery-baseline	dark	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery-baseline	dark	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery-baseline	dark	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+discovery-baseline	dark	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery-baseline	dark	sidebar.bar.new	hit	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.bar.new	text	2	[199.0, 11.5, 28.59, 17.0]	-	-	-	-
+discovery-baseline	dark	sidebar.bar.new	visual	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+discovery-baseline	dark	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+discovery-baseline	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+discovery-baseline	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.footer.status	hit	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery-baseline	dark	sidebar.footer.status	visual	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery-baseline	dark	sidebar.group.archived	hit	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery-baseline	dark	sidebar.group.archived	visual	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery-baseline	dark	sidebar.group.discovered-projects	hit	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.discovered-projects	text	2	[20.0, 673.0, 121.47, 14.0]	[20, 672.8, 121.45666666666668, 14.399999999999977]	[20, 672.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+discovery-baseline	dark	sidebar.group.discovered-projects	visual	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	1	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	text	2	[20.0, 177.0, 53.56, 14.0]	[20, 176.8, 53.56666666666666, 14.400000000000006]	[20, 176.8, 53.56666666666666, 14.400000000000006]	0.4	0.4
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	visual	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	hit	1	[162.41, 168.0, 50.0, 32.0]	[162, 168, 50, 32]	[162, 168, 50, 32]	0.41	0.41
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	2	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	visual	1	[162.41, 172.0, 50.0, 24.0]	[162, 172, 50, 24]	[162, 172, 50, 24]	0.41	0.41
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	2	[44.0, 401.0, 60.56, 14.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	hit	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	text	2	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	visual	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	2	[44.0, 633.0, 60.56, 14.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	1	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	text	2	[20.0, 561.0, 94.53, 14.0]	[20, 560.8, 94.52333333333334, 14.399999999999977]	[20, 560.8, 94.52333333333334, 14.399999999999977]	0.4	0.4
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	visual	1	[8.0, 552.0, 264.0, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	hit	1	[164.66, 552.0, 43.0, 32.0]	[164, 552, 43, 32]	[164, 552, 43, 32]	0.66	0.66
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	2	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	visual	1	[164.66, 556.0, 43.0, 24.0]	[164, 556, 43, 24]	[164, 556, 43, 24]	0.66	0.66
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	1	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	2	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	visual	1	[8.0, 432.0, 264.0, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	hit	1	[169.41, 432.0, 43.0, 32.0]	[169, 432, 43, 32]	[169, 432, 43, 32]	0.41	0.41
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	2	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	visual	1	[169.41, 436.0, 43.0, 24.0]	[169, 436, 43, 24]	[169, 436, 43, 24]	0.41	0.41
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	2	[44.0, 521.0, 60.56, 14.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	dark	sidebar.group.muted	hit	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	dark	sidebar.group.muted	text	2	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery-baseline	dark	sidebar.group.muted	visual	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	dark	sidebar.group.pinned	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+discovery-baseline	dark	sidebar.group.pinned	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+discovery-baseline	dark	sidebar.row.devbox/portal-external-1	hit	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-external-1	text	2	[44.0, 255.5, 167.38, 17.0]	[44, 256.1, 167, 16.80000000000001]	[44, 256.1, 167, 16.80000000000001]	0.6	0.6
+discovery-baseline	dark	sidebar.row.devbox/portal-external-1	visual	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-external-2	hit	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-external-2	text	2	[44.0, 119.5, 108.28, 17.0]	[44, 120.1, 108, 16.80000000000001]	[44, 120.1, 108, 16.80000000000001]	0.6	0.6
+discovery-baseline	dark	sidebar.row.devbox/portal-external-2	visual	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-own-0	hit	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-own-0	text	2	[44.0, 303.5, 166.59, 17.0]	[44, 304.1, 166.59333333333333, 16.80000000000001]	[44, 304.1, 166.59333333333333, 16.80000000000001]	0.6	0.6
+discovery-baseline	dark	sidebar.row.devbox/portal-own-0	visual	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-own-1	hit	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/portal-own-1	text	2	[44.0, 351.5, 115.31, 17.0]	[44, 352.1, 115, 16.80000000000001]	[44, 352.1, 115, 16.80000000000001]	0.6	0.6
+discovery-baseline	dark	sidebar.row.devbox/portal-own-1	visual	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/scratch-active-0	hit	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/scratch-active-0	text	2	[44.0, 471.5, 166.94, 17.0]	[44, 472.1, 167, 16.80000000000001]	[44, 472.1, 167, 16.80000000000001]	0.6	0.6
+discovery-baseline	dark	sidebar.row.devbox/scratch-active-0	visual	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.row.devbox/t-fix	text	2	[44.0, 207.5, 113.75, 17.0]	[44, 208.1, 113.73666666666668, 16.80000000000001]	[44, 208.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+discovery-baseline	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery-baseline	dark	sidebar.scroll	hit	1	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery-baseline	dark	sidebar.scroll	visual	1	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.4914	0.0024
+discovery-baseline	dark	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+discovery-baseline	dark	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.search.group	hit	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.search.group	text	2	[249.97, 46.5, 12.06, 19.0]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+discovery-baseline	dark	sidebar.search.group	visual	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.search.order	hit	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery-baseline	dark	sidebar.search.order	text	2	[216.0, 46.5, 16.0, 19.0]	[216, 46.4, 16, 19.200000000000003]	[216, 46.4, 16, 19.200000000000003]	0.2	0.2
+discovery-baseline	dark	sidebar.search.order	visual	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery-baseline	light	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery-baseline	light	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery-baseline	light	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery-baseline	light	sidebar.bar.collapse	hit	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery-baseline	light	sidebar.bar.collapse	text	2	[249.02, 10.5, 13.97, 19.0]	-	-	-	-
+discovery-baseline	light	sidebar.bar.collapse	visual	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery-baseline	light	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery-baseline	light	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery-baseline	light	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery-baseline	light	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery-baseline	light	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+discovery-baseline	light	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery-baseline	light	sidebar.bar.new	hit	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery-baseline	light	sidebar.bar.new	text	2	[199.0, 11.5, 28.59, 17.0]	-	-	-	-
+discovery-baseline	light	sidebar.bar.new	visual	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery-baseline	light	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+discovery-baseline	light	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+discovery-baseline	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery-baseline	light	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+discovery-baseline	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery-baseline	light	sidebar.footer.status	hit	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery-baseline	light	sidebar.footer.status	visual	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery-baseline	light	sidebar.group.archived	hit	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery-baseline	light	sidebar.group.archived	visual	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery-baseline	light	sidebar.group.discovered-projects	hit	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.discovered-projects	text	2	[20.0, 673.0, 121.47, 14.0]	[20, 672.8, 121.45666666666668, 14.399999999999977]	[20, 672.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+discovery-baseline	light	sidebar.group.discovered-projects	visual	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	1	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox	text	2	[20.0, 177.0, 53.56, 14.0]	[20, 176.8, 53.56666666666666, 14.400000000000006]	[20, 176.8, 53.56666666666666, 14.400000000000006]	0.4	0.4
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox	visual	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	hit	1	[162.41, 168.0, 50.0, 32.0]	[162, 168, 50, 32]	[162, 168, 50, 32]	0.41	0.41
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	2	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	visual	1	[162.41, 172.0, 50.0, 24.0]	[162, 172, 50, 24]	[162, 172, 50, 24]	0.41	0.41
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	2	[44.0, 401.0, 60.56, 14.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox	hit	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox	text	2	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox	visual	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	2	[44.0, 633.0, 60.56, 14.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	1	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	text	2	[20.0, 561.0, 94.53, 14.0]	[20, 560.8, 94.52333333333334, 14.399999999999977]	[20, 560.8, 94.52333333333334, 14.399999999999977]	0.4	0.4
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	visual	1	[8.0, 552.0, 264.0, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	hit	1	[164.66, 552.0, 43.0, 32.0]	[164, 552, 43, 32]	[164, 552, 43, 32]	0.66	0.66
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	2	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	visual	1	[164.66, 556.0, 43.0, 24.0]	[164, 556, 43, 24]	[164, 556, 43, 24]	0.66	0.66
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	1	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	2	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	visual	1	[8.0, 432.0, 264.0, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	hit	1	[169.41, 432.0, 43.0, 32.0]	[169, 432, 43, 32]	[169, 432, 43, 32]	0.41	0.41
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	2	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	visual	1	[169.41, 436.0, 43.0, 24.0]	[169, 436, 43, 24]	[169, 436, 43, 24]	0.41	0.41
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	2	[44.0, 521.0, 60.56, 14.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery-baseline	light	sidebar.group.muted	hit	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	light	sidebar.group.muted	text	2	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery-baseline	light	sidebar.group.muted	visual	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	light	sidebar.group.pinned	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+discovery-baseline	light	sidebar.group.pinned	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+discovery-baseline	light	sidebar.row.devbox/portal-external-1	hit	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-external-1	text	2	[44.0, 255.5, 167.38, 17.0]	[44, 256.1, 167, 16.80000000000001]	[44, 256.1, 167, 16.80000000000001]	0.6	0.6
+discovery-baseline	light	sidebar.row.devbox/portal-external-1	visual	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-external-2	hit	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-external-2	text	2	[44.0, 119.5, 108.28, 17.0]	[44, 120.1, 108, 16.80000000000001]	[44, 120.1, 108, 16.80000000000001]	0.6	0.6
+discovery-baseline	light	sidebar.row.devbox/portal-external-2	visual	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-own-0	hit	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-own-0	text	2	[44.0, 303.5, 166.59, 17.0]	[44, 304.1, 166.59333333333333, 16.80000000000001]	[44, 304.1, 166.59333333333333, 16.80000000000001]	0.6	0.6
+discovery-baseline	light	sidebar.row.devbox/portal-own-0	visual	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-own-1	hit	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/portal-own-1	text	2	[44.0, 351.5, 115.31, 17.0]	[44, 352.1, 115, 16.80000000000001]	[44, 352.1, 115, 16.80000000000001]	0.6	0.6
+discovery-baseline	light	sidebar.row.devbox/portal-own-1	visual	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/scratch-active-0	hit	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/scratch-active-0	text	2	[44.0, 471.5, 166.94, 17.0]	[44, 472.1, 167, 16.80000000000001]	[44, 472.1, 167, 16.80000000000001]	0.6	0.6
+discovery-baseline	light	sidebar.row.devbox/scratch-active-0	visual	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.row.devbox/t-fix	text	2	[44.0, 207.5, 113.75, 17.0]	[44, 208.1, 113.73666666666668, 16.80000000000001]	[44, 208.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+discovery-baseline	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery-baseline	light	sidebar.scroll	hit	1	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery-baseline	light	sidebar.scroll	visual	1	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.4914	0.0024
+discovery-baseline	light	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+discovery-baseline	light	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery-baseline	light	sidebar.search.group	hit	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery-baseline	light	sidebar.search.group	text	2	[249.97, 46.5, 12.06, 19.0]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+discovery-baseline	light	sidebar.search.group	visual	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery-baseline	light	sidebar.search.order	hit	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery-baseline	light	sidebar.search.order	text	2	[216.0, 46.5, 16.0, 19.0]	[216, 46.4, 16, 19.200000000000003]	[216, 46.4, 16, 19.200000000000003]	0.2	0.2
+discovery-baseline	light	sidebar.search.order	visual	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery@long	dark	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery@long	dark	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery@long	dark	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery@long	dark	sidebar.bar.collapse	hit	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery@long	dark	sidebar.bar.collapse	text	2	[249.02, 10.5, 13.97, 19.0]	-	-	-	-
+discovery@long	dark	sidebar.bar.collapse	visual	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery@long	dark	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery@long	dark	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery@long	dark	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery@long	dark	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery@long	dark	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+discovery@long	dark	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery@long	dark	sidebar.bar.new	hit	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery@long	dark	sidebar.bar.new	text	2	[199.0, 11.5, 28.59, 17.0]	-	-	-	-
+discovery@long	dark	sidebar.bar.new	visual	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery@long	dark	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+discovery@long	dark	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+discovery@long	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery@long	dark	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+discovery@long	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery@long	dark	sidebar.footer.status	hit	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery@long	dark	sidebar.footer.status	visual	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery@long	dark	sidebar.group.archived	hit	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery@long	dark	sidebar.group.archived	visual	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery@long	dark	sidebar.group.discovered-projects	hit	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.discovered-projects	text	2	[20.0, 673.0, 121.47, 14.0]	[20, 672.8, 121.45666666666668, 14.399999999999977]	[20, 672.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+discovery@long	dark	sidebar.group.discovered-projects	visual	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	1	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	text	2	[20.0, 177.0, 132.94, 14.0]	[20, 176.8, 142, 14.400000000000006]	[20, 176.8, 142, 14.400000000000006]	9.06	9.06
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	visual	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	hit	1	[162.41, 168.0, 50.0, 32.0]	[162, 168, 50, 32]	[162, 168, 50, 32]	0.41	0.41
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	2	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	visual	1	[162.41, 172.0, 50.0, 24.0]	[162, 172, 50, 24]	[162, 172, 50, 24]	0.41	0.41
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	2	[44.0, 401.0, 60.56, 14.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	hit	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	text	2	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	visual	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	2	[44.0, 633.0, 60.56, 14.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	1	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	text	2	[20.0, 561.0, 94.53, 14.0]	[20, 560.8, 94.52333333333334, 14.399999999999977]	[20, 560.8, 94.52333333333334, 14.399999999999977]	0.4	0.4
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	visual	1	[8.0, 552.0, 264.0, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	hit	1	[164.66, 552.0, 43.0, 32.0]	[164, 552, 43, 32]	[164, 552, 43, 32]	0.66	0.66
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	2	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	visual	1	[164.66, 556.0, 43.0, 24.0]	[164, 556, 43, 24]	[164, 556, 43, 24]	0.66	0.66
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	1	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	2	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	visual	1	[8.0, 432.0, 264.0, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	hit	1	[169.41, 432.0, 43.0, 32.0]	[169, 432, 43, 32]	[169, 432, 43, 32]	0.41	0.41
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	2	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	visual	1	[169.41, 436.0, 43.0, 24.0]	[169, 436, 43, 24]	[169, 436, 43, 24]	0.41	0.41
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	2	[44.0, 521.0, 60.56, 14.0]	-	-	-	-
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery@long	dark	sidebar.group.muted	hit	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	dark	sidebar.group.muted	text	2	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery@long	dark	sidebar.group.muted	visual	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	dark	sidebar.group.pinned	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+discovery@long	dark	sidebar.group.pinned	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+discovery@long	dark	sidebar.row.devbox/portal-external-1	hit	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-external-1	text	2	[44.0, 255.5, 167.38, 17.0]	[44, 256.1, 167, 16.80000000000001]	[44, 256.1, 167, 16.80000000000001]	0.6	0.6
+discovery@long	dark	sidebar.row.devbox/portal-external-1	visual	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-external-2	hit	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-external-2	text	2	[44.0, 119.5, 108.28, 17.0]	[44, 120.1, 108, 16.80000000000001]	[44, 120.1, 108, 16.80000000000001]	0.6	0.6
+discovery@long	dark	sidebar.row.devbox/portal-external-2	visual	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-own-0	hit	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-own-0	text	2	[44.0, 303.5, 166.59, 17.0]	[44, 304.1, 166.59333333333333, 16.80000000000001]	[44, 304.1, 166.59333333333333, 16.80000000000001]	0.6	0.6
+discovery@long	dark	sidebar.row.devbox/portal-own-0	visual	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-own-1	hit	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/portal-own-1	text	2	[44.0, 351.5, 115.31, 17.0]	[44, 352.1, 115, 16.80000000000001]	[44, 352.1, 115, 16.80000000000001]	0.6	0.6
+discovery@long	dark	sidebar.row.devbox/portal-own-1	visual	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/scratch-active-0	hit	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/scratch-active-0	text	2	[44.0, 471.5, 166.94, 17.0]	[44, 472.1, 167, 16.80000000000001]	[44, 472.1, 167, 16.80000000000001]	0.6	0.6
+discovery@long	dark	sidebar.row.devbox/scratch-active-0	visual	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.row.devbox/t-fix	text	2	[44.0, 207.5, 113.75, 17.0]	[44, 208.1, 113.73666666666668, 16.80000000000001]	[44, 208.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+discovery@long	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery@long	dark	sidebar.scroll	hit	1	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery@long	dark	sidebar.scroll	visual	1	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.4914	0.0024
+discovery@long	dark	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+discovery@long	dark	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery@long	dark	sidebar.search.group	hit	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery@long	dark	sidebar.search.group	text	2	[249.97, 46.5, 12.06, 19.0]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+discovery@long	dark	sidebar.search.group	visual	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery@long	dark	sidebar.search.order	hit	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery@long	dark	sidebar.search.order	text	2	[216.0, 46.5, 16.0, 19.0]	[216, 46.4, 16, 19.200000000000003]	[216, 46.4, 16, 19.200000000000003]	0.2	0.2
+discovery@long	dark	sidebar.search.order	visual	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery@long	light	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery@long	light	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery@long	light	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+discovery@long	light	sidebar.bar.collapse	hit	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery@long	light	sidebar.bar.collapse	text	2	[249.02, 10.5, 13.97, 19.0]	-	-	-	-
+discovery@long	light	sidebar.bar.collapse	visual	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+discovery@long	light	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery@long	light	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+discovery@long	light	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+discovery@long	light	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery@long	light	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+discovery@long	light	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+discovery@long	light	sidebar.bar.new	hit	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery@long	light	sidebar.bar.new	text	2	[199.0, 11.5, 28.59, 17.0]	-	-	-	-
+discovery@long	light	sidebar.bar.new	visual	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+discovery@long	light	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+discovery@long	light	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+discovery@long	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery@long	light	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+discovery@long	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+discovery@long	light	sidebar.footer.status	hit	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery@long	light	sidebar.footer.status	visual	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+discovery@long	light	sidebar.group.archived	hit	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery@long	light	sidebar.group.archived	visual	1	[8.0, 744.0, 264.0, 8.0]	-	[8, 744, 264, 8]	-	0.0
+discovery@long	light	sidebar.group.discovered-projects	hit	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.discovered-projects	text	2	[20.0, 673.0, 121.47, 14.0]	[20, 672.8, 121.45666666666668, 14.399999999999977]	[20, 672.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+discovery@long	light	sidebar.group.discovered-projects	visual	1	[8.0, 664.0, 264.0, 32.0]	[8, 664, 264, 32]	[8, 664, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	1	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox	text	2	[20.0, 177.0, 132.94, 14.0]	[20, 176.8, 142, 14.400000000000006]	[20, 176.8, 142, 14.400000000000006]	9.06	9.06
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox	visual	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	hit	1	[162.41, 168.0, 50.0, 32.0]	[162, 168, 50, 32]	[162, 168, 50, 32]	0.41	0.41
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	2	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	visual	1	[162.41, 172.0, 50.0, 24.0]	[162, 172, 50, 24]	[162, 172, 50, 24]	0.41	0.41
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	2	[44.0, 401.0, 60.56, 14.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	1	[36.0, 392.0, 77.0, 32.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox	hit	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox	text	2	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox	visual	1	[8.0, 592.0, 264.0, 32.0]	[8, 592, 264, 32]	[8, 592, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	2	[44.0, 633.0, 60.56, 14.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	1	[36.0, 624.0, 77.0, 32.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	1	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	text	2	[20.0, 561.0, 94.53, 14.0]	[20, 560.8, 94.52333333333334, 14.399999999999977]	[20, 560.8, 94.52333333333334, 14.399999999999977]	0.4	0.4
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	visual	1	[8.0, 552.0, 264.0, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	hit	1	[164.66, 552.0, 43.0, 32.0]	[164, 552, 43, 32]	[164, 552, 43, 32]	0.66	0.66
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	2	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	visual	1	[164.66, 556.0, 43.0, 24.0]	[164, 556, 43, 24]	[164, 556, 43, 24]	0.66	0.66
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	1	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	2	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	visual	1	[8.0, 432.0, 264.0, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	hit	1	[169.41, 432.0, 43.0, 32.0]	[169, 432, 43, 32]	[169, 432, 43, 32]	0.41	0.41
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	2	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	visual	1	[169.41, 436.0, 43.0, 24.0]	[169, 436, 43, 24]	[169, 436, 43, 24]	0.41	0.41
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	2	[44.0, 521.0, 60.56, 14.0]	-	-	-	-
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	1	[36.0, 512.0, 77.0, 32.0]	-	-	-	-
+discovery@long	light	sidebar.group.muted	hit	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	light	sidebar.group.muted	text	2	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery@long	light	sidebar.group.muted	visual	1	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	light	sidebar.group.pinned	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+discovery@long	light	sidebar.group.pinned	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+discovery@long	light	sidebar.row.devbox/portal-external-1	hit	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-external-1	text	2	[44.0, 255.5, 167.38, 17.0]	[44, 256.1, 167, 16.80000000000001]	[44, 256.1, 167, 16.80000000000001]	0.6	0.6
+discovery@long	light	sidebar.row.devbox/portal-external-1	visual	1	[8.0, 248.0, 264.0, 48.0]	[8, 248, 264, 48]	[8, 248, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-external-2	hit	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-external-2	text	2	[44.0, 119.5, 108.28, 17.0]	[44, 120.1, 108, 16.80000000000001]	[44, 120.1, 108, 16.80000000000001]	0.6	0.6
+discovery@long	light	sidebar.row.devbox/portal-external-2	visual	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-own-0	hit	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-own-0	text	2	[44.0, 303.5, 166.59, 17.0]	[44, 304.1, 166.59333333333333, 16.80000000000001]	[44, 304.1, 166.59333333333333, 16.80000000000001]	0.6	0.6
+discovery@long	light	sidebar.row.devbox/portal-own-0	visual	1	[8.0, 296.0, 264.0, 48.0]	[8, 296, 264, 48]	[8, 296, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-own-1	hit	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/portal-own-1	text	2	[44.0, 351.5, 115.31, 17.0]	[44, 352.1, 115, 16.80000000000001]	[44, 352.1, 115, 16.80000000000001]	0.6	0.6
+discovery@long	light	sidebar.row.devbox/portal-own-1	visual	1	[8.0, 344.0, 264.0, 48.0]	[8, 344, 264, 48]	[8, 344, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/scratch-active-0	hit	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/scratch-active-0	text	2	[44.0, 471.5, 166.94, 17.0]	[44, 472.1, 167, 16.80000000000001]	[44, 472.1, 167, 16.80000000000001]	0.6	0.6
+discovery@long	light	sidebar.row.devbox/scratch-active-0	visual	1	[8.0, 464.0, 264.0, 48.0]	[8, 464, 264, 48]	[8, 464, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.row.devbox/t-fix	text	2	[44.0, 207.5, 113.75, 17.0]	[44, 208.1, 113.73666666666668, 16.80000000000001]	[44, 208.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+discovery@long	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+discovery@long	light	sidebar.scroll	hit	1	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery@long	light	sidebar.scroll	visual	1	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.4914	0.0024
+discovery@long	light	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+discovery@long	light	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+discovery@long	light	sidebar.search.group	hit	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery@long	light	sidebar.search.group	text	2	[249.97, 46.5, 12.06, 19.0]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+discovery@long	light	sidebar.search.group	visual	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+discovery@long	light	sidebar.search.order	hit	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+discovery@long	light	sidebar.search.order	text	2	[216.0, 46.5, 16.0, 19.0]	[216, 46.4, 16, 19.200000000000003]	[216, 46.4, 16, 19.200000000000003]	0.2	0.2
+discovery@long	light	sidebar.search.order	visual	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+01	dark	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+01	dark	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+01	dark	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+01	dark	sidebar.bar.collapse	hit	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+01	dark	sidebar.bar.collapse	text	2	[249.02, 10.5, 13.97, 19.0]	-	-	-	-
+01	dark	sidebar.bar.collapse	visual	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+01	dark	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+01	dark	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+01	dark	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+01	dark	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+01	dark	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+01	dark	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+01	dark	sidebar.bar.new	hit	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+01	dark	sidebar.bar.new	text	2	[199.0, 11.5, 28.59, 17.0]	-	-	-	-
+01	dark	sidebar.bar.new	visual	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+01	dark	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+01	dark	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+01	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+01	dark	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+01	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+01	dark	sidebar.footer.status	hit	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+01	dark	sidebar.footer.status	visual	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+01	dark	sidebar.group.archived	hit	1	[8.0, 544.0, 264.0, 32.0]	[8, 544, 264, 32]	[8, 544, 264, 32]	0.0	0.0
+01	dark	sidebar.group.archived	text	2	[20.0, 553.0, 62.41, 14.0]	[20, 552.8, 62.41, 14.399999999999977]	[20, 552.8, 62.41, 14.399999999999977]	0.4	0.4
+01	dark	sidebar.group.archived	visual	1	[8.0, 544.0, 264.0, 32.0]	[8, 544, 264, 32]	[8, 544, 264, 32]	0.0	0.0
+01	dark	sidebar.group.discovered-projects	hit	1	[8.0, 464.0, 264.0, 32.0]	[8, 464, 264, 32]	[8, 464, 264, 32]	0.0	0.0
+01	dark	sidebar.group.discovered-projects	text	2	[20.0, 473.0, 121.47, 14.0]	[20, 472.8, 121.45666666666668, 14.399999999999977]	[20, 472.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+01	dark	sidebar.group.discovered-projects	visual	1	[8.0, 464.0, 264.0, 32.0]	[8, 464, 264, 32]	[8, 464, 264, 32]	0.0	0.0
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 256.0, 157.41, 32.0]	[8, 256, 264, 32]	[8, 256, 264, 32]	106.59	106.59
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 265.0, 23.69, 14.0]	[20, 264.8, 23.696666666666673, 14.399999999999977]	[20, 264.8, 23.696666666666673, 14.399999999999977]	0.4	0.4
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 256.0, 264.0, 32.0]	[8, 256, 264, 32]	[8, 256, 264, 32]	0.0	0.0
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[169.41, 256.0, 43.0, 32.0]	[169, 256, 43, 32]	[169, 256, 43, 32]	0.41	0.41
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[179.42, 262.5, 24.77, 19.0]	[177, 261.9, 26.76666666666668, 19.19999999999999]	[177, 261.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[169.41, 260.0, 43.0, 24.0]	[169, 260, 43, 24]	[169, 260, 43, 24]	0.41	0.41
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 345.0, 60.56, 14.0]	-	-	-	-
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+01	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+01	dark	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 177.0, 16.09, 14.0]	[20, 176.8, 16.10333333333334, 14.400000000000006]	[20, 176.8, 16.10333333333334, 14.400000000000006]	0.4	0.4
+01	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+01	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 376.0, 264.0, 32.0]	[8, 376, 264, 32]	[8, 376, 264, 32]	0.0	0.0
+01	dark	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 385.0, 24.81, 14.0]	[20, 384.8, 24.826666666666668, 14.399999999999977]	[20, 384.8, 24.826666666666668, 14.399999999999977]	0.4	0.4
+01	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 376.0, 264.0, 32.0]	[8, 376, 264, 32]	[8, 376, 264, 32]	0.0	0.0
+01	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[222.0, 380.0, 46.0, 24.0]	-	-	-	-
+01	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[222.0, 380.0, 46.0, 24.0]	-	-	-	-
+01	dark	sidebar.group.muted	hit	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 32]	[8, 504, 264, 32]	0.0	0.0
+01	dark	sidebar.group.muted	text	2	[20.0, 513.0, 50.84, 14.0]	[20, 512.8, 50.85333333333334, 14.399999999999977]	[20, 512.8, 50.85333333333334, 14.399999999999977]	0.4	0.4
+01	dark	sidebar.group.muted	visual	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 32]	[8, 504, 264, 32]	0.0	0.0
+01	dark	sidebar.group.pinned	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+01	dark	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+01	dark	sidebar.group.pinned	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+01	dark	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+01	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+01	dark	sidebar.row.devbox/t-ci	text	2	[44.0, 207.5, 85.63, 17.0]	[44, 208.1, 85.64333333333335, 16.80000000000001]	[44, 208.1, 85.64333333333335, 16.80000000000001]	0.6	0.6
+01	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+01	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 288.0, 264.0, 48.0]	[8, 288, 264, 48]	[8, 288, 264, 48]	0.0	0.0
+01	dark	sidebar.row.devbox/t-fix	text	2	[44.0, 295.5, 113.75, 17.0]	[44, 296.1, 113.73666666666668, 16.80000000000001]	[44, 296.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+01	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 288.0, 264.0, 48.0]	[8, 288, 264, 48]	[8, 288, 264, 48]	0.0	0.0
+01	dark	sidebar.row.local/t-orch	hit	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+01	dark	sidebar.row.local/t-orch	text	2	[44.0, 119.5, 168.94, 17.0]	[44, 120.1, 170, 16.80000000000001]	[44, 120.1, 170, 16.80000000000001]	1.06	1.06
+01	dark	sidebar.row.local/t-orch	visual	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+01	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 408.0, 264.0, 48.0]	[8, 408, 264, 48]	[8, 408, 264, 48]	0.0	0.0
+01	dark	sidebar.row.staging/t-notes	text	2	[44.0, 415.5, 87.56, 17.0]	[44, 416.1, 87.55333333333334, 16.80000000000001]	[44, 416.1, 87.55333333333334, 16.80000000000001]	0.6	0.6
+01	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 408.0, 264.0, 48.0]	[8, 408, 264, 48]	[8, 408, 264, 48]	0.0	0.0
+01	dark	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+01	dark	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+01	dark	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+01	dark	sidebar.search.group	hit	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+01	dark	sidebar.search.group	text	2	[249.97, 46.5, 12.06, 19.0]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+01	dark	sidebar.search.group	visual	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+01	dark	sidebar.search.order	hit	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+01	dark	sidebar.search.order	text	2	[216.0, 46.5, 16.0, 19.0]	[216, 46.4, 16, 19.200000000000003]	[216, 46.4, 16, 19.200000000000003]	0.2	0.2
+01	dark	sidebar.search.order	visual	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+01	light	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+01	light	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+01	light	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+01	light	sidebar.bar.collapse	hit	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+01	light	sidebar.bar.collapse	text	2	[249.02, 10.5, 13.97, 19.0]	-	-	-	-
+01	light	sidebar.bar.collapse	visual	1	[240.0, 4.0, 32.0, 32.0]	[240, 4, 32, 32]	[240, 4, 32, 32]	0.0	0.0
+01	light	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+01	light	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+01	light	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+01	light	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+01	light	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+01	light	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+01	light	sidebar.bar.new	hit	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+01	light	sidebar.bar.new	text	2	[199.0, 11.5, 28.59, 17.0]	-	-	-	-
+01	light	sidebar.bar.new	visual	1	[187.0, 4.0, 53.0, 32.0]	[187, 4, 53, 32]	[187, 4, 53, 32]	0.0	0.0
+01	light	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+01	light	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+01	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+01	light	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+01	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+01	light	sidebar.footer.status	hit	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+01	light	sidebar.footer.status	visual	1	[127.0, 760.0, 137.0, 32.0]	-	[127, 760, 137, 32]	-	0.0
+01	light	sidebar.group.archived	hit	1	[8.0, 544.0, 264.0, 32.0]	[8, 544, 264, 32]	[8, 544, 264, 32]	0.0	0.0
+01	light	sidebar.group.archived	text	2	[20.0, 553.0, 62.41, 14.0]	[20, 552.8, 62.41, 14.399999999999977]	[20, 552.8, 62.41, 14.399999999999977]	0.4	0.4
+01	light	sidebar.group.archived	visual	1	[8.0, 544.0, 264.0, 32.0]	[8, 544, 264, 32]	[8, 544, 264, 32]	0.0	0.0
+01	light	sidebar.group.discovered-projects	hit	1	[8.0, 464.0, 264.0, 32.0]	[8, 464, 264, 32]	[8, 464, 264, 32]	0.0	0.0
+01	light	sidebar.group.discovered-projects	text	2	[20.0, 473.0, 121.47, 14.0]	[20, 472.8, 121.45666666666668, 14.399999999999977]	[20, 472.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+01	light	sidebar.group.discovered-projects	visual	1	[8.0, 464.0, 264.0, 32.0]	[8, 464, 264, 32]	[8, 464, 264, 32]	0.0	0.0
+01	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 256.0, 157.41, 32.0]	[8, 256, 264, 32]	[8, 256, 264, 32]	106.59	106.59
+01	light	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 265.0, 23.69, 14.0]	[20, 264.8, 23.696666666666673, 14.399999999999977]	[20, 264.8, 23.696666666666673, 14.399999999999977]	0.4	0.4
+01	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 256.0, 264.0, 32.0]	[8, 256, 264, 32]	[8, 256, 264, 32]	0.0	0.0
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[169.41, 256.0, 43.0, 32.0]	[169, 256, 43, 32]	[169, 256, 43, 32]	0.41	0.41
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[179.42, 262.5, 24.77, 19.0]	[177, 261.9, 26.76666666666668, 19.19999999999999]	[177, 261.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[169.41, 260.0, 43.0, 24.0]	[169, 260, 43, 24]	[169, 260, 43, 24]	0.41	0.41
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 345.0, 60.56, 14.0]	-	-	-	-
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+01	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+01	light	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 177.0, 16.09, 14.0]	[20, 176.8, 16.10333333333334, 14.400000000000006]	[20, 176.8, 16.10333333333334, 14.400000000000006]	0.4	0.4
+01	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 168.0, 264.0, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	0.0	0.0
+01	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 376.0, 264.0, 32.0]	[8, 376, 264, 32]	[8, 376, 264, 32]	0.0	0.0
+01	light	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 385.0, 24.81, 14.0]	[20, 384.8, 24.826666666666668, 14.399999999999977]	[20, 384.8, 24.826666666666668, 14.399999999999977]	0.4	0.4
+01	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 376.0, 264.0, 32.0]	[8, 376, 264, 32]	[8, 376, 264, 32]	0.0	0.0
+01	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[222.0, 380.0, 46.0, 24.0]	-	-	-	-
+01	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[222.0, 380.0, 46.0, 24.0]	-	-	-	-
+01	light	sidebar.group.muted	hit	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 32]	[8, 504, 264, 32]	0.0	0.0
+01	light	sidebar.group.muted	text	2	[20.0, 513.0, 50.84, 14.0]	[20, 512.8, 50.85333333333334, 14.399999999999977]	[20, 512.8, 50.85333333333334, 14.399999999999977]	0.4	0.4
+01	light	sidebar.group.muted	visual	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 32]	[8, 504, 264, 32]	0.0	0.0
+01	light	sidebar.group.pinned	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+01	light	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+01	light	sidebar.group.pinned	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+01	light	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+01	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+01	light	sidebar.row.devbox/t-ci	text	2	[44.0, 207.5, 85.63, 17.0]	[44, 208.1, 85.64333333333335, 16.80000000000001]	[44, 208.1, 85.64333333333335, 16.80000000000001]	0.6	0.6
+01	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 200.0, 264.0, 48.0]	[8, 200, 264, 48]	[8, 200, 264, 48]	0.0	0.0
+01	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 288.0, 264.0, 48.0]	[8, 288, 264, 48]	[8, 288, 264, 48]	0.0	0.0
+01	light	sidebar.row.devbox/t-fix	text	2	[44.0, 295.5, 113.75, 17.0]	[44, 296.1, 113.73666666666668, 16.80000000000001]	[44, 296.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+01	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 288.0, 264.0, 48.0]	[8, 288, 264, 48]	[8, 288, 264, 48]	0.0	0.0
+01	light	sidebar.row.local/t-orch	hit	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+01	light	sidebar.row.local/t-orch	text	2	[44.0, 119.5, 168.94, 17.0]	[44, 120.1, 170, 16.80000000000001]	[44, 120.1, 170, 16.80000000000001]	1.06	1.06
+01	light	sidebar.row.local/t-orch	visual	1	[8.0, 112.0, 264.0, 48.0]	[8, 112, 264, 48]	[8, 112, 264, 48]	0.0	0.0
+01	light	sidebar.row.staging/t-notes	hit	1	[8.0, 408.0, 264.0, 48.0]	[8, 408, 264, 48]	[8, 408, 264, 48]	0.0	0.0
+01	light	sidebar.row.staging/t-notes	text	2	[44.0, 415.5, 87.56, 17.0]	[44, 416.1, 87.55333333333334, 16.80000000000001]	[44, 416.1, 87.55333333333334, 16.80000000000001]	0.6	0.6
+01	light	sidebar.row.staging/t-notes	visual	1	[8.0, 408.0, 264.0, 48.0]	[8, 408, 264, 48]	[8, 408, 264, 48]	0.0	0.0
+01	light	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+01	light	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+01	light	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+01	light	sidebar.search.group	hit	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+01	light	sidebar.search.group	text	2	[249.97, 46.5, 12.06, 19.0]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+01	light	sidebar.search.group	visual	1	[240.0, 40.0, 32.0, 32.0]	[240, 40, 32, 32]	[240, 40, 32, 32]	0.0	0.0
+01	light	sidebar.search.order	hit	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+01	light	sidebar.search.order	text	2	[216.0, 46.5, 16.0, 19.0]	[216, 46.4, 16, 19.200000000000003]	[216, 46.4, 16, 19.200000000000003]	0.2	0.2
+01	light	sidebar.search.order	visual	1	[208.0, 40.0, 32.0, 32.0]	[208, 40, 32, 32]	[208, 40, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.needs	hit	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.needs	text	2	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-chat	dark	sidebar.bar.needs	visual	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	[19, 9.899999999999999, 10, 19.200000000000003]	[19, 9.899999999999999, 10, 19.200000000000003]	0.6	0.6
+narrow-720x600-chat	dark	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	[19, 10, 10, 19]	[19, 10, 10, 19]	0.5	0.5
+narrow-720x600-chat	dark	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-chat	dark	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-chat	dark	sidebar.footer.status	hit	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-chat	dark	sidebar.footer.status	visual	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	dark	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.needs	hit	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	light	sidebar.bar.needs	text	2	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-chat	light	sidebar.bar.needs	visual	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	light	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	[19, 9.899999999999999, 10, 19.200000000000003]	[19, 9.899999999999999, 10, 19.200000000000003]	0.6	0.6
+narrow-720x600-chat	light	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	[19, 10, 10, 19]	[19, 10, 10, 19]	0.5	0.5
+narrow-720x600-chat	light	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-chat	light	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-chat	light	sidebar.footer.status	hit	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-chat	light	sidebar.footer.status	visual	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-chat	light	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.bar.back	hit	1	[70.97, 44.0, 32.0, 32.0]	[71, 44, 32, 32]	[71, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	dark	sidebar.bar.back	text	2	[78.97, 50.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.bar.back	visual	1	[70.97, 44.0, 32.0, 32.0]	[71, 44, 32, 32]	[71, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	dark	sidebar.bar.collapse	hit	1	[240.0, 44.0, 32.0, 32.0]	[240, 44, 32, 32]	[240, 44, 32, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.bar.collapse	text	2	[249.02, 50.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.bar.collapse	visual	1	[240.0, 44.0, 32.0, 32.0]	[240, 44, 32, 32]	[240, 44, 32, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.bar.forward	hit	1	[102.97, 44.0, 32.0, 32.0]	[103, 44, 32, 32]	[103, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	dark	sidebar.bar.forward	text	2	[110.97, 50.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.bar.forward	visual	1	[102.97, 44.0, 32.0, 32.0]	[103, 44, 32, 32]	[103, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	dark	sidebar.bar.needs	hit	1	[134.97, 44.0, 43.0, 32.0]	[135, 44, 43, 32]	[135, 44, 43, 32]	0.03	0.03
+narrow-720x600-drawer	dark	sidebar.bar.needs	text	2	[149.81, 50.5, 19.94, 19.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.bar.needs	visual	1	[134.97, 44.0, 43.0, 32.0]	[135, 44, 43, 32]	[135, 44, 43, 32]	0.03	0.03
+narrow-720x600-drawer	dark	sidebar.bar.new	hit	1	[187.0, 44.0, 53.0, 32.0]	[187, 44, 53, 32]	[187, 44, 53, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.bar.new	text	2	[199.0, 51.5, 28.59, 17.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.bar.new	visual	1	[187.0, 44.0, 53.0, 32.0]	[187, 44, 53, 32]	[187, 44, 53, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.bar.wordmark	text	2	[20.0, 50.5, 42.97, 19.0]	[20, 49.9, 42.973333333333336, 19.200000000000003]	[20, 49.9, 42.973333333333336, 19.200000000000003]	0.6	0.6
+narrow-720x600-drawer	dark	sidebar.bar.wordmark	visual	1	[20.0, 50.5, 42.97, 19.0]	[20, 50, 43, 19]	[20, 50, 43, 19]	0.5	0.5
+narrow-720x600-drawer	dark	sidebar.drawer	visual	1	[0.0, 40.0, 280.0, 560.0]	[0, 40, 280, 560]	[0, 40, 280, 560]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.footer.settings	hit	1	[8.0, 560.0, 100.0, 32.0]	[8, 560, 100, 32]	[8, 560, 100, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.footer.settings	text	2	[44.0, 567.5, 51.59, 17.0]	[44, 567.1, 51.593333333333334, 16.8]	[44, 567.1, 51.593333333333334, 16.8]	0.4	0.4
+narrow-720x600-drawer	dark	sidebar.footer.settings	visual	1	[8.0, 560.0, 100.0, 32.0]	[8, 560, 100, 32]	[8, 560, 100, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.footer.status	hit	1	[127.0, 560.0, 137.0, 32.0]	-	[127, 560, 137, 32]	-	0.0
+narrow-720x600-drawer	dark	sidebar.footer.status	visual	1	[127.0, 560.0, 137.0, 32.0]	-	[127, 560, 137, 32]	-	0.0
+narrow-720x600-drawer	dark	sidebar.group.discovered-projects	hit	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.discovered-projects	text	2	[20.0, 513.0, 121.47, 14.0]	[20, 512.8, 121.45666666666668, 3.2000000000000455]	[20, 512.8, 121.45666666666668, 14.399999999999977]	10.8	0.4
+narrow-720x600-drawer	dark	sidebar.group.discovered-projects	visual	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 296.0, 157.41, 32.0]	[8, 296, 264, 32]	[8, 296, 264, 32]	106.59	106.59
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 305.0, 23.69, 14.0]	[20, 304.8, 23.696666666666673, 14.399999999999977]	[20, 304.8, 23.696666666666673, 14.399999999999977]	0.4	0.4
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 296.0, 264.0, 32.0]	[8, 296, 264, 32]	[8, 296, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[169.41, 296.0, 43.0, 32.0]	[169, 296, 43, 32]	[169, 296, 43, 32]	0.41	0.41
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[179.42, 302.5, 24.77, 19.0]	[177, 301.9, 26.76666666666668, 19.19999999999999]	[177, 301.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[169.41, 300.0, 43.0, 24.0]	[169, 300, 43, 24]	[169, 300, 43, 24]	0.41	0.41
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 376.0, 77.0, 32.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 385.0, 60.56, 14.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 376.0, 77.0, 32.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 208.0, 264.0, 32.0]	[8, 208, 264, 32]	[8, 208, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 217.0, 16.09, 14.0]	[20, 216.8, 16.10333333333334, 14.400000000000006]	[20, 216.8, 16.10333333333334, 14.400000000000006]	0.4	0.4
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 208.0, 264.0, 32.0]	[8, 208, 264, 32]	[8, 208, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 416.0, 264.0, 32.0]	[8, 416, 264, 32]	[8, 416, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 425.0, 24.81, 14.0]	[20, 424.8, 24.826666666666668, 14.399999999999977]	[20, 424.8, 24.826666666666668, 14.399999999999977]	0.4	0.4
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 416.0, 264.0, 32.0]	[8, 416, 264, 32]	[8, 416, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[222.0, 420.0, 46.0, 24.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[222.0, 420.0, 46.0, 24.0]	-	-	-	-
+narrow-720x600-drawer	dark	sidebar.group.muted	hit	1	[8.0, 544.0, 264.0, 8.0]	-	[8, 544, 264, 8]	-	0.0
+narrow-720x600-drawer	dark	sidebar.group.muted	visual	1	[8.0, 544.0, 264.0, 8.0]	-	[8, 544, 264, 8]	-	0.0
+narrow-720x600-drawer	dark	sidebar.group.pinned	hit	1	[8.0, 120.0, 264.0, 32.0]	[8, 120, 264, 32]	[8, 120, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.pinned	text	2	[20.0, 129.0, 37.44, 14.0]	[20, 128.8, 37.443333333333335, 14.400000000000006]	[20, 128.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+narrow-720x600-drawer	dark	sidebar.group.pinned	visual	1	[8.0, 120.0, 264.0, 32.0]	[8, 120, 264, 32]	[8, 120, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.list.viewport	visual	1	-	-	[8, 120, 272, 432]	-	-
+narrow-720x600-drawer	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 240.0, 264.0, 48.0]	[8, 240, 264, 48]	[8, 240, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.devbox/t-ci	text	2	[44.0, 247.5, 85.63, 17.0]	[44, 248.1, 85.64333333333335, 16.799999999999983]	[44, 248.1, 85.64333333333335, 16.799999999999983]	0.6	0.6
+narrow-720x600-drawer	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 240.0, 264.0, 48.0]	[8, 240, 264, 48]	[8, 240, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 328.0, 264.0, 48.0]	[8, 328, 264, 48]	[8, 328, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.devbox/t-fix	text	2	[44.0, 335.5, 113.75, 17.0]	[44, 336.1, 113.73666666666668, 16.80000000000001]	[44, 336.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+narrow-720x600-drawer	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 328.0, 264.0, 48.0]	[8, 328, 264, 48]	[8, 328, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.local/t-orch	hit	1	[8.0, 152.0, 264.0, 48.0]	[8, 152, 264, 48]	[8, 152, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.local/t-orch	text	2	[44.0, 159.5, 168.94, 17.0]	[44, 160.1, 170, 16.80000000000001]	[44, 160.1, 170, 16.80000000000001]	1.06	1.06
+narrow-720x600-drawer	dark	sidebar.row.local/t-orch	visual	1	[8.0, 152.0, 264.0, 48.0]	[8, 152, 264, 48]	[8, 152, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 448.0, 264.0, 48.0]	[8, 448, 264, 48]	[8, 448, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.row.staging/t-notes	text	2	[44.0, 455.5, 87.56, 17.0]	[44, 456.1, 87.55333333333334, 16.80000000000001]	[44, 456.1, 87.55333333333334, 16.80000000000001]	0.6	0.6
+narrow-720x600-drawer	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 448.0, 264.0, 48.0]	[8, 448, 264, 48]	[8, 448, 264, 48]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.scroll	hit	1	[268.0, 120.0, 12.0, 432.0]	[268, 120, 12, 396]	[268, 120, 12, 432]	36.0	0.0
+narrow-720x600-drawer	dark	sidebar.scroll	visual	1	[272.0, 120.0, 4.0, 376.26]	[272, 120, 4, 315.5251509054326]	[272, 120, 4, 376.258064516129]	60.7348	0.0019
+narrow-720x600-drawer	dark	sidebar.search	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.search	text	2	[44.0, 87.5, 56.0, 17.0]	[44, 87.6, 56.013333333333335, 16.8]	[44, 87.6, 56.013333333333335, 16.8]	0.2	0.2
+narrow-720x600-drawer	dark	sidebar.search	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.search.group	hit	1	[240.0, 80.0, 32.0, 32.0]	[240, 80, 32, 32]	[240, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.search.group	text	2	[249.97, 86.5, 12.06, 19.0]	[249.96833333333333, 86.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 86.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+narrow-720x600-drawer	dark	sidebar.search.group	visual	1	[240.0, 80.0, 32.0, 32.0]	[240, 80, 32, 32]	[240, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.search.order	hit	1	[208.0, 80.0, 32.0, 32.0]	[208, 80, 32, 32]	[208, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	dark	sidebar.search.order	text	2	[216.0, 86.5, 16.0, 19.0]	[216, 86.4, 16, 19.200000000000003]	[216, 86.4, 16, 19.200000000000003]	0.2	0.2
+narrow-720x600-drawer	dark	sidebar.search.order	visual	1	[208.0, 80.0, 32.0, 32.0]	[208, 80, 32, 32]	[208, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.bar.back	hit	1	[70.97, 44.0, 32.0, 32.0]	[71, 44, 32, 32]	[71, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	light	sidebar.bar.back	text	2	[78.97, 50.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.bar.back	visual	1	[70.97, 44.0, 32.0, 32.0]	[71, 44, 32, 32]	[71, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	light	sidebar.bar.collapse	hit	1	[240.0, 44.0, 32.0, 32.0]	[240, 44, 32, 32]	[240, 44, 32, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.bar.collapse	text	2	[249.02, 50.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.bar.collapse	visual	1	[240.0, 44.0, 32.0, 32.0]	[240, 44, 32, 32]	[240, 44, 32, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.bar.forward	hit	1	[102.97, 44.0, 32.0, 32.0]	[103, 44, 32, 32]	[103, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	light	sidebar.bar.forward	text	2	[110.97, 50.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.bar.forward	visual	1	[102.97, 44.0, 32.0, 32.0]	[103, 44, 32, 32]	[103, 44, 32, 32]	0.03	0.03
+narrow-720x600-drawer	light	sidebar.bar.needs	hit	1	[134.97, 44.0, 43.0, 32.0]	[135, 44, 43, 32]	[135, 44, 43, 32]	0.03	0.03
+narrow-720x600-drawer	light	sidebar.bar.needs	text	2	[149.81, 50.5, 19.94, 19.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.bar.needs	visual	1	[134.97, 44.0, 43.0, 32.0]	[135, 44, 43, 32]	[135, 44, 43, 32]	0.03	0.03
+narrow-720x600-drawer	light	sidebar.bar.new	hit	1	[187.0, 44.0, 53.0, 32.0]	[187, 44, 53, 32]	[187, 44, 53, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.bar.new	text	2	[199.0, 51.5, 28.59, 17.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.bar.new	visual	1	[187.0, 44.0, 53.0, 32.0]	[187, 44, 53, 32]	[187, 44, 53, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.bar.wordmark	text	2	[20.0, 50.5, 42.97, 19.0]	[20, 49.9, 42.973333333333336, 19.200000000000003]	[20, 49.9, 42.973333333333336, 19.200000000000003]	0.6	0.6
+narrow-720x600-drawer	light	sidebar.bar.wordmark	visual	1	[20.0, 50.5, 42.97, 19.0]	[20, 50, 43, 19]	[20, 50, 43, 19]	0.5	0.5
+narrow-720x600-drawer	light	sidebar.drawer	visual	1	[0.0, 40.0, 280.0, 560.0]	[0, 40, 280, 560]	[0, 40, 280, 560]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.footer.settings	hit	1	[8.0, 560.0, 100.0, 32.0]	[8, 560, 100, 32]	[8, 560, 100, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.footer.settings	text	2	[44.0, 567.5, 51.59, 17.0]	[44, 567.1, 51.593333333333334, 16.8]	[44, 567.1, 51.593333333333334, 16.8]	0.4	0.4
+narrow-720x600-drawer	light	sidebar.footer.settings	visual	1	[8.0, 560.0, 100.0, 32.0]	[8, 560, 100, 32]	[8, 560, 100, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.footer.status	hit	1	[127.0, 560.0, 137.0, 32.0]	-	[127, 560, 137, 32]	-	0.0
+narrow-720x600-drawer	light	sidebar.footer.status	visual	1	[127.0, 560.0, 137.0, 32.0]	-	[127, 560, 137, 32]	-	0.0
+narrow-720x600-drawer	light	sidebar.group.discovered-projects	hit	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	light	sidebar.group.discovered-projects	text	2	[20.0, 513.0, 121.47, 14.0]	[20, 512.8, 121.45666666666668, 3.2000000000000455]	[20, 512.8, 121.45666666666668, 14.399999999999977]	10.8	0.4
+narrow-720x600-drawer	light	sidebar.group.discovered-projects	visual	1	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 296.0, 157.41, 32.0]	[8, 296, 264, 32]	[8, 296, 264, 32]	106.59	106.59
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 305.0, 23.69, 14.0]	[20, 304.8, 23.696666666666673, 14.399999999999977]	[20, 304.8, 23.696666666666673, 14.399999999999977]	0.4	0.4
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 296.0, 264.0, 32.0]	[8, 296, 264, 32]	[8, 296, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[169.41, 296.0, 43.0, 32.0]	[169, 296, 43, 32]	[169, 296, 43, 32]	0.41	0.41
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[179.42, 302.5, 24.77, 19.0]	[177, 301.9, 26.76666666666668, 19.19999999999999]	[177, 301.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[169.41, 300.0, 43.0, 24.0]	[169, 300, 43, 24]	[169, 300, 43, 24]	0.41	0.41
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 376.0, 77.0, 32.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 385.0, 60.56, 14.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 376.0, 77.0, 32.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 208.0, 264.0, 32.0]	[8, 208, 264, 32]	[8, 208, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 217.0, 16.09, 14.0]	[20, 216.8, 16.10333333333334, 14.400000000000006]	[20, 216.8, 16.10333333333334, 14.400000000000006]	0.4	0.4
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 208.0, 264.0, 32.0]	[8, 208, 264, 32]	[8, 208, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 416.0, 264.0, 32.0]	[8, 416, 264, 32]	[8, 416, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 425.0, 24.81, 14.0]	[20, 424.8, 24.826666666666668, 14.399999999999977]	[20, 424.8, 24.826666666666668, 14.399999999999977]	0.4	0.4
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 416.0, 264.0, 32.0]	[8, 416, 264, 32]	[8, 416, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[222.0, 420.0, 46.0, 24.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[222.0, 420.0, 46.0, 24.0]	-	-	-	-
+narrow-720x600-drawer	light	sidebar.group.muted	hit	1	[8.0, 544.0, 264.0, 8.0]	-	[8, 544, 264, 8]	-	0.0
+narrow-720x600-drawer	light	sidebar.group.muted	visual	1	[8.0, 544.0, 264.0, 8.0]	-	[8, 544, 264, 8]	-	0.0
+narrow-720x600-drawer	light	sidebar.group.pinned	hit	1	[8.0, 120.0, 264.0, 32.0]	[8, 120, 264, 32]	[8, 120, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.group.pinned	text	2	[20.0, 129.0, 37.44, 14.0]	[20, 128.8, 37.443333333333335, 14.400000000000006]	[20, 128.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+narrow-720x600-drawer	light	sidebar.group.pinned	visual	1	[8.0, 120.0, 264.0, 32.0]	[8, 120, 264, 32]	[8, 120, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.list.viewport	visual	1	-	-	[8, 120, 272, 432]	-	-
+narrow-720x600-drawer	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 240.0, 264.0, 48.0]	[8, 240, 264, 48]	[8, 240, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.devbox/t-ci	text	2	[44.0, 247.5, 85.63, 17.0]	[44, 248.1, 85.64333333333335, 16.799999999999983]	[44, 248.1, 85.64333333333335, 16.799999999999983]	0.6	0.6
+narrow-720x600-drawer	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 240.0, 264.0, 48.0]	[8, 240, 264, 48]	[8, 240, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 328.0, 264.0, 48.0]	[8, 328, 264, 48]	[8, 328, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.devbox/t-fix	text	2	[44.0, 335.5, 113.75, 17.0]	[44, 336.1, 113.73666666666668, 16.80000000000001]	[44, 336.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+narrow-720x600-drawer	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 328.0, 264.0, 48.0]	[8, 328, 264, 48]	[8, 328, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.local/t-orch	hit	1	[8.0, 152.0, 264.0, 48.0]	[8, 152, 264, 48]	[8, 152, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.local/t-orch	text	2	[44.0, 159.5, 168.94, 17.0]	[44, 160.1, 170, 16.80000000000001]	[44, 160.1, 170, 16.80000000000001]	1.06	1.06
+narrow-720x600-drawer	light	sidebar.row.local/t-orch	visual	1	[8.0, 152.0, 264.0, 48.0]	[8, 152, 264, 48]	[8, 152, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.staging/t-notes	hit	1	[8.0, 448.0, 264.0, 48.0]	[8, 448, 264, 48]	[8, 448, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.row.staging/t-notes	text	2	[44.0, 455.5, 87.56, 17.0]	[44, 456.1, 87.55333333333334, 16.80000000000001]	[44, 456.1, 87.55333333333334, 16.80000000000001]	0.6	0.6
+narrow-720x600-drawer	light	sidebar.row.staging/t-notes	visual	1	[8.0, 448.0, 264.0, 48.0]	[8, 448, 264, 48]	[8, 448, 264, 48]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.scroll	hit	1	[268.0, 120.0, 12.0, 432.0]	[268, 120, 12, 396]	[268, 120, 12, 432]	36.0	0.0
+narrow-720x600-drawer	light	sidebar.scroll	visual	1	[272.0, 120.0, 4.0, 376.26]	[272, 120, 4, 315.5251509054326]	[272, 120, 4, 376.258064516129]	60.7348	0.0019
+narrow-720x600-drawer	light	sidebar.search	hit	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.search	text	2	[44.0, 87.5, 56.0, 17.0]	[44, 87.6, 56.013333333333335, 16.8]	[44, 87.6, 56.013333333333335, 16.8]	0.2	0.2
+narrow-720x600-drawer	light	sidebar.search	visual	1	[8.0, 80.0, 264.0, 32.0]	[8, 80, 264, 32]	[8, 80, 264, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.search.group	hit	1	[240.0, 80.0, 32.0, 32.0]	[240, 80, 32, 32]	[240, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.search.group	text	2	[249.97, 86.5, 12.06, 19.0]	[249.96833333333333, 86.4, 12.063333333333334, 19.200000000000003]	[249.96833333333333, 86.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+narrow-720x600-drawer	light	sidebar.search.group	visual	1	[240.0, 80.0, 32.0, 32.0]	[240, 80, 32, 32]	[240, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.search.order	hit	1	[208.0, 80.0, 32.0, 32.0]	[208, 80, 32, 32]	[208, 80, 32, 32]	0.0	0.0
+narrow-720x600-drawer	light	sidebar.search.order	text	2	[216.0, 86.5, 16.0, 19.0]	[216, 86.4, 16, 19.200000000000003]	[216, 86.4, 16, 19.200000000000003]	0.2	0.2
+narrow-720x600-drawer	light	sidebar.search.order	visual	1	[208.0, 80.0, 32.0, 32.0]	[208, 80, 32, 32]	[208, 80, 32, 32]	0.0	0.0
+36@usage	dark	menu.header.sidebar.usage.hub	text	2	[209.0, 593.0, 22.25, 14.0]	-	[209, 592.8, 22.236666666666668, 14.4]	-	0.4
+36@usage	dark	menu.header.sidebar.usage.hub	visual	1	[197.0, 588.0, 300.0, 24.0]	-	[197, 588, 300, 24]	-	0.0
+36@usage	dark	menu.header.sidebar.usage.usage	text	2	[209.0, 329.0, 33.09, 14.0]	-	[209, 328.8, 33.093333333333334, 14.4]	-	0.4
+36@usage	dark	menu.header.sidebar.usage.usage	visual	1	[197.0, 324.0, 300.0, 24.0]	-	[197, 324, 300, 24]	-	0.0
+36@usage	dark	menu.item.shell.story	hit	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage	dark	menu.item.shell.story	text	2	[209.0, 723.5, 85.44, 17.0]	-	[209, 724.1, 85, 16.8]	-	0.6
+36@usage	dark	menu.item.shell.story	visual	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage	dark	menu.surface.sidebar.usage	visual	1	[189.0, 316.0, 316.0, 440.0]	-	[189, 316, 316, 440]	-	0.0
+36@usage	dark	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+36@usage	dark	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage	dark	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+36@usage	dark	sidebar.bar.collapse	hit	1	[400.0, 4.0, 32.0, 32.0]	[400, 4, 32, 32]	[400, 4, 32, 32]	0.0	0.0
+36@usage	dark	sidebar.bar.collapse	text	2	[409.02, 10.5, 13.97, 19.0]	-	-	-	-
+36@usage	dark	sidebar.bar.collapse	visual	1	[400.0, 4.0, 32.0, 32.0]	[400, 4, 32, 32]	[400, 4, 32, 32]	0.0	0.0
+36@usage	dark	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+36@usage	dark	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage	dark	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+36@usage	dark	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+36@usage	dark	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+36@usage	dark	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+36@usage	dark	sidebar.bar.new	hit	1	[347.0, 4.0, 53.0, 32.0]	[347, 4, 53, 32]	[347, 4, 53, 32]	0.0	0.0
+36@usage	dark	sidebar.bar.new	text	2	[359.0, 11.5, 28.59, 17.0]	-	-	-	-
+36@usage	dark	sidebar.bar.new	visual	1	[347.0, 4.0, 53.0, 32.0]	[347, 4, 53, 32]	[347, 4, 53, 32]	0.0	0.0
+36@usage	dark	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+36@usage	dark	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+36@usage	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+36@usage	dark	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+36@usage	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+36@usage	dark	sidebar.footer.status	hit	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage	dark	sidebar.footer.status	visual	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage	dark	sidebar.group.archived	hit	1	[8.0, 544.0, 424.0, 32.0]	[8, 544, 424, 32]	[8, 544, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.archived	text	2	[20.0, 553.0, 62.41, 14.0]	[20, 552.8, 62.41, 14.399999999999977]	[20, 552.8, 62.41, 14.399999999999977]	0.4	0.4
+36@usage	dark	sidebar.group.archived	visual	1	[8.0, 544.0, 424.0, 32.0]	[8, 544, 424, 32]	[8, 544, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.discovered-projects	hit	1	[8.0, 464.0, 424.0, 32.0]	[8, 464, 424, 32]	[8, 464, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.discovered-projects	text	2	[20.0, 473.0, 121.47, 14.0]	[20, 472.8, 121.45666666666668, 14.399999999999977]	[20, 472.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+36@usage	dark	sidebar.group.discovered-projects	visual	1	[8.0, 464.0, 424.0, 32.0]	[8, 464, 424, 32]	[8, 464, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 256.0, 317.41, 32.0]	[8, 256, 424, 32]	[8, 256, 424, 32]	106.59	106.59
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 265.0, 23.69, 14.0]	[20, 264.8, 23.696666666666673, 14.399999999999977]	[20, 264.8, 23.696666666666673, 14.399999999999977]	0.4	0.4
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 256.0, 424.0, 32.0]	[8, 256, 424, 32]	[8, 256, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[329.41, 256.0, 43.0, 32.0]	[329, 256, 43, 32]	[329, 256, 43, 32]	0.41	0.41
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[339.42, 262.5, 24.77, 19.0]	[337, 261.9, 26.76666666666665, 19.19999999999999]	[337, 261.9, 26.76666666666665, 19.19999999999999]	2.42	2.42
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[329.41, 260.0, 43.0, 24.0]	[329, 260, 43, 24]	[329, 260, 43, 24]	0.41	0.41
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 345.0, 60.56, 14.0]	-	-	-	-
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 168.0, 424.0, 32.0]	[8, 168, 424, 32]	[8, 168, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 177.0, 16.09, 14.0]	[20, 176.8, 16.10333333333334, 14.400000000000006]	[20, 176.8, 16.10333333333334, 14.400000000000006]	0.4	0.4
+36@usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 168.0, 424.0, 32.0]	[8, 168, 424, 32]	[8, 168, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 376.0, 424.0, 32.0]	[8, 376, 424, 32]	[8, 376, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 385.0, 24.81, 14.0]	[20, 384.8, 24.826666666666668, 14.399999999999977]	[20, 384.8, 24.826666666666668, 14.399999999999977]	0.4	0.4
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 376.0, 424.0, 32.0]	[8, 376, 424, 32]	[8, 376, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage	dark	sidebar.group.muted	hit	1	[8.0, 504.0, 424.0, 32.0]	[8, 504, 424, 32]	[8, 504, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.muted	text	2	[20.0, 513.0, 50.84, 14.0]	[20, 512.8, 50.85333333333334, 14.399999999999977]	[20, 512.8, 50.85333333333334, 14.399999999999977]	0.4	0.4
+36@usage	dark	sidebar.group.muted	visual	1	[8.0, 504.0, 424.0, 32.0]	[8, 504, 424, 32]	[8, 504, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.pinned	hit	1	[8.0, 80.0, 424.0, 32.0]	[8, 80, 424, 32]	[8, 80, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+36@usage	dark	sidebar.group.pinned	visual	1	[8.0, 80.0, 424.0, 32.0]	[8, 80, 424, 32]	[8, 80, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.list.viewport	visual	1	-	-	[8, 80, 432, 672]	-	-
+36@usage	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 200.0, 424.0, 48.0]	[8, 200, 424, 48]	[8, 200, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.devbox/t-ci	text	2	[44.0, 207.5, 85.63, 17.0]	[44, 208.1, 85.64333333333335, 16.80000000000001]	[44, 208.1, 85.64333333333335, 16.80000000000001]	0.6	0.6
+36@usage	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 200.0, 424.0, 48.0]	[8, 200, 424, 48]	[8, 200, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 288.0, 424.0, 48.0]	[8, 288, 424, 48]	[8, 288, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.devbox/t-fix	text	2	[44.0, 295.5, 113.75, 17.0]	[44, 296.1, 113.73666666666668, 16.80000000000001]	[44, 296.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+36@usage	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 288.0, 424.0, 48.0]	[8, 288, 424, 48]	[8, 288, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.local/t-orch	hit	1	[8.0, 112.0, 424.0, 48.0]	[8, 112, 424, 48]	[8, 112, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.local/t-orch	text	2	[44.0, 119.5, 220.97, 17.0]	[44, 120.1, 220.97000000000003, 16.80000000000001]	[44, 120.1, 220.97000000000003, 16.80000000000001]	0.6	0.6
+36@usage	dark	sidebar.row.local/t-orch	visual	1	[8.0, 112.0, 424.0, 48.0]	[8, 112, 424, 48]	[8, 112, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 408.0, 424.0, 48.0]	[8, 408, 424, 48]	[8, 408, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.row.staging/t-notes	text	2	[44.0, 415.5, 87.56, 17.0]	[44, 416.1, 87.55333333333334, 16.80000000000001]	[44, 416.1, 87.55333333333334, 16.80000000000001]	0.6	0.6
+36@usage	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 408.0, 424.0, 48.0]	[8, 408, 424, 48]	[8, 408, 424, 48]	0.0	0.0
+36@usage	dark	sidebar.search	hit	1	[8.0, 40.0, 424.0, 32.0]	[8, 40, 424, 32]	[8, 40, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+36@usage	dark	sidebar.search	visual	1	[8.0, 40.0, 424.0, 32.0]	[8, 40, 424, 32]	[8, 40, 424, 32]	0.0	0.0
+36@usage	dark	sidebar.search.group	hit	1	[400.0, 40.0, 32.0, 32.0]	[400, 40, 32, 32]	[400, 40, 32, 32]	0.0	0.0
+36@usage	dark	sidebar.search.group	text	2	[409.97, 46.5, 12.06, 19.0]	[409.96833333333336, 46.4, 12.063333333333334, 19.200000000000003]	[409.96833333333336, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+36@usage	dark	sidebar.search.group	visual	1	[400.0, 40.0, 32.0, 32.0]	[400, 40, 32, 32]	[400, 40, 32, 32]	0.0	0.0
+36@usage	dark	sidebar.search.order	hit	1	[368.0, 40.0, 32.0, 32.0]	[368, 40, 32, 32]	[368, 40, 32, 32]	0.0	0.0
+36@usage	dark	sidebar.search.order	text	2	[376.0, 46.5, 16.0, 19.0]	[376, 46.4, 16, 19.200000000000003]	[376, 46.4, 16, 19.200000000000003]	0.2	0.2
+36@usage	dark	sidebar.search.order	visual	1	[368.0, 40.0, 32.0, 32.0]	[368, 40, 32, 32]	[368, 40, 32, 32]	0.0	0.0
+36@usage	light	menu.header.sidebar.usage.hub	text	2	[209.0, 593.0, 22.25, 14.0]	-	[209, 592.8, 22.236666666666668, 14.4]	-	0.4
+36@usage	light	menu.header.sidebar.usage.hub	visual	1	[197.0, 588.0, 300.0, 24.0]	-	[197, 588, 300, 24]	-	0.0
+36@usage	light	menu.header.sidebar.usage.usage	text	2	[209.0, 329.0, 33.09, 14.0]	-	[209, 328.8, 33.093333333333334, 14.4]	-	0.4
+36@usage	light	menu.header.sidebar.usage.usage	visual	1	[197.0, 324.0, 300.0, 24.0]	-	[197, 324, 300, 24]	-	0.0
+36@usage	light	menu.item.shell.story	hit	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage	light	menu.item.shell.story	text	2	[209.0, 723.5, 85.44, 17.0]	-	[209, 724.1, 85, 16.8]	-	0.6
+36@usage	light	menu.item.shell.story	visual	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage	light	menu.surface.sidebar.usage	visual	1	[189.0, 316.0, 316.0, 440.0]	-	[189, 316, 316, 440]	-	0.0
+36@usage	light	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+36@usage	light	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage	light	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	[71, 4, 32, 32]	[71, 4, 32, 32]	0.03	0.03
+36@usage	light	sidebar.bar.collapse	hit	1	[400.0, 4.0, 32.0, 32.0]	[400, 4, 32, 32]	[400, 4, 32, 32]	0.0	0.0
+36@usage	light	sidebar.bar.collapse	text	2	[409.02, 10.5, 13.97, 19.0]	-	-	-	-
+36@usage	light	sidebar.bar.collapse	visual	1	[400.0, 4.0, 32.0, 32.0]	[400, 4, 32, 32]	[400, 4, 32, 32]	0.0	0.0
+36@usage	light	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+36@usage	light	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage	light	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	[103, 4, 32, 32]	[103, 4, 32, 32]	0.03	0.03
+36@usage	light	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+36@usage	light	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+36@usage	light	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	[135, 4, 43, 32]	[135, 4, 43, 32]	0.03	0.03
+36@usage	light	sidebar.bar.new	hit	1	[347.0, 4.0, 53.0, 32.0]	[347, 4, 53, 32]	[347, 4, 53, 32]	0.0	0.0
+36@usage	light	sidebar.bar.new	text	2	[359.0, 11.5, 28.59, 17.0]	-	-	-	-
+36@usage	light	sidebar.bar.new	visual	1	[347.0, 4.0, 53.0, 32.0]	[347, 4, 53, 32]	[347, 4, 53, 32]	0.0	0.0
+36@usage	light	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+36@usage	light	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+36@usage	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+36@usage	light	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+36@usage	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+36@usage	light	sidebar.footer.status	hit	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage	light	sidebar.footer.status	visual	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage	light	sidebar.group.archived	hit	1	[8.0, 544.0, 424.0, 32.0]	[8, 544, 424, 32]	[8, 544, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.archived	text	2	[20.0, 553.0, 62.41, 14.0]	[20, 552.8, 62.41, 14.399999999999977]	[20, 552.8, 62.41, 14.399999999999977]	0.4	0.4
+36@usage	light	sidebar.group.archived	visual	1	[8.0, 544.0, 424.0, 32.0]	[8, 544, 424, 32]	[8, 544, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.discovered-projects	hit	1	[8.0, 464.0, 424.0, 32.0]	[8, 464, 424, 32]	[8, 464, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.discovered-projects	text	2	[20.0, 473.0, 121.47, 14.0]	[20, 472.8, 121.45666666666668, 14.399999999999977]	[20, 472.8, 121.45666666666668, 14.399999999999977]	0.4	0.4
+36@usage	light	sidebar.group.discovered-projects	visual	1	[8.0, 464.0, 424.0, 32.0]	[8, 464, 424, 32]	[8, 464, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 256.0, 317.41, 32.0]	[8, 256, 424, 32]	[8, 256, 424, 32]	106.59	106.59
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 265.0, 23.69, 14.0]	[20, 264.8, 23.696666666666673, 14.399999999999977]	[20, 264.8, 23.696666666666673, 14.399999999999977]	0.4	0.4
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 256.0, 424.0, 32.0]	[8, 256, 424, 32]	[8, 256, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[329.41, 256.0, 43.0, 32.0]	[329, 256, 43, 32]	[329, 256, 43, 32]	0.41	0.41
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[339.42, 262.5, 24.77, 19.0]	[337, 261.9, 26.76666666666665, 19.19999999999999]	[337, 261.9, 26.76666666666665, 19.19999999999999]	2.42	2.42
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[329.41, 260.0, 43.0, 24.0]	[329, 260, 43, 24]	[329, 260, 43, 24]	0.41	0.41
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 345.0, 60.56, 14.0]	-	-	-	-
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 168.0, 424.0, 32.0]	[8, 168, 424, 32]	[8, 168, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 177.0, 16.09, 14.0]	[20, 176.8, 16.10333333333334, 14.400000000000006]	[20, 176.8, 16.10333333333334, 14.400000000000006]	0.4	0.4
+36@usage	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 168.0, 424.0, 32.0]	[8, 168, 424, 32]	[8, 168, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 376.0, 424.0, 32.0]	[8, 376, 424, 32]	[8, 376, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 385.0, 24.81, 14.0]	[20, 384.8, 24.826666666666668, 14.399999999999977]	[20, 384.8, 24.826666666666668, 14.399999999999977]	0.4	0.4
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 376.0, 424.0, 32.0]	[8, 376, 424, 32]	[8, 376, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage	light	sidebar.group.muted	hit	1	[8.0, 504.0, 424.0, 32.0]	[8, 504, 424, 32]	[8, 504, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.muted	text	2	[20.0, 513.0, 50.84, 14.0]	[20, 512.8, 50.85333333333334, 14.399999999999977]	[20, 512.8, 50.85333333333334, 14.399999999999977]	0.4	0.4
+36@usage	light	sidebar.group.muted	visual	1	[8.0, 504.0, 424.0, 32.0]	[8, 504, 424, 32]	[8, 504, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.pinned	hit	1	[8.0, 80.0, 424.0, 32.0]	[8, 80, 424, 32]	[8, 80, 424, 32]	0.0	0.0
+36@usage	light	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	[20, 88.8, 37.443333333333335, 14.400000000000006]	[20, 88.8, 37.443333333333335, 14.400000000000006]	0.4	0.4
+36@usage	light	sidebar.group.pinned	visual	1	[8.0, 80.0, 424.0, 32.0]	[8, 80, 424, 32]	[8, 80, 424, 32]	0.0	0.0
+36@usage	light	sidebar.list.viewport	visual	1	-	-	[8, 80, 432, 672]	-	-
+36@usage	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 200.0, 424.0, 48.0]	[8, 200, 424, 48]	[8, 200, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.devbox/t-ci	text	2	[44.0, 207.5, 85.63, 17.0]	[44, 208.1, 85.64333333333335, 16.80000000000001]	[44, 208.1, 85.64333333333335, 16.80000000000001]	0.6	0.6
+36@usage	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 200.0, 424.0, 48.0]	[8, 200, 424, 48]	[8, 200, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 288.0, 424.0, 48.0]	[8, 288, 424, 48]	[8, 288, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.devbox/t-fix	text	2	[44.0, 295.5, 113.75, 17.0]	[44, 296.1, 113.73666666666668, 16.80000000000001]	[44, 296.1, 113.73666666666668, 16.80000000000001]	0.6	0.6
+36@usage	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 288.0, 424.0, 48.0]	[8, 288, 424, 48]	[8, 288, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.local/t-orch	hit	1	[8.0, 112.0, 424.0, 48.0]	[8, 112, 424, 48]	[8, 112, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.local/t-orch	text	2	[44.0, 119.5, 220.97, 17.0]	[44, 120.1, 220.97000000000003, 16.80000000000001]	[44, 120.1, 220.97000000000003, 16.80000000000001]	0.6	0.6
+36@usage	light	sidebar.row.local/t-orch	visual	1	[8.0, 112.0, 424.0, 48.0]	[8, 112, 424, 48]	[8, 112, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.staging/t-notes	hit	1	[8.0, 408.0, 424.0, 48.0]	[8, 408, 424, 48]	[8, 408, 424, 48]	0.0	0.0
+36@usage	light	sidebar.row.staging/t-notes	text	2	[44.0, 415.5, 87.56, 17.0]	[44, 416.1, 87.55333333333334, 16.80000000000001]	[44, 416.1, 87.55333333333334, 16.80000000000001]	0.6	0.6
+36@usage	light	sidebar.row.staging/t-notes	visual	1	[8.0, 408.0, 424.0, 48.0]	[8, 408, 424, 48]	[8, 408, 424, 48]	0.0	0.0
+36@usage	light	sidebar.search	hit	1	[8.0, 40.0, 424.0, 32.0]	[8, 40, 424, 32]	[8, 40, 424, 32]	0.0	0.0
+36@usage	light	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+36@usage	light	sidebar.search	visual	1	[8.0, 40.0, 424.0, 32.0]	[8, 40, 424, 32]	[8, 40, 424, 32]	0.0	0.0
+36@usage	light	sidebar.search.group	hit	1	[400.0, 40.0, 32.0, 32.0]	[400, 40, 32, 32]	[400, 40, 32, 32]	0.0	0.0
+36@usage	light	sidebar.search.group	text	2	[409.97, 46.5, 12.06, 19.0]	[409.96833333333336, 46.4, 12.063333333333334, 19.200000000000003]	[409.96833333333336, 46.4, 12.063333333333334, 19.200000000000003]	0.2	0.2
+36@usage	light	sidebar.search.group	visual	1	[400.0, 40.0, 32.0, 32.0]	[400, 40, 32, 32]	[400, 40, 32, 32]	0.0	0.0
+36@usage	light	sidebar.search.order	hit	1	[368.0, 40.0, 32.0, 32.0]	[368, 40, 32, 32]	[368, 40, 32, 32]	0.0	0.0
+36@usage	light	sidebar.search.order	text	2	[376.0, 46.5, 16.0, 19.0]	[376, 46.4, 16, 19.200000000000003]	[376, 46.4, 16, 19.200000000000003]	0.2	0.2
+36@usage	light	sidebar.search.order	visual	1	[368.0, 40.0, 32.0, 32.0]	[368, 40, 32, 32]	[368, 40, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	menu.header.sidebar.usage.hub	text	2	[28.0, 325.0, 22.25, 14.0]	-	[28, 324.8, 22.236666666666668, 14.4]	-	0.4
+narrow-720x600-usage	dark	menu.header.sidebar.usage.hub	visual	1	[16.0, 320.0, 300.0, 24.0]	-	[16, 320, 300, 24]	-	0.0
+narrow-720x600-usage	dark	menu.header.sidebar.usage.usage	text	2	[28.0, 61.0, 33.09, 14.0]	-	[28, 60.8, 33.093333333333334, 14.4]	-	0.4
+narrow-720x600-usage	dark	menu.header.sidebar.usage.usage	visual	1	[16.0, 56.0, 300.0, 24.0]	-	[16, 56, 300, 24]	-	0.0
+narrow-720x600-usage	dark	menu.item.shell.story	hit	1	[16.0, 448.0, 300.0, 32.0]	-	[16, 448, 300, 32]	-	0.0
+narrow-720x600-usage	dark	menu.item.shell.story	text	2	[28.0, 455.5, 85.44, 17.0]	-	[28, 456.1, 85, 16.8]	-	0.6
+narrow-720x600-usage	dark	menu.item.shell.story	visual	1	[16.0, 448.0, 300.0, 32.0]	-	[16, 448, 300, 32]	-	0.0
+narrow-720x600-usage	dark	menu.surface.sidebar.usage	visual	1	[8.0, 48.0, 316.0, 440.0]	-	[8, 48, 316, 440]	-	0.0
+narrow-720x600-usage	dark	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.needs	hit	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.needs	text	2	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-usage	dark	sidebar.bar.needs	visual	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	[19, 9.899999999999999, 10, 19.200000000000003]	[19, 9.899999999999999, 10, 19.200000000000003]	0.6	0.6
+narrow-720x600-usage	dark	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	[19, 10, 10, 19]	[19, 10, 10, 19]	0.5	0.5
+narrow-720x600-usage	dark	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-usage	dark	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-usage	dark	sidebar.footer.status	hit	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-usage	dark	sidebar.footer.status	visual	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	dark	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	menu.header.sidebar.usage.hub	text	2	[28.0, 325.0, 22.25, 14.0]	-	[28, 324.8, 22.236666666666668, 14.4]	-	0.4
+narrow-720x600-usage	light	menu.header.sidebar.usage.hub	visual	1	[16.0, 320.0, 300.0, 24.0]	-	[16, 320, 300, 24]	-	0.0
+narrow-720x600-usage	light	menu.header.sidebar.usage.usage	text	2	[28.0, 61.0, 33.09, 14.0]	-	[28, 60.8, 33.093333333333334, 14.4]	-	0.4
+narrow-720x600-usage	light	menu.header.sidebar.usage.usage	visual	1	[16.0, 56.0, 300.0, 24.0]	-	[16, 56, 300, 24]	-	0.0
+narrow-720x600-usage	light	menu.item.shell.story	hit	1	[16.0, 448.0, 300.0, 32.0]	-	[16, 448, 300, 32]	-	0.0
+narrow-720x600-usage	light	menu.item.shell.story	text	2	[28.0, 455.5, 85.44, 17.0]	-	[28, 456.1, 85, 16.8]	-	0.6
+narrow-720x600-usage	light	menu.item.shell.story	visual	1	[16.0, 448.0, 300.0, 32.0]	-	[16, 448, 300, 32]	-	0.0
+narrow-720x600-usage	light	menu.surface.sidebar.usage	visual	1	[8.0, 48.0, 316.0, 440.0]	-	[8, 48, 316, 440]	-	0.0
+narrow-720x600-usage	light	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	[8, 136, 32, 32]	[8, 136, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	[8, 40, 32, 32]	[8, 40, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	[8, 168, 32, 32]	[8, 168, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.needs	hit	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	light	sidebar.bar.needs	text	2	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-usage	light	sidebar.bar.needs	visual	1	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	light	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	[8, 104, 32, 32]	[8, 104, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	[8, 72, 32, 32]	[8, 72, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	[19, 9.899999999999999, 10, 19.200000000000003]	[19, 9.899999999999999, 10, 19.200000000000003]	0.6	0.6
+narrow-720x600-usage	light	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	[19, 10, 10, 19]	[19, 10, 10, 19]	0.5	0.5
+narrow-720x600-usage	light	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-usage	light	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	[8, 560, 32, 32]	[8, 560, 32, 32]	0.0	0.0
+narrow-720x600-usage	light	sidebar.footer.status	hit	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-usage	light	sidebar.footer.status	visual	1	[4.0, 480.0, 40.0, 80.0]	-	[4, 480, 40, 80]	-	0.0
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 23.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage	light	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+07	dark	sidebar.bar.back	hit	1	-	[71, 4, 32, 32]	[71, 4, 32, 32]	-	-
+07	dark	sidebar.bar.back	visual	1	-	[71, 4, 32, 32]	[71, 4, 32, 32]	-	-
+07	dark	sidebar.bar.collapse	hit	1	-	[240, 4, 32, 32]	[240, 4, 32, 32]	-	-
+07	dark	sidebar.bar.collapse	visual	1	-	[240, 4, 32, 32]	[240, 4, 32, 32]	-	-
+07	dark	sidebar.bar.forward	hit	1	-	[103, 4, 32, 32]	[103, 4, 32, 32]	-	-
+07	dark	sidebar.bar.forward	visual	1	-	[103, 4, 32, 32]	[103, 4, 32, 32]	-	-
+07	dark	sidebar.bar.new	hit	1	-	[187, 4, 53, 32]	[187, 4, 53, 32]	-	-
+07	dark	sidebar.bar.new	visual	1	-	[187, 4, 53, 32]	[187, 4, 53, 32]	-	-
+07	dark	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+07	dark	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+07	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+07	dark	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+07	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+07	dark	sidebar.footer.status	hit	1	[219.0, 760.0, 45.0, 32.0]	-	[219, 760, 45, 32]	-	0.0
+07	dark	sidebar.footer.status	visual	1	[219.0, 760.0, 45.0, 32.0]	-	[219, 760, 45, 32]	-	0.0
+07	dark	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+07	dark	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+07	dark	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+07	dark	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+07	light	sidebar.bar.back	hit	1	-	[71, 4, 32, 32]	[71, 4, 32, 32]	-	-
+07	light	sidebar.bar.back	visual	1	-	[71, 4, 32, 32]	[71, 4, 32, 32]	-	-
+07	light	sidebar.bar.collapse	hit	1	-	[240, 4, 32, 32]	[240, 4, 32, 32]	-	-
+07	light	sidebar.bar.collapse	visual	1	-	[240, 4, 32, 32]	[240, 4, 32, 32]	-	-
+07	light	sidebar.bar.forward	hit	1	-	[103, 4, 32, 32]	[103, 4, 32, 32]	-	-
+07	light	sidebar.bar.forward	visual	1	-	[103, 4, 32, 32]	[103, 4, 32, 32]	-	-
+07	light	sidebar.bar.new	hit	1	-	[187, 4, 53, 32]	[187, 4, 53, 32]	-	-
+07	light	sidebar.bar.new	visual	1	-	[187, 4, 53, 32]	[187, 4, 53, 32]	-	-
+07	light	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	0.6	0.6
+07	light	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	[20, 10, 43, 19]	[20, 10, 43, 19]	0.5	0.5
+07	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+07	light	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	[44, 767.1, 51.593333333333334, 16.8]	[44, 767.1, 51.593333333333334, 16.8]	0.4	0.4
+07	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	[8, 760, 100, 32]	[8, 760, 100, 32]	0.0	0.0
+07	light	sidebar.footer.status	hit	1	[219.0, 760.0, 45.0, 32.0]	-	[219, 760, 45, 32]	-	0.0
+07	light	sidebar.footer.status	visual	1	[219.0, 760.0, 45.0, 32.0]	-	[219, 760, 45, 32]	-	0.0
+07	light	sidebar.list.viewport	visual	1	-	-	[8, 80, 272, 672]	-	-
+07	light	sidebar.search	hit	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+07	light	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	[44, 47.6, 56.013333333333335, 16.8]	[44, 47.6, 56.013333333333335, 16.8]	0.2	0.2
+07	light	sidebar.search	visual	1	[8.0, 40.0, 264.0, 32.0]	[8, 40, 264, 32]	[8, 40, 264, 32]	0.0	0.0
+narrow-720x600-usage-empty	dark	menu.header.sidebar.usage.hub	text	2	[28.0, 61.0, 22.25, 14.0]	-	[28, 60.8, 22.236666666666668, 14.4]	-	0.4
+narrow-720x600-usage-empty	dark	menu.header.sidebar.usage.hub	visual	1	[16.0, 56.0, 300.0, 24.0]	-	[16, 56, 300, 24]	-	0.0
+narrow-720x600-usage-empty	dark	menu.item.shell.story	hit	1	[16.0, 184.0, 300.0, 32.0]	-	[16, 184, 300, 32]	-	0.0
+narrow-720x600-usage-empty	dark	menu.item.shell.story	text	2	[28.0, 191.5, 85.44, 17.0]	-	[28, 192.1, 85, 16.8]	-	0.6
+narrow-720x600-usage-empty	dark	menu.item.shell.story	visual	1	[16.0, 184.0, 300.0, 32.0]	-	[16, 184, 300, 32]	-	0.0
+narrow-720x600-usage-empty	dark	menu.surface.sidebar.usage	visual	1	[8.0, 48.0, 316.0, 176.0]	-	[8, 48, 316, 176]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.needs	hit	1	[4.0, 496.0, 40.0, 32.0]	-	[4, 496, 40, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.needs	text	2	[18.84, 502.5, 19.94, 19.0]	-	[19, 501.9, 19.766666666666666, 19.200000000000045]	-	0.6
+narrow-720x600-usage-empty	dark	sidebar.bar.needs	visual	1	[4.0, 496.0, 40.0, 32.0]	-	[4, 496, 40, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	-	[19, 9.899999999999999, 10, 19.200000000000003]	-	0.6
+narrow-720x600-usage-empty	dark	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	-	[19, 10, 10, 19]	-	0.5
+narrow-720x600-usage-empty	dark	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-usage-empty	dark	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.footer.status	hit	1	[4.0, 528.0, 40.0, 32.0]	-	[4, 528, 40, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.footer.status	visual	1	[4.0, 528.0, 40.0, 32.0]	-	[4, 528, 40, 32]	-	0.0
+narrow-720x600-usage-empty	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 466.0, 32.0, 30.0]	-	-	-	-
+narrow-720x600-usage-empty	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 466.0, 32.0, 30.0]	-	-	-	-
+narrow-720x600-usage-empty	light	menu.header.sidebar.usage.hub	text	2	[28.0, 61.0, 22.25, 14.0]	-	[28, 60.8, 22.236666666666668, 14.4]	-	0.4
+narrow-720x600-usage-empty	light	menu.header.sidebar.usage.hub	visual	1	[16.0, 56.0, 300.0, 24.0]	-	[16, 56, 300, 24]	-	0.0
+narrow-720x600-usage-empty	light	menu.item.shell.story	hit	1	[16.0, 184.0, 300.0, 32.0]	-	[16, 184, 300, 32]	-	0.0
+narrow-720x600-usage-empty	light	menu.item.shell.story	text	2	[28.0, 191.5, 85.44, 17.0]	-	[28, 192.1, 85, 16.8]	-	0.6
+narrow-720x600-usage-empty	light	menu.item.shell.story	visual	1	[16.0, 184.0, 300.0, 32.0]	-	[16, 184, 300, 32]	-	0.0
+narrow-720x600-usage-empty	light	menu.surface.sidebar.usage	visual	1	[8.0, 48.0, 316.0, 176.0]	-	[8, 48, 316, 176]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.needs	hit	1	[4.0, 496.0, 40.0, 32.0]	-	[4, 496, 40, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.needs	text	2	[18.84, 502.5, 19.94, 19.0]	-	[19, 501.9, 19.766666666666666, 19.200000000000045]	-	0.6
+narrow-720x600-usage-empty	light	sidebar.bar.needs	visual	1	[4.0, 496.0, 40.0, 32.0]	-	[4, 496, 40, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	-	[19, 9.899999999999999, 10, 19.200000000000003]	-	0.6
+narrow-720x600-usage-empty	light	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	-	[19, 10, 10, 19]	-	0.5
+narrow-720x600-usage-empty	light	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-usage-empty	light	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.footer.status	hit	1	[4.0, 528.0, 40.0, 32.0]	-	[4, 528, 40, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.footer.status	visual	1	[4.0, 528.0, 40.0, 32.0]	-	[4, 528, 40, 32]	-	0.0
+narrow-720x600-usage-empty	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.staging/t-notes	hit	1	[8.0, 466.0, 32.0, 30.0]	-	-	-	-
+narrow-720x600-usage-empty	light	sidebar.row.staging/t-notes	visual	1	[8.0, 466.0, 32.0, 30.0]	-	-	-	-
+narrow-720x600-usage-one	dark	menu.header.sidebar.usage.hub	text	2	[28.0, 237.0, 22.25, 14.0]	-	[28, 236.8, 22.236666666666668, 14.4]	-	0.4
+narrow-720x600-usage-one	dark	menu.header.sidebar.usage.hub	visual	1	[16.0, 232.0, 300.0, 24.0]	-	[16, 232, 300, 24]	-	0.0
+narrow-720x600-usage-one	dark	menu.header.sidebar.usage.usage	text	2	[28.0, 61.0, 33.09, 14.0]	-	[28, 60.8, 33.093333333333334, 14.4]	-	0.4
+narrow-720x600-usage-one	dark	menu.header.sidebar.usage.usage	visual	1	[16.0, 56.0, 300.0, 24.0]	-	[16, 56, 300, 24]	-	0.0
+narrow-720x600-usage-one	dark	menu.item.shell.story	hit	1	[16.0, 360.0, 300.0, 32.0]	-	[16, 360, 300, 32]	-	0.0
+narrow-720x600-usage-one	dark	menu.item.shell.story	text	2	[28.0, 367.5, 85.44, 17.0]	-	[28, 368.1, 85, 16.8]	-	0.6
+narrow-720x600-usage-one	dark	menu.item.shell.story	visual	1	[16.0, 360.0, 300.0, 32.0]	-	[16, 360, 300, 32]	-	0.0
+narrow-720x600-usage-one	dark	menu.surface.sidebar.usage	visual	1	[8.0, 48.0, 316.0, 352.0]	-	[8, 48, 316, 352]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.needs	hit	1	[4.0, 472.0, 40.0, 32.0]	-	[4, 472, 40, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.needs	text	2	[18.84, 478.5, 19.94, 19.0]	-	[19, 477.9, 19.766666666666666, 19.19999999999999]	-	0.6
+narrow-720x600-usage-one	dark	sidebar.bar.needs	visual	1	[4.0, 472.0, 40.0, 32.0]	-	[4, 472, 40, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	-	[19, 9.899999999999999, 10, 19.200000000000003]	-	0.6
+narrow-720x600-usage-one	dark	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	-	[19, 10, 10, 19]	-	0.5
+narrow-720x600-usage-one	dark	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-usage-one	dark	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.footer.status	hit	1	[4.0, 504.0, 40.0, 56.0]	-	[4, 504, 40, 56]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.footer.status	visual	1	[4.0, 504.0, 40.0, 56.0]	-	[4, 504, 40, 56]	-	0.0
+narrow-720x600-usage-one	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 466.0, 32.0, 6.0]	-	-	-	-
+narrow-720x600-usage-one	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 466.0, 32.0, 6.0]	-	-	-	-
+narrow-720x600-usage-one	light	menu.header.sidebar.usage.hub	text	2	[28.0, 237.0, 22.25, 14.0]	-	[28, 236.8, 22.236666666666668, 14.4]	-	0.4
+narrow-720x600-usage-one	light	menu.header.sidebar.usage.hub	visual	1	[16.0, 232.0, 300.0, 24.0]	-	[16, 232, 300, 24]	-	0.0
+narrow-720x600-usage-one	light	menu.header.sidebar.usage.usage	text	2	[28.0, 61.0, 33.09, 14.0]	-	[28, 60.8, 33.093333333333334, 14.4]	-	0.4
+narrow-720x600-usage-one	light	menu.header.sidebar.usage.usage	visual	1	[16.0, 56.0, 300.0, 24.0]	-	[16, 56, 300, 24]	-	0.0
+narrow-720x600-usage-one	light	menu.item.shell.story	hit	1	[16.0, 360.0, 300.0, 32.0]	-	[16, 360, 300, 32]	-	0.0
+narrow-720x600-usage-one	light	menu.item.shell.story	text	2	[28.0, 367.5, 85.44, 17.0]	-	[28, 368.1, 85, 16.8]	-	0.6
+narrow-720x600-usage-one	light	menu.item.shell.story	visual	1	[16.0, 360.0, 300.0, 32.0]	-	[16, 360, 300, 32]	-	0.0
+narrow-720x600-usage-one	light	menu.surface.sidebar.usage	visual	1	[8.0, 48.0, 316.0, 352.0]	-	[8, 48, 316, 352]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.back	hit	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.back	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.bar.back	visual	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.forward	hit	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.forward	text	2	[16.0, 174.5, 16.0, 19.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.bar.forward	visual	1	[8.0, 168.0, 32.0, 32.0]	-	[8, 168, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.needs	hit	1	[4.0, 472.0, 40.0, 32.0]	-	[4, 472, 40, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.needs	text	2	[18.84, 478.5, 19.94, 19.0]	-	[19, 477.9, 19.766666666666666, 19.19999999999999]	-	0.6
+narrow-720x600-usage-one	light	sidebar.bar.needs	visual	1	[4.0, 472.0, 40.0, 32.0]	-	[4, 472, 40, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.new	hit	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.new	text	2	[17.48, 110.5, 13.03, 19.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.bar.new	visual	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.search	hit	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.search	text	2	[17.52, 78.5, 12.97, 19.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.bar.search	visual	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	-	[19, 9.899999999999999, 10, 19.200000000000003]	-	0.6
+narrow-720x600-usage-one	light	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	-	[19, 10, 10, 19]	-	0.5
+narrow-720x600-usage-one	light	sidebar.footer.settings	hit	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.footer.settings	text	2	[17.3, 566.5, 13.41, 19.0]	-	[18, 565.9, 13, 19.200000000000003]	-	0.7
+narrow-720x600-usage-one	light	sidebar.footer.settings	visual	1	[8.0, 560.0, 32.0, 32.0]	-	[8, 560, 32, 32]	-	0.0
+narrow-720x600-usage-one	light	sidebar.footer.status	hit	1	[4.0, 504.0, 40.0, 56.0]	-	[4, 504, 40, 56]	-	0.0
+narrow-720x600-usage-one	light	sidebar.footer.status	visual	1	[4.0, 504.0, 40.0, 56.0]	-	[4, 504, 40, 56]	-	0.0
+narrow-720x600-usage-one	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 345.0, 32.0, 40.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 272.0, 32.0, 33.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 425.0, 32.0, 41.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.pinned	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.group.pinned	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 305.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 385.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.local/t-orch	hit	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.local/t-orch	visual	1	[8.0, 232.0, 32.0, 32.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.staging/t-notes	hit	1	[8.0, 466.0, 32.0, 6.0]	-	-	-	-
+narrow-720x600-usage-one	light	sidebar.row.staging/t-notes	visual	1	[8.0, 466.0, 32.0, 6.0]	-	-	-	-
+36@usage-actions	dark	menu.header.sidebar.usage.hub	text	2	[209.0, 561.0, 22.25, 14.0]	-	[209, 560.8, 22.236666666666668, 14.4]	-	0.4
+36@usage-actions	dark	menu.header.sidebar.usage.hub	visual	1	[197.0, 556.0, 300.0, 24.0]	-	[197, 556, 300, 24]	-	0.0
+36@usage-actions	dark	menu.header.sidebar.usage.usage	text	2	[209.0, 297.0, 33.09, 14.0]	-	[209, 296.8, 33.093333333333334, 14.4]	-	0.4
+36@usage-actions	dark	menu.header.sidebar.usage.usage	visual	1	[197.0, 292.0, 300.0, 24.0]	-	[197, 292, 300, 24]	-	0.0
+36@usage-actions	dark	menu.item.shell.story	hit	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage-actions	dark	menu.item.shell.story	text	2	[209.0, 723.5, 85.44, 17.0]	-	[209, 724.1, 85, 16.8]	-	0.6
+36@usage-actions	dark	menu.item.shell.story	visual	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage-actions	dark	menu.item.status.components	hit	1	[197.0, 684.0, 300.0, 32.0]	-	[197, 684, 300, 32]	-	0.0
+36@usage-actions	dark	menu.item.status.components	text	2	[209.0, 691.5, 72.81, 17.0]	-	[209, 692.1, 72.80333333333334, 16.8]	-	0.6
+36@usage-actions	dark	menu.item.status.components	visual	1	[197.0, 684.0, 300.0, 32.0]	-	[197, 684, 300, 32]	-	0.0
+36@usage-actions	dark	menu.surface.sidebar.usage	visual	1	[189.0, 284.0, 316.0, 472.0]	-	[189, 284, 316, 472]	-	0.0
+36@usage-actions	dark	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	-	[71, 4, 32, 32]	-	0.03
+36@usage-actions	dark	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage-actions	dark	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	-	[71, 4, 32, 32]	-	0.03
+36@usage-actions	dark	sidebar.bar.collapse	hit	1	[400.0, 4.0, 32.0, 32.0]	-	[400, 4, 32, 32]	-	0.0
+36@usage-actions	dark	sidebar.bar.collapse	text	2	[409.02, 10.5, 13.97, 19.0]	-	-	-	-
+36@usage-actions	dark	sidebar.bar.collapse	visual	1	[400.0, 4.0, 32.0, 32.0]	-	[400, 4, 32, 32]	-	0.0
+36@usage-actions	dark	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	-	[103, 4, 32, 32]	-	0.03
+36@usage-actions	dark	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage-actions	dark	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	-	[103, 4, 32, 32]	-	0.03
+36@usage-actions	dark	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	-	[135, 4, 43, 32]	-	0.03
+36@usage-actions	dark	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+36@usage-actions	dark	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	-	[135, 4, 43, 32]	-	0.03
+36@usage-actions	dark	sidebar.bar.new	hit	1	[347.0, 4.0, 53.0, 32.0]	-	[347, 4, 53, 32]	-	0.0
+36@usage-actions	dark	sidebar.bar.new	text	2	[359.0, 11.5, 28.59, 17.0]	-	-	-	-
+36@usage-actions	dark	sidebar.bar.new	visual	1	[347.0, 4.0, 53.0, 32.0]	-	[347, 4, 53, 32]	-	0.0
+36@usage-actions	dark	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	-	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	-	0.6
+36@usage-actions	dark	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	-	[20, 10, 43, 19]	-	0.5
+36@usage-actions	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	-	[8, 760, 100, 32]	-	0.0
+36@usage-actions	dark	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	-	[44, 767.1, 51.593333333333334, 16.8]	-	0.4
+36@usage-actions	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	-	[8, 760, 100, 32]	-	0.0
+36@usage-actions	dark	sidebar.footer.status	hit	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage-actions	dark	sidebar.footer.status	visual	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.archived	hit	1	[8.0, 544.0, 424.0, 32.0]	-	[8, 544, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.archived	text	2	[20.0, 553.0, 62.41, 14.0]	-	[20, 552.8, 62.41, 14.399999999999977]	-	0.4
+36@usage-actions	dark	sidebar.group.archived	visual	1	[8.0, 544.0, 424.0, 32.0]	-	[8, 544, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.discovered-projects	hit	1	[8.0, 464.0, 424.0, 32.0]	-	[8, 464, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.discovered-projects	text	2	[20.0, 473.0, 121.47, 14.0]	-	[20, 472.8, 121.45666666666668, 14.399999999999977]	-	0.4
+36@usage-actions	dark	sidebar.group.discovered-projects	visual	1	[8.0, 464.0, 424.0, 32.0]	-	[8, 464, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 256.0, 317.41, 32.0]	-	[8, 256, 424, 32]	-	106.59
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 265.0, 23.69, 14.0]	-	[20, 264.8, 23.696666666666673, 14.399999999999977]	-	0.4
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 256.0, 424.0, 32.0]	-	[8, 256, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[329.41, 256.0, 43.0, 32.0]	-	[329, 256, 43, 32]	-	0.41
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[339.42, 262.5, 24.77, 19.0]	-	[337, 261.9, 26.76666666666665, 19.19999999999999]	-	2.42
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[329.41, 260.0, 43.0, 24.0]	-	[329, 260, 43, 24]	-	0.41
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 345.0, 60.56, 14.0]	-	-	-	-
+36@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage-actions	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 168.0, 424.0, 32.0]	-	[8, 168, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 177.0, 16.09, 14.0]	-	[20, 176.8, 16.10333333333334, 14.400000000000006]	-	0.4
+36@usage-actions	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 168.0, 424.0, 32.0]	-	[8, 168, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 376.0, 424.0, 32.0]	-	[8, 376, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 385.0, 24.81, 14.0]	-	[20, 384.8, 24.826666666666668, 14.399999999999977]	-	0.4
+36@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 376.0, 424.0, 32.0]	-	[8, 376, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage-actions	dark	sidebar.group.muted	hit	1	[8.0, 504.0, 424.0, 32.0]	-	[8, 504, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.muted	text	2	[20.0, 513.0, 50.84, 14.0]	-	[20, 512.8, 50.85333333333334, 14.399999999999977]	-	0.4
+36@usage-actions	dark	sidebar.group.muted	visual	1	[8.0, 504.0, 424.0, 32.0]	-	[8, 504, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.pinned	hit	1	[8.0, 80.0, 424.0, 32.0]	-	[8, 80, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	-	[20, 88.8, 37.443333333333335, 14.400000000000006]	-	0.4
+36@usage-actions	dark	sidebar.group.pinned	visual	1	[8.0, 80.0, 424.0, 32.0]	-	[8, 80, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.list.viewport	visual	1	-	-	[8, 80, 432, 672]	-	-
+36@usage-actions	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 200.0, 424.0, 48.0]	-	[8, 200, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.devbox/t-ci	text	2	[44.0, 207.5, 85.63, 17.0]	-	[44, 208.1, 85.64333333333335, 16.80000000000001]	-	0.6
+36@usage-actions	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 200.0, 424.0, 48.0]	-	[8, 200, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 288.0, 424.0, 48.0]	-	[8, 288, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.devbox/t-fix	text	2	[44.0, 295.5, 113.75, 17.0]	-	[44, 296.1, 113.73666666666668, 16.80000000000001]	-	0.6
+36@usage-actions	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 288.0, 424.0, 48.0]	-	[8, 288, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.local/t-orch	hit	1	[8.0, 112.0, 424.0, 48.0]	-	[8, 112, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.local/t-orch	text	2	[44.0, 119.5, 220.97, 17.0]	-	[44, 120.1, 220.97000000000003, 16.80000000000001]	-	0.6
+36@usage-actions	dark	sidebar.row.local/t-orch	visual	1	[8.0, 112.0, 424.0, 48.0]	-	[8, 112, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 408.0, 424.0, 48.0]	-	[8, 408, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.row.staging/t-notes	text	2	[44.0, 415.5, 87.56, 17.0]	-	[44, 416.1, 87.55333333333334, 16.80000000000001]	-	0.6
+36@usage-actions	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 408.0, 424.0, 48.0]	-	[8, 408, 424, 48]	-	0.0
+36@usage-actions	dark	sidebar.search	hit	1	[8.0, 40.0, 424.0, 32.0]	-	[8, 40, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	-	[44, 47.6, 56.013333333333335, 16.8]	-	0.2
+36@usage-actions	dark	sidebar.search	visual	1	[8.0, 40.0, 424.0, 32.0]	-	[8, 40, 424, 32]	-	0.0
+36@usage-actions	dark	sidebar.search.group	hit	1	[400.0, 40.0, 32.0, 32.0]	-	[400, 40, 32, 32]	-	0.0
+36@usage-actions	dark	sidebar.search.group	text	2	[409.97, 46.5, 12.06, 19.0]	-	[409.96833333333336, 46.4, 12.063333333333334, 19.200000000000003]	-	0.2
+36@usage-actions	dark	sidebar.search.group	visual	1	[400.0, 40.0, 32.0, 32.0]	-	[400, 40, 32, 32]	-	0.0
+36@usage-actions	dark	sidebar.search.order	hit	1	[368.0, 40.0, 32.0, 32.0]	-	[368, 40, 32, 32]	-	0.0
+36@usage-actions	dark	sidebar.search.order	text	2	[376.0, 46.5, 16.0, 19.0]	-	[376, 46.4, 16, 19.200000000000003]	-	0.2
+36@usage-actions	dark	sidebar.search.order	visual	1	[368.0, 40.0, 32.0, 32.0]	-	[368, 40, 32, 32]	-	0.0
+36@usage-actions	light	menu.header.sidebar.usage.hub	text	2	[209.0, 561.0, 22.25, 14.0]	-	[209, 560.8, 22.236666666666668, 14.4]	-	0.4
+36@usage-actions	light	menu.header.sidebar.usage.hub	visual	1	[197.0, 556.0, 300.0, 24.0]	-	[197, 556, 300, 24]	-	0.0
+36@usage-actions	light	menu.header.sidebar.usage.usage	text	2	[209.0, 297.0, 33.09, 14.0]	-	[209, 296.8, 33.093333333333334, 14.4]	-	0.4
+36@usage-actions	light	menu.header.sidebar.usage.usage	visual	1	[197.0, 292.0, 300.0, 24.0]	-	[197, 292, 300, 24]	-	0.0
+36@usage-actions	light	menu.item.shell.story	hit	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage-actions	light	menu.item.shell.story	text	2	[209.0, 723.5, 85.44, 17.0]	-	[209, 724.1, 85, 16.8]	-	0.6
+36@usage-actions	light	menu.item.shell.story	visual	1	[197.0, 716.0, 300.0, 32.0]	-	[197, 716, 300, 32]	-	0.0
+36@usage-actions	light	menu.item.status.components	hit	1	[197.0, 684.0, 300.0, 32.0]	-	[197, 684, 300, 32]	-	0.0
+36@usage-actions	light	menu.item.status.components	text	2	[209.0, 691.5, 72.81, 17.0]	-	[209, 692.1, 72.80333333333334, 16.8]	-	0.6
+36@usage-actions	light	menu.item.status.components	visual	1	[197.0, 684.0, 300.0, 32.0]	-	[197, 684, 300, 32]	-	0.0
+36@usage-actions	light	menu.surface.sidebar.usage	visual	1	[189.0, 284.0, 316.0, 472.0]	-	[189, 284, 316, 472]	-	0.0
+36@usage-actions	light	sidebar.bar.back	hit	1	[70.97, 4.0, 32.0, 32.0]	-	[71, 4, 32, 32]	-	0.03
+36@usage-actions	light	sidebar.bar.back	text	2	[78.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage-actions	light	sidebar.bar.back	visual	1	[70.97, 4.0, 32.0, 32.0]	-	[71, 4, 32, 32]	-	0.03
+36@usage-actions	light	sidebar.bar.collapse	hit	1	[400.0, 4.0, 32.0, 32.0]	-	[400, 4, 32, 32]	-	0.0
+36@usage-actions	light	sidebar.bar.collapse	text	2	[409.02, 10.5, 13.97, 19.0]	-	-	-	-
+36@usage-actions	light	sidebar.bar.collapse	visual	1	[400.0, 4.0, 32.0, 32.0]	-	[400, 4, 32, 32]	-	0.0
+36@usage-actions	light	sidebar.bar.forward	hit	1	[102.97, 4.0, 32.0, 32.0]	-	[103, 4, 32, 32]	-	0.03
+36@usage-actions	light	sidebar.bar.forward	text	2	[110.97, 10.5, 16.0, 19.0]	-	-	-	-
+36@usage-actions	light	sidebar.bar.forward	visual	1	[102.97, 4.0, 32.0, 32.0]	-	[103, 4, 32, 32]	-	0.03
+36@usage-actions	light	sidebar.bar.needs	hit	1	[134.97, 4.0, 43.0, 32.0]	-	[135, 4, 43, 32]	-	0.03
+36@usage-actions	light	sidebar.bar.needs	text	2	[149.81, 10.5, 19.94, 19.0]	-	-	-	-
+36@usage-actions	light	sidebar.bar.needs	visual	1	[134.97, 4.0, 43.0, 32.0]	-	[135, 4, 43, 32]	-	0.03
+36@usage-actions	light	sidebar.bar.new	hit	1	[347.0, 4.0, 53.0, 32.0]	-	[347, 4, 53, 32]	-	0.0
+36@usage-actions	light	sidebar.bar.new	text	2	[359.0, 11.5, 28.59, 17.0]	-	-	-	-
+36@usage-actions	light	sidebar.bar.new	visual	1	[347.0, 4.0, 53.0, 32.0]	-	[347, 4, 53, 32]	-	0.0
+36@usage-actions	light	sidebar.bar.wordmark	text	2	[20.0, 10.5, 42.97, 19.0]	-	[20, 9.899999999999999, 42.973333333333336, 19.200000000000003]	-	0.6
+36@usage-actions	light	sidebar.bar.wordmark	visual	1	[20.0, 10.5, 42.97, 19.0]	-	[20, 10, 43, 19]	-	0.5
+36@usage-actions	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 100.0, 32.0]	-	[8, 760, 100, 32]	-	0.0
+36@usage-actions	light	sidebar.footer.settings	text	2	[44.0, 767.5, 51.59, 17.0]	-	[44, 767.1, 51.593333333333334, 16.8]	-	0.4
+36@usage-actions	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 100.0, 32.0]	-	[8, 760, 100, 32]	-	0.0
+36@usage-actions	light	sidebar.footer.status	hit	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage-actions	light	sidebar.footer.status	visual	1	[189.0, 760.0, 235.0, 32.0]	-	[189, 760, 235, 32]	-	0.0
+36@usage-actions	light	sidebar.group.archived	hit	1	[8.0, 544.0, 424.0, 32.0]	-	[8, 544, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.archived	text	2	[20.0, 553.0, 62.41, 14.0]	-	[20, 552.8, 62.41, 14.399999999999977]	-	0.4
+36@usage-actions	light	sidebar.group.archived	visual	1	[8.0, 544.0, 424.0, 32.0]	-	[8, 544, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.discovered-projects	hit	1	[8.0, 464.0, 424.0, 32.0]	-	[8, 464, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.discovered-projects	text	2	[20.0, 473.0, 121.47, 14.0]	-	[20, 472.8, 121.45666666666668, 14.399999999999977]	-	0.4
+36@usage-actions	light	sidebar.group.discovered-projects	visual	1	[8.0, 464.0, 424.0, 32.0]	-	[8, 464, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 256.0, 317.41, 32.0]	-	[8, 256, 424, 32]	-	106.59
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox	text	2	[20.0, 265.0, 23.69, 14.0]	-	[20, 264.8, 23.696666666666673, 14.399999999999977]	-	0.4
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 256.0, 424.0, 32.0]	-	[8, 256, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	hit	1	[329.41, 256.0, 43.0, 32.0]	-	[329, 256, 43, 32]	-	0.41
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	2	[339.42, 262.5, 24.77, 19.0]	-	[337, 261.9, 26.76666666666665, 19.19999999999999]	-	2.42
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	visual	1	[329.41, 260.0, 43.0, 24.0]	-	[329, 260, 43, 24]	-	0.41
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	2	[44.0, 345.0, 60.56, 14.0]	-	-	-	-
+36@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	1	[36.0, 336.0, 77.0, 32.0]	-	-	-	-
+36@usage-actions	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 168.0, 424.0, 32.0]	-	[8, 168, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.g|p:devbox/p2|m:devbox	text	2	[20.0, 177.0, 16.09, 14.0]	-	[20, 176.8, 16.10333333333334, 14.400000000000006]	-	0.4
+36@usage-actions	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 168.0, 424.0, 32.0]	-	[8, 168, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 376.0, 424.0, 32.0]	-	[8, 376, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging	text	2	[20.0, 385.0, 24.81, 14.0]	-	[20, 384.8, 24.826666666666668, 14.399999999999977]	-	0.4
+36@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 376.0, 424.0, 32.0]	-	[8, 376, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	1	[382.0, 380.0, 46.0, 24.0]	-	-	-	-
+36@usage-actions	light	sidebar.group.muted	hit	1	[8.0, 504.0, 424.0, 32.0]	-	[8, 504, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.muted	text	2	[20.0, 513.0, 50.84, 14.0]	-	[20, 512.8, 50.85333333333334, 14.399999999999977]	-	0.4
+36@usage-actions	light	sidebar.group.muted	visual	1	[8.0, 504.0, 424.0, 32.0]	-	[8, 504, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.pinned	hit	1	[8.0, 80.0, 424.0, 32.0]	-	[8, 80, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.group.pinned	text	2	[20.0, 89.0, 37.44, 14.0]	-	[20, 88.8, 37.443333333333335, 14.400000000000006]	-	0.4
+36@usage-actions	light	sidebar.group.pinned	visual	1	[8.0, 80.0, 424.0, 32.0]	-	[8, 80, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.list.viewport	visual	1	-	-	[8, 80, 432, 672]	-	-
+36@usage-actions	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 200.0, 424.0, 48.0]	-	[8, 200, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.devbox/t-ci	text	2	[44.0, 207.5, 85.63, 17.0]	-	[44, 208.1, 85.64333333333335, 16.80000000000001]	-	0.6
+36@usage-actions	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 200.0, 424.0, 48.0]	-	[8, 200, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 288.0, 424.0, 48.0]	-	[8, 288, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.devbox/t-fix	text	2	[44.0, 295.5, 113.75, 17.0]	-	[44, 296.1, 113.73666666666668, 16.80000000000001]	-	0.6
+36@usage-actions	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 288.0, 424.0, 48.0]	-	[8, 288, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.local/t-orch	hit	1	[8.0, 112.0, 424.0, 48.0]	-	[8, 112, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.local/t-orch	text	2	[44.0, 119.5, 220.97, 17.0]	-	[44, 120.1, 220.97000000000003, 16.80000000000001]	-	0.6
+36@usage-actions	light	sidebar.row.local/t-orch	visual	1	[8.0, 112.0, 424.0, 48.0]	-	[8, 112, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.staging/t-notes	hit	1	[8.0, 408.0, 424.0, 48.0]	-	[8, 408, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.row.staging/t-notes	text	2	[44.0, 415.5, 87.56, 17.0]	-	[44, 416.1, 87.55333333333334, 16.80000000000001]	-	0.6
+36@usage-actions	light	sidebar.row.staging/t-notes	visual	1	[8.0, 408.0, 424.0, 48.0]	-	[8, 408, 424, 48]	-	0.0
+36@usage-actions	light	sidebar.search	hit	1	[8.0, 40.0, 424.0, 32.0]	-	[8, 40, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.search	text	2	[44.0, 47.5, 56.0, 17.0]	-	[44, 47.6, 56.013333333333335, 16.8]	-	0.2
+36@usage-actions	light	sidebar.search	visual	1	[8.0, 40.0, 424.0, 32.0]	-	[8, 40, 424, 32]	-	0.0
+36@usage-actions	light	sidebar.search.group	hit	1	[400.0, 40.0, 32.0, 32.0]	-	[400, 40, 32, 32]	-	0.0
+36@usage-actions	light	sidebar.search.group	text	2	[409.97, 46.5, 12.06, 19.0]	-	[409.96833333333336, 46.4, 12.063333333333334, 19.200000000000003]	-	0.2
+36@usage-actions	light	sidebar.search.group	visual	1	[400.0, 40.0, 32.0, 32.0]	-	[400, 40, 32, 32]	-	0.0
+36@usage-actions	light	sidebar.search.order	hit	1	[368.0, 40.0, 32.0, 32.0]	-	[368, 40, 32, 32]	-	0.0
+36@usage-actions	light	sidebar.search.order	text	2	[376.0, 46.5, 16.0, 19.0]	-	[376, 46.4, 16, 19.200000000000003]	-	0.2
+36@usage-actions	light	sidebar.search.order	visual	1	[368.0, 40.0, 32.0, 32.0]	-	[368, 40, 32, 32]	-	0.0
+112@usage-actions	dark	menu.header.sidebar.usage.hub	text	2	[28.0, 481.0, 22.25, 14.0]	-	[28, 480.8, 22.236666666666668, 14.4]	-	0.4
+112@usage-actions	dark	menu.header.sidebar.usage.hub	visual	1	[16.0, 476.0, 300.0, 24.0]	-	[16, 476, 300, 24]	-	0.0
+112@usage-actions	dark	menu.header.sidebar.usage.usage	text	2	[28.0, 217.0, 33.09, 14.0]	-	[28, 216.8, 33.093333333333334, 14.4]	-	0.4
+112@usage-actions	dark	menu.header.sidebar.usage.usage	visual	1	[16.0, 212.0, 300.0, 24.0]	-	[16, 212, 300, 24]	-	0.0
+112@usage-actions	dark	menu.item.shell.story	hit	1	[16.0, 636.0, 300.0, 32.0]	-	[16, 636, 300, 32]	-	0.0
+112@usage-actions	dark	menu.item.shell.story	text	2	[28.0, 643.5, 85.44, 17.0]	-	[28, 644.1, 85, 16.8]	-	0.6
+112@usage-actions	dark	menu.item.shell.story	visual	1	[16.0, 636.0, 300.0, 32.0]	-	[16, 636, 300, 32]	-	0.0
+112@usage-actions	dark	menu.item.status.components	hit	1	[16.0, 604.0, 300.0, 32.0]	-	[16, 604, 300, 32]	-	0.0
+112@usage-actions	dark	menu.item.status.components	text	2	[28.0, 611.5, 72.81, 17.0]	-	[28, 612.1, 72.80333333333334, 16.8]	-	0.6
+112@usage-actions	dark	menu.item.status.components	visual	1	[16.0, 604.0, 300.0, 32.0]	-	[16, 604, 300, 32]	-	0.0
+112@usage-actions	dark	menu.surface.sidebar.usage	visual	1	[8.0, 204.0, 316.0, 472.0]	-	[8, 204, 316, 472]	-	0.0
+112@usage-actions	dark	sidebar.bar.back	hit	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.back	text	2	[16.0, 110.5, 16.0, 19.0]	-	-	-	-
+112@usage-actions	dark	sidebar.bar.back	visual	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+112@usage-actions	dark	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.forward	hit	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.forward	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+112@usage-actions	dark	sidebar.bar.forward	visual	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.needs	hit	1	[4.0, 648.0, 40.0, 32.0]	-	[4, 648, 40, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.needs	text	2	[18.84, 654.5, 19.94, 19.0]	-	[19, 653.9, 19.766666666666666, 19.200000000000045]	-	0.6
+112@usage-actions	dark	sidebar.bar.needs	visual	1	[4.0, 648.0, 40.0, 32.0]	-	[4, 648, 40, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.new	hit	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.new	text	2	[17.48, 78.5, 13.03, 19.0]	-	-	-	-
+112@usage-actions	dark	sidebar.bar.new	visual	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	-	[19, 9.899999999999999, 10, 19.200000000000003]	-	0.6
+112@usage-actions	dark	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	-	[19, 10, 10, 19]	-	0.5
+112@usage-actions	dark	sidebar.footer.settings	hit	1	[8.0, 760.0, 32.0, 32.0]	-	[8, 760, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.footer.settings	text	2	[17.3, 766.5, 13.41, 19.0]	-	[18, 765.9, 13, 19.200000000000003]	-	0.7
+112@usage-actions	dark	sidebar.footer.settings	visual	1	[8.0, 760.0, 32.0, 32.0]	-	[8, 760, 32, 32]	-	0.0
+112@usage-actions	dark	sidebar.footer.status	hit	1	[4.0, 680.0, 40.0, 80.0]	-	[4, 680, 40, 80]	-	0.0
+112@usage-actions	dark	sidebar.footer.status	visual	1	[4.0, 680.0, 40.0, 80.0]	-	[4, 680, 40, 80]	-	0.0
+112@usage-actions	dark	sidebar.group.archived	hit	1	[8.0, 618.0, 32.0, 30.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.archived	visual	1	[8.0, 618.0, 32.0, 30.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.discovered-projects	hit	1	[8.0, 474.0, 32.0, 76.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.discovered-projects	visual	1	[8.0, 474.0, 32.0, 76.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 313.0, 32.0, 40.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 313.0, 32.0, 40.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 240.0, 32.0, 33.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 240.0, 32.0, 33.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 393.0, 32.0, 41.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 393.0, 32.0, 41.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.muted	hit	1	[8.0, 558.0, 32.0, 52.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.muted	visual	1	[8.0, 558.0, 32.0, 52.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.pinned	hit	1	[8.0, 168.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.group.pinned	visual	1	[8.0, 168.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.devbox/t-ci	hit	1	[8.0, 273.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.devbox/t-ci	visual	1	[8.0, 273.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.devbox/t-fix	hit	1	[8.0, 353.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.devbox/t-fix	visual	1	[8.0, 353.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.local/t-orch	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.local/t-orch	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.staging/t-notes	hit	1	[8.0, 434.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	dark	sidebar.row.staging/t-notes	visual	1	[8.0, 434.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	menu.header.sidebar.usage.hub	text	2	[28.0, 481.0, 22.25, 14.0]	-	[28, 480.8, 22.236666666666668, 14.4]	-	0.4
+112@usage-actions	light	menu.header.sidebar.usage.hub	visual	1	[16.0, 476.0, 300.0, 24.0]	-	[16, 476, 300, 24]	-	0.0
+112@usage-actions	light	menu.header.sidebar.usage.usage	text	2	[28.0, 217.0, 33.09, 14.0]	-	[28, 216.8, 33.093333333333334, 14.4]	-	0.4
+112@usage-actions	light	menu.header.sidebar.usage.usage	visual	1	[16.0, 212.0, 300.0, 24.0]	-	[16, 212, 300, 24]	-	0.0
+112@usage-actions	light	menu.item.shell.story	hit	1	[16.0, 636.0, 300.0, 32.0]	-	[16, 636, 300, 32]	-	0.0
+112@usage-actions	light	menu.item.shell.story	text	2	[28.0, 643.5, 85.44, 17.0]	-	[28, 644.1, 85, 16.8]	-	0.6
+112@usage-actions	light	menu.item.shell.story	visual	1	[16.0, 636.0, 300.0, 32.0]	-	[16, 636, 300, 32]	-	0.0
+112@usage-actions	light	menu.item.status.components	hit	1	[16.0, 604.0, 300.0, 32.0]	-	[16, 604, 300, 32]	-	0.0
+112@usage-actions	light	menu.item.status.components	text	2	[28.0, 611.5, 72.81, 17.0]	-	[28, 612.1, 72.80333333333334, 16.8]	-	0.6
+112@usage-actions	light	menu.item.status.components	visual	1	[16.0, 604.0, 300.0, 32.0]	-	[16, 604, 300, 32]	-	0.0
+112@usage-actions	light	menu.surface.sidebar.usage	visual	1	[8.0, 204.0, 316.0, 472.0]	-	[8, 204, 316, 472]	-	0.0
+112@usage-actions	light	sidebar.bar.back	hit	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.back	text	2	[16.0, 110.5, 16.0, 19.0]	-	-	-	-
+112@usage-actions	light	sidebar.bar.back	visual	1	[8.0, 104.0, 32.0, 32.0]	-	[8, 104, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.expand	hit	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.expand	text	2	[17.02, 46.5, 13.97, 19.0]	-	-	-	-
+112@usage-actions	light	sidebar.bar.expand	visual	1	[8.0, 40.0, 32.0, 32.0]	-	[8, 40, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.forward	hit	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.forward	text	2	[16.0, 142.5, 16.0, 19.0]	-	-	-	-
+112@usage-actions	light	sidebar.bar.forward	visual	1	[8.0, 136.0, 32.0, 32.0]	-	[8, 136, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.needs	hit	1	[4.0, 648.0, 40.0, 32.0]	-	[4, 648, 40, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.needs	text	2	[18.84, 654.5, 19.94, 19.0]	-	[19, 653.9, 19.766666666666666, 19.200000000000045]	-	0.6
+112@usage-actions	light	sidebar.bar.needs	visual	1	[4.0, 648.0, 40.0, 32.0]	-	[4, 648, 40, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.new	hit	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.new	text	2	[17.48, 78.5, 13.03, 19.0]	-	-	-	-
+112@usage-actions	light	sidebar.bar.new	visual	1	[8.0, 72.0, 32.0, 32.0]	-	[8, 72, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.bar.wordmark	text	2	[18.88, 10.5, 10.25, 19.0]	-	[19, 9.899999999999999, 10, 19.200000000000003]	-	0.6
+112@usage-actions	light	sidebar.bar.wordmark	visual	1	[18.88, 10.5, 10.25, 19.0]	-	[19, 10, 10, 19]	-	0.5
+112@usage-actions	light	sidebar.footer.settings	hit	1	[8.0, 760.0, 32.0, 32.0]	-	[8, 760, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.footer.settings	text	2	[17.3, 766.5, 13.41, 19.0]	-	[18, 765.9, 13, 19.200000000000003]	-	0.7
+112@usage-actions	light	sidebar.footer.settings	visual	1	[8.0, 760.0, 32.0, 32.0]	-	[8, 760, 32, 32]	-	0.0
+112@usage-actions	light	sidebar.footer.status	hit	1	[4.0, 680.0, 40.0, 80.0]	-	[4, 680, 40, 80]	-	0.0
+112@usage-actions	light	sidebar.footer.status	visual	1	[4.0, 680.0, 40.0, 80.0]	-	[4, 680, 40, 80]	-	0.0
+112@usage-actions	light	sidebar.group.archived	hit	1	[8.0, 618.0, 32.0, 30.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.archived	visual	1	[8.0, 618.0, 32.0, 30.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.discovered-projects	hit	1	[8.0, 474.0, 32.0, 76.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.discovered-projects	visual	1	[8.0, 474.0, 32.0, 76.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	1	[8.0, 313.0, 32.0, 40.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	1	[8.0, 313.0, 32.0, 40.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	1	[8.0, 240.0, 32.0, 33.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	1	[8.0, 240.0, 32.0, 33.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging	hit	1	[8.0, 393.0, 32.0, 41.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.g|p:staging/p1|m:staging	visual	1	[8.0, 393.0, 32.0, 41.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.muted	hit	1	[8.0, 558.0, 32.0, 52.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.muted	visual	1	[8.0, 558.0, 32.0, 52.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.pinned	hit	1	[8.0, 168.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.group.pinned	visual	1	[8.0, 168.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.devbox/t-ci	hit	1	[8.0, 273.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.devbox/t-ci	visual	1	[8.0, 273.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.devbox/t-fix	hit	1	[8.0, 353.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.devbox/t-fix	visual	1	[8.0, 353.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.local/t-orch	hit	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.local/t-orch	visual	1	[8.0, 200.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.staging/t-notes	hit	1	[8.0, 434.0, 32.0, 32.0]	-	-	-	-
+112@usage-actions	light	sidebar.row.staging/t-notes	visual	1	[8.0, 434.0, 32.0, 32.0]	-	-	-	-

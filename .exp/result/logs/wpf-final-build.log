@@ -1,0 +1,121 @@
+   Compiling yaac-protocol v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/crates/yaac-protocol)
+   Compiling yaac-transport v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/crates/yaac-transport)
+   Compiling yaac-hub v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/crates/yaac-hub)
+   Compiling yaac-app v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/crates/yaac-app)
+   Compiling yaac-core v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/crates/yaac-core)
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:897:1
+    |
+897 | / pub struct NavigationEntry {
+898 | |     pub id: &'static str,
+899 | |     pub command: crate::commands::Cmd,
+900 | |     pub label: String,
+901 | |     pub enabled: bool,
+902 | | }
+    | |_^
+    |
+    = note: requested on the command line with `-W missing-debug-implementations`
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:964:1
+    |
+964 | / pub struct SurfaceRect {
+965 | |     pub left: f32,
+966 | |     pub top: f32,
+967 | |     pub width: f32,
+968 | |     pub height: f32,
+969 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:988:1
+    |
+988 | / pub struct UsagePopover {
+989 | |     pub content_width: f32,
+990 | |     pub max_content_height: f32,
+991 | |     pub body_position: Option<[f32; 2]>,
+992 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar_discovery.rs:195:1
+    |
+195 | / pub enum OlderLine {
+196 | |     Fetch,
+197 | |     Status(String, bool),
+198 | |     Result(ThreadKey, String),
+199 | | }
+    | |_^
+
+warning: unused import: `Base`
+  --> crates/yaac-app/src/custom_themes.rs:18:14
+   |
+18 |     themes::{Base, MAX_BYTES, Theme},
+   |              ^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Avail`
+ --> crates/yaac-app/src/wpf/navigation.rs:3:33
+  |
+3 | use yaac_core::commands::{self, Avail};
+  |                                 ^^^^^
+
+warning: function `info` is never used
+   --> crates/yaac-app/src/icons.rs:236:15
+    |
+236 | pub(crate) fn info(p: &Painter, c: Pos2, d: f32, col: Color32) {
+    |               ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `chevron` is never used
+   --> crates/yaac-app/src/icons.rs:267:15
+    |
+267 | pub(crate) fn chevron(p: &Painter, c: Pos2, d: f32, open: bool, col: Color32) {
+    |               ^^^^^^^
+
+warning: field `image` is never read
+  --> crates/yaac-app/src/theme_capture.rs:47:16
+   |
+43 | pub(crate) struct Capture {
+   |                   ------- field in this struct
+...
+47 |     pub(crate) image: egui::ColorImage,
+   |                ^^^^^
+
+warning: function `selector` is never used
+   --> crates/yaac-app/src/widgets.rs:108:15
+    |
+108 | pub(crate) fn selector(ui: &mut Ui, p: &Palette, label: &str, enabled: bool) -> Response {
+    |               ^^^^^^^^
+
+warning: function `unavailable` is never used
+   --> crates/yaac-app/src/widgets.rs:182:15
+    |
+182 | pub(crate) fn unavailable(ui: &mut Ui, p: &Palette, label: &str, reason: &str) {
+    |               ^^^^^^^^^^^
+
+warning: function `switch` is never used
+   --> crates/yaac-app/src/widgets.rs:215:15
+    |
+215 | pub(crate) fn switch(ui: &mut Ui, p: &Palette, on: bool) -> Response {
+    |               ^^^^^^
+
+warning: function `menu_row` is never used
+   --> crates/yaac-app/src/widgets.rs:344:15
+    |
+344 | pub(crate) fn menu_row(ui: &mut Ui, p: &Palette, selected: bool, enabled: bool) -> (Response, Rect) {
+    |               ^^^^^^^^
+
+warning: `yaac-core` (lib) generated 4 warnings
+warning: `yaac-app` (lib) generated 9 warnings (run `cargo fix --lib -p yaac-app` to apply 2 suggestions)
+    Finished `release` profile [optimized] target(s) in 1m 00s
+built /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/dist/windows/yaac.exe (59113472 bytes), build 6
+91a281aaed9f71db16597a889fc2623239a9d6fc933b6008ce1f0d9416ca7cd6  /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/dist/windows/yaac.exe
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/dist/wpf-capture/d53c78ea39fbb6e20f7fc895acade1ebf145681d/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-ref-01/dist/wpf-capture/d53c78ea39fbb6e20f7fc895acade1ebf145681d
+Controller source d53c78ea39fbb6e20f7fc895acade1ebf145681d
