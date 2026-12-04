@@ -1,0 +1,61 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+term-panel-open dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-open.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.54% changed pixels	RGB mean abs. difference (8.43, 8.29, 8.15)
+region pixels	chat	21.84% changed pixels	RGB mean abs. difference (8.78, 8.68, 8.5)
+region pixels	chat-surface	21.84% changed pixels	RGB mean abs. difference (8.78, 8.68, 8.5)
+region pixels	composer	15.65% changed pixels	RGB mean abs. difference (6.15, 6.3, 6.48)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	5.44% changed pixels	RGB mean abs. difference (1.83, 1.85, 1.9)
+
+term-panel-open@search dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-open@search.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open@search-dark.png
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.51% changed pixels	RGB mean abs. difference (8.54, 8.4, 8.28)
+region pixels	chat	22.93% changed pixels	RGB mean abs. difference (8.9, 8.81, 8.65)
+region pixels	chat-surface	22.93% changed pixels	RGB mean abs. difference (8.9, 8.81, 8.65)
+region pixels	composer	15.65% changed pixels	RGB mean abs. difference (6.15, 6.3, 6.48)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.86, 1.89, 1.94)
+
+term-panel-open light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-open.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.16% changed pixels	RGB mean abs. difference (8.23, 8.25, 8.14)
+region pixels	chat	22.53% changed pixels	RGB mean abs. difference (8.59, 8.57, 8.47)
+region pixels	chat-surface	22.53% changed pixels	RGB mean abs. difference (8.59, 8.57, 8.47)
+region pixels	composer	18.61% changed pixels	RGB mean abs. difference (6.51, 6.3, 5.92)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.39% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.84)
+
+term-panel-open@search light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-open@search.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open@search-light.png
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.27% changed pixels	RGB mean abs. difference (8.45, 8.47, 8.34)
+region pixels	chat	23.79% changed pixels	RGB mean abs. difference (8.84, 8.81, 8.7)
+region pixels	chat-surface	23.79% changed pixels	RGB mean abs. difference (8.84, 8.81, 8.7)
+region pixels	composer	18.61% changed pixels	RGB mean abs. difference (6.51, 6.3, 5.92)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.38% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.83)

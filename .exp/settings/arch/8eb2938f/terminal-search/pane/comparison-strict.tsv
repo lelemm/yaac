@@ -1,0 +1,42 @@
+pane: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+term-panel-open dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-open.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@search dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-open@search.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open@search-dark.png
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-open.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@search light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-open@search.png | .exp/settings/arch/8eb2938f/terminal-search/pane/term-panel-open@search-light.png
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]

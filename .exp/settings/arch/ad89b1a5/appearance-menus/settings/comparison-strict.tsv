@@ -1,0 +1,240 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-appearance@custom dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@custom-settings-appearance-dark.png | .exp/settings/arch/ad89b1a5/appearance-menus/settings/settings-appearance@custom-dark.png
+40 comparable anchors, 17 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[1007, 148, 45, 32]	[19.44, 0.0, -19.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[1007, 148, 45, 32]	[19.44, 0.0, -19.44, 0.0]
+settings.row.themeMode.choice	text	[996.0, 155.5, 48.0, 17.0]	[1015, 155.6, 29, 16.80000000000001]	[19.0, 0.1, -19.0, -0.2]
+
+settings-appearance@font-menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@font-menu-settings-appearance-dark.png | .exp/settings/arch/ad89b1a5/appearance-menus/settings/settings-appearance@font-menu-dark.png
+40 comparable anchors, 64 residual rows
+menu.item.settings.normalFont.default	visual	[869.0, 52.0, 179.31, 32.0]	[840, 52, 191, 32]	[-29.0, 0.0, 11.69, 0.0]
+menu.item.settings.normalFont.default	hit	[869.0, 52.0, 179.31, 32.0]	[840, 52, 191, 32]	[-29.0, 0.0, 11.69, 0.0]
+menu.item.settings.normalFont.default	text	[905.0, 59.5, 83.72, 17.0]	[876, 59.6, 83.7066666666667, 16.800000000000004]	[-29.0, 0.1, -0.01, -0.2]
+menu.item.settings.normalFont.system:Arial	WPF only
+menu.item.settings.normalFont.system:Bahnschrift	WPF only
+menu.item.settings.normalFont.system:C059	egui only
+menu.item.settings.normalFont.system:Calibri	WPF only
+menu.item.settings.normalFont.system:Cambria	WPF only
+menu.item.settings.normalFont.system:Cambria Math	WPF only
+menu.item.settings.normalFont.system:Candara	WPF only
+menu.item.settings.normalFont.system:Comic Sans MS	WPF only
+menu.item.settings.normalFont.system:Consolas	WPF only
+menu.item.settings.normalFont.system:Constantia	WPF only
+menu.item.settings.normalFont.system:Corbel	WPF only
+menu.item.settings.normalFont.system:Courier New	WPF only
+menu.item.settings.normalFont.system:D050000L	egui only
+menu.item.settings.normalFont.system:DejaVu Sans	egui only
+menu.item.settings.normalFont.system:DejaVu Sans Mono	egui only
+menu.item.settings.normalFont.system:DejaVu Serif	egui only
+menu.item.settings.normalFont.system:Droid Sans Fallback	egui only
+menu.item.settings.normalFont.system:Ebrima	WPF only
+menu.item.settings.normalFont.system:Franklin Gothic Medium	WPF only
+menu.item.settings.normalFont.system:Gabriola	WPF only
+menu.item.settings.normalFont.system:Gadugi	WPF only
+menu.item.settings.normalFont.system:Georgia	WPF only
+menu.item.settings.normalFont.system:Impact	WPF only
+menu.item.settings.normalFont.system:Ink Free	WPF only
+menu.item.settings.normalFont.system:Javanese Text	WPF only
+menu.item.settings.normalFont.system:Leelawadee UI	WPF only
+menu.item.settings.normalFont.system:Lucida Console	WPF only
+menu.item.settings.normalFont.system:Lucida Sans Unicode	WPF only
+menu.item.settings.normalFont.system:Nimbus Mono PS	egui only
+menu.item.settings.normalFont.system:Nimbus Roman	egui only
+menu.item.settings.normalFont.system:Nimbus Sans	egui only
+menu.item.settings.normalFont.system:Nimbus Sans Narrow	egui only
+menu.item.settings.normalFont.system:Noto Mono	egui only
+menu.item.settings.normalFont.system:Noto Sans Mono	egui only
+menu.item.settings.normalFont.system:P052	egui only
+menu.item.settings.normalFont.system:Standard Symbols PS	egui only
+menu.item.settings.normalFont.system:URW Bookman	egui only
+menu.item.settings.normalFont.system:URW Gothic	egui only
+menu.item.settings.normalFont.system:Ubuntu	egui only
+menu.item.settings.normalFont.system:Ubuntu Mono	egui only
+menu.item.settings.normalFont.system:Ubuntu Sans	egui only
+menu.item.settings.normalFont.system:Ubuntu Sans Mono	egui only
+menu.item.settings.normalFont.system:Z003	egui only
+menu.scroll	WPF only
+menu.surface.settings.normalFont	visual	[865.0, 48.0, 187.31, 712.0]	[836, 48, 216, 744]	[-29.0, 0.0, 28.69, 32.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+settings-appearance@theme-menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@theme-menu-settings-appearance-dark.png | .exp/settings/arch/ad89b1a5/appearance-menus/settings/settings-appearance@theme-menu-dark.png
+43 comparable anchors, 29 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[889, 284, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[889, 284, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.custom	text	[922.0, 291.5, 48.44, 17.0]	[925, 291.6, 48.42999999999995, 16.80000000000001]	[3.0, 0.1, -0.01, -0.2]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[889, 252, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[889, 252, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.dark	text	[922.0, 259.5, 29.47, 17.0]	[925, 259.6, 29.456666666666706, 16.80000000000001]	[3.0, 0.1, -0.01, -0.2]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[889, 220, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[889, 220, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.light	text	[922.0, 227.5, 32.06, 17.0]	[925, 227.6, 32.07666666666671, 16.80000000000001]	[3.0, 0.1, 0.02, -0.2]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[889, 188, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[889, 188, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.system	text	[922.0, 195.5, 113.78, 17.0]	[925, 195.6, 111, 16.80000000000001]	[3.0, 0.1, -2.78, -0.2]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[885, 184, 167, 136]	[3.0, 0.0, -2.78, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+settings-appearance@custom light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@custom-settings-appearance-light.png | .exp/settings/arch/ad89b1a5/appearance-menus/settings/settings-appearance@custom-light.png
+40 comparable anchors, 17 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[1004, 148, 48, 32]	[16.44, 0.0, -16.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[1004, 148, 48, 32]	[16.44, 0.0, -16.44, 0.0]
+settings.row.themeMode.choice	text	[996.0, 155.5, 48.0, 17.0]	[1012, 155.6, 32, 16.80000000000001]	[16.0, 0.1, -16.0, -0.2]
+
+settings-appearance@font-menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@font-menu-settings-appearance-light.png | .exp/settings/arch/ad89b1a5/appearance-menus/settings/settings-appearance@font-menu-light.png
+40 comparable anchors, 64 residual rows
+menu.item.settings.normalFont.default	visual	[869.0, 52.0, 179.31, 32.0]	[840, 52, 191, 32]	[-29.0, 0.0, 11.69, 0.0]
+menu.item.settings.normalFont.default	hit	[869.0, 52.0, 179.31, 32.0]	[840, 52, 191, 32]	[-29.0, 0.0, 11.69, 0.0]
+menu.item.settings.normalFont.default	text	[905.0, 59.5, 83.72, 17.0]	[876, 59.6, 83.7066666666667, 16.800000000000004]	[-29.0, 0.1, -0.01, -0.2]
+menu.item.settings.normalFont.system:Arial	WPF only
+menu.item.settings.normalFont.system:Bahnschrift	WPF only
+menu.item.settings.normalFont.system:C059	egui only
+menu.item.settings.normalFont.system:Calibri	WPF only
+menu.item.settings.normalFont.system:Cambria	WPF only
+menu.item.settings.normalFont.system:Cambria Math	WPF only
+menu.item.settings.normalFont.system:Candara	WPF only
+menu.item.settings.normalFont.system:Comic Sans MS	WPF only
+menu.item.settings.normalFont.system:Consolas	WPF only
+menu.item.settings.normalFont.system:Constantia	WPF only
+menu.item.settings.normalFont.system:Corbel	WPF only
+menu.item.settings.normalFont.system:Courier New	WPF only
+menu.item.settings.normalFont.system:D050000L	egui only
+menu.item.settings.normalFont.system:DejaVu Sans	egui only
+menu.item.settings.normalFont.system:DejaVu Sans Mono	egui only
+menu.item.settings.normalFont.system:DejaVu Serif	egui only
+menu.item.settings.normalFont.system:Droid Sans Fallback	egui only
+menu.item.settings.normalFont.system:Ebrima	WPF only
+menu.item.settings.normalFont.system:Franklin Gothic Medium	WPF only
+menu.item.settings.normalFont.system:Gabriola	WPF only
+menu.item.settings.normalFont.system:Gadugi	WPF only
+menu.item.settings.normalFont.system:Georgia	WPF only
+menu.item.settings.normalFont.system:Impact	WPF only
+menu.item.settings.normalFont.system:Ink Free	WPF only
+menu.item.settings.normalFont.system:Javanese Text	WPF only
+menu.item.settings.normalFont.system:Leelawadee UI	WPF only
+menu.item.settings.normalFont.system:Lucida Console	WPF only
+menu.item.settings.normalFont.system:Lucida Sans Unicode	WPF only
+menu.item.settings.normalFont.system:Nimbus Mono PS	egui only
+menu.item.settings.normalFont.system:Nimbus Roman	egui only
+menu.item.settings.normalFont.system:Nimbus Sans	egui only
+menu.item.settings.normalFont.system:Nimbus Sans Narrow	egui only
+menu.item.settings.normalFont.system:Noto Mono	egui only
+menu.item.settings.normalFont.system:Noto Sans Mono	egui only
+menu.item.settings.normalFont.system:P052	egui only
+menu.item.settings.normalFont.system:Standard Symbols PS	egui only
+menu.item.settings.normalFont.system:URW Bookman	egui only
+menu.item.settings.normalFont.system:URW Gothic	egui only
+menu.item.settings.normalFont.system:Ubuntu	egui only
+menu.item.settings.normalFont.system:Ubuntu Mono	egui only
+menu.item.settings.normalFont.system:Ubuntu Sans	egui only
+menu.item.settings.normalFont.system:Ubuntu Sans Mono	egui only
+menu.item.settings.normalFont.system:Z003	egui only
+menu.scroll	WPF only
+menu.surface.settings.normalFont	visual	[865.0, 48.0, 187.31, 712.0]	[836, 48, 216, 744]	[-29.0, 0.0, 28.69, 32.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+settings-appearance@theme-menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@theme-menu-settings-appearance-light.png | .exp/settings/arch/ad89b1a5/appearance-menus/settings/settings-appearance@theme-menu-light.png
+43 comparable anchors, 29 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[889, 284, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[889, 284, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.custom	text	[922.0, 291.5, 48.44, 17.0]	[925, 291.6, 48.42999999999995, 16.80000000000001]	[3.0, 0.1, -0.01, -0.2]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[889, 252, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[889, 252, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.dark	text	[922.0, 259.5, 29.47, 17.0]	[925, 259.6, 29.456666666666706, 16.80000000000001]	[3.0, 0.1, -0.01, -0.2]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[889, 220, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[889, 220, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.light	text	[922.0, 227.5, 32.06, 17.0]	[925, 227.6, 32.07666666666671, 16.80000000000001]	[3.0, 0.1, 0.02, -0.2]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[889, 188, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[889, 188, 159, 32]	[3.0, 0.0, -2.78, 0.0]
+menu.item.settings.themeMode.system	text	[922.0, 195.5, 113.78, 17.0]	[925, 195.6, 111, 16.80000000000001]	[3.0, 0.1, -2.78, -0.2]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[885, 184, 167, 136]	[3.0, 0.0, -2.78, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]

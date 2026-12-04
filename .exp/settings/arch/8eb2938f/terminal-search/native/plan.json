@@ -1,0 +1,8 @@
+{
+  "focusId": "terminal.search.query",
+  "watchIds": ["terminal.search.query", "terminal.search.results", "terminal.search.close", "terminal.grid"],
+  "steps": [
+    {"key":"Enter","focused":"terminal.search.query","present":["terminal.search.results"]},
+    {"key":"Escape","focused":"terminal.grid","absent":["terminal.search.query","terminal.search.close"]}
+  ]
+}
