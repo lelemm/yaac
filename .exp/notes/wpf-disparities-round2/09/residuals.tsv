@@ -1,0 +1,4 @@
+anchor	kind	egui	wpf	delta
+agents.budget.time	visual	[1000.0, 91.0, 186.03, 32.0]	[996, 94, 271, 13]	[-4.0, 3.0, 84.97, -19.0]
+agents.budget.time	hit recorded only by egui
+agents.budget.time	text	[1000.0, 100.0, 178.03, 14.0]	[996, 93.9, 163.20000000000002, 13.200000000000001]	[-4.0, -6.1, -14.83, -0.8]
