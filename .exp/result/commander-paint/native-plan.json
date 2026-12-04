@@ -1,0 +1,11 @@
+{
+  "focusId": "commander.query",
+  "watchIds": ["commander.query", "commander.back", "commander.viewport", "menu.item.fork"],
+  "steps": [
+    {"key": "Shift+Tab", "focused": "commander.back"},
+    {"key": "Tab", "focused": "commander.query"},
+    {"key": "Down", "focused": "commander.query", "present": ["commander.back"]},
+    {"key": "Escape", "focused": "commander.query", "present": ["menu.item.fork"], "absent": ["commander.back"]},
+    {"key": "Escape", "absent": ["commander.query", "commander.viewport"]}
+  ]
+}

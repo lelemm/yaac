@@ -1,0 +1,44 @@
+[
+  {
+    "theme": "dark",
+    "renderer": "egui",
+    "changedMask": 2508,
+    "changedMaskTopTwoRows": 1150,
+    "exactInkInTopTwoRows": 1142
+  },
+  {
+    "theme": "dark",
+    "renderer": "wpf",
+    "changedMask": 2516,
+    "changedMaskTopTwoRows": 1150,
+    "exactInkInTopTwoRows": 1138
+  },
+  {
+    "theme": "dark",
+    "maskSymmetricDifference": 8,
+    "overlapPixels": 2508,
+    "overlapPixelsWithRgbDifference": 83,
+    "overlapMaxChannelDifference": 73
+  },
+  {
+    "theme": "light",
+    "renderer": "egui",
+    "changedMask": 2510,
+    "changedMaskTopTwoRows": 1150,
+    "exactInkInTopTwoRows": 1142
+  },
+  {
+    "theme": "light",
+    "renderer": "wpf",
+    "changedMask": 2516,
+    "changedMaskTopTwoRows": 1150,
+    "exactInkInTopTwoRows": 1138
+  },
+  {
+    "theme": "light",
+    "maskSymmetricDifference": 6,
+    "overlapPixels": 2510,
+    "overlapPixelsWithRgbDifference": 85,
+    "overlapMaxChannelDifference": 83
+  }
+]

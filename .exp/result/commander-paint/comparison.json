@@ -1,0 +1,490 @@
+{
+  "dark:64@hover": {
+    "dimensions": [
+      1280,
+      800
+    ],
+    "alphaHistogram": {
+      "254": 2965,
+      "255": 1021035
+    },
+    "forkRow": [
+      344,
+      228,
+      580,
+      48
+    ],
+    "anchorJsonExact": true,
+    "baselinePngSha256": "ee408cbe22db7b9fbcfb8b2f2e28dc35a3aa0e70692b078286f2e905f3a117fd",
+    "candidatePngSha256": "ee408cbe22db7b9fbcfb8b2f2e28dc35a3aa0e70692b078286f2e905f3a117fd",
+    "oldToNew": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    },
+    "baselineHoverToBaseline": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    },
+    "candidateHoverToCandidate": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    }
+  },
+  "dark:64@keyboard": {
+    "dimensions": [
+      1280,
+      800
+    ],
+    "alphaHistogram": {
+      "254": 2965,
+      "255": 1021035
+    },
+    "forkRow": [
+      344,
+      228,
+      580,
+      48
+    ],
+    "anchorJsonExact": true,
+    "baselinePngSha256": "ee408cbe22db7b9fbcfb8b2f2e28dc35a3aa0e70692b078286f2e905f3a117fd",
+    "candidatePngSha256": "bc38063bb6ee0b0d8377ac3b56c942374daeb16c253222b45faefeb7b1e7e943",
+    "oldToNew": {
+      "rgbChanged": 2516,
+      "rgbBoundsHalfOpen": [
+        344,
+        228,
+        924,
+        276
+      ],
+      "changedInForkRow": 2516,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 1150,
+      "forkFirst8RowChangedCounts": [
+        574,
+        576,
+        12,
+        10,
+        7,
+        6,
+        6,
+        4
+      ],
+      "rgbMostCommonChangedColors": [
+        [
+          [
+            201,
+            206,
+            214
+          ],
+          2433
+        ],
+        [
+          [
+            171,
+            176,
+            185
+          ],
+          4
+        ],
+        [
+          [
+            50,
+            56,
+            65
+          ],
+          4
+        ],
+        [
+          [
+            191,
+            196,
+            205
+          ],
+          4
+        ],
+        [
+          [
+            194,
+            198,
+            207
+          ],
+          3
+        ]
+      ],
+      "alphaChanged": 0
+    },
+    "baselineHoverToBaseline": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    },
+    "candidateHoverToCandidate": {
+      "rgbChanged": 2516,
+      "rgbBoundsHalfOpen": [
+        344,
+        228,
+        924,
+        276
+      ],
+      "changedInForkRow": 2516,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 1150,
+      "forkFirst8RowChangedCounts": [
+        574,
+        576,
+        12,
+        10,
+        7,
+        6,
+        6,
+        4
+      ],
+      "rgbMostCommonChangedColors": [
+        [
+          [
+            201,
+            206,
+            214
+          ],
+          2433
+        ],
+        [
+          [
+            171,
+            176,
+            185
+          ],
+          4
+        ],
+        [
+          [
+            50,
+            56,
+            65
+          ],
+          4
+        ],
+        [
+          [
+            191,
+            196,
+            205
+          ],
+          4
+        ],
+        [
+          [
+            194,
+            198,
+            207
+          ],
+          3
+        ]
+      ],
+      "alphaChanged": 0
+    }
+  },
+  "light:64@hover": {
+    "dimensions": [
+      1280,
+      800
+    ],
+    "alphaHistogram": {
+      "254": 2965,
+      "255": 1021035
+    },
+    "forkRow": [
+      344,
+      228,
+      580,
+      48
+    ],
+    "anchorJsonExact": true,
+    "baselinePngSha256": "0392bc98cc7d5a368b3e7aeb1ea677ad1c95d0b55fa2c16da69f09936cab969e",
+    "candidatePngSha256": "0392bc98cc7d5a368b3e7aeb1ea677ad1c95d0b55fa2c16da69f09936cab969e",
+    "oldToNew": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    },
+    "baselineHoverToBaseline": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    },
+    "candidateHoverToCandidate": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    }
+  },
+  "light:64@keyboard": {
+    "dimensions": [
+      1280,
+      800
+    ],
+    "alphaHistogram": {
+      "254": 2965,
+      "255": 1021035
+    },
+    "forkRow": [
+      344,
+      228,
+      580,
+      48
+    ],
+    "anchorJsonExact": true,
+    "baselinePngSha256": "0392bc98cc7d5a368b3e7aeb1ea677ad1c95d0b55fa2c16da69f09936cab969e",
+    "candidatePngSha256": "90630e5e219f2369122c49379d5e1f7a9e14433de0dacab5fdff26d0f90b848d",
+    "oldToNew": {
+      "rgbChanged": 2516,
+      "rgbBoundsHalfOpen": [
+        344,
+        228,
+        924,
+        276
+      ],
+      "changedInForkRow": 2516,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 1150,
+      "forkFirst8RowChangedCounts": [
+        574,
+        576,
+        12,
+        10,
+        7,
+        6,
+        6,
+        4
+      ],
+      "rgbMostCommonChangedColors": [
+        [
+          [
+            58,
+            64,
+            80
+          ],
+          2433
+        ],
+        [
+          [
+            92,
+            97,
+            111
+          ],
+          4
+        ],
+        [
+          [
+            235,
+            237,
+            240
+          ],
+          4
+        ],
+        [
+          [
+            230,
+            232,
+            236
+          ],
+          4
+        ],
+        [
+          [
+            69,
+            75,
+            90
+          ],
+          4
+        ]
+      ],
+      "alphaChanged": 0
+    },
+    "baselineHoverToBaseline": {
+      "rgbChanged": 0,
+      "rgbBoundsHalfOpen": null,
+      "changedInForkRow": 0,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 0,
+      "forkFirst8RowChangedCounts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "rgbMostCommonChangedColors": [],
+      "alphaChanged": 0
+    },
+    "candidateHoverToCandidate": {
+      "rgbChanged": 2516,
+      "rgbBoundsHalfOpen": [
+        344,
+        228,
+        924,
+        276
+      ],
+      "changedInForkRow": 2516,
+      "changedOutsideForkRow": 0,
+      "changedInForkTop2": 1150,
+      "forkFirst8RowChangedCounts": [
+        574,
+        576,
+        12,
+        10,
+        7,
+        6,
+        6,
+        4
+      ],
+      "rgbMostCommonChangedColors": [
+        [
+          [
+            58,
+            64,
+            80
+          ],
+          2433
+        ],
+        [
+          [
+            92,
+            97,
+            111
+          ],
+          4
+        ],
+        [
+          [
+            235,
+            237,
+            240
+          ],
+          4
+        ],
+        [
+          [
+            230,
+            232,
+            236
+          ],
+          4
+        ],
+        [
+          [
+            69,
+            75,
+            90
+          ],
+          4
+        ]
+      ],
+      "alphaChanged": 0
+    }
+  }
+}
