@@ -319,6 +319,10 @@ pub(crate) fn insert_id(app: &mut YaacApp) -> String {
 
 /// The composer frame's `voice` object. Every composer has one: ready, it names who
 /// transcribes; with no transcriber anywhere, its button is disabled with the reason.
+pub(crate) fn finishing_fixture(app: &YaacApp) -> bool {
+    app.demo.is_some() && app.ui.forced.contains_key("composer.voice.finishing")
+}
+
 pub(crate) fn view(app: &YaacApp, key: &DraftRef) -> Value {
     let capture = if voice_capture::AVAILABLE { "controller" } else { "renderer" };
     let (format, label) = match offer(app, key) {
@@ -339,6 +343,8 @@ pub(crate) fn view(app: &YaacApp, key: &DraftRef) -> Value {
         }
     };
     let (state, partial) = state(app, key);
+    let capture_finishing = finishing_fixture(app);
+    let state = if capture_finishing { State::Stopping } else { state };
     let elsewhere = busy_elsewhere(app, key);
     #[cfg(feature = "desktop")]
     let in_call = crate::desktop_call::busy(app);
@@ -349,7 +355,9 @@ pub(crate) fn view(app: &YaacApp, key: &DraftRef) -> Value {
         State::Stopping => ("composer.voiceStop", "Finishing…", false),
         State::Idle | State::Error => ("composer.voiceStart", "Dictate", !elsewhere && !in_call),
     };
-    let detail = if elsewhere {
+    let detail = if state == State::Stopping {
+        yaac_core::voice::FINISHING_TOOLTIP.to_owned()
+    } else if elsewhere {
         "Another composer is taking dictation".to_owned()
     } else if in_call {
         "The microphone is in use by a voice call".to_owned()
@@ -376,6 +384,7 @@ pub(crate) fn view(app: &YaacApp, key: &DraftRef) -> Value {
     json!({
         "state": if capture_recording { State::Listening.id() } else { state.id() },
         "captureRecording": capture_recording,
+        "captureFinishing": capture_finishing,
         "iconChrome": if state.active() || capture_recording { "compact" } else if state == State::Stopping { "passive" } else { "action" },
         "partial": partial,
         "error": app.voice.error.as_ref().filter(|(k, _)| k == key).map(|(_, why)| why),

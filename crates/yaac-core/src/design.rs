@@ -272,6 +272,7 @@ pub mod control {
 
 /// The recording microphone's failure-colored halo and pulse.
 pub mod dictation {
+    pub const FINISHING_SIZE: f32 = super::row::ICON_COMPACT_HIT * 0.6;
     pub const PULSE_RATE: f32 = 6.0;
     pub const PULSE_HALF_MS: f32 = std::f32::consts::FRAC_PI_2 / PULSE_RATE * 1000.0;
     pub const PULSE_MIN: f32 = 0.55;
@@ -571,6 +572,7 @@ pub fn metrics() -> Value {
         "maxScale": 2.0 * dictation::PULSE_RADIUS * (dictation::PULSE_MIN + dictation::PULSE_RANGE),
         "alpha": dictation::PULSE_ALPHA,
         "glyphOpacity": icon::PAINT_OPACITY,
+        "finishingSize": dictation::FINISHING_SIZE,
     });
     metrics
 }

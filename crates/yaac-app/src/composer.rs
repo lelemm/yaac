@@ -1187,8 +1187,10 @@ fn voice_button(ui: &mut egui::Ui, app: &YaacApp, key: &DraftRef, click: &mut Op
         if r.clicked() && !capture_recording {
             *click = Some(VoiceClick::Stop);
         }
-    } else if state == crate::voice::State::Stopping {
-        widgets::icon(ui, 24.0, |pa, c, d| icons::spinner(pa, c, d * 0.6, p.text2)).on_hover_text("Finishing the dictation…");
+    } else if state == crate::voice::State::Stopping || crate::voice::finishing_fixture(app) {
+        use yaac_core::design::{dictation, row};
+        widgets::icon(ui, row::ICON_COMPACT_HIT, |pa, c, _| icons::spinner(pa, c, dictation::FINISHING_SIZE, p.text2))
+            .on_hover_text(yaac_core::voice::FINISHING_TOOLTIP);
     } else {
         let view = crate::voice::view(app, key);
         let tip = if busy { "The microphone is already in use" } else { view["button"]["detail"].as_str().unwrap_or("Dictate") };

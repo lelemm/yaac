@@ -1,5 +1,6 @@
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Controls;
 using System.Windows.Media;
 using System.Windows.Media.Animation;
 
@@ -13,6 +14,7 @@ public partial class ComposerView
 {
     private ComposerAction? voiceAction;
     private string voiceState = "";
+    internal bool CaptureFinishingVoice { get; private set; }
 
     private readonly ScaleTransform voicePulse = new();
 
@@ -32,11 +34,14 @@ public partial class ComposerView
             VoiceButton.Visibility = Visibility.Collapsed;
         SetIconChrome(VoiceButton, Field(voice, "iconChrome").String());
         var state = shown ? Field(voice, "state").String() : "";
+        CaptureFinishingVoice = shown && Field(voice, "captureFinishing").ComposerFlag();
         if (state != voiceState)
         {
             voiceState = state;
             var listening = state is "starting" or "listening";
             VoiceButton.Tag = listening ? "recording" : state;
+            if (CaptureFinishingVoice && Application.Current.MainWindow is MainWindow { IsPreparingCapture: false })
+                ObserveFinishingFixture();
             voicePulse.BeginAnimation(ScaleTransform.ScaleXProperty, null);
             voicePulse.BeginAnimation(ScaleTransform.ScaleYProperty, null);
             if (listening)
@@ -63,6 +68,26 @@ public partial class ComposerView
         var status = shown ? Field(voice, "status").String() : "";
         VoiceStatus.Foreground = (System.Windows.Media.Brush)FindResource(error.Length > 0 ? "YaacFailure" : "YaacMuted");
         DisplayText(VoiceStatus, error.Length > 0 ? error : status);
+    }
+
+    // The named inert fixture can observe the production ticker in the actual native window.
+    private async void ObserveFinishingFixture()
+    {
+        for (int attempt = 0; attempt < 20 && CaptureFinishingVoice; attempt++)
+        {
+            await Task.Delay(50);
+            if (Window.GetWindow(this) is not { IsActive: true } ||
+                TranscriptView.FindVisual<RunningSpinner>(VoiceButton) is not { IsVisible: true } spinner)
+                continue;
+            var before = spinner.Phase;
+            await Task.Delay(250);
+            if (CaptureFinishingVoice && spinner.IsVisible && Window.GetWindow(this) is { IsActive: true })
+            {
+                var advance = (spinner.Phase - before + 360) % 360;
+                Console.Error.WriteLine(FormattableString.Invariant($"YAAC synthetic finishing spinner advanced {advance:F1} degrees"));
+            }
+            return;
+        }
     }
 
     private void VoiceClicked(object sender, RoutedEventArgs e)
