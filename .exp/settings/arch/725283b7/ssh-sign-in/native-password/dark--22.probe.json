@@ -1,0 +1,104 @@
+{
+    "pid":  9416,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x101008c",
+                       "focusedId":  "settings.flow.signIn.field.password",
+                       "focusedName":  "Password",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.password":  {
+                                                                                    "name":  "Password",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.reveal":  {
+                                                                                   "name":  "Show",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x101008c",
+                       "focusedId":  "settings.flow.signIn.action.reveal",
+                       "focusedName":  "Show",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.password":  {
+                                                                                    "name":  "Password",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.reveal":  {
+                                                                                   "name":  "Show",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.signIn.action.reveal"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x101008c",
+                       "focusedId":  "settings.flow.signIn.field.password",
+                       "focusedName":  "Password",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.password":  {
+                                                                                    "name":  "Password",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.reveal":  {
+                                                                                   "name":  "Show",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.signIn.field.password"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x101008c",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.password":  null,
+                                        "settings.flow.signIn.action.reveal":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "settings.title"
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.signIn.field.password",
+                                                       "settings.flow.signIn.action.reveal"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x101008c",
+    "title":  "YAAC · WPF demo"
+}
