@@ -1,0 +1,11 @@
+file	dimensions	different_rgb_pixels	difference_bounds	anchors_identical	png_bytes_identical
+34-wsl-stopped-dark.png	(1280, 800)	0		True	True
+34-wsl-stopped-light.png	(1280, 800)	0		True	True
+notice-legacy-stop-footer-legacy-stop-dark.png	(1280, 800)	0		True	True
+notice-legacy-stop-footer-legacy-stop-light.png	(1280, 800)	0		True	True
+notice-offline-footer-target-offline-dark.png	(1280, 800)	0		True	True
+notice-offline-footer-target-offline-light.png	(1280, 800)	0		True	True
+notice-recovered-footer-target-recovered-dark.png	(1280, 800)	0		True	True
+notice-recovered-footer-target-recovered-light.png	(1280, 800)	0		True	True
+notice-result-footer-capitalized-result-dark.png	(1280, 800)	0		True	True
+notice-result-footer-capitalized-result-light.png	(1280, 800)	0		True	True

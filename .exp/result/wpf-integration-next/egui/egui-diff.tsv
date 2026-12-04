@@ -1,0 +1,17 @@
+file	dimensions	different_rgb_pixels	difference_bounds	anchors_identical	png_bytes_identical
+100-timeline-dark.png	(1280, 800)	0		True	True
+100-timeline-light.png	(1280, 800)	0		True	True
+100@group-timeline-dark.png	(1280, 800)	0		True	True
+100@group-timeline-light.png	(1280, 800)	0		True	True
+22-ssh-sign-in-dark.png	(1280, 800)	0		True	True
+22-ssh-sign-in-light.png	(1280, 800)	0		True	True
+34-wsl-stopped-dark.png	(1280, 800)	1684	(404, 755, 674, 776)	False	False
+34-wsl-stopped-light.png	(1280, 800)	1689	(404, 755, 674, 776)	False	False
+64@keyboard-commander-dark.png	(1280, 800)	0		True	True
+64@keyboard-commander-light.png	(1280, 800)	0		True	True
+d-inbox-inputs-integrator-inputs-dark.png	(1280, 800)	0		True	True
+d-inbox-inputs-integrator-inputs-light.png	(1280, 800)	0		True	True
+d-inbox-many28@min-integrator-28-actions-min-dark.png	(960, 600)	0		True	True
+d-inbox-many28@min-integrator-28-actions-min-light.png	(960, 600)	0		True	True
+dark-wide-files.png	(960, 587)	0		True	True
+light-wide-files.png	(960, 587)	0		True	True
