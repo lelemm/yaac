@@ -1,6 +1,7 @@
 //! The thread header, its banners, and the composer's state.
 
 pub const START_STOPPED_TARGET: &str = "Start it";
+pub const FORKED_FROM: &str = "Forked from";
 pub const DETAILS: &str = "Thread details";
 pub const BUDGET_REACHED: &str = "Agent budget reached";
 pub const BUDGET_CONTINUE: &str = "Continue";
@@ -51,12 +52,12 @@ pub enum LinkLine {
     },
     /// "A › B › **C**" for a worker several levels down (the last part is this thread).
     Ancestry(Vec<LinkPart>),
-    /// "Forked from X ↗ at turn 12 · handoff".
+    /// "Forked from X · at turn 12 · handoff".
     ForkedFrom {
         /// The source.
         source: LinkPart,
-        /// "at turn 12 · handoff".
-        detail: String,
+        /// The caption after the source, including its separator when there is a handoff.
+        detail: Option<String>,
     },
 }
 
@@ -295,7 +296,7 @@ pub fn header(state: &AppState, map: &AttentionMap, key: &ThreadKey) -> Option<H
     } else if let Some(src) = &s.forked_from {
         let k = ThreadKey::new(key.target.clone(), src.clone());
         let title = state.summary(&k).map_or_else(|| src.to_string(), |s| s.title.clone());
-        let mut detail = String::new();
+        let mut detail = None;
         if let Some(t) = state.transcripts.get(key) {
             for item in t.items() {
                 if let ItemBody::Handoff(h) = &item.body {
@@ -310,10 +311,11 @@ pub fn header(state: &AppState, map: &AttentionMap, key: &ThreadKey) -> Option<H
                         }
                         seen.iter().position(|t| *t == turn.as_str()).map(|i| i + 1)
                     });
-                    if let Some(n) = position {
-                        detail = format!("at turn {n} · ");
-                    }
-                    detail.push_str(h.fork_kind.as_str());
+                    let kind = h.fork_kind.as_str();
+                    detail = Some(match position {
+                        Some(n) => format!("· at turn {n} · {kind}"),
+                        None => format!("· {kind}"),
+                    });
                     break;
                 }
             }
