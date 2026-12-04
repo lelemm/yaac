@@ -1,0 +1,108 @@
+{
+    "pid":  9164,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xa700a4",
+                       "focusedId":  "settings.row.voiceLanguage.choice",
+                       "focusedName":  "Voice call language",
+                       "elements":  {
+                                        "settings.row.voiceLanguage.choice":  {
+                                                                                  "name":  "Voice call language",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "menu.surface.settings.voiceLanguage":  null,
+                                        "menu.item.settings.voiceLanguage.device":  null,
+                                        "menu.item.settings.voiceLanguage.en-US":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xa700a4",
+                       "focusedId":  "menu.item.settings.voiceLanguage.device",
+                       "focusedName":  "Same as this device",
+                       "elements":  {
+                                        "settings.row.voiceLanguage.choice":  {
+                                                                                  "name":  "Voice call language",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "menu.surface.settings.voiceLanguage":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.voiceLanguage.device":  {
+                                                                                        "name":  "Same as this device",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "menu.item.settings.voiceLanguage.en-US":  {
+                                                                                       "name":  "English (United States)",
+                                                                                       "itemStatus":  ""
+                                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "menu.item.settings.voiceLanguage.device",
+                                        "present":  [
+                                                        "menu.surface.settings.voiceLanguage"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0xa700a4",
+                       "focusedId":  "menu.item.settings.voiceLanguage.en-US",
+                       "focusedName":  "English (United States)",
+                       "elements":  {
+                                        "settings.row.voiceLanguage.choice":  {
+                                                                                  "name":  "Voice call language",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "menu.surface.settings.voiceLanguage":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.voiceLanguage.device":  {
+                                                                                        "name":  "Same as this device",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "menu.item.settings.voiceLanguage.en-US":  {
+                                                                                       "name":  "English (United States)",
+                                                                                       "itemStatus":  ""
+                                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.settings.voiceLanguage.en-US"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xa700a4",
+                       "focusedId":  "settings.row.voiceLanguage.choice",
+                       "focusedName":  "Voice call language",
+                       "elements":  {
+                                        "settings.row.voiceLanguage.choice":  {
+                                                                                  "name":  "Voice call language",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "menu.surface.settings.voiceLanguage":  null,
+                                        "menu.item.settings.voiceLanguage.device":  null,
+                                        "menu.item.settings.voiceLanguage.en-US":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.voiceLanguage.choice",
+                                        "absent":  [
+                                                       "menu.surface.settings.voiceLanguage"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xa700a4",
+    "title":  "YAAC · WPF demo"
+}

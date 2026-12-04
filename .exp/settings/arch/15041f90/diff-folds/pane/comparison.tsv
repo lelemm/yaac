@@ -1,0 +1,69 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-wide-diff@fold dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-diff@fold.png | .exp/settings/arch/15041f90/diff-folds/pane/pane-wide-diff@fold-dark.png
+41 comparable anchors, 1 residual rows
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.61% changed pixels	RGB mean abs. difference (10.13, 9.86, 9.84)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.52, 3.39, 3.67)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.94, 14.44, 14.91)
+
+pane-wide-diff@side dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-diff@side.png | .exp/settings/arch/15041f90/diff-folds/pane/pane-wide-diff@side-dark.png
+42 comparable anchors, 2 residual rows
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.91% changed pixels	RGB mean abs. difference (9.4, 9.2, 9.1)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	5.36% changed pixels	RGB mean abs. difference (1.84, 1.87, 1.99)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.93, 14.43, 14.9)
+
+pane-wide-diff@fold light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-diff@fold.png | .exp/settings/arch/15041f90/diff-folds/pane/pane-wide-diff@fold-light.png
+41 comparable anchors, 1 residual rows
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.87% changed pixels	RGB mean abs. difference (10.2, 10.18, 10.17)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	7.03% changed pixels	RGB mean abs. difference (3.65, 3.4, 3.65)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+pane-wide-diff@side light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-diff@side.png | .exp/settings/arch/15041f90/diff-folds/pane/pane-wide-diff@side-light.png
+42 comparable anchors, 2 residual rows
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.17% changed pixels	RGB mean abs. difference (9.43, 9.48, 9.56)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	5.43% changed pixels	RGB mean abs. difference (1.9, 1.79, 2.25)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)

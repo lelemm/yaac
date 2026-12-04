@@ -1,0 +1,73 @@
+{
+    "pid":  10444,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xf701f4",
+                       "focusedId":  "pane.diff.fold.4.4",
+                       "focusedName":  "Show 12 unchanged lines",
+                       "elements":  {
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xf701f4",
+                       "focusedId":  "pane.diff.fold.4.4",
+                       "focusedName":  "Hide 12 unchanged lines",
+                       "elements":  {
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Hide 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "pane.diff.fold.4.4",
+                                        "present":  [
+                                                        "pane.document.editor.left"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0xf701f4",
+                       "focusedId":  "pane.diff.fold.4.4",
+                       "focusedName":  "Show 12 unchanged lines",
+                       "elements":  {
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "pane.diff.fold.4.4",
+                                        "present":  [
+                                                        "pane.document.editor.left"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xf701f4",
+    "title":  "YAAC · WPF demo"
+}

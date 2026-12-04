@@ -1,0 +1,29 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+17@target dark: .exp/settings/egui/wpf-parity/f60551cd/settings/17@target-settings-providers-dark.png | .exp/settings/arch/41ccff5d/compact-menu/settings/17@target-dark.png
+68 comparable anchors, 0 residual rows
+whole	4.30% changed pixels	RGB mean abs. difference (2.5, 2.54, 2.59)
+region pixels	settings	4.30% changed pixels	RGB mean abs. difference (2.5, 2.54, 2.59)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+49@min-language dark: .exp/settings/egui/wpf-parity/f60551cd/settings/49@min-language-settings-window-dark.png | .exp/settings/arch/41ccff5d/compact-menu/settings/49@min-language-dark.png
+48 comparable anchors, 1 residual rows
+menu.scroll	visual	[932.09, 52.0, 4.0, 427.52]	[932, 52, 4, 408.3809523809524]	[-0.09, 0.0, 0.0, -19.14]
+whole	5.74% changed pixels	RGB mean abs. difference (3.41, 3.44, 3.47)
+region pixels	settings	5.74% changed pixels	RGB mean abs. difference (3.41, 3.44, 3.47)
+region pixels	titlebar	2.45% changed pixels	RGB mean abs. difference (1.1, 1.13, 1.17)
+
+17@target light: .exp/settings/egui/wpf-parity/f60551cd/settings/17@target-settings-providers-light.png | .exp/settings/arch/41ccff5d/compact-menu/settings/17@target-light.png
+68 comparable anchors, 0 residual rows
+whole	4.39% changed pixels	RGB mean abs. difference (2.65, 2.57, 2.44)
+region pixels	settings	4.39% changed pixels	RGB mean abs. difference (2.65, 2.57, 2.44)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+49@min-language light: .exp/settings/egui/wpf-parity/f60551cd/settings/49@min-language-settings-window-light.png | .exp/settings/arch/41ccff5d/compact-menu/settings/49@min-language-light.png
+48 comparable anchors, 1 residual rows
+menu.scroll	visual	[932.09, 52.0, 4.0, 427.52]	[932, 52, 4, 408.3809523809524]	[-0.09, 0.0, 0.0, -19.14]
+whole	6.00% changed pixels	RGB mean abs. difference (3.56, 3.48, 3.35)
+region pixels	settings	6.00% changed pixels	RGB mean abs. difference (3.56, 3.48, 3.35)
+region pixels	titlebar	2.50% changed pixels	RGB mean abs. difference (1.17, 1.12, 1.05)

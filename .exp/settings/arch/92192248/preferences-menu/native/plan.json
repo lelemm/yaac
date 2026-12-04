@@ -1,0 +1,9 @@
+{
+  "focusId": "settings.row.voiceLanguage.choice",
+  "watchIds": ["settings.row.voiceLanguage.choice", "menu.surface.settings.voiceLanguage", "menu.item.settings.voiceLanguage.device", "menu.item.settings.voiceLanguage.en-US"],
+  "steps": [
+    {"key":"Enter","focused":"menu.item.settings.voiceLanguage.device","present":["menu.surface.settings.voiceLanguage"]},
+    {"key":"Down","focused":"menu.item.settings.voiceLanguage.en-US"},
+    {"key":"Escape","focused":"settings.row.voiceLanguage.choice","absent":["menu.surface.settings.voiceLanguage"]}
+  ]
+}

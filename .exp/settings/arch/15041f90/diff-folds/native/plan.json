@@ -1,0 +1,8 @@
+{
+  "focusId": "pane.diff.fold.4.4",
+  "watchIds": ["pane.diff.fold.4.4", "pane.document.editor.left"],
+  "steps": [
+    {"key":"Enter","focused":"pane.diff.fold.4.4","present":["pane.document.editor.left"]},
+    {"key":"Space","focused":"pane.diff.fold.4.4","present":["pane.document.editor.left"]}
+  ]
+}
