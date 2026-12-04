@@ -1,0 +1,12 @@
+{
+  "focusId": "agents.budget.time",
+  "watchIds": ["agents.budget.time", "agents.budget.menu", "agents.spawned-by.link"],
+  "steps": [
+    {"key":"Enter", "present":["agents.budget.menu"]},
+    {"key":"Escape", "absent":["agents.budget.menu"], "focused":"agents.budget.time"},
+    {"key":"Shift+F10", "present":["agents.budget.menu"]},
+    {"key":"Escape", "absent":["agents.budget.menu"], "focused":"agents.budget.time"},
+    {"key":"Space", "present":["agents.budget.menu"]},
+    {"key":"Escape", "absent":["agents.budget.menu"], "focused":"agents.budget.time"}
+  ]
+}

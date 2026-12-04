@@ -1,0 +1,283 @@
+{
+    "pid":  6004,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "menu.item.shell.story":  null,
+                                        "menu.surface.sidebar.demo":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "menu.item.shell.story":  null,
+                                        "menu.surface.sidebar.demo":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.footer.settings"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "menu.item.shell.story":  null,
+                                        "menu.surface.sidebar.demo":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "menu.item.shell.story":  {
+                                                                      "name":  "Play the story",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.demo":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.usage",
+                                                        "menu.item.shell.story"
+                                                    ],
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "menu.item.shell.story":  null,
+                                        "menu.surface.sidebar.demo":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.usage"
+                                                   ],
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "menu.item.shell.story",
+                       "focusedName":  "Play the story",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "menu.item.shell.story":  {
+                                                                      "name":  "Play the story",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.surface.sidebar.demo":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "menu.surface.sidebar.usage",
+                                                        "menu.item.shell.story"
+                                                    ],
+                                        "focused":  "menu.item.shell.story"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "menu.item.demo.scene.0",
+                       "focusedName":  "Every request state (Fix frame decoder)",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "menu.item.shell.story":  null,
+                                        "menu.surface.sidebar.demo":  {
+                                                                          "name":  "",
+                                                                          "itemStatus":  ""
+                                                                      }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.demo"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.sidebar.usage"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x18b0290",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "menu.surface.sidebar.usage":  null,
+                                        "menu.item.shell.story":  null,
+                                        "menu.surface.sidebar.demo":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.demo",
+                                                       "menu.surface.sidebar.usage"
+                                                   ],
+                                        "focused":  "sidebar.footer.status"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x18b0290",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

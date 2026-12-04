@@ -1,0 +1,182 @@
+{
+    "pid":  4340,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  null,
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  {
+                                                                   "name":  "",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "agents.budget.menu"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  null,
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.budget.menu"
+                                                   ],
+                                        "focused":  "agents.budget.time"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  {
+                                                                   "name":  "",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "agents.budget.menu"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  null,
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.budget.menu"
+                                                   ],
+                                        "focused":  "agents.budget.time"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  {
+                                                                   "name":  "",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "agents.budget.menu"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x12e025a",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.budget.menu":  null,
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "agents.budget.menu"
+                                                   ],
+                                        "focused":  "agents.budget.time"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x12e025a",
+    "title":  "YAAC · WPF demo"
+}

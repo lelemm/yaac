@@ -1,0 +1,10 @@
+{
+  "focusId": "agents.budget.time",
+  "watchIds": ["agents.budget.time", "agents.spawned-by.link", "thread.title"],
+  "steps": [
+    {"key":"Tab", "focused":"agents.spawned-by.link"},
+    {"key":"Shift+Tab", "focused":"agents.budget.time"},
+    {"key":"Tab", "focused":"agents.spawned-by.link"},
+    {"key":"Enter", "absent":["agents.spawned-by.link"], "present":["thread.title"]}
+  ]
+}

@@ -1,0 +1,9 @@
+Theme and scene	Round 3 dock row order equal	Initial to final compact anchors equal	Initial to final compact RGB diff bounds	Round 3 to final compact RGB diff bounds
+dark--02	True	None	None	None
+dark--03@from	True	None	None	None
+dark--narrow-720x600-chat	None	True	None	None
+dark--narrow-960x600-browser	None	True	None	(112, 94, 960, 600)
+light--02	True	None	None	None
+light--03@from	True	None	None	None
+light--narrow-720x600-chat	None	True	None	None
+light--narrow-960x600-browser	None	True	None	(112, 94, 960, 600)

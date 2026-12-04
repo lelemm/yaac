@@ -1,0 +1,49 @@
+{
+    "pid":  9916,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x25e01ee",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "thread.title":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x25e01ee",
+                       "focusedId":  "CaptionAddPane",
+                       "focusedName":  "Add pane",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "thread.title":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "agents.spawned-by.link"
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x25e01ee",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Tab."
+}
