@@ -806,7 +806,8 @@ impl Projection<'_> {
                 for line in lines {
                     let item = &items[line.index];
                     if let Some((text, failed, last)) = open_runs.remove(&line.id) {
-                        let row = run_row(&line.id, &text, failed, true);
+                        let mut row = run_row(&line.id, &text, failed, true);
+                        row["runTail"] = json!(items[last].id);
                         open_run = Some((string(&row, "id").to_owned(), last));
                         self.push(row, &item.turn_id);
                     }
@@ -816,7 +817,8 @@ impl Projection<'_> {
             }
             Block::Folded { first, text, failed, last_index, .. } => {
                 if let Some(index) = self.transcript.index_of(&first) {
-                    let row = run_row(&first, &text, failed, false);
+                    let mut row = run_row(&first, &text, failed, false);
+                    row["runTail"] = json!(items[last_index].id);
                     self.hidden_runs.push((index..=last_index, string(&row, "id").to_owned()));
                     self.push(row, &items[index].turn_id);
                 }

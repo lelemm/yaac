@@ -374,8 +374,10 @@ public partial class TranscriptView : UserControl
             if (removedAnchor)
             {
                 var run = anchored?.Data.Value("foldRun").OptionalText();
+                var tail = anchored?.Data.Value("runTail").OptionalText();
                 var turn = anchored?.Data.Value("turnId").OptionalText();
                 var fallback = (run is null ? null : byId.GetValueOrDefault(run))
+                    ?? (tail is null ? null : items.FirstOrDefault(row => row.Data.Value("runTail").OptionalText() == tail))
                     ?? (turn is null ? null : byId.GetValueOrDefault($"~worked:{turn}"));
                 pin = pin with
                 {

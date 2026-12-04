@@ -821,6 +821,8 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
     // Positions from measured heights. A block whose content changed since (a streaming
     // reply) keeps its last height until it is drawn and measured again, never a guess (D152);
     // only a block never drawn is guessed at.
+    let opening_anchor_id = egui::Id::unique("transcript-opening-anchor");
+    let opening_anchor = ui.ctx().data(|d| d.get_temp::<(ThreadKey, yaac_protocol::ItemId)>(opening_anchor_id));
     let idents: Vec<u64> = bl.iter().map(|b| block_ident(b, t)).collect();
     let mut heights = Vec::with_capacity(bl.len());
     let mut tops = Vec::with_capacity(bl.len());
@@ -998,13 +1000,26 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
         if jumped_to_end || was_at_end {
             sa = sa.vertical_scroll_offset((total - available).max(0.0));
         } else if let Some((_, id, off)) = app.ui.scroll_anchor.as_ref().filter(|(k, ..)| k == key)
-            && let Some(i) = idents.iter().position(|x| x == id)
         {
+            let exact = idents.iter().position(|x| x == id);
+            let reshaped = || {
+                let (_, item) = opening_anchor.as_ref().filter(|(thread, _)| thread == key)?;
+                let index = t.index_of(item)?;
+                let turn = &t.items()[index].turn_id;
+                bl.iter().position(|b| match b {
+                    Block::Folded { first, last_index, .. } => t.index_of(first)
+                        .is_some_and(|first| (first..=*last_index).contains(&index)),
+                    _ => block_items(b).contains(&index),
+                }).or_else(|| bl.iter().position(|b| matches!(b, Block::Worked { turn: id, .. } if id == turn)))
+            };
+
             // Scrolled up: the block that was at the top of the view stays where it was on
             // screen (D163). Blocks above it measured since moved it in this layout; the
             // offset moves by as much, so the content does not jump under a still offset and
             // a wheel notch moves it by a notch, however wrong a guessed height was.
-            sa = sa.vertical_scroll_offset((tops[i] + off).max(0.0));
+            if let Some(i) = exact.or_else(reshaped) {
+                sa = sa.vertical_scroll_offset((tops[i] + off).max(0.0));
+            }
         }
     }
     let mut changed = false;
@@ -1348,8 +1363,23 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
     app.ui.scroll_anchor = if stuck {
         None
     } else {
-        (0..bl.len()).find(|&i| tops[i] + heights[i] > top).map(|i| (key.clone(), idents[i], top - tops[i]))
+        (0..bl.len()).find(|&i| tops[i] + heights[i] > top).map(|i| {
+            if partial_head.is_some() {
+                let index = match &bl[i] {
+                    Block::Folded { last_index, .. } => *last_index,
+                    Block::Run { lines } => lines.last().map_or(0, |line| line.index),
+                    b => block_unit(b, t).item,
+                };
+                if let Some(item) = t.items().get(index) {
+                    ui.ctx().data_mut(|d| d.insert_temp(opening_anchor_id, (key.clone(), item.id.clone())));
+                }
+            }
+            (key.clone(), idents[i], top - tops[i])
+        })
     };
+    if stuck || partial_head.is_none() {
+        ui.ctx().data_mut(|d| d.remove::<(ThreadKey, yaac_protocol::ItemId)>(opening_anchor_id));
+    }
     #[cfg(test)]
     {
         geom.offset = out.state.unclamped_offset().y;
