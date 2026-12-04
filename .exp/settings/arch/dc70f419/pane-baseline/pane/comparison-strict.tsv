@@ -1,0 +1,122 @@
+pane: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-narrow-many-tabs@scroll dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-narrow-many-tabs@scroll-dark.png
+8 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-files.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-files-dark.png
+24 comparable anchors, 26 residual rows
+pane.files.row..gitignore	visual	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row..gitignore	hit	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	visual	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	hit	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	visual	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	hit	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	visual	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	hit	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	visual	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	hit	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	visual	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	hit	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	visual	[504.0, 238.0, 436.0, 32.0]	[504, 240, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	hit	[504.0, 238.0, 404.0, 32.0]	[504, 240, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	visual	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	hit	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	visual	[504.0, 270.0, 436.0, 32.0]	[504, 272, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	hit	[504.0, 270.0, 404.0, 32.0]	[504, 272, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	visual	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	hit	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	visual	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	hit	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	visual	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	hit	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	visual	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	hit	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-servers.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-servers-dark.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-narrow-many-tabs@scroll-light.png
+8 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-files.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-files-light.png
+24 comparable anchors, 26 residual rows
+pane.files.row..gitignore	visual	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row..gitignore	hit	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	visual	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	hit	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	visual	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	hit	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	visual	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	hit	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	visual	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	hit	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	visual	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	hit	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	visual	[504.0, 238.0, 436.0, 32.0]	[504, 240, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	hit	[504.0, 238.0, 404.0, 32.0]	[504, 240, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	visual	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	hit	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	visual	[504.0, 270.0, 436.0, 32.0]	[504, 272, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	hit	[504.0, 270.0, 404.0, 32.0]	[504, 272, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	visual	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	hit	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	visual	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	hit	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	visual	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	hit	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	visual	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	hit	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-servers.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-servers-light.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]

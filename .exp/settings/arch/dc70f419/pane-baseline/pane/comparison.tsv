@@ -1,0 +1,157 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-narrow-many-tabs@scroll dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-narrow-many-tabs@scroll-dark.png
+8 comparable anchors, 6 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.45% changed pixels	RGB mean abs. difference (10.78, 10.62, 10.62)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.32, 3.4, 3.49)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	35.97% changed pixels	RGB mean abs. difference (3.35, 3.68, 4.03)
+
+pane-wide-files dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-files.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-files-dark.png
+24 comparable anchors, 26 residual rows
+pane.files.row..gitignore	visual	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row..gitignore	hit	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	visual	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	hit	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	visual	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	hit	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	visual	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	hit	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	visual	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	hit	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	visual	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	hit	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	visual	[504.0, 238.0, 436.0, 32.0]	[504, 240, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	hit	[504.0, 238.0, 404.0, 32.0]	[504, 240, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	visual	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	hit	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	visual	[504.0, 270.0, 436.0, 32.0]	[504, 272, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	hit	[504.0, 270.0, 404.0, 32.0]	[504, 272, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	visual	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	hit	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	visual	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	hit	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	visual	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	hit	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	visual	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	hit	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.89% changed pixels	RGB mean abs. difference (9.47, 9.26, 9.11)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.04% changed pixels	RGB mean abs. difference (2.03, 2.03, 2.0)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.87, 14.37, 14.84)
+
+pane-wide-servers dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-servers.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-servers-dark.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.99% changed pixels	RGB mean abs. difference (9.39, 9.19, 9.06)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.27% changed pixels	RGB mean abs. difference (1.84, 1.87, 1.9)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.68, 10.02)
+region pixels	titlebar	56.91% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-narrow-many-tabs@scroll light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-narrow-many-tabs@scroll-light.png
+8 comparable anchors, 6 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.77% changed pixels	RGB mean abs. difference (10.78, 10.79, 10.5)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.61, 3.48, 3.27)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.03, 4.67, 3.97)
+
+pane-wide-files light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-files.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-files-light.png
+24 comparable anchors, 26 residual rows
+pane.files.row..gitignore	visual	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row..gitignore	hit	[504.0, 398.0, 436.0, 32.0]	[504, 400, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	visual	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.Cargo.toml	hit	[504.0, 430.0, 436.0, 32.0]	[504, 432, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	visual	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.README.md	hit	[504.0, 462.0, 436.0, 32.0]	[504, 464, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	visual	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.assets	hit	[504.0, 142.0, 436.0, 32.0]	[504, 144, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	visual	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.docs	hit	[504.0, 174.0, 436.0, 32.0]	[504, 176, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	visual	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src	hit	[504.0, 206.0, 436.0, 32.0]	[504, 208, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	visual	[504.0, 238.0, 436.0, 32.0]	[504, 240, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs	hit	[504.0, 238.0, 404.0, 32.0]	[504, 240, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	visual	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/app.rs.git	hit	[908.0, 238.0, 32.0, 32.0]	[908, 240, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	visual	[504.0, 270.0, 436.0, 32.0]	[504, 272, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs	hit	[504.0, 270.0, 404.0, 32.0]	[504, 272, 404, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	visual	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/auth.rs.git	hit	[908.0, 270.0, 32.0, 32.0]	[908, 272, 32, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	visual	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/lib.rs	hit	[504.0, 302.0, 436.0, 32.0]	[504, 304, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	visual	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.src/main.rs	hit	[504.0, 334.0, 436.0, 32.0]	[504, 336, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	visual	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+pane.files.row.tests	hit	[504.0, 366.0, 436.0, 32.0]	[504, 368, 436, 32]	[0.0, 2.0, 0.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.15% changed pixels	RGB mean abs. difference (9.5, 9.58, 9.45)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.12% changed pixels	RGB mean abs. difference (2.05, 2.03, 2.01)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.08, 10.96, 10.44)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.29, 16.62, 15.29)
+
+pane-wide-servers light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-servers.png | .exp/settings/arch/dc70f419/pane-baseline/pane/pane-wide-servers-light.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.22% changed pixels	RGB mean abs. difference (9.45, 9.52, 9.36)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.28% changed pixels	RGB mean abs. difference (1.95, 1.9, 1.82)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.08, 10.95, 10.43)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.29, 16.62, 15.3)

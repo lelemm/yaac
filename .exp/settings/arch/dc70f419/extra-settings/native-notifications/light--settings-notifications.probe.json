@@ -1,0 +1,103 @@
+{
+    "pid":  7640,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xf600c6",
+                       "focusedId":  "settings.row.notificationSound.choice",
+                       "focusedName":  "Sound",
+                       "elements":  {
+                                        "menu.item.settings.notificationSound.reminder":  null,
+                                        "menu.item.settings.notificationSound.default":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xf600c6",
+                       "focusedId":  "menu.item.settings.notificationSound.reminder",
+                       "focusedName":  "Reminder",
+                       "elements":  {
+                                        "menu.item.settings.notificationSound.reminder":  {
+                                                                                              "name":  "Reminder",
+                                                                                              "itemStatus":  ""
+                                                                                          },
+                                        "menu.item.settings.notificationSound.default":  {
+                                                                                             "name":  "Default",
+                                                                                             "itemStatus":  ""
+                                                                                         }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.item.settings.notificationSound.reminder",
+                                                        "menu.item.settings.notificationSound.default"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0xf600c6",
+                       "focusedId":  "menu.item.settings.notificationSound.default",
+                       "focusedName":  "Default",
+                       "elements":  {
+                                        "menu.item.settings.notificationSound.reminder":  {
+                                                                                              "name":  "Reminder",
+                                                                                              "itemStatus":  ""
+                                                                                          },
+                                        "menu.item.settings.notificationSound.default":  {
+                                                                                             "name":  "Default",
+                                                                                             "itemStatus":  ""
+                                                                                         }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "menu.item.settings.notificationSound.default"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0xf600c6",
+                       "focusedId":  "menu.item.settings.notificationSound.reminder",
+                       "focusedName":  "Reminder",
+                       "elements":  {
+                                        "menu.item.settings.notificationSound.reminder":  {
+                                                                                              "name":  "Reminder",
+                                                                                              "itemStatus":  ""
+                                                                                          },
+                                        "menu.item.settings.notificationSound.default":  {
+                                                                                             "name":  "Default",
+                                                                                             "itemStatus":  ""
+                                                                                         }
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "menu.item.settings.notificationSound.reminder"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xf600c6",
+                       "focusedId":  "settings.row.notificationSound.choice",
+                       "focusedName":  "Sound",
+                       "elements":  {
+                                        "menu.item.settings.notificationSound.reminder":  null,
+                                        "menu.item.settings.notificationSound.default":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.notificationSound.choice",
+                                        "absent":  [
+                                                       "menu.item.settings.notificationSound.default"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xf600c6",
+    "title":  "YAAC · WPF demo"
+}

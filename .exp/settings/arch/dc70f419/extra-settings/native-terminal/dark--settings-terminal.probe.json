@@ -1,0 +1,129 @@
+{
+    "pid":  7992,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x11e008c",
+                       "focusedId":  "settings.row.copyOnSelect.toggle",
+                       "focusedName":  "Copy on select",
+                       "elements":  {
+                                        "settings.row.copyOnSelect.toggle":  {
+                                                                                 "name":  "Copy on select",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.ctrlVToShell.toggle":  {
+                                                                                 "name":  "Ctrl+V goes to the shell",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.confirmMultilinePaste.toggle":  {
+                                                                                          "name":  "Ask before pasting several lines",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x11e008c",
+                       "focusedId":  "settings.row.ctrlVToShell.toggle",
+                       "focusedName":  "Ctrl+V goes to the shell",
+                       "elements":  {
+                                        "settings.row.copyOnSelect.toggle":  {
+                                                                                 "name":  "Copy on select",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.ctrlVToShell.toggle":  {
+                                                                                 "name":  "Ctrl+V goes to the shell",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.confirmMultilinePaste.toggle":  {
+                                                                                          "name":  "Ask before pasting several lines",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.row.ctrlVToShell.toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x11e008c",
+                       "focusedId":  "settings.row.confirmMultilinePaste.toggle",
+                       "focusedName":  "Ask before pasting several lines",
+                       "elements":  {
+                                        "settings.row.copyOnSelect.toggle":  {
+                                                                                 "name":  "Copy on select",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.ctrlVToShell.toggle":  {
+                                                                                 "name":  "Ctrl+V goes to the shell",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.confirmMultilinePaste.toggle":  {
+                                                                                          "name":  "Ask before pasting several lines",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.row.confirmMultilinePaste.toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x11e008c",
+                       "focusedId":  "settings.row.ctrlVToShell.toggle",
+                       "focusedName":  "Ctrl+V goes to the shell",
+                       "elements":  {
+                                        "settings.row.copyOnSelect.toggle":  {
+                                                                                 "name":  "Copy on select",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.ctrlVToShell.toggle":  {
+                                                                                 "name":  "Ctrl+V goes to the shell",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.confirmMultilinePaste.toggle":  {
+                                                                                          "name":  "Ask before pasting several lines",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.row.ctrlVToShell.toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x11e008c",
+                       "focusedId":  "settings.row.copyOnSelect.toggle",
+                       "focusedName":  "Copy on select",
+                       "elements":  {
+                                        "settings.row.copyOnSelect.toggle":  {
+                                                                                 "name":  "Copy on select",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.ctrlVToShell.toggle":  {
+                                                                                 "name":  "Ctrl+V goes to the shell",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.confirmMultilinePaste.toggle":  {
+                                                                                          "name":  "Ask before pasting several lines",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.row.copyOnSelect.toggle"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x11e008c",
+    "title":  "YAAC · WPF demo"
+}

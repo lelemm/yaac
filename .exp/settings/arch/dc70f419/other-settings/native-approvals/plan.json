@@ -1,0 +1,12 @@
+{
+  "focusId": "settings.row.approvalMain.choice",
+  "watchIds": ["menu.item.settings.approvalMain.null", "settings.row.approvalMain.choice", "settings.row.approvalFallback.choice"],
+  "steps": [
+    {"key":"Enter","present":["menu.item.settings.approvalMain.null"]},
+    {"key":"Down","present":["menu.item.settings.approvalMain.null"]},
+    {"key":"Home","focused":"menu.item.settings.approvalMain.null"},
+    {"key":"Escape","focused":"settings.row.approvalMain.choice","absent":["menu.item.settings.approvalMain.null"]},
+    {"key":"Tab","focused":"settings.row.approvalFallback.choice"},
+    {"key":"Shift+Tab","focused":"settings.row.approvalMain.choice"}
+  ]
+}

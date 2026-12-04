@@ -1,0 +1,10 @@
+{
+  "focusId": "settings.row.copyOnSelect.toggle",
+  "watchIds": ["settings.row.copyOnSelect.toggle", "settings.row.ctrlVToShell.toggle", "settings.row.confirmMultilinePaste.toggle"],
+  "steps": [
+    {"key":"Tab","focused":"settings.row.ctrlVToShell.toggle"},
+    {"key":"Tab","focused":"settings.row.confirmMultilinePaste.toggle"},
+    {"key":"Shift+Tab","focused":"settings.row.ctrlVToShell.toggle"},
+    {"key":"Shift+Tab","focused":"settings.row.copyOnSelect.toggle"}
+  ]
+}

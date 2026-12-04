@@ -1,0 +1,10 @@
+{
+  "focusId": "settings.row.notificationSound.choice",
+  "watchIds": ["menu.item.settings.notificationSound.reminder", "menu.item.settings.notificationSound.default"],
+  "steps": [
+    {"key":"Enter","present":["menu.item.settings.notificationSound.reminder","menu.item.settings.notificationSound.default"]},
+    {"key":"End","focused":"menu.item.settings.notificationSound.default"},
+    {"key":"Home","focused":"menu.item.settings.notificationSound.reminder"},
+    {"key":"Escape","focused":"settings.row.notificationSound.choice","absent":["menu.item.settings.notificationSound.default"]}
+  ]
+}

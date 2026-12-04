@@ -1,0 +1,174 @@
+{
+    "pid":  9264,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "settings.row.approvalMain.choice",
+                       "focusedName":  "Main model",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  null,
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "menu.item.settings.approvalMain.null",
+                       "focusedName":  "None",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  {
+                                                                                     "name":  "None",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.item.settings.approvalMain.null"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "menu.item.settings.approvalMain.{\"instance\":\"codex\",\"model\":\"gpt-6.2-sol\"}",
+                       "focusedName":  "Codex · gpt-6.2-sol",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  {
+                                                                                     "name":  "None",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "present":  [
+                                                        "menu.item.settings.approvalMain.null"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "menu.item.settings.approvalMain.null",
+                       "focusedName":  "None",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  {
+                                                                                     "name":  "None",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "menu.item.settings.approvalMain.null"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "settings.row.approvalMain.choice",
+                       "focusedName":  "Main model",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  null,
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.approvalMain.choice",
+                                        "absent":  [
+                                                       "menu.item.settings.approvalMain.null"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "settings.row.approvalFallback.choice",
+                       "focusedName":  "Fallback model",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  null,
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.row.approvalFallback.choice"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x3502e8",
+                       "focusedId":  "settings.row.approvalMain.choice",
+                       "focusedName":  "Main model",
+                       "elements":  {
+                                        "menu.item.settings.approvalMain.null":  null,
+                                        "settings.row.approvalMain.choice":  {
+                                                                                 "name":  "Main model",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "settings.row.approvalFallback.choice":  {
+                                                                                     "name":  "Fallback model",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.row.approvalMain.choice"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x3502e8",
+    "title":  "YAAC · WPF demo"
+}

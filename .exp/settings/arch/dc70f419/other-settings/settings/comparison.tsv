@@ -1,0 +1,67 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-android dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-android-settings-android-dark.png | .exp/settings/arch/dc70f419/other-settings/settings/settings-android-dark.png
+19 comparable anchors, 0 residual rows
+whole	1.24% changed pixels	RGB mean abs. difference (0.76, 0.77, 0.78)
+region pixels	settings	1.24% changed pixels	RGB mean abs. difference (0.76, 0.77, 0.78)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-approvals@menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-approvals@menu-settings-approvals-dark.png | .exp/settings/arch/dc70f419/other-settings/settings/settings-approvals@menu-dark.png
+30 comparable anchors, 0 residual rows
+whole	2.49% changed pixels	RGB mean abs. difference (1.31, 1.31, 1.32)
+region pixels	settings	2.49% changed pixels	RGB mean abs. difference (1.31, 1.31, 1.32)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-hubs@add dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@add-settings-hubs-dark.png | .exp/settings/arch/dc70f419/other-settings/settings/settings-hubs@add-dark.png
+39 comparable anchors, 14 residual rows
+settings.flow.addHub	visual	[244.0, 330.0, 800.0, 274.0]	[244, 330, 800, 171]	[0.0, 0.0, 0.0, -103.0]
+settings.flow.addHub.action.cancel	visual	[345.0, 556.0, 66.0, 32.0]	[339, 447, 66, 32]	[-6.0, -109.0, 0.0, 0.0]
+settings.flow.addHub.action.cancel	hit	[345.0, 556.0, 66.0, 32.0]	[339, 447, 66, 32]	[-6.0, -109.0, 0.0, 0.0]
+settings.flow.addHub.action.cancel	text	[357.0, 563.5, 41.69, 17.0]	[351, 455.1, 41.67666666666668, 16.80000000000001]	[-6.0, -108.4, -0.01, -0.2]
+settings.flow.addHub.action.save	WPF only
+settings.flow.addHub.action.submit	egui only
+settings.flow.addHub.field.address	visual	[260.0, 404.0, 768.0, 32.0]	[260, 413, 180, 29]	[0.0, 9.0, -588.0, -3.0]
+settings.flow.addHub.field.address	hit	[260.0, 404.0, 768.0, 32.0]	[260, 413, 180, 29]	[0.0, 9.0, -588.0, -3.0]
+settings.flow.addHub.field.label	visual	[260.0, 470.0, 768.0, 32.0]	[450, 413, 180, 29]	[190.0, -57.0, -588.0, -3.0]
+settings.flow.addHub.field.label	hit	[260.0, 470.0, 768.0, 32.0]	[450, 413, 180, 29]	[190.0, -57.0, -588.0, -3.0]
+settings.section.savedHubs	visual	[244.0, 116.0, 708.0, 32.0]	[244, 116, 800, 32]	[0.0, 0.0, 92.0, 0.0]
+settings.section.savedHubs.action.add	visual	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	hit	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	text	[980.0, 123.5, 63.28, 17.0]	[968, 124.1, 63, 16.80000000000001]	[-12.0, 0.6, -0.28, -0.2]
+whole	15.28% changed pixels	RGB mean abs. difference (2.59, 2.75, 2.91)
+region pixels	settings	15.28% changed pixels	RGB mean abs. difference (2.59, 2.75, 2.91)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-android light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-android-settings-android-light.png | .exp/settings/arch/dc70f419/other-settings/settings/settings-android-light.png
+19 comparable anchors, 0 residual rows
+whole	1.25% changed pixels	RGB mean abs. difference (0.8, 0.78, 0.75)
+region pixels	settings	1.25% changed pixels	RGB mean abs. difference (0.8, 0.78, 0.75)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-approvals@menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-approvals@menu-settings-approvals-light.png | .exp/settings/arch/dc70f419/other-settings/settings/settings-approvals@menu-light.png
+30 comparable anchors, 0 residual rows
+whole	2.58% changed pixels	RGB mean abs. difference (1.35, 1.33, 1.28)
+region pixels	settings	2.58% changed pixels	RGB mean abs. difference (1.35, 1.33, 1.28)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-hubs@add light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@add-settings-hubs-light.png | .exp/settings/arch/dc70f419/other-settings/settings/settings-hubs@add-light.png
+39 comparable anchors, 14 residual rows
+settings.flow.addHub	visual	[244.0, 330.0, 800.0, 274.0]	[244, 330, 800, 171]	[0.0, 0.0, 0.0, -103.0]
+settings.flow.addHub.action.cancel	visual	[345.0, 556.0, 66.0, 32.0]	[339, 447, 66, 32]	[-6.0, -109.0, 0.0, 0.0]
+settings.flow.addHub.action.cancel	hit	[345.0, 556.0, 66.0, 32.0]	[339, 447, 66, 32]	[-6.0, -109.0, 0.0, 0.0]
+settings.flow.addHub.action.cancel	text	[357.0, 563.5, 41.69, 17.0]	[351, 455.1, 41.67666666666668, 16.80000000000001]	[-6.0, -108.4, -0.01, -0.2]
+settings.flow.addHub.action.save	WPF only
+settings.flow.addHub.action.submit	egui only
+settings.flow.addHub.field.address	visual	[260.0, 404.0, 768.0, 32.0]	[260, 413, 180, 29]	[0.0, 9.0, -588.0, -3.0]
+settings.flow.addHub.field.address	hit	[260.0, 404.0, 768.0, 32.0]	[260, 413, 180, 29]	[0.0, 9.0, -588.0, -3.0]
+settings.flow.addHub.field.label	visual	[260.0, 470.0, 768.0, 32.0]	[450, 413, 180, 29]	[190.0, -57.0, -588.0, -3.0]
+settings.flow.addHub.field.label	hit	[260.0, 470.0, 768.0, 32.0]	[450, 413, 180, 29]	[190.0, -57.0, -588.0, -3.0]
+settings.section.savedHubs	visual	[244.0, 116.0, 708.0, 32.0]	[244, 116, 800, 32]	[0.0, 0.0, 92.0, 0.0]
+settings.section.savedHubs.action.add	visual	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	hit	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	text	[980.0, 123.5, 63.28, 17.0]	[968, 124.1, 63, 16.80000000000001]	[-12.0, 0.6, -0.28, -0.2]
+whole	15.30% changed pixels	RGB mean abs. difference (3.17, 2.99, 2.65)
+region pixels	settings	15.30% changed pixels	RGB mean abs. difference (3.17, 2.99, 2.65)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
