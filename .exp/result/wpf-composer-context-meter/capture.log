@@ -1,0 +1,77 @@
+Job 5bb8aee35dd842ae8b023e4c85dc865b
+{
+  "job": "5bb8aee35dd842ae8b023e4c85dc865b",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-meter-zero",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 110652,
+      "rendererToControllerBytes": 344,
+      "seconds": 13.374
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-meter-mid",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 110653,
+      "rendererToControllerBytes": 344,
+      "seconds": 3.364
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-meter-full",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 110654,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.813
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-meter-zero",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 110653,
+      "rendererToControllerBytes": 344,
+      "seconds": 7.61
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-meter-mid",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 110654,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.98
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-meter-full",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 110655,
+      "rendererToControllerBytes": 344,
+      "seconds": 3.007
+    }
+  ],
+  "type": "capture",
+  "seconds": 35.934
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-composer-context-meter/target/proof/wpf
+Host elapsed: 43.783 s

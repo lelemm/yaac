@@ -1,0 +1,13 @@
+Renderer	Theme	Context percent	Bar rectangle	Center RGB runs
+egui	dark	0	(668.34, 872.0, 64, 4)	#303540:60
+WPF	dark	0	[649, 869, 64, 4]	#303540:60
+egui	dark	38	(668.34, 872.0, 64, 4)	#303540:37 #9AA2AF:22 #828996:1
+WPF	dark	38	[649, 869, 64, 4]	#303540:38 #9AA2AF:21 #8E96A3:1
+egui	dark	100	(668.34, 872.0, 64, 4)	#9AA2AF:60
+WPF	dark	100	[649, 869, 64, 4]	#9AA2AF:60
+egui	light	0	(668.34, 872.0, 64, 4)	#DDE1E7:60
+WPF	light	0	[649, 869, 64, 4]	#DDE1E7:60
+egui	light	38	(668.34, 872.0, 64, 4)	#DDE1E7:37 #5B6472:22 #79818D:1
+WPF	light	38	[649, 869, 64, 4]	#DDE1E7:38 #5B6472:21 #69727F:1
+egui	light	100	(668.34, 872.0, 64, 4)	#5B6472:60
+WPF	light	100	[649, 869, 64, 4]	#5B6472:60
