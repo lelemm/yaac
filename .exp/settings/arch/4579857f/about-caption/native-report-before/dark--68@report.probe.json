@@ -1,0 +1,55 @@
+{
+    "pid":  5988,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xa20222",
+                       "focusedId":  "settings.flow.troubleshoot.action.copy",
+                       "focusedName":  "Copy report",
+                       "elements":  {
+                                        "settings.flow.troubleshoot.action.copy":  {
+                                                                                       "name":  "Copy report",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.troubleshoot.field.report":  {
+                                                                                        "name":  "Report",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Hide",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0xa20222",
+                       "focusedId":  "MinimizeButton",
+                       "focusedName":  "Minimize",
+                       "elements":  {
+                                        "settings.flow.troubleshoot.action.copy":  {
+                                                                                       "name":  "Copy report",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.troubleshoot.field.report":  {
+                                                                                        "name":  "Report",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Hide",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.troubleshoot.field.report"
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0xa20222",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Tab."
+}

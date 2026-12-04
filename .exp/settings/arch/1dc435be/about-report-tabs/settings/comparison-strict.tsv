@@ -1,0 +1,16 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+68@report dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-dark.png | .exp/settings/arch/1dc435be/about-report-tabs/settings/68@report-dark.png
+33 comparable anchors, 4 residual rows
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+
+68@report light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-light.png | .exp/settings/arch/1dc435be/about-report-tabs/settings/68@report-light.png
+33 comparable anchors, 4 residual rows
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]

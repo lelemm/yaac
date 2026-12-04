@@ -1,0 +1,105 @@
+{
+    "pid":  10044,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x14401e0",
+                       "focusedId":  "settings.flow.troubleshoot.action.copy",
+                       "focusedName":  "Copy report",
+                       "elements":  {
+                                        "settings.flow.troubleshoot.action.copy":  {
+                                                                                       "name":  "Copy report",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.troubleshoot.field.report":  {
+                                                                                        "name":  "Report",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Hide",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x14401e0",
+                       "focusedId":  "settings.flow.troubleshoot.field.report",
+                       "focusedName":  "Report",
+                       "elements":  {
+                                        "settings.flow.troubleshoot.action.copy":  {
+                                                                                       "name":  "Copy report",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.troubleshoot.field.report":  {
+                                                                                        "name":  "Report",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Hide",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.troubleshoot.field.report"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x14401e0",
+                       "focusedId":  "settings.flow.troubleshoot.action.copy",
+                       "focusedName":  "Copy report",
+                       "elements":  {
+                                        "settings.flow.troubleshoot.action.copy":  {
+                                                                                       "name":  "Copy report",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "settings.flow.troubleshoot.field.report":  {
+                                                                                        "name":  "Report",
+                                                                                        "itemStatus":  ""
+                                                                                    },
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Hide",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.troubleshoot.action.copy"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x14401e0",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "settings.flow.troubleshoot.action.copy":  null,
+                                        "settings.flow.troubleshoot.field.report":  null,
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Show",
+                                                                                          "itemStatus":  ""
+                                                                                      }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "settings.title",
+                                                        "settings.section.troubleshoot.action.show"
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.troubleshoot.action.copy",
+                                                       "settings.flow.troubleshoot.field.report"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x14401e0",
+    "title":  "YAAC · WPF demo"
+}

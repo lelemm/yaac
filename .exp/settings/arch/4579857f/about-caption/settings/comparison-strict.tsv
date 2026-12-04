@@ -1,0 +1,104 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+68 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68-settings-about-dark.png | .exp/settings/arch/4579857f/about-caption/settings/68-dark.png
+42 comparable anchors, 21 residual rows
+settings.row.applicationBuild	visual	[244.0, 184.0, 47.59, 20.0]	[244, 184, 48, 20]	[0.0, 0.0, 0.41, 0.0]
+settings.row.applicationBuild.value	visual	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.applicationBuild.value	text	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.applicationVersion	visual	[244.0, 148.0, 47.59, 20.0]	[244, 148, 48, 20]	[0.0, 0.0, 0.41, 0.0]
+settings.row.component.0	visual	[244.0, 340.0, 131.22, 20.0]	[244, 340, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.0.value	visual	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1	visual	[244.0, 387.0, 131.22, 20.0]	[244, 387, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.1.value	visual	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.2	visual	[244.0, 434.0, 131.22, 20.0]	[244, 434, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.3	visual	[244.0, 481.0, 131.22, 20.0]	[244, 481, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 528.0, 131.22, 20.0]	[244, 528, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 575.0, 131.22, 20.0]	[244, 575, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 622.0, 131.22, 20.0]	[244, 622, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.projectReleases	visual	[244.0, 212.0, 655.0, 32.0]	[244, 212, 656, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.row.projectReleases.action.activate	visual	[915.0, 212.0, 129.0, 32.0]	[916, 212, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectReleases.action.activate	hit	[915.0, 212.0, 129.0, 32.0]	[916, 212, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectSource	visual	[244.0, 244.0, 655.0, 32.0]	[244, 244, 656, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.row.projectSource.action.activate	visual	[915.0, 244.0, 129.0, 32.0]	[916, 244, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectSource.action.activate	hit	[915.0, 244.0, 129.0, 32.0]	[916, 244, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+
+68@diagnosis-error dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@diagnosis-error-settings-about-dark.png | .exp/settings/arch/4579857f/about-caption/settings/68@diagnosis-error-dark.png
+40 comparable anchors, 14 residual rows
+settings.row.component.0	visual	[244.0, 111.0, 131.22, 20.0]	[244, 111, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.0.value	visual	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1	visual	[244.0, 158.0, 131.22, 20.0]	[244, 158, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.1.value	visual	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.2	visual	[244.0, 205.0, 131.22, 20.0]	[244, 205, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.3	visual	[244.0, 252.0, 131.22, 20.0]	[244, 252, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 299.0, 131.22, 20.0]	[244, 299, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 346.0, 131.22, 20.0]	[244, 346, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 393.0, 131.22, 20.0]	[244, 393, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.projectSource	visual	[244.0, 40.0, 655.0, 7.0]	[244, 40, 656, 7]	[0.0, 0.0, 1.0, 0.0]
+settings.row.projectSource.action.activate	visual	[915.0, 40.0, 129.0, 7.0]	[916, 40, 128, 7]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectSource.action.activate	hit	[915.0, 40.0, 129.0, 7.0]	[916, 40, 128, 7]	[1.0, 0.0, -1.0, 0.0]
+
+68@report dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-dark.png | .exp/settings/arch/4579857f/about-caption/settings/68@report-dark.png
+33 comparable anchors, 7 residual rows
+settings.flow.troubleshoot.action.copy	visual	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	hit	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.section.developerHandoff	visual	[260.0, 544.0, 664.0, 32.0]	[260, 544, 665, 32]	[0.0, 0.0, 1.0, 0.0]
+
+68 light: .exp/settings/egui/wpf-parity/f60551cd/settings/68-settings-about-light.png | .exp/settings/arch/4579857f/about-caption/settings/68-light.png
+42 comparable anchors, 21 residual rows
+settings.row.applicationBuild	visual	[244.0, 184.0, 47.59, 20.0]	[244, 184, 48, 20]	[0.0, 0.0, 0.41, 0.0]
+settings.row.applicationBuild.value	visual	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.applicationBuild.value	text	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.applicationVersion	visual	[244.0, 148.0, 47.59, 20.0]	[244, 148, 48, 20]	[0.0, 0.0, 0.41, 0.0]
+settings.row.component.0	visual	[244.0, 340.0, 131.22, 20.0]	[244, 340, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.0.value	visual	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1	visual	[244.0, 387.0, 131.22, 20.0]	[244, 387, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.1.value	visual	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.2	visual	[244.0, 434.0, 131.22, 20.0]	[244, 434, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.3	visual	[244.0, 481.0, 131.22, 20.0]	[244, 481, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 528.0, 131.22, 20.0]	[244, 528, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 575.0, 131.22, 20.0]	[244, 575, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 622.0, 131.22, 20.0]	[244, 622, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.projectReleases	visual	[244.0, 212.0, 655.0, 32.0]	[244, 212, 656, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.row.projectReleases.action.activate	visual	[915.0, 212.0, 129.0, 32.0]	[916, 212, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectReleases.action.activate	hit	[915.0, 212.0, 129.0, 32.0]	[916, 212, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectSource	visual	[244.0, 244.0, 655.0, 32.0]	[244, 244, 656, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.row.projectSource.action.activate	visual	[915.0, 244.0, 129.0, 32.0]	[916, 244, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectSource.action.activate	hit	[915.0, 244.0, 129.0, 32.0]	[916, 244, 128, 32]	[1.0, 0.0, -1.0, 0.0]
+
+68@diagnosis-error light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@diagnosis-error-settings-about-light.png | .exp/settings/arch/4579857f/about-caption/settings/68@diagnosis-error-light.png
+40 comparable anchors, 14 residual rows
+settings.row.component.0	visual	[244.0, 111.0, 131.22, 20.0]	[244, 111, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.0.value	visual	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1	visual	[244.0, 158.0, 131.22, 20.0]	[244, 158, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.1.value	visual	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.2	visual	[244.0, 205.0, 131.22, 20.0]	[244, 205, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.3	visual	[244.0, 252.0, 131.22, 20.0]	[244, 252, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 299.0, 131.22, 20.0]	[244, 299, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 346.0, 131.22, 20.0]	[244, 346, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 393.0, 131.22, 20.0]	[244, 393, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.projectSource	visual	[244.0, 40.0, 655.0, 7.0]	[244, 40, 656, 7]	[0.0, 0.0, 1.0, 0.0]
+settings.row.projectSource.action.activate	visual	[915.0, 40.0, 129.0, 7.0]	[916, 40, 128, 7]	[1.0, 0.0, -1.0, 0.0]
+settings.row.projectSource.action.activate	hit	[915.0, 40.0, 129.0, 7.0]	[916, 40, 128, 7]	[1.0, 0.0, -1.0, 0.0]
+
+68@report light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-light.png | .exp/settings/arch/4579857f/about-caption/settings/68@report-light.png
+33 comparable anchors, 7 residual rows
+settings.flow.troubleshoot.action.copy	visual	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	hit	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.section.developerHandoff	visual	[260.0, 544.0, 664.0, 32.0]	[260, 544, 665, 32]	[0.0, 0.0, 1.0, 0.0]

@@ -1,0 +1,59 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+68 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68-settings-about-dark.png | .exp/settings/arch/4579857f/about-caption/settings/68-dark.png
+42 comparable anchors, 6 residual rows
+settings.row.applicationBuild.value	visual	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.applicationBuild.value	text	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.component.0.value	visual	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+whole	2.44% changed pixels	RGB mean abs. difference (1.56, 1.58, 1.61)
+region pixels	settings	2.44% changed pixels	RGB mean abs. difference (1.56, 1.58, 1.61)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+68@diagnosis-error dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@diagnosis-error-settings-about-dark.png | .exp/settings/arch/4579857f/about-caption/settings/68@diagnosis-error-dark.png
+40 comparable anchors, 4 residual rows
+settings.row.component.0.value	visual	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+whole	2.93% changed pixels	RGB mean abs. difference (1.61, 1.62, 1.65)
+region pixels	settings	2.93% changed pixels	RGB mean abs. difference (1.61, 1.62, 1.65)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+68@report dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-dark.png | .exp/settings/arch/4579857f/about-caption/settings/68@report-dark.png
+33 comparable anchors, 0 residual rows
+whole	3.14% changed pixels	RGB mean abs. difference (2.16, 2.17, 2.19)
+region pixels	settings	3.14% changed pixels	RGB mean abs. difference (2.16, 2.17, 2.19)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+68 light: .exp/settings/egui/wpf-parity/f60551cd/settings/68-settings-about-light.png | .exp/settings/arch/4579857f/about-caption/settings/68-light.png
+42 comparable anchors, 6 residual rows
+settings.row.applicationBuild.value	visual	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.applicationBuild.value	text	[313.59, 184.0, 190.44, 17.0]	[314, 184, 54.26666666666665, 16.80000000000001]	[0.41, 0.0, -136.17, -0.2]
+settings.row.component.0.value	visual	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 340.0, 190.44, 17.0]	[397, 340, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 387.0, 190.44, 17.0]	[397, 387, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+whole	2.45% changed pixels	RGB mean abs. difference (1.59, 1.55, 1.48)
+region pixels	settings	2.45% changed pixels	RGB mean abs. difference (1.59, 1.55, 1.48)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+68@diagnosis-error light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@diagnosis-error-settings-about-light.png | .exp/settings/arch/4579857f/about-caption/settings/68@diagnosis-error-light.png
+40 comparable anchors, 4 residual rows
+settings.row.component.0.value	visual	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 111.0, 190.44, 17.0]	[397, 111, 54.26666666666665, 16.799999999999997]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 158.0, 190.44, 17.0]	[397, 158, 54.26666666666665, 16.80000000000001]	[-0.22, 0.0, -136.17, -0.2]
+whole	2.95% changed pixels	RGB mean abs. difference (1.63, 1.59, 1.52)
+region pixels	settings	2.95% changed pixels	RGB mean abs. difference (1.63, 1.59, 1.52)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+68@report light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-light.png | .exp/settings/arch/4579857f/about-caption/settings/68@report-light.png
+33 comparable anchors, 0 residual rows
+whole	3.15% changed pixels	RGB mean abs. difference (2.19, 2.14, 2.06)
+region pixels	settings	3.15% changed pixels	RGB mean abs. difference (2.19, 2.14, 2.06)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

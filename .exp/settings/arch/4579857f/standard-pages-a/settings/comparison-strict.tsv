@@ -1,0 +1,78 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-appearance dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance-settings-appearance-dark.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-appearance-dark.png
+38 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+settings-approvals dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-approvals-settings-approvals-dark.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-approvals-dark.png
+20 comparable anchors, 4 residual rows
+settings.row.approvalFallback.choice	visual	[1002.09, 180.0, 49.91, 32.0]	[1002, 180, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+settings.row.approvalFallback.choice	hit	[1002.09, 180.0, 49.91, 32.0]	[1002, 180, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+settings.row.approvalMain.choice	visual	[1002.09, 148.0, 49.91, 32.0]	[1002, 148, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+settings.row.approvalMain.choice	hit	[1002.09, 148.0, 49.91, 32.0]	[1002, 148, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+
+settings-hubs dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs-settings-hubs-dark.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-hubs-dark.png
+34 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 266.0, 285.59, 48.0]	[276, 266, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 292.0, 285.59, 16.0]	[276, 292, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 280.0, 88.41, 20.0]	[578, 280, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+settings-appearance light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance-settings-appearance-light.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-appearance-light.png
+38 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+settings-approvals light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-approvals-settings-approvals-light.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-approvals-light.png
+20 comparable anchors, 4 residual rows
+settings.row.approvalFallback.choice	visual	[1002.09, 180.0, 49.91, 32.0]	[1002, 180, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+settings.row.approvalFallback.choice	hit	[1002.09, 180.0, 49.91, 32.0]	[1002, 180, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+settings.row.approvalMain.choice	visual	[1002.09, 148.0, 49.91, 32.0]	[1002, 148, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+settings.row.approvalMain.choice	hit	[1002.09, 148.0, 49.91, 32.0]	[1002, 148, 50, 32]	[-0.09, 0.0, 0.09, 0.0]
+
+settings-hubs light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs-settings-hubs-light.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-hubs-light.png
+34 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 266.0, 285.59, 48.0]	[276, 266, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 292.0, 285.59, 16.0]	[276, 292, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 280.0, 88.41, 20.0]	[578, 280, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]

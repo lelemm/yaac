@@ -1,0 +1,9 @@
+{
+  "focusId": "settings.flow.troubleshoot.action.copy",
+  "watchIds": ["settings.flow.troubleshoot.action.copy", "settings.flow.troubleshoot.field.report", "settings.section.troubleshoot.action.show"],
+  "steps": [
+    {"key":"Tab","focused":"settings.flow.troubleshoot.field.report"},
+    {"key":"Shift+Tab","focused":"settings.flow.troubleshoot.action.copy"},
+    {"key":"Escape","present":["settings.title","settings.section.troubleshoot.action.show"],"absent":["settings.flow.troubleshoot.action.copy","settings.flow.troubleshoot.field.report"]}
+  ]
+}

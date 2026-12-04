@@ -1,0 +1,39 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-appearance dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance-settings-appearance-dark.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-appearance-dark.png
+38 comparable anchors, 0 residual rows
+whole	1.81% changed pixels	RGB mean abs. difference (1.18, 1.19, 1.2)
+region pixels	settings	1.81% changed pixels	RGB mean abs. difference (1.18, 1.19, 1.2)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-approvals dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-approvals-settings-approvals-dark.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-approvals-dark.png
+20 comparable anchors, 0 residual rows
+whole	1.05% changed pixels	RGB mean abs. difference (0.69, 0.7, 0.7)
+region pixels	settings	1.05% changed pixels	RGB mean abs. difference (0.69, 0.7, 0.7)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-hubs dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs-settings-hubs-dark.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-hubs-dark.png
+34 comparable anchors, 0 residual rows
+whole	1.83% changed pixels	RGB mean abs. difference (0.92, 0.94, 0.96)
+region pixels	settings	1.83% changed pixels	RGB mean abs. difference (0.92, 0.94, 0.96)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-appearance light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance-settings-appearance-light.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-appearance-light.png
+38 comparable anchors, 0 residual rows
+whole	1.82% changed pixels	RGB mean abs. difference (1.23, 1.2, 1.16)
+region pixels	settings	1.82% changed pixels	RGB mean abs. difference (1.23, 1.2, 1.16)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-approvals light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-approvals-settings-approvals-light.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-approvals-light.png
+20 comparable anchors, 0 residual rows
+whole	1.07% changed pixels	RGB mean abs. difference (0.72, 0.71, 0.68)
+region pixels	settings	1.07% changed pixels	RGB mean abs. difference (0.72, 0.71, 0.68)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-hubs light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs-settings-hubs-light.png | .exp/settings/arch/4579857f/standard-pages-a/settings/settings-hubs-light.png
+34 comparable anchors, 0 residual rows
+whole	1.85% changed pixels	RGB mean abs. difference (0.98, 0.95, 0.9)
+region pixels	settings	1.85% changed pixels	RGB mean abs. difference (0.98, 0.95, 0.9)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

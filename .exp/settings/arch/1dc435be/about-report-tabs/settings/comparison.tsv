@@ -1,0 +1,15 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+68@report dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-dark.png | .exp/settings/arch/1dc435be/about-report-tabs/settings/68@report-dark.png
+33 comparable anchors, 0 residual rows
+whole	3.13% changed pixels	RGB mean abs. difference (2.12, 2.14, 2.16)
+region pixels	settings	3.13% changed pixels	RGB mean abs. difference (2.12, 2.14, 2.16)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+68@report light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-light.png | .exp/settings/arch/1dc435be/about-report-tabs/settings/68@report-light.png
+33 comparable anchors, 0 residual rows
+whole	3.15% changed pixels	RGB mean abs. difference (2.15, 2.1, 2.03)
+region pixels	settings	3.15% changed pixels	RGB mean abs. difference (2.15, 2.1, 2.03)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

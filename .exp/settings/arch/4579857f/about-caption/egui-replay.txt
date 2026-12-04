@@ -1,0 +1,16 @@
+68-settings-about-dark.png: pixels and anchors agree outside the live build values
+68-settings-about-light.png: pixels and anchors agree outside the live build values
+68@diagnosis-error-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@diagnosis-error-settings-about-light.png: pixels and anchors agree outside the live build values
+68@min-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@min-settings-about-light.png: pixels and anchors agree outside the live build values
+68@offer-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@offer-settings-about-light.png: pixels and anchors agree outside the live build values
+68@pc-update-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@pc-update-settings-about-light.png: pixels and anchors agree outside the live build values
+68@ready-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@ready-settings-about-light.png: pixels and anchors agree outside the live build values
+68@report-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@report-settings-about-light.png: pixels and anchors agree outside the live build values
+68@retry-settings-about-dark.png: pixels and anchors agree outside the live build values
+68@retry-settings-about-light.png: pixels and anchors agree outside the live build values
