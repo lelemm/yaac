@@ -1,0 +1,55 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+term-panel-maximised dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-maximised.png | .exp/settings/arch/a81a14fa/terminal-cursor/pane/term-panel-maximised-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	6.26% changed pixels	RGB mean abs. difference (4.17, 4.4, 4.44)
+region pixels	chat	5.41% changed pixels	RGB mean abs. difference (3.25, 3.57, 3.6)
+region pixels	chat-surface	5.41% changed pixels	RGB mean abs. difference (3.25, 3.57, 3.6)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	9.34% changed pixels	RGB mean abs. difference (11.18, 11.21, 11.2)
+
+term-panel-open dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-open.png | .exp/settings/arch/a81a14fa/terminal-cursor/pane/term-panel-open-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.54% changed pixels	RGB mean abs. difference (8.43, 8.29, 8.15)
+region pixels	chat	21.84% changed pixels	RGB mean abs. difference (8.78, 8.68, 8.5)
+region pixels	chat-surface	21.84% changed pixels	RGB mean abs. difference (8.78, 8.68, 8.5)
+region pixels	composer	15.65% changed pixels	RGB mean abs. difference (6.15, 6.3, 6.48)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	5.44% changed pixels	RGB mean abs. difference (1.83, 1.85, 1.9)
+
+term-panel-maximised light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-maximised.png | .exp/settings/arch/a81a14fa/terminal-cursor/pane/term-panel-maximised-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	6.40% changed pixels	RGB mean abs. difference (4.92, 4.62, 4.46)
+region pixels	chat	5.56% changed pixels	RGB mean abs. difference (4.08, 3.7, 3.58)
+region pixels	chat-surface	5.56% changed pixels	RGB mean abs. difference (4.08, 3.7, 3.58)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.41)
+region pixels	titlebar	9.30% changed pixels	RGB mean abs. difference (11.98, 11.79, 11.43)
+
+term-panel-open light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-open.png | .exp/settings/arch/a81a14fa/terminal-cursor/pane/term-panel-open-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.16% changed pixels	RGB mean abs. difference (8.23, 8.25, 8.14)
+region pixels	chat	22.53% changed pixels	RGB mean abs. difference (8.59, 8.57, 8.47)
+region pixels	chat-surface	22.53% changed pixels	RGB mean abs. difference (8.59, 8.57, 8.47)
+region pixels	composer	18.61% changed pixels	RGB mean abs. difference (6.51, 6.3, 5.92)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.39% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.84)

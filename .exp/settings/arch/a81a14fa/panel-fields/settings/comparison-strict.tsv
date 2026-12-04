@@ -1,0 +1,110 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+17@add dark: .exp/settings/egui/wpf-parity/f60551cd/settings/17@add-settings-providers-dark.png | .exp/settings/arch/a81a14fa/panel-fields/settings/17@add-dark.png
+45 comparable anchors, 7 residual rows
+settings.row.provider.devbox.codex	visual	[244.0, 658.0, 439.06, 48.0]	[244, 658, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 684.0, 439.06, 16.0]	[244, 684, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 672.0, 82.94, 20.0]	[699, 672, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerKind.choice	visual	[980.25, 356.0, 55.75, 32.0]	[980, 356, 56, 32]	[-0.25, 0.0, 0.25, 0.0]
+settings.row.providerKind.choice	hit	[980.25, 356.0, 55.75, 32.0]	[980, 356, 56, 32]	[-0.25, 0.0, 0.25, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+68@report dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-dark.png | .exp/settings/arch/a81a14fa/panel-fields/settings/68@report-dark.png
+32 comparable anchors, 30 residual rows
+settings.flow.troubleshoot	visual	[244.0, 278.0, 800.0, 498.0]	[244, 275, 800, 501]	[0.0, -3.0, 0.0, 3.0]
+settings.flow.troubleshoot.action.copy	visual	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	hit	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.flow.troubleshoot.field.symptom	visual	[260.0, 378.0, 768.0, 104.0]	[260, 376, 768, 104]	[0.0, -2.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.symptom	hit	[260.0, 378.0, 768.0, 104.0]	[260, 376, 768, 104]	[0.0, -2.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	visual	[260.0, 294.0, 768.0, 24.0]	[260, 291, 768, 24]	[0.0, -3.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	text	[260.0, 296.5, 162.38, 19.0]	[260, 293.4, 162.37666666666667, 19.19999999999999]	[0.0, -3.1, -0.0, 0.2]
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 3]	[0.0, 0.0, -0.22, -3.0]
+settings.row.component.3	text	[244.0, 40.0, 104.63, 4.5]	[244, 40, 104.63666666666666, 1.4000000000000057]	[0.0, 0.0, 0.01, -3.1]
+settings.row.component.3.value	egui only
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 70, 131, 20]	[0.0, -3.0, -0.22, 0.0]
+settings.row.component.4	text	[244.0, 74.5, 110.16, 17.0]	[244, 71.6, 110.16666666666669, 16.799999999999997]	[0.0, -2.9, 0.01, -0.2]
+settings.row.component.4.value	visual	[397.22, 73.0, 13.94, 17.0]	[397, 70, 13.943333333333328, 16.799999999999997]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.4.value	text	[397.22, 73.0, 13.94, 17.0]	[397, 70, 13.943333333333328, 16.799999999999997]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 117, 131, 20]	[0.0, -3.0, -0.22, 0.0]
+settings.row.component.5	text	[244.0, 121.5, 104.72, 17.0]	[244, 118.6, 104.71000000000004, 16.80000000000001]	[0.0, -2.9, -0.01, -0.2]
+settings.row.component.5.value	visual	[397.22, 120.0, 13.94, 17.0]	[397, 117, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.5.value	text	[397.22, 120.0, 13.94, 17.0]	[397, 117, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 164, 131, 20]	[0.0, -3.0, -0.22, 0.0]
+settings.row.component.6	text	[244.0, 168.5, 131.0, 17.0]	[244, 165.6, 131, 16.80000000000001]	[0.0, -2.9, 0.0, -0.2]
+settings.row.component.6.value	visual	[397.22, 167.0, 13.94, 17.0]	[397, 164, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.6.value	text	[397.22, 167.0, 13.94, 17.0]	[397, 164, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.diagnose	text	[260.0, 503.5, 112.5, 17.0]	[260, 503.6, 118.27333333333331, 16.799999999999955]	[0.0, 0.1, 5.77, -0.2]
+settings.scroll	visual	[1272.0, 324.61, 4.0, 475.39]	[1272, 325.7799671592775, 4, 474.2200328407225]	[0.0, 1.17, 0.0, -1.17]
+settings.section.developerHandoff	visual	[260.0, 544.0, 664.0, 32.0]	[260, 544, 665, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.section.troubleshoot	visual	[244.0, 230.0, 742.0, 32.0]	[244, 227, 742, 32]	[0.0, -3.0, 0.0, 0.0]
+settings.section.troubleshoot	text	[244.0, 236.5, 101.81, 19.0]	[244, 233.4, 101.81333333333333, 19.200000000000017]	[0.0, -3.1, 0.0, 0.2]
+settings.section.troubleshoot.action.show	visual	[1002.0, 230.0, 54.0, 32.0]	[1002, 227, 54, 32]	[0.0, -3.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	hit	[1002.0, 230.0, 54.0, 32.0]	[1002, 227, 54, 32]	[0.0, -3.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	text	[1014.0, 237.5, 29.06, 17.0]	[1014, 235.1, 29, 16.80000000000001]	[0.0, -2.4, -0.06, -0.2]
+
+settings-skills@editor dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-skills@editor-settings-skills-dark.png | .exp/settings/arch/a81a14fa/panel-fields/settings/settings-skills@editor-dark.png
+37 comparable anchors, 8 residual rows
+settings.row.skill.yaac.release-notes	hit	[244.0, 170.0, 595.28, 20.0]	[244, 170, 595, 20]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.release-notes.caption	visual	[244.0, 190.0, 595.28, 16.0]	[244, 190, 595, 16]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.release-notes.status	visual	[855.28, 178.0, 123.72, 20.0]	[855, 178, 124, 20]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.skill.yaac.review-changes	hit	[244.0, 218.0, 595.28, 20.0]	[244, 218, 595, 20]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.review-changes.caption	visual	[244.0, 238.0, 595.28, 16.0]	[244, 238, 595, 16]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.review-changes.status	visual	[855.28, 226.0, 123.72, 20.0]	[855, 226, 124, 20]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.skillActivation.choice	visual	[973.78, 516.0, 62.22, 32.0]	[974, 516, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.skillActivation.choice	hit	[973.78, 516.0, 62.22, 32.0]	[974, 516, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+
+17@add light: .exp/settings/egui/wpf-parity/f60551cd/settings/17@add-settings-providers-light.png | .exp/settings/arch/a81a14fa/panel-fields/settings/17@add-light.png
+45 comparable anchors, 7 residual rows
+settings.row.provider.devbox.codex	visual	[244.0, 658.0, 439.06, 48.0]	[244, 658, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 684.0, 439.06, 16.0]	[244, 684, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 672.0, 82.94, 20.0]	[699, 672, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerKind.choice	visual	[980.25, 356.0, 55.75, 32.0]	[980, 356, 56, 32]	[-0.25, 0.0, 0.25, 0.0]
+settings.row.providerKind.choice	hit	[980.25, 356.0, 55.75, 32.0]	[980, 356, 56, 32]	[-0.25, 0.0, 0.25, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+68@report light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-light.png | .exp/settings/arch/a81a14fa/panel-fields/settings/68@report-light.png
+32 comparable anchors, 30 residual rows
+settings.flow.troubleshoot	visual	[244.0, 278.0, 800.0, 498.0]	[244, 275, 800, 501]	[0.0, -3.0, 0.0, 3.0]
+settings.flow.troubleshoot.action.copy	visual	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	hit	[940.0, 544.0, 100.0, 32.0]	[941, 544, 99, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.flow.troubleshoot.field.symptom	visual	[260.0, 378.0, 768.0, 104.0]	[260, 376, 768, 104]	[0.0, -2.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.symptom	hit	[260.0, 378.0, 768.0, 104.0]	[260, 376, 768, 104]	[0.0, -2.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	visual	[260.0, 294.0, 768.0, 24.0]	[260, 291, 768, 24]	[0.0, -3.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	text	[260.0, 296.5, 162.38, 19.0]	[260, 293.4, 162.37666666666667, 19.19999999999999]	[0.0, -3.1, -0.0, 0.2]
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 3]	[0.0, 0.0, -0.22, -3.0]
+settings.row.component.3	text	[244.0, 40.0, 104.63, 4.5]	[244, 40, 104.63666666666666, 1.4000000000000057]	[0.0, 0.0, 0.01, -3.1]
+settings.row.component.3.value	egui only
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 70, 131, 20]	[0.0, -3.0, -0.22, 0.0]
+settings.row.component.4	text	[244.0, 74.5, 110.16, 17.0]	[244, 71.6, 110.16666666666669, 16.799999999999997]	[0.0, -2.9, 0.01, -0.2]
+settings.row.component.4.value	visual	[397.22, 73.0, 13.94, 17.0]	[397, 70, 13.943333333333328, 16.799999999999997]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.4.value	text	[397.22, 73.0, 13.94, 17.0]	[397, 70, 13.943333333333328, 16.799999999999997]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 117, 131, 20]	[0.0, -3.0, -0.22, 0.0]
+settings.row.component.5	text	[244.0, 121.5, 104.72, 17.0]	[244, 118.6, 104.71000000000004, 16.80000000000001]	[0.0, -2.9, -0.01, -0.2]
+settings.row.component.5.value	visual	[397.22, 120.0, 13.94, 17.0]	[397, 117, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.5.value	text	[397.22, 120.0, 13.94, 17.0]	[397, 117, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 164, 131, 20]	[0.0, -3.0, -0.22, 0.0]
+settings.row.component.6	text	[244.0, 168.5, 131.0, 17.0]	[244, 165.6, 131, 16.80000000000001]	[0.0, -2.9, 0.0, -0.2]
+settings.row.component.6.value	visual	[397.22, 167.0, 13.94, 17.0]	[397, 164, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.component.6.value	text	[397.22, 167.0, 13.94, 17.0]	[397, 164, 13.943333333333328, 16.80000000000001]	[-0.22, -3.0, 0.0, -0.2]
+settings.row.diagnose	text	[260.0, 503.5, 112.5, 17.0]	[260, 503.6, 118.27333333333331, 16.799999999999955]	[0.0, 0.1, 5.77, -0.2]
+settings.scroll	visual	[1272.0, 324.61, 4.0, 475.39]	[1272, 325.7799671592775, 4, 474.2200328407225]	[0.0, 1.17, 0.0, -1.17]
+settings.section.developerHandoff	visual	[260.0, 544.0, 664.0, 32.0]	[260, 544, 665, 32]	[0.0, 0.0, 1.0, 0.0]
+settings.section.troubleshoot	visual	[244.0, 230.0, 742.0, 32.0]	[244, 227, 742, 32]	[0.0, -3.0, 0.0, 0.0]
+settings.section.troubleshoot	text	[244.0, 236.5, 101.81, 19.0]	[244, 233.4, 101.81333333333333, 19.200000000000017]	[0.0, -3.1, 0.0, 0.2]
+settings.section.troubleshoot.action.show	visual	[1002.0, 230.0, 54.0, 32.0]	[1002, 227, 54, 32]	[0.0, -3.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	hit	[1002.0, 230.0, 54.0, 32.0]	[1002, 227, 54, 32]	[0.0, -3.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	text	[1014.0, 237.5, 29.06, 17.0]	[1014, 235.1, 29, 16.80000000000001]	[0.0, -2.4, -0.06, -0.2]
+
+settings-skills@editor light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-skills@editor-settings-skills-light.png | .exp/settings/arch/a81a14fa/panel-fields/settings/settings-skills@editor-light.png
+37 comparable anchors, 8 residual rows
+settings.row.skill.yaac.release-notes	hit	[244.0, 170.0, 595.28, 20.0]	[244, 170, 595, 20]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.release-notes.caption	visual	[244.0, 190.0, 595.28, 16.0]	[244, 190, 595, 16]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.release-notes.status	visual	[855.28, 178.0, 123.72, 20.0]	[855, 178, 124, 20]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.skill.yaac.review-changes	hit	[244.0, 218.0, 595.28, 20.0]	[244, 218, 595, 20]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.review-changes.caption	visual	[244.0, 238.0, 595.28, 16.0]	[244, 238, 595, 16]	[0.0, 0.0, -0.28, 0.0]
+settings.row.skill.yaac.review-changes.status	visual	[855.28, 226.0, 123.72, 20.0]	[855, 226, 124, 20]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.skillActivation.choice	visual	[973.78, 516.0, 62.22, 32.0]	[974, 516, 62, 32]	[0.22, 0.0, -0.22, 0.0]
+settings.row.skillActivation.choice	hit	[973.78, 516.0, 62.22, 32.0]	[974, 516, 62, 32]	[0.22, 0.0, -0.22, 0.0]
