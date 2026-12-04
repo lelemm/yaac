@@ -1,0 +1,63 @@
+{
+    "pid":  5864,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1d100dc",
+                       "focusedId":  "pane.browser.address.input",
+                       "focusedName":  "Address",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1d100dc",
+                       "focusedId":  "CaptionAddPane",
+                       "focusedName":  "Add pane",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "pane.browser.external"
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x1d100dc",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Tab."
+}

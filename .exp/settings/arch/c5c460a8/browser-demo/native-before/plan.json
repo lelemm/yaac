@@ -1,0 +1,10 @@
+{
+  "focusId": "pane.browser.address.input",
+  "watchIds": ["pane.browser.address.input", "pane.browser.external", "pane.browser.inspect", "pane.browser.reload"],
+  "steps": [
+    {"key":"Tab","focused":"pane.browser.external"},
+    {"key":"Tab","focused":"pane.browser.inspect"},
+    {"key":"Shift+Tab","focused":"pane.browser.external"},
+    {"key":"Shift+Tab","focused":"pane.browser.address.input"}
+  ]
+}
