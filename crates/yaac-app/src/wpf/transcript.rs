@@ -530,6 +530,12 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
         _ => json!({ "kind": "activity", "mark": "•", "lead": item.kind() }),
     };
     let complete = item.status != ItemStatus::InProgress;
+    let bubble_text = match &item.body {
+        ItemBody::UserMessage(message) => crate::messages::bubble_typed_text(
+            &app.client.state, key, message, &yaac_core::message::pieces(message), !yaac_core::message::context(message).is_empty()),
+        _ => None,
+    };
+    let mut bubble_width = None;
     if let Some(parts) = row["parts"].as_array_mut() {
         for (index, part) in parts.iter_mut().enumerate() {
             let text = string(part, "text");
@@ -537,13 +543,20 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
             let fenced = text.trim_start().starts_with("```")
                 || text.trim_start().starts_with("~~~");
             if kind == "markdown" || kind == "pasted" && fenced {
-                let mut blocks = markdown.blocks(&item.id, &format!("part{index}"), text, kind == "markdown", complete);
+                let field = format!("part{index}");
+                let mut blocks = markdown.blocks(&item.id, &field, text, kind == "markdown", complete);
+                if kind == "markdown" && bubble_text == Some(text) {
+                    bubble_width = markdown.natural_width(&item.id, &field);
+                }
                 if text.contains("yaac-") {
                     prose_references(app, map, key, &mut blocks);
                 }
                 part["blocks"] = blocks;
             }
         }
+    }
+    if let Some(width) = bubble_width {
+        row["bubbleNaturalWidth"] = json!(width);
     }
     let fields: &[&str] = match string(&row, "kind") {
         "agent" | "task" | "handoff" => &["text"],

@@ -8,6 +8,7 @@ use yaac_protocol::ItemId;
 #[derive(Default)]
 pub(super) struct MarkdownView {
     thread: Option<ThreadKey>,
+    fonts: Option<egui::Context>,
     entries: HashMap<(ItemId, String), Entry>,
     pub(super) diffs: crate::thread::DiffCache,
 }
@@ -17,10 +18,21 @@ struct Entry {
     text: String,
     complete: bool,
     parsed: Parsed,
+    typed: Vec<Block>,
     blocks: Value,
 }
 
 impl MarkdownView {
+    pub(super) fn with_fonts(ctx: &egui::Context) -> Self {
+        Self { fonts: (!cfg!(target_os = "android")).then(|| ctx.clone()), ..Self::default() }
+    }
+
+    pub(super) fn natural_width(&self, item: &ItemId, field: &str) -> Option<f32> {
+        let entry = self.entries.get(&(item.clone(), field.to_owned()))?;
+        crate::markdown::natural_width(self.fonts.as_ref()?, &entry.typed, &crate::theme::Palette::DARK,
+            yaac_core::design::text::MESSAGE.size)
+    }
+
     pub(super) fn select(&mut self, thread: Option<&ThreadKey>) {
         // A tool item can become several file rows within this projection.
         self.diffs = crate::thread::DiffCache::default();
@@ -37,7 +49,8 @@ impl MarkdownView {
         let entry = self.entries.entry((item.clone(), field.to_owned())).or_default();
         if entry.text != text || entry.complete != complete {
             if typed {
-                entry.blocks = Value::Array(crate::markdown::parse_typed(text).iter().map(block).collect());
+                entry.typed = crate::markdown::parse_typed(text);
+                entry.blocks = Value::Array(entry.typed.iter().map(block).collect());
             } else {
                 if !text.starts_with(&entry.text) {
                     entry.parsed = Parsed::default();

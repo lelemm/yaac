@@ -820,7 +820,7 @@ pub(crate) fn copy_button_box(ui: &mut egui::Ui, p: &Palette, block: egui::Rect,
 /// The width paragraphs and headings take laid out on one line each, as [`show`] would draw
 /// them; `None` when the blocks hold something drawn to the full width (code, a table, a list,
 /// a quote). A user's bubble hugs a short message with it (D155).
-pub(crate) fn natural_width(ui: &egui::Ui, blocks: &[&Block], p: &Palette, font_size: f32) -> Option<f32> {
+pub(crate) fn natural_width<'a>(ctx: &egui::Context, blocks: impl IntoIterator<Item = &'a Block>, p: &Palette, font_size: f32) -> Option<f32> {
     let font = theme::ui(font_size);
     let mut w: f32 = 0.0;
     for b in blocks {
@@ -837,7 +837,7 @@ pub(crate) fn natural_width(ui: &egui::Ui, blocks: &[&Block], p: &Palette, font_
             Block::Rule => continue,
             _ => return None,
         };
-        let g = ui.fonts_mut(|f| f.layout_job(job));
+        let g = ctx.fonts_mut(|f| f.layout_job(job));
         w = w.max(g.size().x);
     }
     Some(w)

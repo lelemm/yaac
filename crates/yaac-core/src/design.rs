@@ -49,6 +49,16 @@ pub mod transcript {
     pub const TASK_RADIUS: f32 = 6.0;
     pub const TASK_PAD_X: f32 = 14.0;
     pub const TASK_PAD_Y: f32 = 10.0;
+    pub const USER_BUBBLE_SHARE: f32 = 0.75;
+    pub const USER_BUBBLE_MIN_WIDTH: f32 = 240.0;
+    pub const USER_BUBBLE_MIN_CONTENT: f32 = 16.0;
+    pub const USER_BUBBLE_WIDTH_SLACK: f32 = 2.0;
+    pub const USER_BUBBLE_PAD_X: f32 = 12.0;
+    pub const USER_BUBBLE_PAD_Y: f32 = 8.0;
+
+    pub fn user_bubble_max(column: f32) -> f32 {
+        (column * USER_BUBBLE_SHARE).max(column.min(USER_BUBBLE_MIN_WIDTH))
+    }
 }
 
 pub mod space {
@@ -431,6 +441,11 @@ pub fn metrics() -> Value {
         "transcript": {
             "taskHeadingLine": transcript::TASK_HEADING_LINE,
             "taskRadius": transcript::TASK_RADIUS, "taskPadX": transcript::TASK_PAD_X, "taskPadY": transcript::TASK_PAD_Y,
+            "userBubble": {
+                "share": transcript::USER_BUBBLE_SHARE, "minWidth": transcript::USER_BUBBLE_MIN_WIDTH,
+                "minContent": transcript::USER_BUBBLE_MIN_CONTENT, "widthSlack": transcript::USER_BUBBLE_WIDTH_SLACK,
+                "padX": transcript::USER_BUBBLE_PAD_X, "padY": transcript::USER_BUBBLE_PAD_Y, "radius": radius::CARD,
+            },
         },
         "type": {
             "caption": type_json(text::CAPTION), "ui": type_json(text::UI), "rowTitle": type_json(text::ROW_TITLE),

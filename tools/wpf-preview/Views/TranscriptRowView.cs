@@ -11,7 +11,6 @@ namespace Yaac.WpfPreview.Views;
 
 public sealed partial class TranscriptRowView : UserControl
 {
-    private const double UserBubbleShare = 0.8;
     private readonly MessageBubble plate = new() { CornerRadius = new CornerRadius(7) };
     private readonly StackPanel content = new();
     private readonly Grid heading = new();
@@ -124,7 +123,19 @@ public sealed partial class TranscriptRowView : UserControl
 
     protected override Size MeasureOverride(Size constraint)
     {
-        plate.MaxWidth = boundKind == "user" ? constraint.Width * UserBubbleShare : double.PositiveInfinity;
+        var width = double.NaN;
+        if (boundKind == "user" && double.IsFinite(constraint.Width))
+        {
+            var cap = Math.Max(constraint.Width * DesignResources.Number("transcript.userBubble.share"),
+                Math.Min(constraint.Width, DesignResources.Number("transcript.userBubble.minWidth")));
+            var padding = 2 * DesignResources.Number("transcript.userBubble.padX");
+            var contentWidth = cap - padding;
+            if (row!.Data.Value("bubbleNaturalWidth") is { ValueKind: JsonValueKind.Number } natural)
+                contentWidth = Math.Min(contentWidth, Math.Ceiling(natural.GetDouble())
+                    + DesignResources.Number("transcript.userBubble.widthSlack"));
+            width = padding + Math.Max(contentWidth, DesignResources.Number("transcript.userBubble.minContent"));
+        }
+        plate.Width = width;
         return base.MeasureOverride(constraint);
     }
 
@@ -294,16 +305,26 @@ public sealed partial class TranscriptRowView : UserControl
             return;
         }
         var user = kind == "user";
+        if (user && !Same("bubbleNaturalWidth", data)) InvalidateMeasure();
         card = kind is "workflow" or "artifact" or "request" or "approval" or "permission" or "question" or "form" or "budget" or "dialog";
         var activity = kind is "activity" or "tool" or "file" or "call" or "notice" or "worked" or "changes";
         var tone = TranscriptColors.Tone(data.Value("tone").Text(), activity ? TranscriptColors.Muted : TranscriptColors.Text);
 
         plate.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Stretch;
-        plate.Margin = user ? new Thickness(42, 0, 0, 0) : new Thickness(0);
+        plate.Margin = new Thickness(0);
+        if (user)
+            plate.SetResourceReference(Border.CornerRadiusProperty, "Design.transcript.userBubble.radius.corners");
         plate.Background = user ? TranscriptColors.User : card || kind == "task" ? TranscriptColors.Panel : Brushes.Transparent;
         plate.BorderBrush = kind is "workflow" or "artifact" ? TranscriptColors.Rule : card ? TranscriptColors.Tone(data.Value("tone").Text(), TranscriptColors.Warning) : TranscriptColors.Rule;
-        plate.BorderThickness = card ? new Thickness(3, 0, 0, 0) : user || kind == "task" ? new Thickness(1) : new Thickness(0);
-        plate.Padding = user || card || kind == "task" ? new Thickness(12, 8, 12, 8) : new Thickness(2, activity ? 2 : 3, 2, 0);
+        plate.BorderThickness = card ? new Thickness(3, 0, 0, 0) : kind == "task" ? new Thickness(1) : new Thickness(0);
+        if (user)
+        {
+            var padX = DesignResources.Number("transcript.userBubble.padX");
+            var padY = DesignResources.Number("transcript.userBubble.padY");
+            plate.Padding = new Thickness(padX, padY, padX, padY);
+        }
+        else
+            plate.Padding = card || kind == "task" ? new Thickness(12, 8, 12, 8) : new Thickness(2, activity ? 2 : 3, 2, 0);
         Margin = new Thickness(0, 0, 0, activityRow is null ? 9 : 0);
 
         SetLabel(title, user || kind is "task" or "approval" ? "" : data.Value("title").Text(), tone);
@@ -659,7 +680,12 @@ public sealed partial class TranscriptRowView : UserControl
             label ??= part.Value("language").OptionalText();
 
         var text = slot.Text ??= CreateText("part:" + slot.Id);
-        if (row?.Kind == "user" && kind == "markdown") text.FontSize = 15;
+        if (row?.Kind == "user")
+        {
+            slot.Host.Margin = kind == "markdown" ? new Thickness(0) : new Thickness(0, 2, 0, 1);
+            if (kind == "markdown")
+                text.SetResourceReference(FontSizeProperty, "Design.type.message.size");
+        }
         text.Foreground = TranscriptColors.Tone(part.Value("tone").Text(),
             kind == "detail" ? TranscriptColors.Muted : TranscriptColors.Text);
         void Show() => text.Show(slot.Value, slot.Format, slot.Blocks);
