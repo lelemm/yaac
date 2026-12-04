@@ -397,7 +397,7 @@ public partial class TranscriptView : UserControl
 
         scrollTarget = nextScrollTarget;
         selectingThread = false;
-        if (page.Value("opening").Flag() && IsVisible && items.Count > 0 && !openingViewportQueued)
+        if (page.Value("opening").Flag() && IsVisible && !openingViewportQueued)
         {
             openingViewportQueued = true;
             CompositionTarget.Rendering += ReportOpeningViewport;
@@ -725,7 +725,8 @@ public partial class TranscriptView : UserControl
     {
         if (!IsVisible)
             CancelOpeningViewportReport();
-        else if (FirstVisibleRow() is not null)
+        else if (IsArrangeValid && (items.Count == 0 || RealizedRows().Any(row => row.Bottom > 0
+            && row.Top < panel!.ViewportHeight)))
         {
             CancelOpeningViewportReport();
             Command?.Invoke("transcript.historyViewportReady", new { threadId });

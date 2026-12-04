@@ -1397,7 +1397,7 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
         }
         app.ui.timeline.last = Some((key.clone(), entries.into_iter().map(|e| e.item).zip(etops).collect(), view_top));
     }
-    let visible_history = reading.is_some();
+    let opening_displayed = !preview && t.is_loaded();
     if matches!(app.ui.history.current().map(|e| &e.place), Some(yaac_core::history::Place::Thread(k)) if k == key) && reading.is_some() {
         app.ui.history.set_anchor(reading);
     }
@@ -1576,7 +1576,7 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
         }
         _ => {}
     }
-    if visible_history && !ui.ctx().will_discard() && app.client.history_viewport_ready(key) {
+    if opening_displayed && !ui.ctx().will_discard() && app.client.history_viewport_ready(key) {
         ui.ctx().request_repaint();
     }
 }
