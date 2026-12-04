@@ -1,0 +1,203 @@
+Renderer	Scene	Theme	Anchor	Visual DIP	Hit DIP	Dominant sampled RGB
+egui	idle	dark	composer	[380.0, 724.0, 800.0, 130.0]		#1E2128:100693 #303540:2157 #9AA2AF:72 #8891A0:62 #16181D:43
+egui	idle	dark	composer.actions	[1019.0, 810.0, 149.0, 32.0]		#1E2128:2158 #303540:2157 #8891A0:62 #87909F:14 #9AA2AF:12
+egui	idle	dark	composer.attach.pick	[1019.0, 810.0, 32.0, 32.0]	[1019.0, 810.0, 32.0, 32.0]	#1E2128:937 #98A0AD:3 #979FAB:3 #292D34:2 #9AA2AF:2
+egui	idle	dark	composer.action.send	[1091.0, 810.0, 77.0, 32.0]		#303540:2157 #8891A0:62 #1E2128:24 #87909F:14 #292D37:8
+egui	idle	dark	composer.controls	[380.0, 858.0, 770.31, 32.0]		#16181D:21595 #E6E8EC:177 #9AA2AF:96 #E5E7EB:68 #E4E6EA:59
+egui	idle	dark	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#16181D:3247 #E6E8EC:19 #9AA2AF:17 #7B828D:15 #9097A3:12
+egui	idle	dark	composer.controls.effort	[509.06, 858.0, 108.88, 32.0]	[509.06, 858.0, 108.88, 32.0]	#16181D:3022 #9AA2AF:29 #E6E8EC:21 #E0E2E6:11 #E5E7EB:9
+egui	idle	dark	composer.controls.mode	[665.94, 858.0, 272.25, 32.0]	[665.94, 858.0, 272.25, 32.0]	#16181D:7419 #E6E8EC:99 #E5E7EB:42 #E4E6EA:37 #E2E4E8:18
+egui	idle	dark	composer.controls.agents	[946.19, 858.0, 96.13, 32.0]	[946.19, 858.0, 96.13, 32.0]	#16181D:2642 #9AA2AF:22 #99A1AE:20 #E6E8EC:18 #98A0AD:10
+egui	idle	dark	composer.controls.terminal	[1118.31, 858.0, 32.0, 32.0]	[1118.31, 858.0, 32.0, 32.0]	#16181D:901 #9AA2AF:12 #1F2026:6 #99A1AE:6 #757C86:6
+WPF	idle	dark	composer	[380, 724, 800, 130]		#1E2128:100838 #303540:2166 #9AA2AF:186 #676D77:78 #79808B:68
+WPF	idle	dark	composer.actions	[1019, 810, 149, 32]		#1E2128:2171 #303540:2166 #868F9E:34 #8891A0:17 #9AA2AF:13
+WPF	idle	dark	composer.attach.pick	[1019, 810, 32, 32]	[1019, 810, 32, 32]	#1E2128:946 #20232A:10 #2A2E36:6 #3C4048:5 #9097A4:5
+WPF	idle	dark	composer.action.send	[1091, 810, 77, 32]		#303540:2166 #868F9E:34 #1E2128:18 #8891A0:17 #535A67:11
+WPF	idle	dark	composer.controls	[380, 858, 800, 32]		#16181D:22840 #E6E8EC:192 #9AA2AF:159 #B0B2B6:111 #6E6F74:111
+WPF	idle	dark	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#16181D:3207 #E6E8EC:38 #646A73:37 #9AA2AF:28 #B0B2B6:10
+WPF	idle	dark	composer.controls.effort	[502, 860, 106, 28]	[502, 860, 106, 28]	#16181D:2554 #9AA2AF:41 #45474B:39 #CCCED2:35 #E6E8EC:28
+WPF	idle	dark	composer.controls.mode	[644, 860, 262, 28]	[644, 860, 262, 28]	#16181D:6171 #E6E8EC:101 #6E6F74:74 #919398:68 #B0B2B6:63
+WPF	idle	dark	composer.controls.agents	[910, 858, 93, 32]	[910, 858, 93, 32]	#16181D:2578 #9AA2AF:41 #45474B:14 #B0B2B6:14 #E6E8EC:12
+WPF	idle	dark	composer.controls.terminal	[1064, 858, 32, 32]	[1064, 858, 32, 32]	#16181D:915 #747B85:24 #51565F:22 #9AA2AF:18 #181A20:5
+WPF	idle	dark	owner-violet-relative-region	(892, 844, 956, 854)		#1E2128:640
+egui	idle	light	composer	[380.0, 724.0, 800.0, 130.0]		#F3F4F7:100701 #DDE1E7:2160 #646E7C:42 #FFFFFF:40 #5B6472:27
+egui	idle	light	composer.actions	[1019.0, 810.0, 149.0, 32.0]		#DDE1E7:2160 #F3F4F7:2158 #646E7C:42 #EDEEF2:8 #C4C9D1:7
+egui	idle	light	composer.attach.pick	[1019.0, 810.0, 32.0, 32.0]	[1019.0, 810.0, 32.0, 32.0]	#F3F4F7:937 #F2F3F6:5 #F1F2F5:3 #E6E8EC:3 #818793:3
+egui	idle	light	composer.action.send	[1091.0, 810.0, 77.0, 32.0]		#DDE1E7:2160 #646E7C:42 #F3F4F7:24 #EDEEF2:7 #C4C9D1:7
+egui	idle	light	composer.controls	[380.0, 858.0, 770.31, 32.0]		#FFFFFF:21601 #21242A:48 #1A1D23:43 #5B6472:41 #FEFEFE:33
+egui	idle	light	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#FFFFFF:3248 #1A1D23:11 #FEFEFE:8 #89909A:7 #ABB0B7:7
+egui	idle	light	composer.controls.effort	[509.06, 858.0, 108.88, 32.0]	[509.06, 858.0, 108.88, 32.0]	#FFFFFF:3024 #5B6472:14 #424449:9 #5B5D61:8 #505257:7
+egui	idle	light	composer.controls.mode	[665.94, 858.0, 272.25, 32.0]	[665.94, 858.0, 272.25, 32.0]	#FFFFFF:7421 #21242A:29 #EDEDEE:23 #B4B5B7:20 #1A1D23:19
+egui	idle	light	composer.controls.agents	[946.19, 858.0, 96.13, 32.0]	[946.19, 858.0, 96.13, 32.0]	#FFFFFF:2643 #6A727F:10 #21242A:9 #5B6472:8 #DBDDE0:6
+egui	idle	light	composer.controls.terminal	[1118.31, 858.0, 32.0, 32.0]	[1118.31, 858.0, 32.0, 32.0]	#FFFFFF:901 #5B6472:9 #B7BBC1:8 #A8ADB4:5 #FAFAFB:5
+WPF	idle	light	composer	[380, 724, 800, 130]		#F3F4F7:100840 #DDE1E7:2166 #5B6472:186 #989EA7:78 #818893:68
+WPF	idle	light	composer.actions	[1019, 810, 149, 32]		#F3F4F7:2171 #DDE1E7:2166 #646E7C:51 #5B6472:13 #EFF0F3:11
+WPF	idle	light	composer.attach.pick	[1019, 810, 32, 32]	[1019, 810, 32, 32]	#F3F4F7:946 #EFF0F3:10 #E1E3E8:6 #CCD0D5:5 #666E7B:5
+WPF	idle	light	composer.action.send	[1091, 810, 77, 32]		#DDE1E7:2166 #646E7C:51 #F3F4F7:18 #656F7D:10 #A9B0B9:9
+WPF	idle	light	composer.controls	[380, 858, 800, 32]		#FFFFFF:22840 #1A1D23:192 #5B6472:159 #54565A:111 #9D9FA1:111
+WPF	idle	light	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#FFFFFF:3207 #1A1D23:38 #9DA2AA:37 #5B6472:28 #54565A:10
+WPF	idle	light	composer.controls.effort	[502, 860, 106, 28]	[502, 860, 106, 28]	#FFFFFF:2554 #5B6472:41 #CACBCC:39 #35383D:35 #1A1D23:28
+WPF	idle	light	composer.controls.mode	[644, 860, 262, 28]	[644, 860, 262, 28]	#FFFFFF:6171 #1A1D23:101 #9D9FA1:74 #76787B:68 #54565A:63
+WPF	idle	light	composer.controls.agents	[910, 858, 93, 32]	[910, 858, 93, 32]	#FFFFFF:2578 #5B6472:41 #CACBCC:14 #54565A:14 #1A1D23:12
+WPF	idle	light	composer.controls.terminal	[1064, 858, 32, 32]	[1064, 858, 32, 32]	#FFFFFF:915 #888E98:24 #B4B8BE:22 #5B6472:18 #FBFBFB:5
+WPF	idle	light	owner-violet-relative-region	(892, 844, 956, 854)		#F3F4F7:640
+egui	ready	dark	composer	[380.0, 724.0, 800.0, 130.0]		#1E2128:100288 #E6E8EC:2272 #16181D:105 #E5E7EB:32 #E3E5E9:23
+egui	ready	dark	composer.actions	[1019.0, 810.0, 149.0, 32.0]		#1E2128:2158 #E6E8EC:2157 #16181D:62 #9AA2AF:12 #17191E:8
+egui	ready	dark	composer.attach.pick	[1019.0, 810.0, 32.0, 32.0]	[1019.0, 810.0, 32.0, 32.0]	#1E2128:937 #98A0AD:3 #979FAB:3 #292D34:2 #9AA2AF:2
+egui	ready	dark	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#E6E8EC:2157 #16181D:62 #1E2128:24 #17191E:8 #1A1C21:8
+egui	ready	dark	composer.controls	[380.0, 858.0, 539.22, 32.0]		#16181D:15339 #9AA2AF:102 #E6E8EC:55 #99A1AE:50 #E4E6EA:28
+egui	ready	dark	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#16181D:3247 #E6E8EC:19 #9AA2AF:17 #7B828D:15 #9097A3:12
+egui	ready	dark	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#16181D:2353 #9AA2AF:29 #E0E2E6:14 #99A1AE:8 #E4E6EA:8
+egui	ready	dark	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#16181D:2180 #9AA2AF:18 #99A1AE:10 #E6E8EC:8 #535861:7
+egui	ready	dark	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#16181D:2295 #9AA2AF:26 #99A1AE:19 #98A0AD:11 #979FAC:9
+egui	ready	dark	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#16181D:901 #9AA2AF:12 #1F2026:6 #99A1AE:6 #717781:5
+WPF	ready	dark	composer	[380, 724, 800, 130]		#1E2128:100514 #E6E8EC:2433 #94969C:114 #72747A:113 #B2B4B9:112
+WPF	ready	dark	composer.actions	[1019, 810, 149, 32]		#1E2128:2171 #E6E8EC:2166 #16181D:51 #9AA2AF:13 #20232A:10
+WPF	ready	dark	composer.attach.pick	[1019, 810, 32, 32]	[1019, 810, 32, 32]	#1E2128:946 #20232A:10 #2A2E36:6 #3C4048:5 #9097A4:5
+WPF	ready	dark	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#E6E8EC:2166 #16181D:51 #1E2128:18 #17191E:10 #8D9094:9
+WPF	ready	dark	composer.controls	[380, 858, 800, 32]		#16181D:23878 #9AA2AF:159 #E6E8EC:97 #646A73:73 #CCCED2:66
+WPF	ready	dark	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#16181D:3207 #E6E8EC:38 #646A73:37 #9AA2AF:28 #B0B2B6:10
+WPF	ready	dark	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#16181D:1971 #9AA2AF:41 #CCCED2:34 #45474B:28 #E6E8EC:17
+WPF	ready	dark	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#16181D:1832 #646A73:29 #9AA2AF:21 #45474B:12 #CCCED2:10
+WPF	ready	dark	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#16181D:2274 #9AA2AF:41 #E6E8EC:21 #181A20:10 #89909D:10
+WPF	ready	dark	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#16181D:915 #747B85:24 #51565F:22 #9AA2AF:18 #181A20:5
+egui	ready	light	composer	[380.0, 724.0, 800.0, 130.0]		#F3F4F7:100295 #1A1D23:2220 #FFFFFF:81 #1D2026:15 #F2F3F6:15
+egui	ready	light	composer.actions	[1019.0, 810.0, 149.0, 32.0]		#F3F4F7:2158 #1A1D23:2157 #FFFFFF:41 #494B50:10 #A5A6A9:10
+egui	ready	light	composer.attach.pick	[1019.0, 810.0, 32.0, 32.0]	[1019.0, 810.0, 32.0, 32.0]	#F3F4F7:937 #F2F3F6:5 #F1F2F5:3 #E6E8EC:3 #818793:3
+egui	ready	light	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#1A1D23:2157 #FFFFFF:41 #F3F4F7:24 #494B50:10 #A5A6A9:10
+egui	ready	light	composer.controls	[380.0, 858.0, 539.22, 32.0]		#FFFFFF:15345 #5B6472:41 #1A1D23:24 #707884:23 #FEFEFE:21
+egui	ready	light	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#FFFFFF:3248 #1A1D23:11 #FEFEFE:8 #89909A:7 #ABB0B7:7
+egui	ready	light	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#FFFFFF:2355 #5B6472:14 #424449:10 #414449:9 #CDCECF:7
+egui	ready	light	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#FFFFFF:2181 #7B7D80:7 #DBDDE0:7 #5B6472:5 #1A1D23:5
+egui	ready	light	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#FFFFFF:2295 #6A727F:10 #5B6472:8 #7B7D80:7 #DBDDE0:6
+egui	ready	light	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#FFFFFF:903 #5B6472:9 #B7BBC1:7 #FAFAFB:6 #A8ADB4:5
+WPF	ready	light	composer	[380, 724, 800, 130]		#F3F4F7:100516 #1A1D23:2433 #515358:116 #717478:114 #96999C:113
+WPF	ready	light	composer.actions	[1019, 810, 149, 32]		#F3F4F7:2171 #1A1D23:2166 #FDFDFD:34 #FFFFFF:17 #5B6472:13
+WPF	ready	light	composer.attach.pick	[1019, 810, 32, 32]	[1019, 810, 32, 32]	#F3F4F7:946 #EFF0F3:10 #E1E3E8:6 #CCD0D5:5 #666E7B:5
+WPF	ready	light	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#1A1D23:2166 #FDFDFD:34 #F3F4F7:18 #FFFFFF:17 #FCFCFC:10
+WPF	ready	light	composer.controls	[380, 858, 800, 32]		#FFFFFF:23878 #5B6472:159 #1A1D23:97 #9DA2AA:73 #35383D:66
+WPF	ready	light	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#FFFFFF:3207 #1A1D23:38 #9DA2AA:37 #5B6472:28 #54565A:10
+WPF	ready	light	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#FFFFFF:1971 #5B6472:41 #35383D:34 #CACBCC:28 #1A1D23:17
+WPF	ready	light	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#FFFFFF:1832 #9DA2AA:29 #5B6472:21 #CACBCC:12 #35383D:10
+WPF	ready	light	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#FFFFFF:2274 #5B6472:41 #1A1D23:21 #FBFBFB:10 #6E7682:10
+WPF	ready	light	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#FFFFFF:915 #888E98:24 #B4B8BE:22 #5B6472:18 #FBFBFB:5
+egui	hover	dark	composer	[380.0, 724.0, 800.0, 130.0]		#1E2128:98326 #CDCFD3:2164 #242830:1774 #E6E8EC:125 #16181D:105
+egui	hover	dark	composer.actions	[991.0, 810.0, 177.0, 32.0]		#CDCFD3:2158 #242830:1774 #1E2128:1092 #16181D:62 #CCCED2:24
+egui	hover	dark	composer.attach.pick	[991.0, 810.0, 32.0, 32.0]	[991.0, 810.0, 32.0, 32.0]	#242830:885 #1E2128:24 #22262D:9 #20232A:5 #23262E:3
+egui	hover	dark	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#CDCFD3:2157 #16181D:62 #1E2128:24 #17191E:11 #191B20:8
+egui	hover	dark	composer.controls	[380.0, 858.0, 539.22, 32.0]		#16181D:15339 #9AA2AF:102 #E6E8EC:55 #99A1AE:50 #E4E6EA:28
+egui	hover	dark	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#16181D:3247 #E6E8EC:19 #9AA2AF:17 #7B828D:15 #9097A3:12
+egui	hover	dark	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#16181D:2353 #9AA2AF:29 #E0E2E6:14 #99A1AE:8 #E4E6EA:8
+egui	hover	dark	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#16181D:2180 #9AA2AF:18 #99A1AE:10 #E6E8EC:8 #535861:7
+egui	hover	dark	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#16181D:2295 #9AA2AF:26 #99A1AE:19 #98A0AD:11 #979FAC:9
+egui	hover	dark	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#16181D:901 #9AA2AF:12 #1F2026:6 #99A1AE:6 #717781:5
+WPF	hover	dark	composer	[380, 724, 800, 130]		#1E2128:98530 #CDCFD3:2260 #242830:1789 #E6E8EC:295 #94969C:114
+WPF	hover	dark	composer.actions	[991, 810, 177, 32]		#CDCFD3:2167 #242830:1789 #1E2128:1083 #16181D:51 #E6E8EC:28
+WPF	hover	dark	composer.attach.pick	[991, 810, 32, 32]	[991, 810, 32, 32]	#242830:892 #1E2128:18 #282B33:10 #23272F:6 #383C43:6
+WPF	hover	dark	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#CDCFD3:2166 #16181D:51 #1E2128:18 #17191E:10 #7F8185:9
+WPF	hover	dark	composer.controls	[380, 858, 800, 32]		#16181D:23878 #9AA2AF:159 #E6E8EC:97 #646A73:73 #CCCED2:66
+WPF	hover	dark	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#16181D:3207 #E6E8EC:38 #646A73:37 #9AA2AF:28 #B0B2B6:10
+WPF	hover	dark	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#16181D:1971 #9AA2AF:41 #CCCED2:34 #45474B:28 #E6E8EC:17
+WPF	hover	dark	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#16181D:1832 #646A73:29 #9AA2AF:21 #45474B:12 #CCCED2:10
+WPF	hover	dark	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#16181D:2274 #9AA2AF:41 #E6E8EC:21 #181A20:10 #89909D:10
+WPF	hover	dark	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#16181D:915 #747B85:24 #51565F:22 #9AA2AF:18 #181A20:5
+egui	hover	light	composer	[380.0, 724.0, 800.0, 130.0]		#F3F4F7:98335 #35383D:2159 #ECEEF1:1770 #FFFFFF:81 #1A1D23:66
+egui	hover	light	composer.actions	[991.0, 810.0, 177.0, 32.0]		#35383D:2157 #ECEEF1:1770 #F3F4F7:1094 #FFFFFF:41 #36393E:28
+egui	hover	light	composer.attach.pick	[991.0, 810.0, 32.0, 32.0]	[991.0, 810.0, 32.0, 32.0]	#ECEEF1:883 #F3F4F7:24 #EFF0F3:6 #EFF1F4:6 #F1F2F5:4
+egui	hover	light	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#35383D:2157 #FFFFFF:41 #F3F4F7:24 #5E6165:10 #B0B1B3:10
+egui	hover	light	composer.controls	[380.0, 858.0, 539.22, 32.0]		#FFFFFF:15345 #5B6472:41 #1A1D23:24 #707884:23 #FEFEFE:21
+egui	hover	light	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#FFFFFF:3248 #1A1D23:11 #FEFEFE:8 #89909A:7 #ABB0B7:7
+egui	hover	light	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#FFFFFF:2355 #5B6472:14 #424449:10 #414449:9 #CDCECF:7
+egui	hover	light	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#FFFFFF:2181 #7B7D80:7 #DBDDE0:7 #5B6472:5 #1A1D23:5
+egui	hover	light	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#FFFFFF:2295 #6A727F:10 #5B6472:8 #7B7D80:7 #DBDDE0:6
+egui	hover	light	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#FFFFFF:903 #5B6472:9 #B7BBC1:7 #FAFAFB:6 #A8ADB4:5
+WPF	hover	light	composer	[380, 724, 800, 130]		#F3F4F7:98529 #35383D:2167 #ECEEF1:1789 #1A1D23:295 #717478:114
+WPF	hover	light	composer.actions	[991, 810, 177, 32]		#35383D:2167 #ECEEF1:1789 #F3F4F7:1080 #FDFDFD:34 #1A1D23:28
+WPF	hover	light	composer.attach.pick	[991, 810, 32, 32]	[991, 810, 32, 32]	#ECEEF1:892 #F3F4F7:21 #E6E8EB:10 #EFF1F4:6 #EEF0F3:6
+WPF	hover	light	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#35383D:2166 #FDFDFD:34 #F3F4F7:18 #FFFFFF:17 #FCFCFC:10
+WPF	hover	light	composer.controls	[380, 858, 800, 32]		#FFFFFF:23878 #5B6472:159 #1A1D23:97 #9DA2AA:73 #35383D:66
+WPF	hover	light	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#FFFFFF:3207 #1A1D23:38 #9DA2AA:37 #5B6472:28 #54565A:10
+WPF	hover	light	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#FFFFFF:1971 #5B6472:41 #35383D:34 #CACBCC:28 #1A1D23:17
+WPF	hover	light	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#FFFFFF:1832 #9DA2AA:29 #5B6472:21 #CACBCC:12 #35383D:10
+WPF	hover	light	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#FFFFFF:2274 #5B6472:41 #1A1D23:21 #FBFBFB:10 #6E7682:10
+WPF	hover	light	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#FFFFFF:915 #888E98:24 #B4B8BE:22 #5B6472:18 #FBFBFB:5
+egui	pressed	dark	composer	[380.0, 724.0, 800.0, 130.0]		#1E2128:98326 #E6E8EC:2282 #303540:1766 #16181D:105 #E5E7EB:36
+egui	pressed	dark	composer.actions	[991.0, 810.0, 177.0, 32.0]		#E6E8EC:2167 #303540:1766 #1E2128:1092 #16181D:62 #CCCED2:23
+egui	pressed	dark	composer.attach.pick	[991.0, 810.0, 32.0, 32.0]	[991.0, 810.0, 32.0, 32.0]	#303540:881 #1E2128:24 #292D37:6 #23272F:5 #2A2F38:4
+egui	pressed	dark	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#E6E8EC:2157 #16181D:62 #1E2128:24 #17191E:8 #1A1C21:8
+egui	pressed	dark	composer.controls	[380.0, 858.0, 539.22, 32.0]		#16181D:15339 #9AA2AF:102 #E6E8EC:55 #99A1AE:50 #E4E6EA:28
+egui	pressed	dark	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#16181D:3247 #E6E8EC:19 #9AA2AF:17 #7B828D:15 #9097A3:12
+egui	pressed	dark	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#16181D:2353 #9AA2AF:29 #E0E2E6:14 #99A1AE:8 #E4E6EA:8
+egui	pressed	dark	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#16181D:2180 #9AA2AF:18 #99A1AE:10 #E6E8EC:8 #535861:7
+egui	pressed	dark	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#16181D:2295 #9AA2AF:26 #99A1AE:19 #98A0AD:11 #979FAC:9
+egui	pressed	dark	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#16181D:901 #9AA2AF:12 #1F2026:6 #99A1AE:6 #717781:5
+WPF	pressed	dark	composer	[380, 724, 800, 130]		#1E2128:98530 #E6E8EC:2461 #303540:1785 #94969C:114 #72747A:113
+WPF	pressed	dark	composer.actions	[991, 810, 177, 32]		#E6E8EC:2194 #303540:1785 #1E2128:1083 #16181D:51 #333843:10
+WPF	pressed	dark	composer.attach.pick	[991, 810, 32, 32]	[991, 810, 32, 32]	#303540:890 #1E2128:18 #333843:10 #434751:6 #5C616A:5
+WPF	pressed	dark	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#E6E8EC:2166 #16181D:51 #1E2128:18 #17191E:10 #8D9094:9
+WPF	pressed	dark	composer.controls	[380, 858, 800, 32]		#16181D:23878 #9AA2AF:159 #E6E8EC:97 #646A73:73 #CCCED2:66
+WPF	pressed	dark	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#16181D:3207 #E6E8EC:38 #646A73:37 #9AA2AF:28 #B0B2B6:10
+WPF	pressed	dark	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#16181D:1971 #9AA2AF:41 #CCCED2:34 #45474B:28 #E6E8EC:17
+WPF	pressed	dark	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#16181D:1832 #646A73:29 #9AA2AF:21 #45474B:12 #CCCED2:10
+WPF	pressed	dark	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#16181D:2274 #9AA2AF:41 #E6E8EC:21 #181A20:10 #89909D:10
+WPF	pressed	dark	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#16181D:915 #747B85:24 #51565F:22 #9AA2AF:18 #181A20:5
+egui	pressed	light	composer	[380.0, 724.0, 800.0, 130.0]		#F3F4F7:98335 #1A1D23:2223 #DDE1E7:1766 #FFFFFF:81 #36393E:25
+egui	pressed	light	composer.actions	[991.0, 810.0, 177.0, 32.0]		#1A1D23:2160 #DDE1E7:1766 #F3F4F7:1094 #FFFFFF:41 #36393E:23
+egui	pressed	light	composer.attach.pick	[991.0, 810.0, 32.0, 32.0]	[991.0, 810.0, 32.0, 32.0]	#DDE1E7:881 #F3F4F7:24 #EDEEF2:7 #DFE3E8:6 #DBDFE5:4
+egui	pressed	light	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#1A1D23:2157 #FFFFFF:41 #F3F4F7:24 #494B50:10 #A5A6A9:10
+egui	pressed	light	composer.controls	[380.0, 858.0, 539.22, 32.0]		#FFFFFF:15345 #5B6472:41 #1A1D23:24 #707884:23 #FEFEFE:21
+egui	pressed	light	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#FFFFFF:3248 #1A1D23:11 #FEFEFE:8 #89909A:7 #ABB0B7:7
+egui	pressed	light	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#FFFFFF:2355 #5B6472:14 #424449:10 #414449:9 #CDCECF:7
+egui	pressed	light	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#FFFFFF:2181 #7B7D80:7 #DBDDE0:7 #5B6472:5 #1A1D23:5
+egui	pressed	light	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#FFFFFF:2295 #6A727F:10 #5B6472:8 #7B7D80:7 #DBDDE0:6
+egui	pressed	light	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#FFFFFF:903 #5B6472:9 #B7BBC1:7 #FAFAFB:6 #A8ADB4:5
+WPF	pressed	light	composer	[380, 724, 800, 130]		#F3F4F7:98523 #1A1D23:2461 #DDE1E7:1785 #515358:117 #717478:114
+WPF	pressed	light	composer.actions	[991, 810, 177, 32]		#1A1D23:2194 #DDE1E7:1785 #F3F4F7:1074 #FDFDFD:34 #FFFFFF:17
+WPF	pressed	light	composer.attach.pick	[991, 810, 32, 32]	[991, 810, 32, 32]	#DDE1E7:890 #F3F4F7:18 #D7DBE1:10 #C6CBD0:6 #ABAFB5:5
+WPF	pressed	light	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#1A1D23:2166 #FDFDFD:34 #F3F4F7:18 #FFFFFF:17 #FCFCFC:10
+WPF	pressed	light	composer.controls	[380, 858, 800, 32]		#FFFFFF:23878 #5B6472:159 #1A1D23:97 #9DA2AA:73 #35383D:66
+WPF	pressed	light	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#FFFFFF:3207 #1A1D23:38 #9DA2AA:37 #5B6472:28 #54565A:10
+WPF	pressed	light	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#FFFFFF:1971 #5B6472:41 #35383D:34 #CACBCC:28 #1A1D23:17
+WPF	pressed	light	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#FFFFFF:1832 #9DA2AA:29 #5B6472:21 #CACBCC:12 #35383D:10
+WPF	pressed	light	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#FFFFFF:2274 #5B6472:41 #1A1D23:21 #FBFBFB:10 #6E7682:10
+WPF	pressed	light	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#FFFFFF:915 #888E98:24 #B4B8BE:22 #5B6472:18 #FBFBFB:5
+egui	recording	dark	composer	[380.0, 724.0, 800.0, 130.0]		#1E2128:100104 #E6E8EC:2272 #16181D:105 #EB747E:52 #E5E7EB:32
+egui	recording	dark	composer.actions	[999.0, 810.0, 169.0, 32.0]		#1E2128:2614 #E6E8EC:2157 #16181D:62 #EB747E:52 #8A919D:24
+egui	recording	dark	composer.attach.pick	[999.0, 810.0, 32.0, 32.0]	[999.0, 810.0, 32.0, 32.0]	#1E2128:937 #474C55:3 #98A0AD:3 #5E646E:3 #939AA7:3
+egui	recording	dark	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#E6E8EC:2157 #16181D:62 #1E2128:24 #17191E:8 #1A1C21:8
+egui	recording	dark	composer.controls	[380.0, 858.0, 539.22, 32.0]		#16181D:15339 #9AA2AF:102 #E6E8EC:55 #99A1AE:50 #E4E6EA:28
+egui	recording	dark	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#16181D:3247 #E6E8EC:19 #9AA2AF:17 #7B828D:15 #9097A3:12
+egui	recording	dark	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#16181D:2353 #9AA2AF:29 #E0E2E6:14 #99A1AE:8 #E4E6EA:8
+egui	recording	dark	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#16181D:2180 #9AA2AF:18 #99A1AE:10 #E6E8EC:8 #535861:7
+egui	recording	dark	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#16181D:2295 #9AA2AF:26 #99A1AE:19 #98A0AD:11 #979FAC:9
+egui	recording	dark	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#16181D:901 #9AA2AF:12 #1F2026:6 #99A1AE:6 #717781:5
+WPF	recording	dark	composer	[380, 724, 800, 130]		#1E2128:100340 #E6E8EC:2433 #94969C:114 #72747A:113 #B2B4B9:112
+WPF	recording	dark	composer.actions	[999, 810, 169, 32]		#1E2128:2637 #E6E8EC:2166 #EB747E:52 #16181D:51 #623C45:22
+WPF	recording	dark	composer.attach.pick	[999, 810, 32, 32]	[999, 810, 32, 32]	#1E2128:946 #20232A:10 #2A2E36:6 #3C4048:5 #9097A4:5
+WPF	recording	dark	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#E6E8EC:2166 #16181D:51 #1E2128:18 #17191E:10 #8D9094:9
+WPF	recording	dark	composer.controls	[380, 858, 800, 32]		#16181D:23878 #9AA2AF:159 #E6E8EC:97 #646A73:73 #CCCED2:66
+WPF	recording	dark	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#16181D:3207 #E6E8EC:38 #646A73:37 #9AA2AF:28 #B0B2B6:10
+WPF	recording	dark	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#16181D:1971 #9AA2AF:41 #CCCED2:34 #45474B:28 #E6E8EC:17
+WPF	recording	dark	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#16181D:1832 #646A73:29 #9AA2AF:21 #45474B:12 #CCCED2:10
+WPF	recording	dark	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#16181D:2274 #9AA2AF:41 #E6E8EC:21 #181A20:10 #89909D:10
+WPF	recording	dark	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#16181D:915 #747B85:24 #51565F:22 #9AA2AF:18 #181A20:5
+egui	recording	light	composer	[380.0, 724.0, 800.0, 130.0]		#F3F4F7:100112 #1A1D23:2220 #FFFFFF:81 #C33847:52 #6E7783:24
+egui	recording	light	composer.actions	[999.0, 810.0, 169.0, 32.0]		#F3F4F7:2615 #1A1D23:2157 #C33847:52 #FFFFFF:41 #6E7783:24
+egui	recording	light	composer.attach.pick	[999.0, 810.0, 32.0, 32.0]	[999.0, 810.0, 32.0, 32.0]	#F3F4F7:938 #F1F2F5:5 #F2F3F6:4 #EFF1F4:3 #C5C8CE:3
+egui	recording	light	composer.action.send	[1091.0, 810.0, 77.0, 32.0]	[1091.0, 810.0, 77.0, 32.0]	#1A1D23:2157 #FFFFFF:41 #F3F4F7:24 #494B50:10 #A5A6A9:10
+egui	recording	light	composer.controls	[380.0, 858.0, 539.22, 32.0]		#FFFFFF:15345 #5B6472:41 #1A1D23:24 #707884:23 #FEFEFE:21
+egui	recording	light	composer.controls.model	[384.0, 858.0, 117.06, 32.0]	[384.0, 858.0, 117.06, 32.0]	#FFFFFF:3248 #1A1D23:11 #FEFEFE:8 #89909A:7 #ABB0B7:7
+egui	recording	light	composer.controls.effort	[509.06, 858.0, 84.84, 32.0]	[509.06, 858.0, 84.84, 32.0]	#FFFFFF:2355 #5B6472:14 #424449:10 #414449:9 #CDCECF:7
+egui	recording	light	composer.controls.mode	[641.91, 858.0, 78.44, 32.0]	[641.91, 858.0, 78.44, 32.0]	#FFFFFF:2181 #7B7D80:7 #DBDDE0:7 #5B6472:5 #1A1D23:5
+egui	recording	light	composer.controls.agents	[728.34, 858.0, 82.88, 32.0]	[728.34, 858.0, 82.88, 32.0]	#FFFFFF:2295 #6A727F:10 #5B6472:8 #7B7D80:7 #DBDDE0:6
+egui	recording	light	composer.controls.terminal	[887.22, 858.0, 32.0, 32.0]	[887.22, 858.0, 32.0, 32.0]	#FFFFFF:903 #5B6472:9 #B7BBC1:7 #FAFAFB:6 #A8ADB4:5
+WPF	recording	light	composer	[380, 724, 800, 130]		#F3F4F7:100342 #1A1D23:2433 #515358:116 #717478:114 #96999C:113
+WPF	recording	light	composer.actions	[999, 810, 169, 32]		#F3F4F7:2637 #1A1D23:2166 #C33847:52 #FDFDFD:34 #E3B5BC:22
+WPF	recording	light	composer.attach.pick	[999, 810, 32, 32]	[999, 810, 32, 32]	#F3F4F7:946 #EFF0F3:10 #E1E3E8:6 #CCD0D5:5 #666E7B:5
+WPF	recording	light	composer.action.send	[1091, 810, 77, 32]	[1091, 810, 77, 32]	#1A1D23:2166 #FDFDFD:34 #F3F4F7:18 #FFFFFF:17 #FCFCFC:10
+WPF	recording	light	composer.controls	[380, 858, 800, 32]		#FFFFFF:23878 #5B6472:159 #1A1D23:97 #9DA2AA:73 #35383D:66
+WPF	recording	light	composer.controls.model	[384, 858, 114, 32]	[384, 858, 114, 32]	#FFFFFF:3207 #1A1D23:38 #9DA2AA:37 #5B6472:28 #54565A:10
+WPF	recording	light	composer.controls.effort	[502, 860, 82, 28]	[502, 860, 82, 28]	#FFFFFF:1971 #5B6472:41 #35383D:34 #CACBCC:28 #1A1D23:17
+WPF	recording	light	composer.controls.mode	[620, 860, 76, 28]	[620, 860, 76, 28]	#FFFFFF:1832 #9DA2AA:29 #5B6472:21 #CACBCC:12 #35383D:10
+WPF	recording	light	composer.controls.agents	[700, 858, 81, 32]	[700, 858, 81, 32]	#FFFFFF:2274 #5B6472:41 #1A1D23:21 #FBFBFB:10 #6E7682:10
+WPF	recording	light	composer.controls.terminal	[842, 858, 32, 32]	[842, 858, 32, 32]	#FFFFFF:915 #888E98:24 #B4B8BE:22 #5B6472:18 #FBFBFB:5

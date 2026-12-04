@@ -1,0 +1,27 @@
+Job d3fcdd2f7ea042b195b30493d1342419
+{
+  "job": "d3fcdd2f7ea042b195b30493d1342419",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "narrow-720x600-composer-proof",
+      "passed": true,
+      "controllerToRendererBytes": 181727,
+      "rendererToControllerBytes": 2850,
+      "seconds": 27.773
+    },
+    {
+      "theme": "light",
+      "scene": "narrow-720x600-composer-proof",
+      "passed": true,
+      "controllerToRendererBytes": 181724,
+      "rendererToControllerBytes": 2850,
+      "seconds": 18.023
+    }
+  ],
+  "type": "probe",
+  "seconds": 49.107
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-composer-footer/target/proof/keys
+Host elapsed: 62.515 s

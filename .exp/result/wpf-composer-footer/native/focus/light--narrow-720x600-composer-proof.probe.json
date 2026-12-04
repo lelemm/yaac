@@ -1,0 +1,61 @@
+{
+    "pid":  7264,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "state":  "focused",
+                       "focusedId":  "composer.editor",
+                       "foregroundHwnd":  "0x27800f6",
+                       "clientDip":  [
+                                         720,
+                                         600
+                                     ],
+                       "clientPx":  [
+                                        720,
+                                        600
+                                    ],
+                       "dpi":  96
+                   },
+                   {
+                       "state":  "unfocused",
+                       "focusedId":  "composer.attach.pick",
+                       "foregroundHwnd":  "0x27800f6",
+                       "clientDip":  [
+                                         720,
+                                         600
+                                     ],
+                       "clientPx":  [
+                                        720,
+                                        600
+                                    ],
+                       "dpi":  96
+                   }
+               ],
+    "hwnd":  "0x27800f6",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 },
+    "focusStage":  "composer.attach.pick"
+}

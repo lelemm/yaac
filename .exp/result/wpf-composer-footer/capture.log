@@ -1,0 +1,143 @@
+Job 2ecf49c5c56d4af9af19fefa7a97d779
+{
+  "job": "2ecf49c5c56d4af9af19fefa7a97d779",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-idle",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106609,
+      "rendererToControllerBytes": 345,
+      "seconds": 25.482
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-idle",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106610,
+      "rendererToControllerBytes": 345,
+      "seconds": 3.085
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-ready",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106340,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.653
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-ready",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106341,
+      "rendererToControllerBytes": 345,
+      "seconds": 5.985
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106350,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.952
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106351,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.622
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-pressed",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106353,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.7
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-pressed",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106354,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.718
+    },
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-recording",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106343,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.703
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-recording",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106344,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.752
+    },
+    {
+      "theme": "dark",
+      "scene": "narrow-720x600-composer-proof",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157310,
+      "rendererToControllerBytes": 340,
+      "seconds": 2.831
+    },
+    {
+      "theme": "light",
+      "scene": "narrow-720x600-composer-proof",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 162368,
+      "rendererToControllerBytes": 340,
+      "seconds": 2.88
+    }
+  ],
+  "type": "capture",
+  "seconds": 62.402
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-composer-footer/target/proof/wpf
+Host elapsed: 70.495 s

@@ -1,0 +1,9 @@
+Scene	Full frame changed RGB pixels	Composer changed RGB pixels	Full frame change bounding box
+36@usage-sidebar-wide-usage-dark.png	0	0	-
+36@usage-sidebar-wide-usage-light.png	0	0	-
+narrow-720x600-chat-conversation-dark.png	149	0	(428, 68, 443, 83)
+narrow-720x600-chat-conversation-light.png	0	0	-
+narrow-960x600-browser-browser-split-dark.png	148	0	(583, 68, 597, 83)
+narrow-960x600-browser-browser-split-light.png	0	0	-
+narrow-720x600-composer-proof-composer-actions-proof-dark.png	0	0	-
+narrow-720x600-composer-proof-composer-actions-proof-light.png	0	0	-
