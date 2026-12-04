@@ -86,6 +86,7 @@ public partial class PullRequestBadge : UserControl
     private readonly DispatcherTimer closeTimer = new() { Interval = TimeSpan.FromMilliseconds(180) };
     private ContextMenu? menu;
     private bool inlineTailVisible = true;
+    private bool menuContainsInlineOthers;
 
     public PullRequestBadge()
     {
@@ -150,8 +151,17 @@ public partial class PullRequestBadge : UserControl
         }
         else
         {
-            if (Others.IsOpen && !old.Others.SequenceEqual(badge.Others))
+            if (!old.Others.SequenceEqual(badge.Others))
+            {
                 Others.IsOpen = false;
+                // The open fallback captures the previous branch PRs in its click handlers.
+                if (menuContainsInlineOthers && menu is { IsOpen: true } staleMenu)
+                {
+                    staleMenu.IsOpen = false;
+                    if (badge.Enabled && Primary.IsVisible)
+                        Primary.Focus();
+                }
+            }
             if (menu is { IsOpen: true } open && !old.Actions.SequenceEqual(badge.Actions))
                 UpdateMenuItems(open, badge);
         }
@@ -295,6 +305,7 @@ public partial class PullRequestBadge : UserControl
         opened.Closed += (_, _) =>
         {
             menu = null;
+            menuContainsInlineOthers = false;
             if (inlineKeyboard && Primary.ContextMenu == opened)
                 Primary.ClearValue(ContextMenuProperty);
             if (inlineKeyboard && Primary.IsVisible && Primary.IsEnabled)
@@ -310,6 +321,7 @@ public partial class PullRequestBadge : UserControl
     private void UpdateMenuItems(ContextMenu opened, PullRequestBadgeState badge)
     {
         opened.Items.Clear();
+        menuContainsInlineOthers = false;
         foreach (var action in badge.Actions)
         {
             var item = new MenuItem { Header = action.Label, IsEnabled = action.Enabled, ToolTip = action.ToolTip };
@@ -329,6 +341,7 @@ public partial class PullRequestBadge : UserControl
                 others.Items.Add(item);
             }
             opened.Items.Add(others);
+            menuContainsInlineOthers = true;
         }
     }
 
