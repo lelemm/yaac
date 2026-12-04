@@ -304,7 +304,7 @@ impl DemoHub {
             panic!("demo source item must be a user prompt");
         };
         message.sent_from = Some(source);
-        inner.emit_now(key, ThreadEvent::ItemUpdated(ItemUpdatedEvent { item }));
+        inner.emit_now(key, ThreadEvent::ItemUpdated(ItemUpdatedEvent { item, through_seq: None }));
     }
 
     /// Every thread of the scenario — the window's "recently used" set, so their hints are
