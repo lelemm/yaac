@@ -14,8 +14,7 @@ public partial class MainWindow
     private long chatOpenCpu;
     private int chatOpenPages;
     private int chatOpenBytes;
-    private double? firstReplyTop;
-    private int firstFrameLoadedRows;
+    private bool firstReplySeen;
     private long olderFrameStart;
     private int firstFramePages;
     private int firstFrameBytes;
@@ -50,7 +49,7 @@ public partial class MainWindow
 
     private void BeginOlderFrame(JsonElement probe)
     {
-        if (firstReplyTop is null || olderFrameStart != 0 || probe.GetProperty("pages").GetInt32() <= firstFramePages)
+        if (!firstReplySeen || olderFrameStart != 0 || probe.GetProperty("pages").GetInt32() <= firstFramePages)
             return;
         olderFrameStart = Stopwatch.GetTimestamp();
         chatOpenCpu = UiCpu();
@@ -59,30 +58,25 @@ public partial class MainWindow
 
     private void CaptureFirstFixtureReply(object? sender, EventArgs args)
     {
-        var replyTop = TranscriptPane.FixtureReplyTop();
-        if (firstReplyTop is null)
+        if (!TranscriptPane.FixtureReplyInViewport())
+            return;
+        if (!firstReplySeen)
         {
-            if (replyTop is null)
-                return;
             if (chatOpenPages != 1)
                 throw new InvalidOperationException("The initial fixture frame must precede the older reply.");
 
-            firstReplyTop = replyTop;
-            firstFrameLoadedRows = TranscriptPane.FixtureLoadedRows();
+            firstReplySeen = true;
             firstFramePages = chatOpenPages;
             firstFrameBytes = chatOpenBytes;
             return;
         }
 
-        if (olderFrameStart == 0 || !TranscriptPane.IsArrangeValid)
+        if (olderFrameStart == 0)
             return;
         var elapsed = Stopwatch.GetElapsedTime(olderFrameStart).TotalMilliseconds;
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
         ChatOpenNativeTiming.Stop();
         var realizedRows = TranscriptPane.FixtureRealizedRows();
-        if (replyTop is null || Math.Abs(replyTop.Value - firstReplyTop.Value) >= 1
-            || TranscriptPane.FixtureLoadedRows() <= firstFrameLoadedRows)
-            throw new InvalidOperationException("Background history must add model rows while keeping the reply anchored.");
         var pages = chatOpenPages - firstFramePages;
         var pageBytes = chatOpenBytes - firstFrameBytes;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;

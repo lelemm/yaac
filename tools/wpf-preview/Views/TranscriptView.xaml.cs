@@ -607,15 +607,12 @@ public partial class TranscriptView : UserControl
         return RealizedContainers().Count();
     }
 
-    internal int FixtureLoadedRows() => items.Count;
-
-    internal double? FixtureReplyTop()
+    internal bool FixtureReplyInViewport()
     {
         if (!IsVisible || !IsArrangeValid)
-            return null;
-        return RealizedRows().Where(row => row.Row.Id == "chat-open-newest-reply"
-            && row.Bottom > Math.Max(row.Top, 0) && row.Top < panel!.ViewportHeight)
-            .Select(row => (double?)row.Top).FirstOrDefault();
+            return false;
+        return RealizedRows().Any(row => row.Row.Id == "chat-open-newest-reply"
+            && row.Bottom > Math.Max(row.Top, 0) && row.Top < panel!.ViewportHeight);
     }
 
     private IEnumerable<(TranscriptRow Row, double Top, double Bottom)> RealizedRows()

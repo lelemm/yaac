@@ -429,8 +429,11 @@ public partial class MainWindow : Window
             SetRailData(sidebar);
         }
         var hasChatOpenProbe = views.TryGetProperty("chatOpenProbe", out var probe);
-        if (hasChatOpenProbe) BeginOlderFrame(probe);
-        if (views.TryGetProperty("transcript", out var transcript)) TranscriptPane.Render(transcript);
+        if (views.TryGetProperty("transcript", out var transcript))
+        {
+            if (hasChatOpenProbe) BeginOlderFrame(probe);
+            TranscriptPane.Render(transcript);
+        }
         if (hasChatOpenProbe) ObserveChatOpen(probe);
         if (views.TryGetProperty("transcriptPreview", out var preview))
         {
