@@ -282,12 +282,12 @@
               <StackPanel x:Name="HeaderBanners" />
             </StackPanel>
             <Grid Grid.Row="1" x:Name="ChatSurface" Background="Transparent" Margin="{DynamicResource Design.space.s.bottom}">
-              <views:TranscriptView x:Name="TranscriptPane" HorizontalAlignment="Left" />
+              <views:TranscriptView x:Name="TranscriptPane" />
               <DockPanel x:Name="TranscriptPreview" Background="{DynamicResource YaacCanvas}"
                          Visibility="Collapsed" IsHitTestVisible="False" KeyboardNavigation.TabNavigation="None">
                 <TextBlock x:Name="TranscriptPreviewTitle" DockPanel.Dock="Top" HorizontalAlignment="Center"
                            Foreground="{DynamicResource YaacMuted}" Margin="8,4" />
-                <views:TranscriptView x:Name="TranscriptPreviewPane" HorizontalAlignment="Left" />
+                <views:TranscriptView x:Name="TranscriptPreviewPane" />
               </DockPanel>
             </Grid>
             <Grid Grid.Row="2" x:Name="ComposerColumn" HorizontalAlignment="Left" Margin="0,0,0,10"

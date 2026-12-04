@@ -55,6 +55,7 @@ public partial class TranscriptView : UserControl
     private string? threadId;
     private string? focusId;
     private string? focusToken;
+    private string? scrollTarget;
     private string? anchorToken;
     private ScrollPin? requestedPin;
     private bool focusApplied;
@@ -140,11 +141,13 @@ public partial class TranscriptView : UserControl
         ? FindAncestor<TranscriptRowView>(Keyboard.FocusedElement as DependencyObject)?.FocusedApproval
         : null;
 
-    public void SetChatGutters(double leading, double trailing)
+    public void SetReadingColumn(double left, double width, double leading, double trailing)
     {
         leadingGutter = leading;
         trailingGutter = trailing;
-        TimelineColumn.Width = new GridLength(leading);
+        ReadingColumn.Width = width + leading + trailing;
+        ReadingColumn.Margin = new Thickness(left - leading, 0, 0, 0);
+        ReadingGutter.Width = new GridLength(leading);
         ApplyChatPadding();
     }
 
@@ -183,6 +186,7 @@ public partial class TranscriptView : UserControl
 
             focusId = null;
             focusToken = null;
+            scrollTarget = null;
             focusApplied = false;
             anchorToken = null;
             requestedPin = null;
@@ -326,10 +330,16 @@ public partial class TranscriptView : UserControl
         {
             anchorToken = null;
         }
+        var nextScrollTarget = view.Value("scrollTarget").OptionalText();
         if (jumpingLatest && !historyAway && !page.Value("loading").Flag())
         {
             jumpingLatest = false;
             SetPin(new ScrollPin(null, 0, 0, true), report: true);
+        }
+        else if (nextScrollTarget != scrollTarget && FindRow(nextScrollTarget) is { } targetRow)
+        {
+            pageDirection = null;
+            PinTimelineRow(targetRow);
         }
         else if (!focusApplied && FindRow(focusId) is { } requestedFocusRow)
         {
@@ -369,6 +379,7 @@ public partial class TranscriptView : UserControl
             SetPin(pin, report: switched || removedAnchor);
         }
 
+        scrollTarget = nextScrollTarget;
         selectingThread = false;
         if (structureChanged || dataChanged)
             selection.QueueRefresh();
@@ -452,13 +463,16 @@ public partial class TranscriptView : UserControl
         pageDirection = null;
         if ((prompt.Boundary ? byId : promptRows).TryGetValue(prompt.Id, out var row))
         {
-            SetPin(new ScrollPin(row.Id, DesignResources.Number("timeline.scrollMargin"), 0, false), report: true);
+            PinTimelineRow(row);
             return;
         }
 
         timelineTarget = prompt.Id;
         Command?.Invoke("transcript.prompt", new { id = prompt.Id, threadId });
     }
+
+    private void PinTimelineRow(TranscriptRow row) =>
+        SetPin(new ScrollPin(row.Id, DesignResources.Number("timeline.scrollMargin"), 0, false), report: true);
 
     private void EmitAction(TranscriptRow row, object payload)
     {
@@ -740,7 +754,7 @@ public partial class TranscriptView : UserControl
         LatestHint.Text = latestShortcut;
         LatestHint.Visibility = latestShortcut.Length == 0 ? Visibility.Collapsed : Visibility.Visible;
         var left = leadingGutter;
-        var right = ActualWidth - trailingGutter;
+        var right = ReadingColumn.ActualWidth - trailingGutter;
         var width = Math.Max(0, right - left);
         Latest.Visibility = Visibility.Visible;
         Latest.Measure(new Size(width, double.PositiveInfinity));

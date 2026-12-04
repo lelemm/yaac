@@ -1017,6 +1017,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
             "emptyText": "No messages yet", "previewTitle": summary.title });
     }
     let focus = focus.and_then(|id| transcript?.item(id).map(row_id).or_else(|| yaac_core::copies::find(state, key, id).map(|c| c.id())));
+    let scroll_target = app.ui.timeline.go_to.as_ref().and_then(|id| transcript?.item(id).map(row_id));
     let anchor_token = restore.map(|a| format!("{}:{}", a.offset, a.item));
     let page = transcript.map(|t| json!({
         "older": t.older_cursor, "newer": t.newer_cursor,
@@ -1032,7 +1033,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
         "latestShortcut": app.ui.bindings.label(yaac_core::commands::Cmd::JumpToBottom),
         "latestCopy": { "latest": JUMP_LATEST, "bottom": JUMP_BOTTOM, "one": JUMP_ONE, "suffix": JUMP_NEW_SUFFIX },
         "emptyText": "No messages yet", "focusId": focus, "focusToken": focus,
-        "anchor": anchor, "anchorToken": anchor_token })
+        "anchor": anchor, "anchorToken": anchor_token, "scrollTarget": scroll_target })
 }
 
 fn budget_value(p: &Value, id: &str, fallback: u32) -> u32 {
