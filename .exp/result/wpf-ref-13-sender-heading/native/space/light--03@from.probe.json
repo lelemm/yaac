@@ -1,0 +1,99 @@
+{
+    "pid":  10280,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x176025a",
+                       "focusedId":  "transcript.agent.b1.from",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.o5":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x176025a",
+                       "focusedId":  "",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.o5":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.agent.b1.from"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x176025a",
+                       "focusedId":  "transcript.agent.b1.from",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.o5":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.agent.b1.from"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x176025a",
+                       "focusedId":  "Rows",
+                       "focusedName":  "Transcript",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  null,
+                                        "transcript.row.o5":  {
+                                                                  "name":  "",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "transcript.row.o5"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.agent.b1.from"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x176025a",
+    "title":  "YAAC · WPF demo"
+}

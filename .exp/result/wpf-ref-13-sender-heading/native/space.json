@@ -1,0 +1,29 @@
+{
+  "focusId": "transcript.agent.b1.from",
+  "watchIds": [
+    "transcript.agent.b1.from",
+    "transcript.row.o5",
+    "composer.editor"
+  ],
+  "steps": [
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.agent.b1.from"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "transcript.agent.b1.from"
+    },
+    {
+      "key": "Space",
+      "present": [
+        "transcript.row.o5"
+      ],
+      "absent": [
+        "transcript.agent.b1.from"
+      ]
+    }
+  ]
+}
