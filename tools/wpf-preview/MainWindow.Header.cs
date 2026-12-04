@@ -93,11 +93,13 @@ public partial class MainWindow
                         BorderThickness = new Thickness(),
                         Padding = new Thickness(),
                         VerticalAlignment = VerticalAlignment.Center,
+                        MinHeight = 0,
                         IsReadOnly = true,
                         IsTabStop = false,
                         FocusVisualStyle = null,
                         Cursor = Cursors.IBeam,
                     };
+                    caption.SetResourceReference(HeightProperty, "Design.type.caption.line");
                     caption.SetResourceReference(Control.ForegroundProperty, "YaacMuted");
                     caption.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
                     forkDetailCaption = caption;
