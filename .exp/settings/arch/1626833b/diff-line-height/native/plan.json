@@ -1,0 +1,10 @@
+{
+  "focusId": "pane.document.editor.left",
+  "watchIds": ["pane.document.editor.left","menu.surface.pane.document","menu.item.pane.document.copy","menu.item.pane.document.add"],
+  "steps": [
+    {"key":"Down","focused":"pane.document.editor.left"},
+    {"key":"End","focused":"pane.document.editor.left"},
+    {"key":"Shift+F10","present":["menu.surface.pane.document","menu.item.pane.document.copy","menu.item.pane.document.add"]},
+    {"key":"Escape","focused":"pane.document.editor.left","absent":["menu.surface.pane.document"]}
+  ]
+}

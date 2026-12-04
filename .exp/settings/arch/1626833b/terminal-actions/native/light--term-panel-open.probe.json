@@ -1,0 +1,135 @@
+{
+    "pid":  9060,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xe100dc",
+                       "focusedId":  "terminal.panel.maximise",
+                       "focusedName":  "Maximise panel",
+                       "elements":  {
+                                        "terminal.panel.maximise":  {
+                                                                        "name":  "Maximise panel",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "terminal.panel.hide":  {
+                                                                    "name":  "Close panel",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xe100dc",
+                       "focusedId":  "terminal.panel.maximise",
+                       "focusedName":  "Restore panel",
+                       "elements":  {
+                                        "terminal.panel.maximise":  {
+                                                                        "name":  "Restore panel",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "terminal.panel.hide":  {
+                                                                    "name":  "Close panel",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "terminal.panel.maximise",
+                                        "present":  [
+                                                        "terminal.panel.hide",
+                                                        "terminal.grid"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0xe100dc",
+                       "focusedId":  "terminal.panel.maximise",
+                       "focusedName":  "Maximise panel",
+                       "elements":  {
+                                        "terminal.panel.maximise":  {
+                                                                        "name":  "Maximise panel",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "terminal.panel.hide":  {
+                                                                    "name":  "Close panel",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "terminal.panel.maximise",
+                                        "present":  [
+                                                        "terminal.panel.hide",
+                                                        "terminal.grid"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xe100dc",
+                       "focusedId":  "terminal.panel.hide",
+                       "focusedName":  "Close panel",
+                       "elements":  {
+                                        "terminal.panel.maximise":  {
+                                                                        "name":  "Maximise panel",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "terminal.panel.hide":  {
+                                                                    "name":  "Close panel",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "terminal.panel.hide",
+                                        "present":  [
+                                                        "terminal.grid"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xe100dc",
+                       "focusedId":  "Editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "terminal.panel.maximise":  null,
+                                        "terminal.panel.hide":  null,
+                                        "terminal.grid":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "absent":  [
+                                                       "terminal.panel.maximise",
+                                                       "terminal.panel.hide",
+                                                       "terminal.grid"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xe100dc",
+    "title":  "YAAC · WPF demo"
+}

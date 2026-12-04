@@ -1,0 +1,115 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-wide-diff dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-diff.png | .exp/settings/arch/1626833b/diff-line-height/pane/pane-wide-diff-dark.png
+34 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.15% changed pixels	RGB mean abs. difference (9.14, 8.91, 8.8)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.63% changed pixels	RGB mean abs. difference (1.27, 1.21, 1.3)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.68, 10.02)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.86, 14.36, 14.83)
+
+pane-wide-diff@side dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-diff@side.png | .exp/settings/arch/1626833b/diff-line-height/pane/pane-wide-diff@side-dark.png
+41 comparable anchors, 26 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.new.1.1.number.new	visual	[726.0, 138.0, 21.56, 20.0]	[729, 138, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.1.1.number.new	text	[736.78, 141.0, 6.78, 14.0]	[739.7666666666667, 140.8, 6.7666666666666675, 14.399999999999999]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.1.1.sign	visual	[747.56, 138.0, 16.0, 20.0]	[750.5333333333333, 138, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.17.17.number.new	visual	[726.0, 246.0, 21.56, 20.0]	[729, 246, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.17.17.number.new	text	[730.03, 249.0, 13.53, 14.0]	[733, 248.8, 13.533333333333335, 14.400000000000006]	[2.97, -0.2, 0.0, 0.4]
+pane.diff.new.17.17.sign	visual	[747.56, 246.0, 16.0, 20.0]	[750.5333333333333, 246, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.17.17.sign	text	[751.75, 248.5, 7.63, 15.0]	[754.725, 248.44666666666666, 7.616666666666667, 15.10666666666667]	[2.98, -0.05, -0.01, 0.11]
+pane.diff.new.18.18.number.new	visual	[726.0, 266.0, 21.56, 20.0]	[729, 266, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.18.18.number.new	text	[730.03, 269.0, 13.53, 14.0]	[733, 268.8, 13.533333333333335, 14.400000000000006]	[2.97, -0.2, 0.0, 0.4]
+pane.diff.new.18.18.sign	visual	[747.56, 266.0, 16.0, 20.0]	[750.5333333333333, 266, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.19.19.number.new	visual	[726.0, 286.0, 21.56, 20.0]	[729, 286, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.19.19.number.new	text	[730.03, 289.0, 13.53, 14.0]	[733, 288.8, 13.533333333333335, 14.400000000000006]	[2.97, -0.2, 0.0, 0.4]
+pane.diff.new.19.19.sign	visual	[747.56, 286.0, 16.0, 20.0]	[750.5333333333333, 286, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.2.2.number.new	visual	[726.0, 158.0, 21.56, 20.0]	[729, 158, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.2.2.number.new	text	[736.78, 161.0, 6.78, 14.0]	[739.7666666666667, 160.8, 6.7666666666666675, 14.400000000000002]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.2.2.sign	visual	[747.56, 158.0, 16.0, 20.0]	[750.5333333333333, 158, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.3.3.number.new	visual	[726.0, 178.0, 21.56, 20.0]	[729, 178, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.3.3.number.new	text	[736.78, 181.0, 6.78, 14.0]	[739.7666666666667, 180.8, 6.7666666666666675, 14.399999999999999]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.3.3.sign	visual	[747.56, 178.0, 16.0, 20.0]	[750.5333333333333, 178, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.4.4.number.new	visual	[726.0, 198.0, 21.56, 20.0]	[729, 198, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.4.4.number.new	text	[736.78, 201.0, 6.78, 14.0]	[739.7666666666667, 200.8, 6.7666666666666675, 14.400000000000006]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.4.4.sign	visual	[747.56, 198.0, 16.0, 20.0]	[750.5333333333333, 198, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.4.4.sign	text	[751.75, 200.5, 7.63, 15.0]	[754.725, 200.44666666666666, 7.616666666666667, 15.106666666666662]	[2.98, -0.05, -0.01, 0.11]
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	27.52% changed pixels	RGB mean abs. difference (18.37, 18.06, 17.86)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	18.21% changed pixels	RGB mean abs. difference (22.36, 22.15, 22.01)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.93, 14.43, 14.9)
+
+pane-wide-diff light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-diff.png | .exp/settings/arch/1626833b/diff-line-height/pane/pane-wide-diff-light.png
+34 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.39% changed pixels	RGB mean abs. difference (9.15, 9.22, 9.21)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.68% changed pixels	RGB mean abs. difference (1.25, 1.2, 1.47)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.3, 16.63, 15.3)
+
+pane-wide-diff@side light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-diff@side.png | .exp/settings/arch/1626833b/diff-line-height/pane/pane-wide-diff@side-light.png
+41 comparable anchors, 26 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.new.1.1.number.new	visual	[726.0, 138.0, 21.56, 20.0]	[729, 138, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.1.1.number.new	text	[736.78, 141.0, 6.78, 14.0]	[739.7666666666667, 140.8, 6.7666666666666675, 14.399999999999999]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.1.1.sign	visual	[747.56, 138.0, 16.0, 20.0]	[750.5333333333333, 138, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.17.17.number.new	visual	[726.0, 246.0, 21.56, 20.0]	[729, 246, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.17.17.number.new	text	[730.03, 249.0, 13.53, 14.0]	[733, 248.8, 13.533333333333335, 14.400000000000006]	[2.97, -0.2, 0.0, 0.4]
+pane.diff.new.17.17.sign	visual	[747.56, 246.0, 16.0, 20.0]	[750.5333333333333, 246, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.17.17.sign	text	[751.75, 248.5, 7.63, 15.0]	[754.725, 248.44666666666666, 7.616666666666667, 15.10666666666667]	[2.98, -0.05, -0.01, 0.11]
+pane.diff.new.18.18.number.new	visual	[726.0, 266.0, 21.56, 20.0]	[729, 266, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.18.18.number.new	text	[730.03, 269.0, 13.53, 14.0]	[733, 268.8, 13.533333333333335, 14.400000000000006]	[2.97, -0.2, 0.0, 0.4]
+pane.diff.new.18.18.sign	visual	[747.56, 266.0, 16.0, 20.0]	[750.5333333333333, 266, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.19.19.number.new	visual	[726.0, 286.0, 21.56, 20.0]	[729, 286, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.19.19.number.new	text	[730.03, 289.0, 13.53, 14.0]	[733, 288.8, 13.533333333333335, 14.400000000000006]	[2.97, -0.2, 0.0, 0.4]
+pane.diff.new.19.19.sign	visual	[747.56, 286.0, 16.0, 20.0]	[750.5333333333333, 286, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.2.2.number.new	visual	[726.0, 158.0, 21.56, 20.0]	[729, 158, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.2.2.number.new	text	[736.78, 161.0, 6.78, 14.0]	[739.7666666666667, 160.8, 6.7666666666666675, 14.400000000000002]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.2.2.sign	visual	[747.56, 158.0, 16.0, 20.0]	[750.5333333333333, 158, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.3.3.number.new	visual	[726.0, 178.0, 21.56, 20.0]	[729, 178, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.3.3.number.new	text	[736.78, 181.0, 6.78, 14.0]	[739.7666666666667, 180.8, 6.7666666666666675, 14.399999999999999]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.3.3.sign	visual	[747.56, 178.0, 16.0, 20.0]	[750.5333333333333, 178, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.4.4.number.new	visual	[726.0, 198.0, 21.56, 20.0]	[729, 198, 21.533333333333335, 20]	[3.0, 0.0, -0.03, 0.0]
+pane.diff.new.4.4.number.new	text	[736.78, 201.0, 6.78, 14.0]	[739.7666666666667, 200.8, 6.7666666666666675, 14.400000000000006]	[2.99, -0.2, -0.01, 0.4]
+pane.diff.new.4.4.sign	visual	[747.56, 198.0, 16.0, 20.0]	[750.5333333333333, 198, 15.999999999999996, 20]	[2.97, 0.0, -0.0, 0.0]
+pane.diff.new.4.4.sign	text	[751.75, 200.5, 7.63, 15.0]	[754.725, 200.44666666666666, 7.616666666666667, 15.106666666666662]	[2.98, -0.05, -0.01, 0.11]
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	27.77% changed pixels	RGB mean abs. difference (11.18, 11.25, 11.1)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	18.25% changed pixels	RGB mean abs. difference (5.9, 5.84, 5.79)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)

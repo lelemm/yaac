@@ -1,0 +1,15 @@
+dark-narrow-diff.png pixels=True anchors/regions/foreground=True
+dark-wide-diff.png pixels=True anchors/regions/foreground=True
+dark-wide-diff@expanded.png pixels=True anchors/regions/foreground=True
+dark-wide-diff@fold.png pixels=True anchors/regions/foreground=True
+dark-wide-diff@menu-empty.png pixels=True anchors/regions/foreground=True
+dark-wide-diff@menu-selection.png pixels=True anchors/regions/foreground=True
+dark-wide-diff@side.png pixels=True anchors/regions/foreground=True
+light-narrow-diff.png pixels=True anchors/regions/foreground=True
+light-wide-diff.png pixels=True anchors/regions/foreground=True
+light-wide-diff@expanded.png pixels=True anchors/regions/foreground=True
+light-wide-diff@fold.png pixels=True anchors/regions/foreground=True
+light-wide-diff@menu-empty.png pixels=True anchors/regions/foreground=True
+light-wide-diff@menu-selection.png pixels=True anchors/regions/foreground=True
+light-wide-diff@side.png pixels=True anchors/regions/foreground=True
+14/14 unchanged

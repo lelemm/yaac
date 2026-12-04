@@ -1,0 +1,10 @@
+{
+  "focusId": "terminal.panel.maximise",
+  "watchIds": ["terminal.panel.maximise", "terminal.panel.hide", "terminal.grid"],
+  "steps": [
+    {"key":"Enter","focused":"terminal.panel.maximise","present":["terminal.panel.hide","terminal.grid"]},
+    {"key":"Space","focused":"terminal.panel.maximise","present":["terminal.panel.hide","terminal.grid"]},
+    {"key":"Shift+Tab","focused":"terminal.panel.hide","present":["terminal.grid"]},
+    {"key":"Enter","absent":["terminal.panel.maximise","terminal.panel.hide","terminal.grid"]}
+  ]
+}

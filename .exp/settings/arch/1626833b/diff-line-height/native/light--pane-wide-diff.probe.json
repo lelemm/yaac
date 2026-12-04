@@ -1,0 +1,120 @@
+{
+    "pid":  7640,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x92007e",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.surface.pane.document":  null,
+                                        "menu.item.pane.document.copy":  null,
+                                        "menu.item.pane.document.add":  null
+                                    }
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x92007e",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.surface.pane.document":  null,
+                                        "menu.item.pane.document.copy":  null,
+                                        "menu.item.pane.document.add":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x92007e",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.surface.pane.document":  null,
+                                        "menu.item.pane.document.copy":  null,
+                                        "menu.item.pane.document.add":  null
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "pane.document.editor.left"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x92007e",
+                       "focusedId":  "menu.surface.pane.document",
+                       "focusedName":  "",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.surface.pane.document":  {
+                                                                           "name":  "",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "menu.item.pane.document.copy":  {
+                                                                             "name":  "Copy",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.pane.document.add":  {
+                                                                            "name":  "Add to composer",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "menu.surface.pane.document",
+                                                        "menu.item.pane.document.copy",
+                                                        "menu.item.pane.document.add"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x92007e",
+                       "focusedId":  "pane.document.editor.left",
+                       "focusedName":  "File or diff contents",
+                       "elements":  {
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.surface.pane.document":  null,
+                                        "menu.item.pane.document.copy":  null,
+                                        "menu.item.pane.document.add":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "pane.document.editor.left",
+                                        "absent":  [
+                                                       "menu.surface.pane.document"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x92007e",
+    "title":  "YAAC · WPF demo"
+}
