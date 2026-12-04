@@ -266,11 +266,34 @@ public partial class PullRequestBadge : UserControl
         if (Badge is not { } badge || menu?.IsOpen == true)
             return;
         Others.IsOpen = false;
-        var opened = new ContextMenu { PlacementTarget = this, Placement = placement };
+        bool inlineKeyboard = placement == PlacementMode.Bottom && !string.IsNullOrEmpty(InlineLabel);
+        var opened = new ContextMenu { PlacementTarget = inlineKeyboard ? Primary : this, Placement = placement };
         UpdateMenuItems(opened, badge);
+        if (inlineKeyboard)
+        {
+            opened.Opened += (_, _) =>
+            {
+                if (opened.Items.OfType<MenuItem>().FirstOrDefault(item => item.IsEnabled) is { } first)
+                    first.Focus();
+                else
+                    opened.Focus();
+            };
+            opened.PreviewKeyDown += (_, key) =>
+            {
+                if (key.Key is not (Key.Home or Key.End) ||
+                    opened.Items.OfType<MenuItem>().Any(item => item.IsSubmenuOpen))
+                    return;
+                var items = opened.Items.OfType<MenuItem>().Where(item => item.IsEnabled);
+                var target = key.Key == Key.Home ? items.FirstOrDefault() : items.LastOrDefault();
+                if (target is not null)
+                    key.Handled = target.Focus();
+            };
+        }
         opened.Closed += (_, _) =>
         {
             menu = null;
+            if (inlineKeyboard && Primary.IsVisible && Primary.IsEnabled)
+                Primary.Focus();
             FlyoutChanged?.Invoke(this, EventArgs.Empty);
         };
         menu = opened;
