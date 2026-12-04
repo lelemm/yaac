@@ -77,20 +77,29 @@ public partial class MainWindow
             {
                 var id = Text(entry, "id");
                 var label = Text(entry, "label");
+                FrameworkElement part;
                 if (id.Length == 0)
                 {
-                    HeaderLinks.Children.Add(new TextBlock
+                    var caption = new TextBlock
                     {
-                        Text = label, Margin = new Thickness(0, 0, 5, 0),
-                        VerticalAlignment = VerticalAlignment.Center, Foreground = Palette.Brush("YaacMuted"),
-                    });
+                        Text = label,
+                        VerticalAlignment = VerticalAlignment.Center,
+                    };
+                    caption.SetResourceReference(TextBlock.ForegroundProperty, "YaacMuted");
+                    caption.SetResourceReference(TextBlock.FontSizeProperty, "Design.type.caption.size");
+                    part = caption;
                 }
                 else
                 {
-                    var link = new Button { Content = label, Padding = new Thickness(3, 1, 3, 1), MinHeight = 21 };
+                    var link = new Button { Content = label, Padding = new Thickness() };
+                    link.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
+                    link.SetResourceReference(MinHeightProperty, "Design.type.caption.line");
                     link.Click += (_, _) => Send("sidebar.open", new { id });
-                    HeaderLinks.Children.Add(link);
+                    part = link;
                 }
+                if (HeaderLinks.Children.Count > 0)
+                    part.SetResourceReference(MarginProperty, "Design.space.xs.left");
+                HeaderLinks.Children.Add(part);
             }
         }
         if (shell.TryGetProperty("banners", out var banners) && headerBanners != banners.GetRawText())

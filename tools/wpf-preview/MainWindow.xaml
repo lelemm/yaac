@@ -275,7 +275,7 @@
                           FontSize="{DynamicResource Design.type.caption.size}" Padding="0" MinHeight="0" />
                 </StackPanel>
               </WrapPanel>
-              <StackPanel x:Name="HeaderLinks" Orientation="Horizontal" />
+              <StackPanel x:Name="HeaderLinks" Orientation="Horizontal" ClipToBounds="True" />
               <Button x:Name="BrowserExternalFallback" HorizontalAlignment="Left" Visibility="Collapsed"
                       Style="{StaticResource YaacQuietButton}" Content="Open in browser"
                       Click="BrowserExternalClicked" />
