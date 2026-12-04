@@ -169,7 +169,8 @@ fn wpf_sidebar_metadata_keeps_provider_identity_and_only_marks_actual_forks() {
     };
     let provider = app.client.state.provider_of(&key).unwrap();
     let original = row(&app);
-    assert_eq!(original["line2"]["provider"], provider.display_name);
+    assert_eq!(original["line2"]["provider"], provider.kind.as_str());
+    assert_eq!(original["line2"]["providerName"], provider.display_name);
     assert_eq!(original["line2"]["providerCaption"], provider.name.as_deref().unwrap_or(provider.kind.as_str()));
     assert_eq!(original["line2"]["workers"], 3);
     assert!(original["line2"]["branch"].is_string());
@@ -502,34 +503,28 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
         let rows: Vec<_> = s.visible_rows().iter().map(|r| {
             let badge = yaac_core::pr::badge_of(state, &r.key);
             let rendered = row_view::sidebar_row_with_badge(state, s, r, badge.as_ref());
-            let line2 = rendered.meta.first().and_then(|meta| match &meta.kind {
-                MetaKind::Provider { kind, name } => {
-                    let logo = kind.as_deref().and_then(crate::logos::for_kind);
-                    let color = logo.and_then(|(_, color)| color)
-                        .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
-                    let caption = rendered.meta.iter().find_map(|item| match &item.kind {
-                        MetaKind::ProviderCaption { text } => Some(text),
-                        _ => None,
-                    });
-                    let branch = rendered.meta.iter().find_map(|item| match &item.kind {
-                        MetaKind::Branch { name } => Some(name),
-                        _ => None,
-                    });
-                    let git = rendered.meta.iter().find_map(|item| match &item.kind {
-                        MetaKind::Git { parts } => Some(parts),
-                        _ => None,
-                    });
-                    let workers = rendered.meta_trailing.as_ref().and_then(|item| match item.kind {
-                        MetaKind::Workers { count } => Some(count),
-                        _ => None,
-                    });
-                    Some(json!({
-                        "provider": name, "providerCaption": caption, "logo": logo.map(|(logo, _)| crate::logos::source(logo).0),
-                        "logoColor": color, "branch": branch, "git": git, "workers": workers,
-                        "workerLabel": row_view::DIRECT_WORKERS_LABEL,
-                    }))
+            let line2 = r.line2.as_ref().map(|line| {
+                let logo = line.kind.as_deref().and_then(crate::logos::for_kind);
+                let color = logo.and_then(|(_, color)| color)
+                    .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
+                // Android also reads this packet. Keep its fields and add the desktop display projection.
+                let mut packet = json!({
+                    "provider": line.kind, "logo": logo.map(|(logo, _)| crate::logos::source(logo).0), "logoColor": color,
+                    "branch": line.branch, "added": line.added, "modified": line.modified,
+                    "deleted": line.deleted, "ahead": line.ahead, "behind": line.behind, "workers": line.workers,
+                });
+                if desktop {
+                    for item in &rendered.meta {
+                        match &item.kind {
+                            MetaKind::Provider { name, .. } => packet["providerName"] = json!(name),
+                            MetaKind::ProviderCaption { text } => packet["providerCaption"] = json!(text),
+                            MetaKind::Git { parts } => packet["git"] = json!(parts),
+                            _ => {}
+                        }
+                    }
+                    packet["workerLabel"] = json!(row_view::DIRECT_WORKERS_LABEL);
                 }
-                _ => None,
+                packet
             });
             let display = r.display;
             let provider = state.provider_of(&r.key);

@@ -230,7 +230,7 @@ internal sealed class SidebarItemState
         if (value.Get("line2") is not { ValueKind: JsonValueKind.Object } line)
             return;
         HasLine2 = true;
-        Provider = line.Text("provider");
+        Provider = line.Text("providerName");
         ProviderCaption = line.Text("providerCaption");
         ProviderLogo = AgentsRow.ReadLogo(line.Text("logo"));
         ProviderLogoColor = line.Text("logoColor") is { Length: > 0 } color
@@ -253,7 +253,7 @@ internal sealed class SidebarItemState
                 case "behind": Behind = text; break;
             }
         }
-        Workers = line.Get("workers") is { ValueKind: JsonValueKind.Number } count && count.TryGetUInt32(out uint number)
+        Workers = line.Get("workers") is { ValueKind: JsonValueKind.Number } count && count.TryGetUInt32(out uint number) && number > 0
             ? number.ToString(CultureInfo.CurrentCulture) : "";
         WorkerLabel = line.Text("workerLabel");
     }
