@@ -1,0 +1,78 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-appearance dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance-settings-appearance-dark.png | .exp/settings/arch/e182b6e2/custom-theme-capture/settings/settings-appearance-dark.png
+38 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+settings-appearance@custom dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@custom-settings-appearance-dark.png | .exp/settings/arch/e182b6e2/custom-theme-capture/settings/settings-appearance@custom-dark.png
+40 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+
+settings-appearance light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance-settings-appearance-light.png | .exp/settings/arch/e182b6e2/custom-theme-capture/settings/settings-appearance-light.png
+38 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+settings-appearance@custom light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@custom-settings-appearance-light.png | .exp/settings/arch/e182b6e2/custom-theme-capture/settings/settings-appearance@custom-light.png
+40 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
