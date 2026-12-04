@@ -1,0 +1,168 @@
+{
+    "pid":  4252,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.settings"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Pinned · 1",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "sidebar.row.local/t-orch",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse api",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "sidebar.row.devbox/t-ci",
+                       "focusedName":  "CI integration",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse yaac",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "sidebar.group.g|p:devbox/p1|m:devbox.discovered",
+                       "focusedName":  "Show 1 discovered session",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse yaac",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Expand yaac · 1",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse yaac",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Right",
+                       "foregroundHwnd":  "0xde00f6",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse yaac",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Right",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xde00f6",
+    "title":  "YAAC · WPF demo"
+}

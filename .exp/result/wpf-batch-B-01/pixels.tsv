@@ -1,0 +1,5 @@
+Scene	Theme	Width	Height	Changed before-to-after RGB pixels	Changed bounds x0,y0,x1,y1
+discovery@long	dark	1280	800	155	(134, 181, 164, 454)
+discovery@long	light	1280	800	155	(134, 181, 164, 454)
+36@usage	dark	1280	800	0	None
+36@usage	light	1280	800	0	None

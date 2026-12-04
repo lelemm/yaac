@@ -1,0 +1,45 @@
+{
+  "focusId": "sidebar.footer.status",
+  "steps": [
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.footer.settings"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "Toggle"
+    },
+    {
+      "key": "Down"
+    },
+    {
+      "key": "Down"
+    },
+    {
+      "key": "Down"
+    },
+    {
+      "key": "Down",
+      "focused": "Toggle"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "Toggle"
+    },
+    {
+      "key": "Enter",
+      "focused": "Toggle"
+    },
+    {
+      "key": "Space",
+      "focused": "Toggle"
+    },
+    {
+      "key": "Right",
+      "focused": "Toggle"
+    }
+  ]
+}

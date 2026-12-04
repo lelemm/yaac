@@ -1,0 +1,469 @@
+{
+    "pid":  3320,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Pinned · 1",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "GroupButton",
+                       "focusedName":  "Group",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "OrderButton",
+                       "focusedName":  "Order",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "SearchBox",
+                       "focusedName":  "Search threads",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "NeedsButton",
+                       "focusedName":  "Next thread that needs you (2)",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "CollapseButton",
+                       "focusedName":  "Collapse sidebar",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "MaximizeButton",
+                       "focusedName":  "Restore",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "MinimizeButton",
+                       "focusedName":  "Minimize",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "CaptionAddPane",
+                       "focusedName":  "Add pane",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.controls.fork",
+                       "focusedName":  "Fork",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.controls.agents",
+                       "focusedName":  "agents: ask",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.controls.mode",
+                       "focusedName":  "mode: Ask",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.controls.effort",
+                       "focusedName":  "effort: high",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.controls.model",
+                       "focusedName":  "Codex · work · gpt-6.2-sol",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "VoiceButton",
+                       "focusedName":  "Dictate",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.action.stop",
+                       "focusedName":  "Stop",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "composer.editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "",
+                       "focusedName":  "",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Pinned · 1",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1b201f4",
+                       "focusedId":  "GroupButton",
+                       "focusedName":  "Group",
+                       "elements":  {
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1b201f4",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,174 @@
+{
+    "pid":  9948,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Pinned · 1",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.row.devbox/portal-external-2",
+                       "focusedName":  "Review retry logs",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Portal API integration, observability and deployment",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Right",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Portal API integration, observability and deployment",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Right"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.group.g|p:devbox/portal-api|m:devbox.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Portal API integration, observability and deployment",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.row.devbox/t-fix",
+                       "focusedName":  "Fix frame decoder",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.row.devbox/portal-external-1",
+                       "focusedName":  "Record slow endpoint calls",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Right",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.row.devbox/portal-external-1",
+                       "focusedName":  "Record slow endpoint calls",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Right"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.row.devbox/portal-own-0",
+                       "focusedName":  "Review API error contracts",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Right",
+                       "foregroundHwnd":  "0x12d029e",
+                       "focusedId":  "sidebar.row.devbox/portal-own-0",
+                       "focusedName":  "Review API error contracts",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Right"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x12d029e",
+    "title":  "YAAC · WPF demo"
+}

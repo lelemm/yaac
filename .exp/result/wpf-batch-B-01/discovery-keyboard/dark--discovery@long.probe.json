@@ -1,0 +1,128 @@
+{
+    "pid":  7056,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.settings"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Pinned · 1",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "sidebar.row.devbox/portal-external-2",
+                       "focusedName":  "Review retry logs",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Portal API integration, observability and deployment",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "sidebar.group.g|p:devbox/portal-api|m:devbox.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Portal API integration, observability and deployment",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Expand Portal API integration, observability and deployment · 4",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x10a00d4",
+                       "focusedId":  "Toggle",
+                       "focusedName":  "Collapse Portal API integration, observability and deployment",
+                       "elements":  {
+
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "Toggle"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x10a00d4",
+    "title":  "YAAC · WPF demo"
+}
