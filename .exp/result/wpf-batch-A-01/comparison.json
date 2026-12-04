@@ -1,0 +1,266 @@
+[
+  {
+    "scene": "term-panel-open",
+    "theme": "dark",
+    "pinned": {
+      "hit": [
+        707.31,
+        368.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        707.31,
+        368.0,
+        32.0,
+        32.0
+      ]
+    },
+    "before": null,
+    "after": {
+      "visual": [
+        669,
+        370,
+        28,
+        28
+      ],
+      "hit": [
+        669,
+        370,
+        28,
+        28
+      ]
+    },
+    "delta_after_vs_pinned": {
+      "visual": [
+        -38.309999999999945,
+        2.0,
+        -4.0,
+        -4.0
+      ],
+      "hit": [
+        -38.309999999999945,
+        2.0,
+        -4.0,
+        -4.0
+      ]
+    },
+    "source_paths_and_sha256": [
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/dark-panel-open.png": "5cd7f3a56e90cf5b98a17dd7d4455b385a9f44b2157af0c3e3f5633db439d02c",
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/dark-panel-open.anchors.json": "ba27ee96f1b640e16feadf1408196f45383bbfa6b58e2ac613b86dfa689b260e"
+      },
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-5/dark--term-panel-open.png": "cdbd61133f756688cf6dc781539c996fb373c319e2aa4f030d09fa723d91ad4f",
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-5/dark--term-panel-open.anchors.json": "9ac32692f9cbfb7b6369d6bb8f4980b6b97c5d9740287e0149a59b73c0085410"
+      },
+      {
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/dark--term-panel-open.png": "cdbd61133f756688cf6dc781539c996fb373c319e2aa4f030d09fa723d91ad4f",
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/dark--term-panel-open.anchors.json": "7f6c994ce5864c0c84dce1658905289d7f8f60cb97bc9f9edd2f9def858c289f"
+      }
+    ],
+    "changed_anchor_ids": [
+      "composer.controls.terminal"
+    ],
+    "before_after_pixel_difference_bbox": null,
+    "pass": true
+  },
+  {
+    "scene": "term-panel-open",
+    "theme": "light",
+    "pinned": {
+      "hit": [
+        707.31,
+        368.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        707.31,
+        368.0,
+        32.0,
+        32.0
+      ]
+    },
+    "before": null,
+    "after": {
+      "visual": [
+        669,
+        370,
+        28,
+        28
+      ],
+      "hit": [
+        669,
+        370,
+        28,
+        28
+      ]
+    },
+    "delta_after_vs_pinned": {
+      "visual": [
+        -38.309999999999945,
+        2.0,
+        -4.0,
+        -4.0
+      ],
+      "hit": [
+        -38.309999999999945,
+        2.0,
+        -4.0,
+        -4.0
+      ]
+    },
+    "source_paths_and_sha256": [
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/light-panel-open.png": "28ed64041eb5a1ee587b62fc5719566331acf365e68b4694fd9c92096abdf21f",
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/light-panel-open.anchors.json": "08fdb7f38e1bf4e61909ae46cd2f8f69cee60c1661a66da9bfcff862994363c2"
+      },
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-5/light--term-panel-open.png": "d16ac6ea1e1f9bb60a63e4dbd4075b6987524a462f890ddd905d8c64bfdf7563",
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-5/light--term-panel-open.anchors.json": "9ac32692f9cbfb7b6369d6bb8f4980b6b97c5d9740287e0149a59b73c0085410"
+      },
+      {
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/light--term-panel-open.png": "d16ac6ea1e1f9bb60a63e4dbd4075b6987524a462f890ddd905d8c64bfdf7563",
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/light--term-panel-open.anchors.json": "7f6c994ce5864c0c84dce1658905289d7f8f60cb97bc9f9edd2f9def858c289f"
+      }
+    ],
+    "changed_anchor_ids": [
+      "composer.controls.terminal"
+    ],
+    "before_after_pixel_difference_bbox": null,
+    "pass": true
+  },
+  {
+    "scene": "term-panel-fullchat",
+    "theme": "dark",
+    "pinned": {
+      "hit": [
+        707.31,
+        381.34,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        707.31,
+        381.34,
+        32.0,
+        32.0
+      ]
+    },
+    "before": null,
+    "after": {
+      "visual": [
+        669,
+        383,
+        28,
+        28
+      ],
+      "hit": [
+        669,
+        383,
+        28,
+        28
+      ]
+    },
+    "delta_after_vs_pinned": {
+      "visual": [
+        -38.309999999999945,
+        1.660000000000025,
+        -4.0,
+        -4.0
+      ],
+      "hit": [
+        -38.309999999999945,
+        1.660000000000025,
+        -4.0,
+        -4.0
+      ]
+    },
+    "source_paths_and_sha256": [
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/dark-panel-fullchat.png": "10c95c897edd0e8a65f905f4aa6b3afe3098394d9fc4ed7a4396a0a5d8467891",
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/dark-panel-fullchat.anchors.json": "5163ba6b783f084a69f8c4b5055242f137bb30e3ad685c1750356a168a53595e"
+      },
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-6/dark--term-panel-fullchat.png": "7fc9bb32dfe239297f19bc087c7197ff64bbc62d5c0ef8a930e9d1c4993c13ef",
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-6/dark--term-panel-fullchat.anchors.json": "50cfcfe34173a82c6cd4a7d2fd37352e85990fdbaee8c357ef54999c9bd4a2a6"
+      },
+      {
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/dark--term-panel-fullchat.png": "7fc9bb32dfe239297f19bc087c7197ff64bbc62d5c0ef8a930e9d1c4993c13ef",
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/dark--term-panel-fullchat.anchors.json": "02856cb9593a42e3889c41d6488fa5b1cc6b793e11e6648f295193eed70ea663"
+      }
+    ],
+    "changed_anchor_ids": [
+      "composer.controls.terminal"
+    ],
+    "before_after_pixel_difference_bbox": null,
+    "pass": true
+  },
+  {
+    "scene": "term-panel-fullchat",
+    "theme": "light",
+    "pinned": {
+      "hit": [
+        707.31,
+        381.34,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        707.31,
+        381.34,
+        32.0,
+        32.0
+      ]
+    },
+    "before": null,
+    "after": {
+      "visual": [
+        669,
+        383,
+        28,
+        28
+      ],
+      "hit": [
+        669,
+        383,
+        28,
+        28
+      ]
+    },
+    "delta_after_vs_pinned": {
+      "visual": [
+        -38.309999999999945,
+        1.660000000000025,
+        -4.0,
+        -4.0
+      ],
+      "hit": [
+        -38.309999999999945,
+        1.660000000000025,
+        -4.0,
+        -4.0
+      ]
+    },
+    "source_paths_and_sha256": [
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/light-panel-fullchat.png": "e01d0ed6696e768e62e1fe0243d99becc136f21d0cae141699e1393bc0ae8442",
+        "wpf-round3-base/.exp/result/wpf-round3-base/egui-pinned/light-panel-fullchat.anchors.json": "0398f9210c10b4a16c70ae083c6ef1c07b9fe3f2ba2b45c55ba9ffd49afdc96e"
+      },
+      {
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-6/light--term-panel-fullchat.png": "4f9a2177f5e815c23cd5e9c5225d0a79c220e6121aeb0d7767a054ad8491485e",
+        "wpf-round3-base/.exp/result/wpf-round3-base/wpf/batch-6/light--term-panel-fullchat.anchors.json": "50cfcfe34173a82c6cd4a7d2fd37352e85990fdbaee8c357ef54999c9bd4a2a6"
+      },
+      {
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/light--term-panel-fullchat.png": "4f9a2177f5e815c23cd5e9c5225d0a79c220e6121aeb0d7767a054ad8491485e",
+        "wpf-batch-A-01/.exp/result/wpf-batch-A-01/after/light--term-panel-fullchat.anchors.json": "02856cb9593a42e3889c41d6488fa5b1cc6b793e11e6648f295193eed70ea663"
+      }
+    ],
+    "changed_anchor_ids": [
+      "composer.controls.terminal"
+    ],
+    "before_after_pixel_difference_bbox": null,
+    "pass": true
+  }
+]

@@ -1,0 +1,10 @@
+Brief	Dispatch UTC	Result UTC (observed by)	Disposition	Pick SHA	Build	VM	Delivery
+A01	17:09:05	17:10:31	Refactor: renderer measurement vs AvalonEdit extent	-	-	-	17:11:46 findings
+A02	17:09:05	17:10:31	Platform close glyph residual, open control measured	-	-	-	17:11:46 findings
+A03	17:09:05	17:11:46	Caption occluded, platform anchor measurement residual	-	-	-	17:11:46 findings
+A04	17:11:46	17:12:35	Duplicate of Settings c59fca9d; verified evidence a644f10d	-	-	-	-
+A05	17:11:46	17:12:35	Platform text residual	-	-	-	-
+A06	17:11:46	17:12:35	Refactor: scope differs and hit/interaction needs coordinated changes	-	-	-	-
+A07	17:12:50	17:13:32	Comparable title text within 0.60 DIP	-	-	-	-
+A08	17:12:50	17:13:17	Refactor: native link hit and interaction	-	-	-	-
+A09	17:12:50	17:14:09	Capture-only fix 1541d59f	4c11727500fd157add81eb34d2a5ddd845c0efd1 @17:14:22	17:15:28 queued; 17:17:38 passed	17:17:46 queued; 17:21:04 verified 4/4	pending
