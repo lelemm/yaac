@@ -214,6 +214,8 @@ public partial class MainWindow : Window
                  settingsOpen && SettingsPane.CatalogueLoading); attempt++)
                 await Task.Delay(50);
             ApplyCommanderCapturePose();
+            if (IsIncludedInCapture(BrowserPane, root)) BrowserPane.RevealSelectedTab();
+            if (panelTabs is { } terminalTabs && IsIncludedInCapture(terminalTabs, root)) terminalTabs.RevealSelectedTab();
             if (settingsOpen)
             {
                 SettingsPane.PrepareCaptureScroll(captureSettingsScroll);
