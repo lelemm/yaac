@@ -391,7 +391,7 @@
         <Button x:Name="MarkDock" DockPanel.Dock="Top" Click="OnMarkRead"
                 Style="{StaticResource AgentsLink}" HorizontalAlignment="Left" Margin="0,0,0,3" />
         <Border DockPanel.Dock="Top" Panel.ZIndex="1" Padding="{DynamicResource Design.row.padX.horizontal}">
-          <StackPanel x:Name="DockBudget" Margin="{DynamicResource Design.space.xs.top}">
+          <StackPanel x:Name="DockBudget">
             <TextBlock x:Name="DockBudgetTurns" FontSize="{DynamicResource Design.type.caption.size}"
                        Height="{DynamicResource Design.agentsPill.budget}" VerticalAlignment="Center"
                        TextTrimming="CharacterEllipsis" />
