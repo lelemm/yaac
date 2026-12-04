@@ -1,0 +1,77 @@
+[
+  {
+    "role": "timeline",
+    "scenes": [
+      "100@group",
+      "feedback-960-compaction",
+      "feedback-1280-compaction"
+    ],
+    "commit": "7e90225a9c42b0f61a317fbc2e7f0c1696df9edf",
+    "folder": ".exp/result/wpf-ref-12-timeline-viewport/wpf-candidate",
+    "pixels": "direct"
+  },
+  {
+    "role": "dock",
+    "scenes": [
+      "03@from",
+      "narrow-960x600-browser"
+    ],
+    "commit": "e1d7d95c79178407b2a3641c8e51aa404e600fbd",
+    "folder": ".exp/result/wpf-ref-11-dock-keyboard/captures",
+    "pixels": "direct"
+  },
+  {
+    "role": "sender",
+    "scenes": [
+      "03@from"
+    ],
+    "commit": "90d4162806e3d687ed44ac8f19de939ab8726624",
+    "folder": ".exp/result/wpf-ref-13-sender-heading/sidecars/breadcrumb-captures",
+    "pixels": "preview"
+  },
+  {
+    "role": "message-source",
+    "scenes": [
+      "source-hover"
+    ],
+    "commit": "88480d2b944416311c623432930e05071f86110c",
+    "folder": ".exp/result/wpf-ref-08-message-source/wpf",
+    "pixels": "direct"
+  },
+  {
+    "role": "diff",
+    "scenes": [
+      "pane-wide-diff@side"
+    ],
+    "commit": "5d9c4b174456634f3e3200563c7179fb04976922",
+    "folder": ".exp/result/wpf-ref-09-diff-extent/final",
+    "pixels": "direct"
+  },
+  {
+    "role": "composer",
+    "scenes": [
+      "narrow-960x600-browser"
+    ],
+    "commit": "ad243070fc7421a0e6cd4e5818d2971f73853f87",
+    "folder": ".exp/result/wpf-ref-14-composer-actions/candidate-captures",
+    "pixels": "preview"
+  },
+  {
+    "role": "commander",
+    "scenes": [
+      "64@keyboard"
+    ],
+    "commit": "ed0beb59e518d7e6cf2bcba066768d4c81bba770",
+    "folder": "Commander continuity final retake",
+    "pixels": "direct"
+  },
+  {
+    "scope": "transcript-combined",
+    "scenes": [
+      "source-hover"
+    ],
+    "commit": "f8d6e19a0d36a05b56b355edc50d24ab225ebabe",
+    "folder": "exact transcript integration retake",
+    "pixels": "direct"
+  }
+]

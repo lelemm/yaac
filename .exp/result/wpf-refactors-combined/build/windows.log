@@ -1,0 +1,15 @@
+ 15:39:53 up 3 days, 18:20,  2 users,  load average: 5.61, 3.85, 4.09
+               total        used        free      shared  buff/cache   available
+Mem:              31          18           1           0          11          12
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  0 16776616 1939140 301092 11665620 18 77 6690 10319 9047    7  7  2 88  3  0  0
+ 6  0 16776608 1920204 301268 11679452 0  0   584  5496 29375 32292 6 4 76  1  0 14
+ 2  0 16776604 1857656 301296 11756076 0  0    44 86272 28005 36314 4 4 81  1  0 10
+  Determining projects to restore...
+  Restored /home/leandro-menezes/yaac-exp/.wt/wpf-refactors-combined-proof/tools/wpf-preview/Yaac.WpfPreview.csproj (in 261 ms).
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-refactors-combined-proof/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-refactors-combined-proof/dist/wpf-capture/b8d9aa9cbf919bf47f40b8a98872151b9e58bd9d/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-refactors-combined-proof/dist/wpf-capture/b8d9aa9cbf919bf47f40b8a98872151b9e58bd9d
+Controller source fd42f03c8d3d650767f2d103e0c38a4d2e22c9c4

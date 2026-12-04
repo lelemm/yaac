@@ -1,0 +1,326 @@
+[
+  {
+    "scope": "commander",
+    "fixture": "dark--64@keyboard",
+    "frameBounds": [
+      940,
+      285,
+      1170,
+      742
+    ],
+    "rgbChangedInFrame": 1697,
+    "scopeCrop": [
+      340,
+      112,
+      940,
+      776
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "commander",
+    "fixture": "light--64@keyboard",
+    "frameBounds": [
+      940,
+      287,
+      1154,
+      742
+    ],
+    "rgbChangedInFrame": 498,
+    "scopeCrop": [
+      340,
+      112,
+      940,
+      776
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "diff",
+    "fixture": "dark--pane-wide-diff@side",
+    "frameBounds": [
+      160,
+      433,
+      409,
+      489
+    ],
+    "rgbChangedInFrame": 4815,
+    "scopeCrop": [
+      496,
+      0,
+      960,
+      587
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "diff",
+    "fixture": "light--pane-wide-diff@side",
+    "frameBounds": [
+      160,
+      433,
+      409,
+      489
+    ],
+    "rgbChangedInFrame": 4815,
+    "scopeCrop": [
+      496,
+      0,
+      960,
+      587
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "dock",
+    "fixture": "dark--03@from",
+    "frameBounds": [
+      312,
+      57,
+      956,
+      742
+    ],
+    "rgbChangedInFrame": 23972,
+    "scopeCrop": [
+      976,
+      0,
+      1280,
+      800
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "dock",
+    "fixture": "dark--narrow-960x600-browser",
+    "frameBounds": [
+      160,
+      446,
+      409,
+      502
+    ],
+    "rgbChangedInFrame": 4815,
+    "scopeCrop": [
+      440,
+      231,
+      484,
+      425
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "dock",
+    "fixture": "light--03@from",
+    "frameBounds": [
+      312,
+      57,
+      956,
+      742
+    ],
+    "rgbChangedInFrame": 23998,
+    "scopeCrop": [
+      976,
+      0,
+      1280,
+      800
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "dock",
+    "fixture": "light--narrow-960x600-browser",
+    "frameBounds": [
+      160,
+      446,
+      409,
+      502
+    ],
+    "rgbChangedInFrame": 4815,
+    "scopeCrop": [
+      440,
+      231,
+      484,
+      425
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "message-source",
+    "fixture": "dark--source-hover",
+    "frameBounds": [
+      288,
+      214,
+      1155,
+      742
+    ],
+    "rgbChangedInFrame": 2440,
+    "scopeCrop": [
+      280,
+      72,
+      1280,
+      616
+    ],
+    "rgbChangedInCrop": 1506
+  },
+  {
+    "scope": "message-source",
+    "fixture": "light--source-hover",
+    "frameBounds": [
+      288,
+      214,
+      1155,
+      742
+    ],
+    "rgbChangedInFrame": 2439,
+    "scopeCrop": [
+      280,
+      72,
+      1280,
+      616
+    ],
+    "rgbChangedInCrop": 1506
+  },
+  {
+    "scope": "timeline",
+    "fixture": "dark--100@group",
+    "frameBounds": [
+      1029,
+      710,
+      1155,
+      742
+    ],
+    "rgbChangedInFrame": 934,
+    "scopeCrop": [
+      280,
+      8,
+      1280,
+      616
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "timeline",
+    "fixture": "dark--feedback-1280-compaction",
+    "frameBounds": [
+      288,
+      57,
+      1270,
+      842
+    ],
+    "rgbChangedInFrame": 47015,
+    "scopeCrop": [
+      280,
+      8,
+      980,
+      716
+    ],
+    "rgbChangedInCrop": 31970
+  },
+  {
+    "scope": "timeline",
+    "fixture": "dark--feedback-960-compaction",
+    "frameBounds": [
+      56,
+      57,
+      925,
+      542
+    ],
+    "rgbChangedInFrame": 3648,
+    "scopeCrop": [
+      48,
+      8,
+      960,
+      416
+    ],
+    "rgbChangedInCrop": 2714
+  },
+  {
+    "scope": "timeline",
+    "fixture": "light--100@group",
+    "frameBounds": [
+      1029,
+      710,
+      1155,
+      742
+    ],
+    "rgbChangedInFrame": 933,
+    "scopeCrop": [
+      280,
+      8,
+      1280,
+      616
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "timeline",
+    "fixture": "light--feedback-1280-compaction",
+    "frameBounds": [
+      288,
+      57,
+      1270,
+      842
+    ],
+    "rgbChangedInFrame": 46999,
+    "scopeCrop": [
+      280,
+      8,
+      980,
+      716
+    ],
+    "rgbChangedInCrop": 31966
+  },
+  {
+    "scope": "timeline",
+    "fixture": "light--feedback-960-compaction",
+    "frameBounds": [
+      56,
+      57,
+      925,
+      542
+    ],
+    "rgbChangedInFrame": 3648,
+    "scopeCrop": [
+      48,
+      8,
+      960,
+      416
+    ],
+    "rgbChangedInCrop": 2714
+  },
+  {
+    "scope": "transcript-combined",
+    "fixture": "dark--source-hover",
+    "frameBounds": [
+      1029,
+      710,
+      1155,
+      742
+    ],
+    "rgbChangedInFrame": 934,
+    "scopeCrop": [
+      280,
+      72,
+      1280,
+      616
+    ],
+    "rgbChangedInCrop": 0
+  },
+  {
+    "scope": "transcript-combined",
+    "fixture": "light--source-hover",
+    "frameBounds": [
+      1029,
+      710,
+      1155,
+      742
+    ],
+    "rgbChangedInFrame": 933,
+    "scopeCrop": [
+      280,
+      72,
+      1280,
+      616
+    ],
+    "rgbChangedInCrop": 0
+  }
+]
