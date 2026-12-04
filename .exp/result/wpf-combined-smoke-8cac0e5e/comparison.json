@@ -1,0 +1,610 @@
+{
+  "dark": {
+    "timeline-bottom": {
+      "reference bounds": [
+        280,
+        100,
+        32,
+        488
+      ],
+      "current bounds": [
+        280,
+        100,
+        32,
+        488
+      ],
+      "reference rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl157-u",
+          "pl159-u",
+          "pl161-u",
+          "pl163-u",
+          "pl165-u",
+          "pl167-u",
+          "pl169-u",
+          "pl171-u",
+          "pl173-u",
+          "pl174-u",
+          "pl176-u",
+          "pl178-u",
+          "pl180-u",
+          "pl182-u",
+          "pl184-u",
+          "pl186-u",
+          "pl188-u",
+          "pl190-u"
+        ],
+        "rail": [
+          280,
+          100,
+          32,
+          488
+        ]
+      },
+      "current rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl157-u",
+          "pl159-u",
+          "pl161-u",
+          "pl163-u",
+          "pl165-u",
+          "pl167-u",
+          "pl169-u",
+          "pl171-u",
+          "pl173-u",
+          "pl174-u",
+          "pl176-u",
+          "pl178-u",
+          "pl180-u",
+          "pl182-u",
+          "pl184-u",
+          "pl186-u",
+          "pl188-u",
+          "pl190-u"
+        ],
+        "rail": [
+          280,
+          100,
+          32,
+          488
+        ]
+      },
+      "same-region decoded pixels equal": true
+    },
+    "100@e-pane": {
+      "reference bounds": [
+        48,
+        100,
+        32,
+        256
+      ],
+      "current bounds": [
+        48,
+        100,
+        32,
+        256
+      ],
+      "reference rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.later",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl10-u",
+          "pl12-u",
+          "pl14-u",
+          "pl16-u",
+          "pl18-u",
+          "pl20-u",
+          "pl22-u",
+          "pl24-u"
+        ],
+        "rail": [
+          48,
+          100,
+          32,
+          256
+        ]
+      },
+      "current rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.later",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl10-u",
+          "pl12-u",
+          "pl14-u",
+          "pl16-u",
+          "pl18-u",
+          "pl20-u",
+          "pl22-u",
+          "pl24-u"
+        ],
+        "rail": [
+          48,
+          100,
+          32,
+          256
+        ]
+      },
+      "same-region decoded pixels equal": true
+    },
+    "feedback-720-composer-editor-overflow": {
+      "reference bounds": [
+        124,
+        415,
+        520,
+        87
+      ],
+      "current bounds": [
+        124,
+        415,
+        520,
+        87
+      ],
+      "reference editor": {
+        "maxRows": 5,
+        "thumbSlotHeight": 28,
+        "lineCount": 38,
+        "extent": 661,
+        "viewport": 87,
+        "offset": 574.1999999999996,
+        "caretAtEnd": true,
+        "caretBounds": [
+          146.60000000000002,
+          69.60000000000048,
+          0,
+          17.400000000000002
+        ],
+        "caretVisible": true
+      },
+      "current editor": {
+        "maxRows": 5,
+        "thumbSlotHeight": 28,
+        "lineCount": 38,
+        "extent": 661,
+        "viewport": 87,
+        "offset": 574.1999999999996,
+        "caretAtEnd": true,
+        "caretBounds": [
+          146.60000000000002,
+          69.60000000000048,
+          0,
+          17.400000000000002
+        ],
+        "caretVisible": true
+      },
+      "thumb": [
+        636,
+        474,
+        4,
+        28
+      ]
+    },
+    "dock-row-states": {
+      "reference bounds": [
+        988,
+        372,
+        272,
+        68
+      ],
+      "current bounds": [
+        988,
+        372,
+        272,
+        68
+      ],
+      "reference Billing controls": [
+        "agents.dock.row.devbox:t-billing.unread",
+        "agents.dock.row.devbox:t-billing.pr"
+      ],
+      "current Billing controls": [
+        "agents.dock.row.devbox:t-billing.unread",
+        "agents.dock.row.devbox:t-billing.pr"
+      ],
+      "same-region decoded pixels equal": true
+    },
+    "12@fork-link-focus": {
+      "reference bounds": [
+        451,
+        56,
+        97,
+        16
+      ],
+      "current bounds": [
+        451,
+        56,
+        97,
+        16
+      ],
+      "reference hit checks": {
+        "title": {
+          "point": [
+            499.5,
+            64
+          ],
+          "editor": true
+        },
+        "dot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": true
+        },
+        "titleAtDot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": false
+        },
+        "titleCursor": "Hand",
+        "detailCursor": "IBeam",
+        "titleHasTooltip": false,
+        "detailHasTooltip": false,
+        "detailIsTabStop": false,
+        "detailIsReadOnly": true
+      },
+      "current hit checks": {
+        "title": {
+          "point": [
+            499.5,
+            64
+          ],
+          "editor": true
+        },
+        "dot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": true
+        },
+        "titleAtDot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": false
+        },
+        "titleCursor": "Hand",
+        "detailCursor": "IBeam",
+        "titleHasTooltip": false,
+        "detailHasTooltip": false,
+        "detailIsTabStop": false,
+        "detailIsReadOnly": true
+      }
+    },
+    "discovery@focus": {
+      "reference bounds": [
+        166,
+        172,
+        50,
+        24
+      ],
+      "current bounds": [
+        166,
+        172,
+        50,
+        24
+      ],
+      "same-region decoded pixels equal": true
+    }
+  },
+  "light": {
+    "timeline-bottom": {
+      "reference bounds": [
+        280,
+        100,
+        32,
+        488
+      ],
+      "current bounds": [
+        280,
+        100,
+        32,
+        488
+      ],
+      "reference rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl157-u",
+          "pl159-u",
+          "pl161-u",
+          "pl163-u",
+          "pl165-u",
+          "pl167-u",
+          "pl169-u",
+          "pl171-u",
+          "pl173-u",
+          "pl174-u",
+          "pl176-u",
+          "pl178-u",
+          "pl180-u",
+          "pl182-u",
+          "pl184-u",
+          "pl186-u",
+          "pl188-u",
+          "pl190-u"
+        ],
+        "rail": [
+          280,
+          100,
+          32,
+          488
+        ]
+      },
+      "current rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl157-u",
+          "pl159-u",
+          "pl161-u",
+          "pl163-u",
+          "pl165-u",
+          "pl167-u",
+          "pl169-u",
+          "pl171-u",
+          "pl173-u",
+          "pl174-u",
+          "pl176-u",
+          "pl178-u",
+          "pl180-u",
+          "pl182-u",
+          "pl184-u",
+          "pl186-u",
+          "pl188-u",
+          "pl190-u"
+        ],
+        "rail": [
+          280,
+          100,
+          32,
+          488
+        ]
+      },
+      "same-region decoded pixels equal": true
+    },
+    "100@e-pane": {
+      "reference bounds": [
+        48,
+        100,
+        32,
+        256
+      ],
+      "current bounds": [
+        48,
+        100,
+        32,
+        256
+      ],
+      "reference rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.later",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl10-u",
+          "pl12-u",
+          "pl14-u",
+          "pl16-u",
+          "pl18-u",
+          "pl20-u",
+          "pl22-u",
+          "pl24-u"
+        ],
+        "rail": [
+          48,
+          100,
+          32,
+          256
+        ]
+      },
+      "current rail": {
+        "controls": [
+          "timeline.earlier",
+          "timeline.later",
+          "timeline.scrollbar"
+        ],
+        "cells": [
+          "pl10-u",
+          "pl12-u",
+          "pl14-u",
+          "pl16-u",
+          "pl18-u",
+          "pl20-u",
+          "pl22-u",
+          "pl24-u"
+        ],
+        "rail": [
+          48,
+          100,
+          32,
+          256
+        ]
+      },
+      "same-region decoded pixels equal": true
+    },
+    "feedback-720-composer-editor-overflow": {
+      "reference bounds": [
+        124,
+        415,
+        520,
+        87
+      ],
+      "current bounds": [
+        124,
+        415,
+        520,
+        87
+      ],
+      "reference editor": {
+        "maxRows": 5,
+        "thumbSlotHeight": 28,
+        "lineCount": 38,
+        "extent": 661,
+        "viewport": 87,
+        "offset": 574.1999999999996,
+        "caretAtEnd": true,
+        "caretBounds": [
+          146.60000000000002,
+          69.60000000000048,
+          0,
+          17.400000000000002
+        ],
+        "caretVisible": true
+      },
+      "current editor": {
+        "maxRows": 5,
+        "thumbSlotHeight": 28,
+        "lineCount": 38,
+        "extent": 661,
+        "viewport": 87,
+        "offset": 574.1999999999996,
+        "caretAtEnd": true,
+        "caretBounds": [
+          146.60000000000002,
+          69.60000000000048,
+          0,
+          17.400000000000002
+        ],
+        "caretVisible": true
+      },
+      "thumb": [
+        636,
+        474,
+        4,
+        28
+      ]
+    },
+    "dock-row-states": {
+      "reference bounds": [
+        988,
+        372,
+        272,
+        68
+      ],
+      "current bounds": [
+        988,
+        372,
+        272,
+        68
+      ],
+      "reference Billing controls": [
+        "agents.dock.row.devbox:t-billing.unread",
+        "agents.dock.row.devbox:t-billing.pr"
+      ],
+      "current Billing controls": [
+        "agents.dock.row.devbox:t-billing.unread",
+        "agents.dock.row.devbox:t-billing.pr"
+      ],
+      "same-region decoded pixels equal": true
+    },
+    "12@fork-link-focus": {
+      "reference bounds": [
+        451,
+        56,
+        97,
+        16
+      ],
+      "current bounds": [
+        451,
+        56,
+        97,
+        16
+      ],
+      "reference hit checks": {
+        "title": {
+          "point": [
+            499.5,
+            64
+          ],
+          "editor": true
+        },
+        "dot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": true
+        },
+        "titleAtDot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": false
+        },
+        "titleCursor": "Hand",
+        "detailCursor": "IBeam",
+        "titleHasTooltip": false,
+        "detailHasTooltip": false,
+        "detailIsTabStop": false,
+        "detailIsReadOnly": true
+      },
+      "current hit checks": {
+        "title": {
+          "point": [
+            499.5,
+            64
+          ],
+          "editor": true
+        },
+        "dot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": true
+        },
+        "titleAtDot": {
+          "point": [
+            555.4766666666667,
+            63.2
+          ],
+          "editor": false
+        },
+        "titleCursor": "Hand",
+        "detailCursor": "IBeam",
+        "titleHasTooltip": false,
+        "detailHasTooltip": false,
+        "detailIsTabStop": false,
+        "detailIsReadOnly": true
+      }
+    },
+    "discovery@focus": {
+      "reference bounds": [
+        166,
+        172,
+        50,
+        24
+      ],
+      "current bounds": [
+        166,
+        172,
+        50,
+        24
+      ],
+      "same-region decoded pixels equal": true
+    }
+  }
+}
