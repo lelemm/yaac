@@ -289,7 +289,8 @@ activation checks. The existing editor received Select All and returned the
 complete synthetic text and its native TextPattern. The test raised WPF
 events and invoked the routed command in the disposable renderer. An actual
 manual drag or screen-reader session was outside the fixture check. The
-separate wrapping result controls whether the prototype can advance.
+wrapping-only package `2e4a21e9` also exited 1 in job
+`158a16ee168643cd9db01e39121363d5`. Desired-size parity remains unverified.
 
 ## Existing implementation
 
