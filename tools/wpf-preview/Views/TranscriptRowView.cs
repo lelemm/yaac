@@ -67,6 +67,7 @@ public sealed partial class TranscriptRowView : UserControl
         root.Children.Add(surface);
         root.Children.Add(stamp);
         Content = root;
+        InitializeMessageContext();
         stamp.FontSize = 11;
         stamp.Margin = new Thickness(1, 2, 1, 0);
         status.FontSize = 12;
@@ -187,6 +188,7 @@ public sealed partial class TranscriptRowView : UserControl
         else
             content.Children.Add(details);
         content.Children.Add(attachments);
+        content.Children.Add(messageContext);
         content.Children.Add(questions);
         content.Children.Add(dialogHost);
         content.Children.Add(fields);
@@ -232,6 +234,7 @@ public sealed partial class TranscriptRowView : UserControl
         plate.BindSource(null, default);
         row.Changed -= Refresh;
         row = null;
+        ClearMessageContext();
         ClearValue(AutomationProperties.AutomationIdProperty);
         ClearValue(AutomationProperties.ItemStatusProperty);
         if (boundKind == "compaction")
@@ -323,6 +326,8 @@ public sealed partial class TranscriptRowView : UserControl
             var padY = DesignResources.Number("transcript.userBubble.padY");
             plate.Padding = new Thickness(padX, padY, padX, padY);
         }
+        else if (kind == "context")
+            plate.Padding = new Thickness();
         else
             plate.Padding = card || kind == "task" ? new Thickness(12, 8, 12, 8) : new Thickness(2, activity ? 2 : 3, 2, 0);
         Margin = new Thickness(0, 0, 0, activityRow is null ? 9 : 0);
@@ -382,6 +387,7 @@ public sealed partial class TranscriptRowView : UserControl
             UpdateDetails(data, force: activityRow is not null && !activityWasOpen);
         if (!Same("attachments", data))
             UpdateAttachments(data.Value("attachments"));
+        ShowMessageContext(data);
         if (!Same("questions", data))
             UpdateQuestions(data.Value("questions"));
         if (!Same("fields", data))

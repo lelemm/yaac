@@ -63,6 +63,28 @@ pub fn context(u: &UserMessageItem) -> Vec<Context<'_>> {
         .collect()
 }
 
+/// The disclosure shared by transcript renderers. A context-only row names a single section
+/// directly; a bubble always groups its context behind the shared caption.
+pub struct ContextDisplay<'a> {
+    pub label: String,
+    pub sections: Vec<Context<'a>>,
+    pub standalone: bool,
+}
+
+pub fn context_display(u: &UserMessageItem) -> Option<ContextDisplay<'_>> {
+    let sections = context(u);
+    if sections.is_empty() {
+        return None;
+    }
+    let standalone = context_only(u);
+    let label = if standalone && sections.len() == 1 {
+        sections[0].label.to_owned()
+    } else {
+        context_label(sections.len())
+    };
+    Some(ContextDisplay { label, sections, standalone })
+}
+
 /// Nothing to show in a bubble: only context (a reminder the harness wrote on its own).
 pub fn context_only(u: &UserMessageItem) -> bool {
     pieces(u).is_empty() && !u.parts.iter().any(|p| matches!(p, InputPart::Image(_) | InputPart::File(_))) && !context(u).is_empty()

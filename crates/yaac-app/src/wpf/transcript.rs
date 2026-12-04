@@ -325,6 +325,7 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
             let mut attachments = vec![];
             for (index, part) in message.parts.iter().enumerate() {
                 match part {
+                    InputPart::Text(t) if !cfg!(target_os = "android") && t.role == Some(TextRole::Context) => {}
                     InputPart::Text(t) => parts.push(json!({
                         "kind": match t.role { Some(TextRole::Pasted) => "pasted", Some(TextRole::Command) => "command",
                             Some(TextRole::Context) => "detail", _ => "markdown" },
@@ -340,6 +341,21 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
                 }
             }
             let mut row = json!({ "kind": "user", "title": "You", "parts": parts, "attachments": attachments });
+            if !cfg!(target_os = "android")
+                && let Some(context) = yaac_core::message::context_display(message)
+            {
+                if context.standalone {
+                    row["kind"] = json!("context");
+                    row["title"] = Value::Null;
+                }
+                row["messageContext"] = json!({
+                    "label": context.label,
+                    "open": app.ui.expansion.context.contains(&(key.clone(), item.id.clone())),
+                    "sections": context.sections.iter().map(|section| json!({
+                        "label": section.label, "text": crate::thread::bounded(section.text),
+                    })).collect::<Vec<_>>(),
+                });
+            }
             if let Some(p) = transcript.pending_of(&item.id) {
                 let (status, actions) = match &p.state {
                     SendState::Sending => ("Sending…", vec![]),

@@ -297,13 +297,27 @@ impl DemoHub {
 
     /// Attribute a synthetic prompt in the journal so history reloads keep the same source.
     pub fn set_message_source_fixture(&self, key: &ThreadKey, id: &yaac_protocol::ItemId, source: yaac_protocol::MessageSource) {
+        self.edit_message_fixture(key, id, |message| message.sent_from = Some(source));
+    }
+
+    /// Keep synthetic context in the demo journal when a Timeline jump reloads history.
+    pub fn set_message_context_fixture(&self, key: &ThreadKey, id: &yaac_protocol::ItemId, part: InputPart, standalone: bool) {
+        self.edit_message_fixture(key, id, |message| {
+            if standalone {
+                message.parts.clear();
+            }
+            message.parts.push(part);
+        });
+    }
+
+    fn edit_message_fixture(&self, key: &ThreadKey, id: &yaac_protocol::ItemId, edit: impl FnOnce(&mut yaac_protocol::UserMessageItem)) {
         let mut inner = self.inner.borrow_mut();
         let mut item = inner.fleet.threads[key].items.iter().find(|item| &item.id == id)
-            .expect("demo source prompt").clone();
+            .expect("demo prompt").clone();
         let ItemBody::UserMessage(message) = &mut item.body else {
-            panic!("demo source item must be a user prompt");
+            panic!("demo item must be a user prompt");
         };
-        message.sent_from = Some(source);
+        edit(message);
         inner.emit_now(key, ThreadEvent::ItemUpdated(ItemUpdatedEvent { item, through_seq: None }));
     }
 

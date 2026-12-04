@@ -1680,22 +1680,22 @@ fn render_block(ui: &mut egui::Ui, mut v: View<'_>, key: &ThreadKey, t: &Transcr
                 return None;
             }
             let ItemBody::UserMessage(u) = &item.body else { return None };
-            let context = yaac_core::message::context(u);
+            let context = yaac_core::message::context_display(u);
             let context_open = v.ui.expansion.context.contains(&(key.clone(), item.id.clone()));
-            if yaac_core::message::context_only(u) {
+            if let Some(context) = context.as_ref().filter(|context| context.standalone) {
                 // Only what the harness added for the model: a quiet line, no bubble.
-                if context_disclosure(ui, &p, &item.id, &context, context_open, true) {
+                if context_disclosure(ui, &p, &item.id, &context.label, context_open) {
                     v.ui.expansion.toggle_context(key, &item.id);
                 }
                 if context_open {
-                    context_body(ui, &mut v.sel(unit), &p, &context);
+                    context_body(ui, &mut v.sel(unit), &p, &context.sections);
                 }
                 return None;
             }
             // The bubble hugs a message that is only short typed text; anything else takes
             // the bubble's full width (D155).
             let pieces = yaac_core::message::pieces(u);
-            let natural = crate::messages::bubble_typed_text(v.state, key, u, &pieces, !context.is_empty()).and_then(|text| {
+            let natural = crate::messages::bubble_typed_text(v.state, key, u, &pieces, context.is_some()).and_then(|text| {
                 let parsed = v.md.get_typed(&item.id, text).clone();
                 markdown::natural_width(ui.ctx(), parsed.blocks(), &p, size::PROSE)
             });
@@ -1752,13 +1752,13 @@ fn render_block(ui: &mut egui::Ui, mut v: View<'_>, key: &ThreadKey, t: &Transcr
                         }
                     });
                 }
-                if !context.is_empty() {
-                    ui.add_space(4.0);
-                    if context_disclosure(ui, &p, &item.id, &context, context_open, false) {
+                if let Some(context) = &context {
+                    ui.add_space(yaac_core::design::transcript::CONTEXT_GAP);
+                    if context_disclosure(ui, &p, &item.id, &context.label, context_open) {
                         v.ui.expansion.toggle_context(key, &item.id);
                     }
                     if context_open {
-                        context_body(ui, &mut v.sel(unit), &p, &context);
+                        context_body(ui, &mut v.sel(unit), &p, &context.sections);
                     }
                 }
             });
@@ -2152,24 +2152,26 @@ fn pasted_block(ui: &mut egui::Ui, v: &mut View<'_>, unit: Unit, item: &yaac_pro
 }
 
 /// The "Context" disclosure of a user message or of a context-only message.
-fn context_disclosure(ui: &mut egui::Ui, p: &Palette, item: &yaac_protocol::ItemId, ctx: &[yaac_core::message::Context<'_>], open: bool, standalone: bool) -> bool {
-    let label = if standalone && ctx.len() == 1 { ctx[0].label.to_owned() } else { yaac_core::message::context_label(ctx.len()) };
+fn context_disclosure(ui: &mut egui::Ui, p: &Palette, item: &yaac_protocol::ItemId, label: &str, open: bool) -> bool {
     let id = ui.scope_id().with(("context", item));
     let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width(), yaac_core::design::row::ACTIVITY), Sense::hover());
-    crate::ux_side::disclosure(ui, &p.on_panel(), rect, id, &format!("transcript.markup.{item}.context"), &label, open).clicked()
+    crate::ux_side::disclosure(ui, &p.on_panel(), rect, id, &format!("transcript.markup.{item}.context"), label, open).clicked()
 }
 
 /// What the harness added for the model, each part under its name, as plain text.
 fn context_body(ui: &mut egui::Ui, sc: &mut SelCx<'_>, p: &Palette, ctx: &[yaac_core::message::Context<'_>]) {
-    egui::Frame::NONE.inner_margin(Margin { left: 16, right: 0, top: 2, bottom: 4 }).show(ui, |ui| {
+    use yaac_core::design::transcript::*;
+    egui::Frame::NONE.inner_margin(Margin {
+        left: CONTEXT_INSET as i8, right: 0, top: CONTEXT_TOP as i8, bottom: CONTEXT_BOTTOM as i8,
+    }).show(ui, |ui| {
         ui.set_width(ui.available_width());
-        ui.spacing_mut().item_spacing.y = 3.0;
+        ui.spacing_mut().item_spacing.y = CONTEXT_LINE_GAP;
         for (n, c) in ctx.iter().enumerate() {
             if n > 0 {
-                ui.add_space(4.0);
+                ui.add_space(CONTEXT_SECTION_GAP);
             }
             sc.text(ui, c.label, theme::bold(size::SMALL), p.text2);
-            sc.text(ui, &bounded(c.text), theme::ui(size::SMALL + 0.5), p.text2);
+            sc.text(ui, &bounded(c.text), theme::ui(CONTEXT_BODY_SIZE), p.text2);
         }
     });
 }
@@ -2915,7 +2917,7 @@ impl DiffCache {
 }
 
 /// A bounded head and tail of a large output.
-fn bounded(s: &str) -> String {
+pub(crate) fn bounded(s: &str) -> String {
     const HEAD: usize = 3000;
     const TAIL: usize = 1500;
     if s.len() <= HEAD + TAIL {

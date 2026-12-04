@@ -73,8 +73,8 @@ public partial class TranscriptView : UserControl
     {
         InitializeComponent();
         Rows.ItemsSource = items;
-        LayoutUpdated += (_, _) => UpdateMessageSourceTabStop();
-        PreviewKeyDown += MessageSourceTabKey;
+        LayoutUpdated += (_, _) => UpdateTranscriptDisclosuresTabStop();
+        PreviewKeyDown += TranscriptDisclosuresTabKey;
         selection = new TranscriptSelection(Rows, () => viewport, RealizedContainers, ScrollSelectionBy);
         reportTimer = new DispatcherTimer(DispatcherPriority.Background, Dispatcher)
         {
@@ -227,7 +227,7 @@ public partial class TranscriptView : UserControl
         var present = new HashSet<string>();
         var added = new HashSet<TranscriptRow>();
         var dataChanged = false;
-        hasMessageSourceRows = false;
+        hasTranscriptDisclosures = false;
         foreach (var data in ReadRows(view))
         {
             if (data.ValueKind != JsonValueKind.Object)
@@ -251,7 +251,7 @@ public partial class TranscriptView : UserControl
                 dataChanged |= item.Update(data);
             }
             item.Index = next.Count;
-            hasMessageSourceRows |= data.Value("messageSource").ValueKind == JsonValueKind.Object;
+            hasTranscriptDisclosures |= item.HasDisclosure;
             next.Add(item);
         }
 

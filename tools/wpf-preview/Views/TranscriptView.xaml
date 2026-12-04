@@ -97,9 +97,9 @@
         <ColumnDefinition x:Name="ReadingGutter" Width="28" />
         <ColumnDefinition Width="*" />
       </Grid.ColumnDefinitions>
-      <Border x:Name="MessageSourceTabStop" Grid.Column="1" Width="0" Height="0"
+      <Border x:Name="TranscriptDisclosuresTabStop" Grid.Column="1" Width="0" Height="0"
               Focusable="True" IsHitTestVisible="False" Visibility="Collapsed"
-              GotKeyboardFocus="MessageSourceTabEntered" />
+              GotKeyboardFocus="TranscriptDisclosuresTabEntered" />
       <TextBlock x:Name="Empty" Grid.Column="1" Margin="16,24,44,0"
                  HorizontalAlignment="Center" VerticalAlignment="Top" TextWrapping="Wrap"
                  Foreground="{DynamicResource YaacMuted}" IsHitTestVisible="False" />
