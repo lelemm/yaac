@@ -1111,6 +1111,7 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
         }
     }
     if bypass {
+        app.ui.commands_collapsed.insert(key.clone());
         let observed_at = yaac_core::time::timestamp(STORY_NOW);
         if let Some(target) = app.client.state.targets.iter_mut().find(|target| target.entry.id == key.target) {
             target.commands_current = true;
