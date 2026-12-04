@@ -225,12 +225,26 @@ The probe verified the final native row height within 1 DIP of the shared value.
 | Exact viewport | 262.97 | 234.38 | 127.23 | 2.46 | 42.34 | 7.47 | 0.50 |
 | Lazy ordinary paragraphs | 247.35 | 203.13 | 114.08 | 0.49 | 8.23 | 40.21 | 0.53 |
 | Lazy paragraphs plus code flow viewer | 300.84 | 218.75 | 156.96 | 0.50 | 8.00 | 47.24 | 0.46 |
-| Fixed Worked only | 257.19 | 218.75 | (see raw record) | 2.42 | 41.56 | 7.12 | 0.64 |
+| Fixed Worked only | 257.19 | 218.75 | 125.32 | 2.42 | 41.56 | 7.12 | 0.64 |
 
 All detailed trials reflected one page of 85,304 bytes and realized eight rows.
 The ordinary preview shifted the costly first native RichTextBox measurement
 to the code row. The code viewer and the fixed Worked trial show no improvement
 in their target scopes. These trials are evidence-only.
+
+In the one-pair settled reopen trial, neither WPF build read a page before first
+content. Both realized eight rows. Each representative row received two requests
+and one MeasureOverride invocation. The original viewport measured 93.42 ms
+wall, 93.75 ms UI CPU and 42.93 ms in panel measure. The lazy paragraph candidate
+measured 90.35 ms wall, 62.50 ms UI CPU and 27.87 ms in panel measure. These
+single-run wall measurements differ by 3.07 ms. The CPU clock resolution can
+report slightly more CPU than the elapsed wall value for a short interval.
+
+The additional lazy validation package `e0ab851a` tested focus or hover
+activation, Select All, the native text automation pattern, and desired-size
+agreement at three widths after the timing marker. Its Windows process exited 1
+with no diagnostic payload. This leaves the lazy preview outside the product
+candidate.
 
 ## Existing implementation
 
