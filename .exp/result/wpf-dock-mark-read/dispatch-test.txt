@@ -1,0 +1,5 @@
+332:    Finished `release` profile [optimized] target(s) in 43.73s
+333:     Running unittests src/lib.rs (../target-shared/release/build/yaac-app/f6681fbdd83c86c6/out/yaac_app-f6681fbdd83c86c6)
+335:running 1 test
+336:test wpf::dock_mark_read_dispatch_clears_related_unread_but_preserves_other_threads ... ok
+338:test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 696 filtered out; finished in 0.02s
