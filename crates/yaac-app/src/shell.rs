@@ -113,7 +113,7 @@ pub(crate) fn show(ui: &mut egui::Ui, app: &mut YaacApp, full: egui::Rect, capti
             app.client.browser_interaction(selected.as_ref().filter(|_| in_thread));
         }
     }
-    let hair = egui::Stroke::new(1.0, p.border);
+    let hair = egui::Stroke::new(yaac_core::design::line::HAIRLINE, p.border);
     ui.painter().rect_filled(side, 0.0, p.panel);
     // The window's top row is its title bar (D104): the sidebar's and the thread's first rows
     // sit in it. Only the docked agents panel starts below it (the window buttons are above).
@@ -602,8 +602,10 @@ fn agents_edge(ui: &mut egui::Ui, app: &mut YaacApp, right: egui::Rect) {
     if resp.drag_stopped() {
         app.ui.agents_drag = None;
     }
-    if resp.hovered() || resp.dragged() {
-        ui.painter().vline(right.left(), right.y_range(), egui::Stroke::new(2.0, app.p.focus));
+    let state = crate::ux::with_forced(ui.ctx(), "shell.divider.agents", crate::ux::interaction(&resp));
+    if state.hovered || resp.dragged() {
+        ui.painter().vline(right.left(), right.y_range(),
+            egui::Stroke::new(yaac_core::design::line::FOCUS, app.p.focus));
     }
 }
 
@@ -624,8 +626,10 @@ fn resize_edge(ui: &mut egui::Ui, app: &mut YaacApp, side: egui::Rect) {
     if resp.drag_stopped() {
         app.ui.sidebar_drag = None;
     }
-    if resp.hovered() || resp.dragged() {
-        ui.painter().vline(side.right(), side.y_range(), egui::Stroke::new(2.0, app.p.focus));
+    let state = crate::ux::with_forced(ui.ctx(), "shell.divider.sidebar", crate::ux::interaction(&resp));
+    if state.hovered || resp.dragged() {
+        ui.painter().vline(side.right(), side.y_range(),
+            egui::Stroke::new(yaac_core::design::line::FOCUS, app.p.focus));
     }
 }
 

@@ -119,6 +119,8 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("feedback-1280-jump-running", "jump-with-running-commands"),
     ("feedback-960-dock", "dock-divider"),
     ("feedback-1920-dock", "dock-divider"),
+    ("feedback-1920-dock@sidebar-hover", "sidebar-divider-hover"),
+    ("feedback-1920-dock@agents-hover", "agents-divider-hover"),
     ("feedback-720-pane", "pane-divider"),
     ("feedback-960-pane", "pane-divider"),
     ("feedback-1920-pane", "pane-divider"),
@@ -1295,6 +1297,14 @@ pub(crate) fn setup(app: &mut YaacApp, id: &str) {
     }
     if matches!(id, "feedback-960-compaction" | "feedback-1280-compaction" | "feedback-960-compaction@hover" | "feedback-960-compaction@steps") {
         compaction_fixture(app, id);
+        return;
+    }
+    if let Some(edge) = id.strip_prefix("feedback-1920-dock@").and_then(|pose| pose.strip_suffix("-hover"))
+        && matches!(edge, "sidebar" | "agents") {
+        setup(app, "feedback-1920-dock");
+        app.ui.forced.insert(format!("shell.divider.{edge}"), yaac_core::design::Interaction {
+            hovered: true, ..Default::default()
+        });
         return;
     }
     if let Some((_, case)) = id.strip_prefix("feedback-").and_then(|scene| scene.split_once('-')) {

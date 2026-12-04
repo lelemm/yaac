@@ -404,6 +404,9 @@ public partial class MainWindow : Window
             captureSectionMenu = Text(frame, "captureSectionMenu");
             captureBrowserTools = Flag(frame, "captureBrowserTools");
             capturePaneAdd = Flag(frame, "capturePaneAdd");
+            var splitterHover = Text(frame, "captureSplitterHover");
+            SidebarSplitter.Tag = splitterHover == "sidebar" ? "capture-hover" : null;
+            DockSplitter.Tag = splitterHover == "agents" ? "capture-hover" : null;
             capturePaneTabScroll = Text(frame, "capturePaneTabScroll");
             captureDocumentMenu = frame.Value("captureDocumentMenu").ValueKind is JsonValueKind.True or JsonValueKind.False
                 ? Flag(frame, "captureDocumentMenu") : null;

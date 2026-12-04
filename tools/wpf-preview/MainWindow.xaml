@@ -42,16 +42,20 @@
         <Setter.Value>
           <ControlTemplate TargetType="Thumb">
             <Grid Background="Transparent">
-              <Border x:Name="Rule" Width="1" Background="{DynamicResource YaacRule}" />
+              <Border x:Name="Rule" Width="{DynamicResource Design.line.hairline}" Background="{DynamicResource YaacRule}" />
             </Grid>
             <ControlTemplate.Triggers>
               <Trigger Property="IsMouseOver" Value="True">
-                <Setter TargetName="Rule" Property="Width" Value="2" />
-                <Setter TargetName="Rule" Property="Background" Value="{DynamicResource YaacAccent}" />
+                <Setter TargetName="Rule" Property="Width" Value="{DynamicResource Design.line.focus}" />
+                <Setter TargetName="Rule" Property="Background" Value="{DynamicResource YaacFocus}" />
+              </Trigger>
+              <Trigger Property="Tag" Value="capture-hover">
+                <Setter TargetName="Rule" Property="Width" Value="{DynamicResource Design.line.focus}" />
+                <Setter TargetName="Rule" Property="Background" Value="{DynamicResource YaacFocus}" />
               </Trigger>
               <Trigger Property="IsDragging" Value="True">
-                <Setter TargetName="Rule" Property="Width" Value="2" />
-                <Setter TargetName="Rule" Property="Background" Value="{DynamicResource YaacAccent}" />
+                <Setter TargetName="Rule" Property="Width" Value="{DynamicResource Design.line.focus}" />
+                <Setter TargetName="Rule" Property="Background" Value="{DynamicResource YaacFocus}" />
               </Trigger>
             </ControlTemplate.Triggers>
           </ControlTemplate>
