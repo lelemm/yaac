@@ -307,6 +307,8 @@ struct ModeChangeResults {
 
 /// The window's attach-protocol client.
 pub struct Client {
+    /// Reply count and compact result JSON bytes in the synthetic chat-open run.
+    pub chat_open_probe: (usize, usize),
     message_device: Option<yaac_protocol::MessageDevice>,
     /// The state everything is drawn from.
     pub state: AppState,
@@ -468,6 +470,7 @@ impl Client {
             run,
             build: build.into(),
             expected_hub_id: None,
+            chat_open_probe: (0, 0),
             warm: Vec::new(),
             errors: Vec::new(),
             dismissed_conditions: HashSet::new(),
@@ -1717,6 +1720,10 @@ impl Client {
         };
         if !current { return; }
 
+        if key.target.as_str() == "chat-open-fixture" && key.thread.as_str() == "chat-open-long" {
+            self.chat_open_probe.0 += 1;
+            self.chat_open_probe.1 += serde_json::to_vec(&result).map_or(0, |json| json.len());
+        }
         let Ok(mut page) = serde_json::from_value::<ThreadReadResult>(result) else {
             self.on_error(read, &ErrorObject::new(ErrorCode::InternalError, "The target returned an invalid history page."));
             return;
