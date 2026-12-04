@@ -22,6 +22,7 @@ public partial class MainWindow
         dialogMenu = null;
         DialogMenuLayer.Visibility = Visibility.Collapsed;
         DialogMenuCanvas.Children.Clear();
+        if (dialogMenuOpener == CaptionAddPane) CaptionAddPane.ClearValue(TagProperty);
         if (dialogMenuOpener is { IsVisible: true, IsEnabled: true } opener) opener.Focus();
         dialogMenuOpener = null;
         var closed = dialogMenuClosed;
@@ -213,6 +214,7 @@ public partial class MainWindow
         Canvas.SetLeft(plate, location.X);
         dialogMenu = menu;
         dialogMenuOpener = opener;
+        if (opener == CaptionAddPane) CaptionAddPane.Tag = "menu-open";
         DialogMenuCanvas.Children.Add(plate);
         DialogMenuLayer.Visibility = Visibility.Visible;
         return true;

@@ -230,7 +230,9 @@ public partial class AgentsView : UserControl
     {
         if (_compactTrigger == trigger) return;
         bool restoreFocus = _compactTrigger?.IsKeyboardFocused == true || Pill.IsKeyboardFocusWithin;
+        _compactTrigger?.ClearValue(TagProperty);
         _compactTrigger = trigger;
+        if (CardOpen && trigger is not null) trigger.Tag = "menu-open";
         FloatingGrip.Visibility = Show(trigger is null);
         if (CardOpen) UpdateFloatingHeight();
         PositionCard();
@@ -716,6 +718,7 @@ public partial class AgentsView : UserControl
         {
             Card.Visibility = Visibility.Visible;
             if (_compactTrigger is null) Pill.Visibility = Visibility.Hidden;
+            else _compactTrigger.Tag = "menu-open";
             PositionCard();
             CardVisibilityChanged?.Invoke();
         }
@@ -737,6 +740,7 @@ public partial class AgentsView : UserControl
         if (CardOpen)
         {
             Card.Visibility = Visibility.Collapsed;
+            _compactTrigger?.ClearValue(TagProperty);
             CancelHoverPreview();
             CardVisibilityChanged?.Invoke();
         }
