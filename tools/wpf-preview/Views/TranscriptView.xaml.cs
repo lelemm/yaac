@@ -202,6 +202,7 @@ public partial class TranscriptView : UserControl
         }
 
         historyAway = view.Value("historyAway").Flag();
+        messages = view.Value("messageArrivals") is { ValueKind: JsonValueKind.Number } count && count.TryGetInt32(out var arrivals) ? arrivals : 0;
         latestShortcut = view.Value("latestShortcut").Text();
         latestCopy = view.Value("latestCopy").Snapshot();
         System.Windows.Automation.AutomationProperties.SetAcceleratorKey(Latest, latestShortcut);
@@ -304,7 +305,6 @@ public partial class TranscriptView : UserControl
                     loaded.Add((number, row.Index));
             }
             loadedPrompts = loaded.ToArray();
-            messages = items.Count(row => row.Kind is "user" or "agent");
             UpdateTimeline();
         }
 

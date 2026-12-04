@@ -232,7 +232,7 @@ pub(crate) struct UiState {
     /// Scroll the transcript to the end on the next frame.
     pub scroll_end: bool,
     /// The open thread is scrolled up from its newest message (D142): which thread, and how
-    /// many messages it had when the view left the bottom.
+    /// many live messages had arrived when the view left the bottom.
     pub away_from_end: Option<(ThreadKey, usize)>,
     /// The open thread's transcript ended its last pass scrolled to the very end: which
     /// thread, and the height of its view. The next pass starts at the end of its own layout

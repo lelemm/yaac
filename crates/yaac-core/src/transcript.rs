@@ -48,6 +48,30 @@ pub struct ResetLoad {
     pub(crate) covered_items: HashMap<ItemId, Seq>,
 }
 
+/// Item edits can arrive while their original turn is still being fetched.
+#[derive(Clone, Debug)]
+pub(crate) struct OpeningHistory {
+    pub(crate) turn: TurnId,
+    events: Vec<ThreadEventParams>,
+    pub(crate) covered: HashMap<ItemId, Seq>,
+}
+
+impl OpeningHistory {
+    pub(crate) fn new(turn: TurnId) -> Self {
+        Self { turn, events: Vec::new(), covered: HashMap::new() }
+    }
+}
+
+fn changed_item(event: &ThreadEvent) -> Option<&ItemId> {
+    match event {
+        ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e) => Some(&e.item.id),
+        ThreadEvent::ItemUpdated(e) => Some(&e.item.id),
+        ThreadEvent::ItemDelta(e) => Some(&e.item_id),
+        ThreadEvent::RequestChanged(e) => Some(&e.item_id),
+        _ => None,
+    }
+}
+
 /// The open (or recently open) thread's transcript.
 #[derive(Clone, Debug, Default)]
 pub struct Transcript {
@@ -86,6 +110,9 @@ pub struct Transcript {
     pub older_cursor: Option<String>,
     /// Whether a request for an older page is in flight.
     pub loading_older: bool,
+    pub(crate) opening_history: Option<OpeningHistory>,
+    /// New journaled conversation messages, excluding snapshots and history pages.
+    pub message_arrivals: usize,
     /// Cursor and request state at the newer edge of a historical window.
     pub newer_cursor: Option<String>,
     pub loading_newer: bool,
@@ -265,18 +292,24 @@ impl Transcript {
         let position = event.position_after();
         self.position = Some(position);
         if !self.covered_items.is_empty() {
-            let item = match &event.event {
-                ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e) => Some(&e.item.id),
-                ThreadEvent::ItemUpdated(e) => Some(&e.item.id),
-                ThreadEvent::ItemDelta(e) => Some(&e.item_id),
-                ThreadEvent::RequestChanged(e) => Some(&e.item_id),
-                _ => None,
-            };
-            let covered = item.and_then(|id| self.covered_items.get(id)).is_some_and(|&seq| position.seq <= seq);
+            let covered = changed_item(&event.event).and_then(|id| self.covered_items.get(id)).is_some_and(|&seq| position.seq <= seq);
             if position.seq >= self.covered_through {
                 self.covered_items.clear();
             }
             if covered { return false; }
+        }
+        if let Some(opening) = &mut self.opening_history
+            && changed_item(&event.event).is_some()
+        {
+            opening.events.push(event.clone());
+        }
+        if let ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e) = &event.event
+            && matches!(e.item.body, ItemBody::UserMessage(_) | ItemBody::AgentMessage(_))
+            && !self.index.contains_key(&e.item.id)
+            && self.opening_history.as_ref().is_none_or(|opening| opening.turn != e.item.turn_id)
+            && !self.pending.iter().any(|pending| pending.matches(&e.item))
+        {
+            self.message_arrivals += 1;
         }
         self.apply_body(&event.event, rev);
         self.trim_history();
@@ -350,6 +383,12 @@ impl Transcript {
                 prompts.push(prompt);
             }
         }
+        if self.opening_history.as_ref().is_some_and(|opening| opening.turn == item.turn_id)
+            && !self.index.contains_key(&item.id)
+            && !matches!(&item.body, ItemBody::Request(r) if crate::hints::request_is_open(&r.state))
+        {
+            return;
+        }
         if self.history_away && self.newer_cursor.is_some()
             && !self.index.contains_key(&item.id)
             && !matches!(&item.body, ItemBody::Request(_))
@@ -404,6 +443,7 @@ impl Transcript {
         self.loading = Some(ResetLoad::default());
         self.loading_older = false;
         self.loading_newer = false;
+        self.opening_history = None;
     }
 
     pub fn cancel_reset(&mut self, rev: u64) {
@@ -482,17 +522,46 @@ impl Transcript {
 
     /// Opening a chat keeps the live end even if the prefetched turn is large.
     pub(crate) fn prepend_history_at(&mut self, items: Vec<Item>, rev: u64, keep_live_end: bool) {
-        let mut older: Vec<_> = items.into_iter().rev().filter(|item| !self.index.contains_key(&item.id)).collect();
+        let opening = self.opening_history.take();
+        let overlap = self.items.first().map(|item| item.turn_id.clone());
+        let mut moved = BTreeSet::new();
+        let mut inserted = BTreeSet::new();
+        let mut older = Vec::new();
+        let mut older_revs = Vec::new();
+        for item in items.into_iter().rev() {
+            if let Some(&index) = self.index.get(&item.id) {
+                if !keep_live_end { continue; }
+                moved.insert(index);
+                older.push(self.items[index].clone());
+                older_revs.push(self.revs[index]);
+            } else {
+                if opening.is_some() { inserted.insert(item.id.clone()); }
+                older.push(item);
+                older_revs.push(rev);
+            }
+        }
         if older.is_empty() {
             self.trim_history();
             return;
         }
-        let overlap = self.items.first().map(|item| item.turn_id.clone());
-        let count = older.len();
+        if !moved.is_empty() {
+            self.retain_history(|index| !moved.contains(&index));
+        }
         older.append(&mut self.items);
+        older_revs.append(&mut self.revs);
         self.items = older;
-        self.revs.splice(..0, std::iter::repeat_n(rev, count));
+        self.revs = older_revs;
         self.index = self.items.iter().enumerate().map(|(i, item)| (item.id.clone(), i)).collect();
+        if let Some(opening) = opening {
+            for event in opening.events {
+                if let Some(id) = changed_item(&event.event)
+                    && inserted.contains(id)
+                    && opening.covered.get(id).is_some_and(|&seq| event.position_after().seq > seq)
+                {
+                    self.apply_body(&event.event, rev);
+                }
+            }
+        }
         self.revision = rev;
         if self.trim_history_from(!keep_live_end, overlap.as_ref()) && !keep_live_end {
             self.history_away = true;

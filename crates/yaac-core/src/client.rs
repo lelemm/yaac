@@ -1716,15 +1716,21 @@ impl Client {
             None => t.loading.is_some(),
         };
         if !current { return; }
+        let initial_snapshot = t.position.is_none();
 
         let Ok(mut page) = serde_json::from_value::<ThreadReadResult>(result) else {
             self.on_error(read, &ErrorObject::new(ErrorCode::InternalError, "The target returned an invalid history page."));
             return;
         };
+        if matches!(read, Call::ReadOlder(_, _, true))
+            && let Some(opening) = self.state.transcripts.get_mut(key).and_then(|t| t.opening_history.as_mut())
+        {
+            opening.covered.extend(page.items.iter().map(|item| (item.id.clone(), page.position.seq)));
+        }
         // A wire page can end inside an older turn even when it already contains
         // complete recent turns. Keep those recent turns usable while the older
         // one is fetched, without ever exposing an unfinished history group.
-        if matches!(read, Call::Read(_)) && t.position.is_none() && buffered.is_none()
+        if matches!(read, Call::Read(_)) && initial_snapshot && buffered.is_none()
             && page.continues_turn == Some(true) && page.cursor.is_some()
             && !self.state.copies.following.contains(key)
             && !self.state.focus_item.as_ref().is_some_and(|(focus, _)| focus == key)
@@ -1737,15 +1743,18 @@ impl Client {
             // with that turn. Also keep any live item on the reset/replay path.
             if visible.iter().any(|item| !item.turn_id.as_str().is_empty())
                 && !hidden.iter().any(|item| item.status == yaac_protocol::ItemStatus::InProgress
-                    || matches!(&item.body, ItemBody::Request(r) if matches!(r.state, RequestState::Pending | RequestState::Submitted)))
+                    || matches!(&item.body, ItemBody::Request(r) if crate::hints::request_is_open(&r.state)))
             {
                 let key = key.clone();
                 let cursor = format!("history:{}", visible[complete].id);
-                page.items.truncate(complete + 1);
+                let turn = partial.turn_id.clone();
+                let hidden = page.items.split_off(complete + 1);
                 page.cursor = Some(yaac_protocol::PageCursor::new(&cursor));
                 page.continues_turn = None;
-                self.apply_history_page(read, page);
-                self.state.transcripts.get_mut(&key).expect("the reset transcript").loading_older = true;
+                let transcript = self.state.transcripts.get_mut(&key).expect("the reset transcript");
+                transcript.loading_older = true;
+                transcript.opening_history = Some(crate::transcript::OpeningHistory::new(turn));
+                self.apply_history_page(read, page, hidden);
                 // Re-read from the published edge so the hidden portion and its
                 // remainder come from the normal older-page snapshots.
                 let params = json!({ "threadId": key.thread, "cursor": cursor, "maxItems": 1, "wholeTurns": true });
@@ -1802,10 +1811,10 @@ impl Client {
             let included: std::collections::HashSet<_> = page.items.iter().map(|item| &item.id).collect();
             required.retain(|item| !included.contains(&item.id));
         }
-        self.apply_history_page(read, page);
+        self.apply_history_page(read, page, Vec::new());
     }
 
-    fn apply_history_page(&mut self, read: Call, r: ThreadReadResult) {
+    fn apply_history_page(&mut self, read: Call, r: ThreadReadResult, unpublished: Vec<yaac_protocol::Item>) {
         match read {
             read @ (Call::Read(_) | Call::ReadAround(_, _)) => {
                 let (key, around) = match read {
@@ -1845,7 +1854,8 @@ impl Client {
                 let buffered = load.buffered.clone();
                 t.finish_reset(r.position, rev);
                 self.state.copies.dirty = true;
-                let items = t.items().to_vec();
+                let mut items = t.items().to_vec();
+                items.extend(unpublished);
                 let stamp = self.state.next_stamp();
                 let hints = self.state.hints.entry(key.clone()).or_default();
                 if around.is_none() && hints.position.is_none_or(|p| p.epoch != r.position.epoch || p.seq <= r.position.seq) {
@@ -1880,7 +1890,19 @@ impl Client {
                     t.append_history(&ItemId::new(anchor), r.items, rev);
                 } else {
                     t.older_cursor = r.cursor.map(|cursor| cursor.to_string());
+                    let ids = background.then(|| r.items.iter().map(|item| item.id.clone()).collect::<Vec<_>>());
                     t.prepend_history_at(r.items, rev, background);
+                    if let Some(ids) = ids
+                        && let Some(hints) = self.state.hints.get_mut(&key)
+                        && hints.position == Some(r.position)
+                    {
+                        for id in ids {
+                            if let Some(item) = t.item(&id) {
+                                hints.observe_item(item);
+                            }
+                        }
+                        hints.stamp = rev;
+                    }
                 }
                 self.load_history_focus(&key);
             }
@@ -2135,7 +2157,12 @@ impl Client {
                     }
                 }
             }
-            Call::ReadOlder(key, cursor, _) | Call::ReadNewer(key, cursor) => {
+            read @ (Call::ReadOlder(..) | Call::ReadNewer(..)) => {
+                let (key, cursor, background) = match read {
+                    Call::ReadOlder(key, cursor, background) => (key, cursor, background),
+                    Call::ReadNewer(key, cursor) => (key, cursor, false),
+                    _ => unreachable!(),
+                };
                 let Some(t) = self.state.transcripts.get_mut(&key) else { return };
                 let (edge, loading) = if cursor.starts_with("history-newer:") {
                     (&mut t.newer_cursor, &mut t.loading_newer)
@@ -2143,14 +2170,16 @@ impl Client {
                     (&mut t.older_cursor, &mut t.loading_older)
                 };
                 if edge.as_deref() != Some(&cursor) || !std::mem::take(loading) { return; }
-                if !self.state.hub.reconnecting {
-                    *edge = None;
-                }
+                t.opening_history = None;
                 let stale_anchor = matches!(
                     (&error.code, error.message.as_str()),
                     (ErrorCode::InvalidParams, "this message is no longer in the thread" | "The thread changed while loading history.")
                         | (ErrorCode::InternalError, "the message is not cached")
                 );
+                if background && !stale_anchor { return; }
+                if !self.state.hub.reconnecting {
+                    *edge = None;
+                }
                 if stale_anchor {
                     // The cursor belongs to the previous view of the history. Refresh it once
                     // from the live end, without asking for the same page again.
@@ -4819,6 +4848,81 @@ mod history_tests {
         let t = &client.state.transcripts[&key];
         assert!(t.items().iter().map(|item| item.id.as_str()).eq(["old-start", "old-end", "recent"]));
         assert!(!t.loading_older && !t.history_away && t.older_cursor.is_none());
+    }
+
+    fn opening_older_fixture(hidden: Value) -> (Client, ThreadKey) {
+        let mut client = Client::new(Box::new(crate::link::DetachedLink), "test", ClientId::new("window"));
+        client.pending.clear();
+        let key = ThreadKey::new("local", "chat");
+        let mut transcript = Transcript::new();
+        transcript.begin_reset();
+        client.state.transcripts.insert(key.clone(), transcript);
+        client.on_result(Call::Read(key.clone()), json!({
+            "items": [opening_message("recent", "new", "Recent"), hidden],
+            "position": {"epoch": 1, "seq": 5}, "cursor": "history:old-end",
+            "continuesTurn": true, "prompts": [],
+        }));
+        (client, key)
+    }
+
+    fn opening_message(id: &str, turn: &str, text: &str) -> Value {
+        json!({ "id": id, "turnId": turn, "status": "completed", "kind": "agentMessage", "text": text })
+    }
+
+    #[test]
+    fn opening_preserves_delivery_hints_before_the_older_turn_is_visible() {
+        let (client, key) = opening_older_fixture(json!({
+            "id": "old-end", "turnId": "old", "status": "completed", "kind": "meshSent",
+            "to": {"address": "local/peer"}, "receipt": {"status": "queued"},
+            "message": {"id":"msg", "from":"local/chat", "to":"local/peer", "kind":"message", "text":"Queued message", "sentAt":"2026-01-01T00:00:00Z", "seq":1},
+        }));
+        assert!(client.state.transcripts[&key].item(&"old-end".into()).is_none());
+        assert_eq!(client.state.hints[&key].sent[&ItemId::new("old-end")].receipt.status, yaac_protocol::ReceiptStatus::Queued);
+    }
+
+    #[test]
+    fn edits_to_the_background_turn_are_replayed_at_its_older_position() {
+        let (mut client, key) = opening_older_fixture(opening_message("old-end", "old", "Old"));
+        let edit = ThreadEventParams {
+            thread_id: key.thread.clone(), epoch: Epoch(1), seq: Seq(6),
+            event: ThreadEvent::ItemUpdated(yaac_protocol::ItemUpdatedEvent {
+                item: serde_json::from_value(opening_message("old-end", "old", "Edited")).unwrap(), through_seq: None,
+            }),
+        };
+        let live = ThreadEventParams {
+            thread_id: key.thread.clone(), epoch: Epoch(1), seq: Seq(7),
+            event: ThreadEvent::ItemCompleted(yaac_protocol::ItemEvent {
+                item: serde_json::from_value(opening_message("live", "live", "Live")).unwrap(),
+            }),
+        };
+        let t = client.state.transcripts.get_mut(&key).unwrap();
+        t.apply(&edit, 20);
+        t.apply(&live, 21);
+        assert!(t.items().iter().map(|item| item.id.as_str()).eq(["recent", "live"]));
+        assert_eq!(t.message_arrivals, 1);
+
+        let older = client.pending.drain().next().unwrap().1;
+        client.on_result(older, json!({
+            "items": [opening_message("old-end", "old", "Old"), opening_message("old-start", "old", "Start")],
+            "position": {"epoch": 1, "seq": 5}, "newerCursor": "history-newer:old-end",
+        }));
+        let t = &client.state.transcripts[&key];
+        assert!(t.items().iter().map(|item| item.id.as_str()).eq(["old-start", "old-end", "recent", "live"]));
+        assert!(matches!(&t.item(&"old-end".into()).unwrap().body, ItemBody::AgentMessage(message) if message.text == "Edited"));
+        assert_eq!(t.message_arrivals, 1);
+    }
+
+    #[test]
+    fn a_failed_opening_prefetch_leaves_older_history_available_to_scroll() {
+        let (mut client, key) = opening_older_fixture(opening_message("old-end", "old", "Old"));
+        let older = client.pending.drain().next().unwrap().1;
+        client.on_error(older, &ErrorObject::new(ErrorCode::InternalError, "Transient fixture failure."));
+        let t = &client.state.transcripts[&key];
+        assert!(t.is_loaded() && !t.loading_older && t.opening_history.is_none());
+        assert_eq!(t.older_cursor.as_deref(), Some("history:recent"));
+        assert!(client.errors.is_empty());
+        client.older_history(&key);
+        assert!(client.pending.values().any(|call| matches!(call, Call::ReadOlder(k, _, false) if k == &key)));
     }
 
     #[test]
