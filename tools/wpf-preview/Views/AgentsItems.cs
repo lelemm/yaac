@@ -100,6 +100,9 @@ internal sealed record AgentsData
     public string Metadata { get; init; } = "";
     public JsonElement DockMeta { get; init; }
     public string DockDoing { get; init; } = "";
+    public string DockPrLabel => DockMeta.ValueKind == JsonValueKind.Array
+        ? DockMeta.EnumerateArray().FirstOrDefault(part => part.StringField("type") == "pr").StringField("text")
+        : "";
     public Brush DockStateColor { get; init; } = Palette.Brush("YaacMuted");
     public string Activity { get; init; } = "";
     public string Age { get; init; } = "";
