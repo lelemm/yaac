@@ -4,6 +4,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Media;
+using System.Windows.Threading;
 
 namespace Yaac.WpfPreview.Views;
 
@@ -26,6 +27,20 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
     private double requestedTop;
     private double? requestedOffset;
     private bool stickToEnd;
+    private bool deferBuffer;
+    private bool waitingForFrame;
+    private int viewportGeneration;
+
+    public TranscriptPanel()
+    {
+        Unloaded += (_, _) =>
+        {
+            CompositionTarget.Rendering -= RestoreBufferAfterFrame;
+            waitingForFrame = false;
+            deferBuffer = false;
+            viewportGeneration++;
+        };
+    }
 
     internal void Pin(TranscriptRow? row, double top, double offset, bool bottom)
     {
@@ -49,7 +64,13 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         var children = InternalChildren;
         var width = availableSize.Width;
         var viewport = availableSize.Height;
-        rows = ItemsControl.GetItemsOwner(this).Items.Cast<TranscriptRow>().ToArray();
+        var nextRows = ItemsControl.GetItemsOwner(this).Items.Cast<TranscriptRow>().ToArray();
+        if (nextRows.Length > 0 && (rows.Length == 0 || rows[0].ThreadId != nextRows[0].ThreadId))
+        {
+            deferBuffer = true;
+            viewportGeneration++;
+        }
+        rows = nextRows;
         tops = new double[rows.Length + 1];
         var anchor = requestedRow ?? (requestedOffset is null ? firstVisible : null);
         var anchorIndex = anchor is null ? -1 : Array.IndexOf(rows, anchor);
@@ -84,7 +105,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
 
         if (rows.Length > 0)
         {
-            var cache = viewport * 0.5;
+            var cache = deferBuffer ? 0 : viewport * 0.5;
             var first = IndexAt(Math.Max(0, offset - cache));
             var last = IndexAt(offset + viewport + cache);
             RecycleOutside(children, first, last);
@@ -103,6 +124,15 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
                     MeasureRange(last + 1, nextLast, width);
                 first = Math.Min(first, nextFirst);
                 last = Math.Max(last, nextLast);
+            }
+            if (deferBuffer && viewport > 0)
+            {
+                deferBuffer = first > 0 || last < rows.Length - 1;
+                if (deferBuffer && !waitingForFrame)
+                {
+                    waitingForFrame = true;
+                    CompositionTarget.Rendering += RestoreBufferAfterFrame;
+                }
             }
         }
 
@@ -126,6 +156,21 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         if (changed)
             ScrollOwner?.InvalidateScrollInfo();
         return new Size(ViewportWidth, ViewportHeight);
+    }
+
+    private void RestoreBufferAfterFrame(object? sender, EventArgs args)
+    {
+        CompositionTarget.Rendering -= RestoreBufferAfterFrame;
+        waitingForFrame = false;
+        var generation = viewportGeneration;
+        Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
+        {
+            if (!deferBuffer || viewportGeneration != generation)
+                return;
+            deferBuffer = false;
+            if (IsLoaded && IsVisible)
+                InvalidateMeasure();
+        }));
     }
 
     private double Estimate(TranscriptRow row, double width) =>
