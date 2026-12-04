@@ -1,0 +1,125 @@
+{
+    "pid":  9496,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x30019a",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x30019a",
+                       "focusedId":  "menu.item.dialog.select.env.staging",
+                       "focusedName":  "Staging",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.dialog.inbox.field.env"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x30019a",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "absent":  [
+                                                       "menu.surface.dialog.inbox.field.env"
+                                                   ],
+                                        "focused":  "dialog.inbox.field.env",
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.field.env",
+                                                           "value":  "Staging"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x30019a",
+                       "focusedId":  "dialog.inbox.field.replicas",
+                       "focusedName":  "Replicas",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.replicas",
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.action.b:go",
+                                                           "value":  ""
+                                                       }
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x30019a",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Tab."
+}

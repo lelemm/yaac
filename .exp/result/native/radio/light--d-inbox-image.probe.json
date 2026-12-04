@@ -1,0 +1,141 @@
+{
+    "pid":  2424,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x32019a",
+                       "focusedId":  "dialog.inbox.field.verdict.yes",
+                       "focusedName":  "Yes, accept the new baseline",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.verdict.yes":  {
+                                                                               "name":  "Yes, accept the new baseline",
+                                                                               "itemStatus":  ""
+                                                                           },
+                                        "dialog.inbox.field.verdict.no":  {
+                                                                              "name":  "No, fail the build",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    }
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x32019a",
+                       "focusedId":  "dialog.inbox.field.verdict.yes",
+                       "focusedName":  "Yes, accept the new baseline",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.verdict.yes":  {
+                                                                               "name":  "Yes, accept the new baseline",
+                                                                               "itemStatus":  ""
+                                                                           },
+                                        "dialog.inbox.field.verdict.no":  {
+                                                                              "name":  "No, fail the build",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.verdict.yes"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x32019a",
+                       "focusedId":  "dialog.inbox.field.verdict.no",
+                       "focusedName":  "No, fail the build",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.verdict.yes":  {
+                                                                               "name":  "Yes, accept the new baseline",
+                                                                               "itemStatus":  ""
+                                                                           },
+                                        "dialog.inbox.field.verdict.no":  {
+                                                                              "name":  "No, fail the build",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.verdict.no"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x32019a",
+                       "focusedId":  "dialog.inbox.field.verdict.no",
+                       "focusedName":  "No, fail the build",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.verdict.yes":  {
+                                                                               "name":  "Yes, accept the new baseline",
+                                                                               "itemStatus":  ""
+                                                                           },
+                                        "dialog.inbox.field.verdict.no":  {
+                                                                              "name":  "No, fail the build",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.verdict.no"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x32019a",
+                       "focusedId":  "dialog.inbox.field.verdict.yes",
+                       "focusedName":  "Yes, accept the new baseline",
+                       "elements":  {
+                                        "dialog.inbox.action.later":  {
+                                                                          "name":  "Later",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.verdict.yes":  {
+                                                                               "name":  "Yes, accept the new baseline",
+                                                                               "itemStatus":  ""
+                                                                           },
+                                        "dialog.inbox.field.verdict.no":  {
+                                                                              "name":  "No, fail the build",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "dialog.inbox.action.later"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.verdict.yes"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x32019a",
+    "title":  "YAAC · WPF demo"
+}

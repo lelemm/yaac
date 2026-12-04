@@ -1,0 +1,86 @@
+{
+    "pid":  3320,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x2b01f4",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox":  null,
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    }
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x2b01f4",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox":  null,
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null,
+                                        "menu.item.dialog.select.env.prod":  null,
+                                        "dialog.inbox.field.canary":  {
+                                                                          "name":  "Canary share",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.field.notify":  {
+                                                                          "name":  "Tell the release channel",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "dialog.inbox.action.b:go":  {
+                                                                         "name":  "Deploy",
+                                                                         "itemStatus":  "Choose an environment"
+                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "dialog.inbox"
+                                                    ],
+                                        "focused":  "dialog.inbox.field.env",
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.action.b:go",
+                                                           "value":  "Choose an environment"
+                                                       }
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x2b01f4",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Escape."
+}

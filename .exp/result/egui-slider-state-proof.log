@@ -1,0 +1,11 @@
+   Compiling yaac-inbox-slider-state-proof v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/target/ref02/slider-proof)
+    Finished `dev` profile [unoptimized] target(s) in 0.56s
+     Running `../target-shared/debug/yaac-inbox-slider-state-proof`
+dark Rest: identical tessellated draw primitives
+dark Hover: identical tessellated draw primitives
+dark Focus: identical tessellated draw primitives
+dark Drag: identical tessellated draw primitives
+light Rest: identical tessellated draw primitives
+light Hover: identical tessellated draw primitives
+light Focus: identical tessellated draw primitives
+light Drag: identical tessellated draw primitives

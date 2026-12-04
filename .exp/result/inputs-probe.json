@@ -1,0 +1,125 @@
+{
+  "focusId": "dialog.inbox.field.env",
+  "watchIds": [
+    "dialog.inbox.action.later",
+    "dialog.inbox.field.env",
+    "dialog.inbox.field.replicas",
+    "menu.surface.dialog.inbox.field.env",
+    "menu.item.dialog.select.env.staging",
+    "menu.item.dialog.select.env.prod",
+    "dialog.inbox.field.canary",
+    "dialog.inbox.field.notify",
+    "dialog.inbox.action.b:go"
+  ],
+  "steps": [
+    {
+      "key": "Escape",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "focused": "dialog.inbox.field.env",
+      "itemStatus": {
+        "id": "dialog.inbox.action.b:go",
+        "value": "Choose an environment"
+      }
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "dialog.inbox.action.later",
+        "menu.surface.dialog.inbox.field.env"
+      ]
+    },
+    {
+      "key": "Escape",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "absent": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "focused": "dialog.inbox.field.env",
+      "itemStatus": {
+        "id": "dialog.inbox.field.env",
+        "value": "Choose…"
+      }
+    },
+    {
+      "key": "Escape",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "absent": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "focused": "dialog.inbox.field.env"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "focused": "menu.item.dialog.select.env.staging"
+    },
+    {
+      "key": "Down",
+      "focused": "menu.item.dialog.select.env.prod"
+    },
+    {
+      "key": "Up",
+      "focused": "menu.item.dialog.select.env.staging"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "absent": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "itemStatus": {
+        "id": "dialog.inbox.field.env",
+        "value": "Staging"
+      },
+      "focused": "dialog.inbox.field.env"
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.replicas",
+      "itemStatus": {
+        "id": "dialog.inbox.action.b:go",
+        "value": ""
+      }
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "dialog.inbox.field.env"
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.replicas"
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.canary"
+    },
+    {
+      "key": "Right",
+      "focused": "dialog.inbox.field.canary"
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "dialog.inbox.action.later"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.notify"
+    },
+    {
+      "key": "Space",
+      "focused": "dialog.inbox.field.notify"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+fixture	viewport	frame_and_crop_pixels_equal	anchor_document_equal
+dark--d-inbox-inputs	(1280, 800)	True	True
+light--d-inbox-inputs	(1280, 800)	True	True
+dark--d-inbox-nested	(1280, 800)	True	True
+light--d-inbox-nested	(1280, 800)	True	True

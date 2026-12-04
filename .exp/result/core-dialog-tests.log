@@ -1,0 +1,66 @@
+   Compiling syn v3.0.10
+   Compiling memchr v2.8.3
+   Compiling zeroize v1.9.2
+   Compiling serde_json v1.0.154
+   Compiling serde_derive_internals v0.30.0
+   Compiling ref-cast-impl v1.0.27
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+   Compiling schemars_derive v1.2.3
+   Compiling ref-cast v1.0.27
+   Compiling thiserror v2.0.21
+   Compiling serde v1.0.229
+   Compiling schemars v1.2.3
+   Compiling yaac-protocol v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-protocol)
+   Compiling yaac-core v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-core)
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/dialog_view.rs:674:5
+    |
+674 | /     pub struct TableColumns {
+675 | |         pub content_columns: usize,
+676 | |         pub equal_shares: usize,
+677 | |     }
+    | |_____^
+    |
+    = note: requested on the command line with `-W missing-debug-implementations`
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/dialog_view.rs:719:5
+    |
+719 | /     pub struct SelectOption<'a> {
+720 | |         pub id: String,
+721 | |         pub value: &'a str,
+722 | |         pub label: &'a str,
+723 | |         pub detail: Option<&'a str>,
+724 | |     }
+    | |_____^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:836:1
+    |
+836 | / pub struct NavigationEntry {
+837 | |     pub id: &'static str,
+838 | |     pub command: crate::commands::Cmd,
+839 | |     pub label: String,
+840 | |     pub enabled: bool,
+841 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar_discovery.rs:195:1
+    |
+195 | / pub enum OlderLine {
+196 | |     Fetch,
+197 | |     Status(String, bool),
+198 | |     Result(ThreadKey, String),
+199 | | }
+    | |_^
+
+warning: `yaac-core` (lib) generated 4 warnings
+    Finished `test` profile [unoptimized] target(s) in 34.12s
+     Running tests/dialog_actions.rs (../target-shared/debug/build/yaac-core/9f276ff696554335/out/dialog_actions-9f276ff696554335)
+
+running 1 test
+test the_danger_look_is_only_for_the_irreversible_and_explicit_activation_is_its_own ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

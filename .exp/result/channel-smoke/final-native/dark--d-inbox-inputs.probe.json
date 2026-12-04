@@ -1,0 +1,10 @@
+{
+    "pid":  2904,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0xe00d6",
+    "error":  "Dedicated window 0xe00d6 (PID 2904) lacks foreground; actual 0x201c0 (PID 3628)."
+}

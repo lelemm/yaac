@@ -1,0 +1,21 @@
+case	size_reference	size_actual	frame_changed_px	frame_bbox	crop_changed_px	crop_bbox	frame_anchor_equal
+d-inbox-image-dark	missing capture
+d-inbox-image-light	missing capture
+d-inbox-inputs-dark	(1280, 800)	(1280, 800)	203586	(8, 0, 1276, 800)	22504	(0, 0, 560, 466)	False
+d-inbox-inputs-light	missing capture
+d-inbox-long-dark	missing capture
+d-inbox-long-light	missing capture
+d-inbox-long@min-dark	missing capture
+d-inbox-long@min-light	missing capture
+d-inbox-many-dark	missing capture
+d-inbox-many-light	missing capture
+d-inbox-many28-dark	missing capture
+d-inbox-many28-light	missing capture
+d-inbox-many28@min-dark	missing capture
+d-inbox-many28@min-light	missing capture
+d-inbox-many@min-dark	missing capture
+d-inbox-many@min-light	missing capture
+d-inbox-nested-dark	missing capture
+d-inbox-nested-light	missing capture
+d-inbox-table-dark	missing capture
+d-inbox-table-light	missing capture

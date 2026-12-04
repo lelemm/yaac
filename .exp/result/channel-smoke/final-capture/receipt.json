@@ -1,0 +1,24 @@
+{
+    "job":  "5923cfa375014dbaae2eebe567190dd4",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "seconds":  45.207
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  false,
+                         "error":  "WPF capture timed out after 120 seconds.",
+                         "seconds":  122.661
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  186.754
+}

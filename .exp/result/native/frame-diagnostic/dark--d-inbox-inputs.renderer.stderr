@@ -1,0 +1,21 @@
+demo inbox frame revision=0 blocked=True
+demo inbox.edit input callback editor matches: True
+demo inbox.edit writer flushed
+demo inbox.edit queued revision=1
+demo renderer parsed inbox frame revision=1
+demo renderer stopped receiving: System.ObjectDisposedException    at System.Text.Json.ThrowHelper.ThrowObjectDisposedException_JsonDocument()
+   at System.Text.Json.JsonElement.get_ValueKind()
+   at Yaac.WpfPreview.Views.TranscriptJson.Same(JsonElement left, JsonElement right)
+   at Yaac.WpfPreview.Views.DialogLayoutView.Render(JsonElement dialog)
+   at Yaac.WpfPreview.MainWindow.RenderInboxBody(ValueTuple`2 key, JsonElement blocks, JsonElement data)
+   at Yaac.WpfPreview.MainWindow.RenderInboxDialog(JsonElement data)
+   at Yaac.WpfPreview.MainWindow.RenderShell(JsonElement shell)
+   at Yaac.WpfPreview.MainWindow.Receive(JsonElement frame, Nullable`1 image, BrowserFrame browserFrame)
+   at Yaac.WpfPreview.MainWindow.<>c__DisplayClass280_1.<StartAsync>b__3()
+   at System.Windows.Threading.DispatcherOperation.InvokeDelegateCore()
+   at System.Windows.Threading.DispatcherOperation.InvokeImpl()
+--- End of stack trace from previous location ---
+   at Yaac.WpfPreview.Controller.ReadAsync(Func`2 receive, CancellationToken token)
+   at Yaac.WpfPreview.Controller.RunAsync(Func`2 receive)
+   at Yaac.WpfPreview.Controller.RunAsync(Func`2 receive)
+   at Yaac.WpfPreview.MainWindow.StartAsync(Func`1 connect)

@@ -1,0 +1,3 @@
+demo inbox frame revision=0 blocked=True
+demo inbox.edit input callback editor matches: True
+demo inbox.edit queued revision=1

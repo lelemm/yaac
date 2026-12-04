@@ -1,0 +1,16 @@
+{
+    "job":  "b501ddc70a9f4beb875385406b3e1eda",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  false,
+                         "controllerToRendererBytes":  79493,
+                         "rendererToControllerBytes":  1171,
+                         "seconds":  49.305
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  52.016
+}

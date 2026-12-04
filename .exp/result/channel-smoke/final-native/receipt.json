@@ -1,0 +1,20 @@
+{
+    "job":  "eaa22e6873a34e3a8874ab2b1c5e070d",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  false,
+                         "seconds":  9.906
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-inputs",
+                         "passed":  false,
+                         "seconds":  3.013
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  16.219
+}

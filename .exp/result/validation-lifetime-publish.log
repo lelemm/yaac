@@ -1,0 +1,6 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/dist/wpf-capture/c43e7aeff8d070ba4f65fbaa05545480a67c8dc6/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/dist/wpf-capture/c43e7aeff8d070ba4f65fbaa05545480a67c8dc6
+Controller source b6f6f7e662850197f44f612ceecb6904be40aca9

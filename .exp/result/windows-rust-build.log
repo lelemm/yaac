@@ -1,0 +1,422 @@
+
+added 116 packages, and audited 117 packages in 7s
+
+37 packages are looking for funding
+  run `npm fund` for details
+
+2 vulnerabilities (1 moderate, 1 critical)
+
+To address issues that do not require attention, run:
+  npm audit fix
+
+To address all issues, run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm warn install-scripts 1 package had install scripts blocked because they are not covered by allowScripts:
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling windows-link v0.2.1
+   Compiling cfg-if v1.0.5
+   Compiling bitflags v2.13.2
+   Compiling once_cell v1.21.4
+   Compiling thiserror v2.0.21
+   Compiling libm v0.2.16
+   Compiling autocfg v1.5.1
+   Compiling cfg_aliases v0.2.2
+   Compiling log v0.4.35
+   Compiling version_check v0.9.5
+   Compiling smallvec v1.16.6
+   Compiling num-traits v0.2.19
+   Compiling windows-sys v0.61.2
+   Compiling syn v3.0.10
+   Compiling syn v2.0.119
+   Compiling foldhash v0.2.0
+   Compiling zerocopy v0.8.63
+   Compiling arrayvec v0.7.8
+   Compiling hashbrown v0.17.1
+   Compiling zerocopy-derive v0.8.63
+   Compiling crc32fast v1.5.5
+   Compiling windows-implement v0.60.2
+   Compiling windows-interface v0.59.3
+   Compiling thiserror-impl v2.0.21
+   Compiling bytemuck_derive v1.12.1
+   Compiling bytemuck v1.25.2
+   Compiling windows-result v0.4.1
+   Compiling windows-strings v0.5.1
+   Compiling windows_x86_64_gnu v0.52.6
+   Compiling windows-core v0.62.2
+   Compiling khronos_api v3.1.0
+   Compiling synstructure v0.14.0
+   Compiling parking_lot_core v0.9.12
+   Compiling memchr v2.8.3
+   Compiling windows-threading v0.2.1
+   Compiling raw-window-handle v0.6.2
+   Compiling scopeguard v1.2.0
+   Compiling xml-rs v0.8.29
+   Compiling lock_api v0.4.14
+   Compiling windows-future v0.3.2
+   Compiling gl_generator v0.14.0
+   Compiling windows-targets v0.52.6
+   Compiling zerofrom-derive v0.1.8
+   Compiling windows-collections v0.3.2
+   Compiling windows-numerics v0.3.1
+   Compiling simd-adler32 v0.3.10
+   Compiling pin-project-lite v0.2.18
+   Compiling windows v0.62.2
+   Compiling parking_lot v0.12.5
+   Compiling yoke-derive v0.8.4
+   Compiling zerofrom v0.1.8
+   Compiling ahash v0.8.12
+   Compiling serde_core v1.0.229
+   Compiling shlex v2.0.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling adler2 v2.0.1
+   Compiling find-msvc-tools v0.1.15
+   Compiling equivalent v1.0.3
+   Compiling yoke v0.8.4
+   Compiling cc v1.11.3
+   Compiling libloading v0.8.9
+   Compiling unicode-segmentation v1.13.3
+   Compiling miniz_oxide v0.9.1
+   Compiling zerovec-derive v0.11.7
+   Compiling polycool v0.4.0
+   Compiling static_assertions v1.1.0
+   Compiling unicode-width v0.2.3
+   Compiling serde v1.0.229
+   Compiling libc v0.2.191
+   Compiling profiling v1.0.18
+   Compiling zerovec v0.11.9
+   Compiling kurbo v0.13.1
+   Compiling flate2 v1.1.11
+   Compiling indexmap v2.14.2
+   Compiling glutin_wgl_sys v0.6.1
+   Compiling windows-sys v0.52.0
+   Compiling color v0.3.3
+   Compiling font-types v0.12.7
+   Compiling serde_derive v1.0.229
+   Compiling displaydoc v0.2.7
+   Compiling euclid v0.22.14
+   Compiling rustc-hash v1.1.0
+   Compiling uuid v1.26.1
+   Compiling linebender_resource_handle v0.1.1
+   Compiling peniko v0.6.1
+   Compiling accesskit v0.25.2
+   Compiling naga-types v30.0.2
+   Compiling guillotiere v0.7.0
+   Compiling read-fonts v0.41.0
+   Compiling naga v30.0.2
+   Compiling unicode-general-category v1.1.0
+   Compiling fearless_simd v0.4.1
+   Compiling ash v0.38.0+1.3.281
+   Compiling bit-vec v0.9.1
+   Compiling cursor-icon v1.2.0
+   Compiling crossbeam-utils v0.8.23
+   Compiling itoa v1.0.19
+   Compiling bit-set v0.10.0
+   Compiling codespan-reporting v0.13.1
+   Compiling half v2.7.1
+   Compiling emath v0.37.0
+   Compiling generic-array v0.14.7
+   Compiling vello_common v0.2.0
+   Compiling spirv v0.4.0+sdk-1.4.341.0
+   Compiling zmij v1.0.23
+   Compiling allocator-api2 v0.2.21
+   Compiling dpi v0.1.2
+   Compiling khronos-egl v6.0.0
+   Compiling hashbrown v0.16.1
+   Compiling harfrust v0.12.0
+   Compiling skrifa v0.44.0
+   Compiling vello_cpu v0.2.0
+   Compiling ecolor v0.37.0
+   Compiling wgpu-types v30.0.2
+   Compiling tinystr v0.8.5
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling aho-corasick v1.1.5
+   Compiling winit v0.30.13
+   Compiling wgpu-hal v30.0.2
+   Compiling serde_json v1.0.154
+   Compiling regex-syntax v0.8.12
+   Compiling litemap v0.8.3
+   Compiling presser v0.3.1
+   Compiling writeable v0.6.4
+   Compiling glow v0.17.0
+   Compiling either v1.19.0
+   Compiling epaint_default_fonts v0.37.0
+   Compiling unicode-properties v0.1.5
+   Compiling bytes v1.12.2
+   Compiling zeroize v1.9.2
+   Compiling tracing-core v0.1.36
+   Compiling typenum v1.20.1
+   Compiling utf_types v1.0.0
+   Compiling nohash-hasher v0.2.0
+   Compiling self_cell v1.3.0
+   Compiling utf8_iter v1.1.0
+   Compiling epaint v0.37.0
+   Compiling tracing v0.1.44
+   Compiling itertools v0.15.0
+   Compiling icu_locale_core v2.4.0
+   Compiling gpu-allocator v0.28.0
+   Compiling regex-automata v0.4.19
+   Compiling wgpu-naga-bridge v30.0.2
+   Compiling zerotrie v0.2.5
+   Compiling potential_utf v0.1.6
+   Compiling ring v0.17.14
+   Compiling ordered-float v5.4.0
+   Compiling ref-cast v1.0.27
+   Compiling fastrand v2.5.0
+   Compiling pxfm v0.1.30
+   Compiling color_quant v1.1.0
+   Compiling zune-core v0.5.3
+   Compiling icu_normalizer_data v2.4.0
+   Compiling renderdoc-sys v1.1.0
+   Compiling quick-error v2.0.1
+   Compiling range-alloc v0.1.5
+   Compiling icu_properties_data v2.4.0
+   Compiling byteorder-lite v0.1.0
+   Compiling smol_str v0.2.2
+   Compiling weezl v0.1.12
+   Compiling image-webp v0.2.4
+   Compiling moxcms v0.8.1
+   Compiling gif v0.14.2
+   Compiling zune-jpeg v0.5.15
+   Compiling icu_collections v2.4.0
+   Compiling icu_provider v2.4.0
+   Compiling egui v0.37.0
+   Compiling png v0.18.1
+   Compiling glutin_egl_sys v0.7.1
+   Compiling winapi-util v0.1.11
+   Compiling ref-cast-impl v1.0.27
+   Compiling serde_derive_internals v0.30.0
+   Compiling wgpu-core v30.0.2
+   Compiling pkg-config v0.3.34
+   Compiling litrs v1.0.1
+   Compiling vcpkg v0.2.15
+   Compiling getrandom v0.4.3
+   Compiling bit-vec v0.8.0
+   Compiling bit-set v0.8.0
+   Compiling document-features v0.2.12
+   Compiling libsqlite3-sys v0.30.1
+   Compiling schemars_derive v1.2.3
+   Compiling same-file v1.0.6
+   Compiling image v0.25.10
+   Compiling wgpu-core-deps-windows-linux-android v30.0.2
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling rustls-pki-types v1.16.0
+   Compiling accesskit_consumer v0.39.2
+   Compiling mio v1.2.5
+   Compiling socket2 v0.6.5
+   Compiling tokio-macros v2.7.2
+   Compiling slotmap v1.1.1
+   Compiling glutin v0.32.3
+   Compiling wgpu v30.0.2
+   Compiling getrandom v0.2.17
+   Compiling httparse v1.10.1
+   Compiling dyn-clone v1.0.20
+   Compiling yaac-protocol v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-protocol)
+   Compiling error-code v3.4.0
+   Compiling untrusted v0.9.0
+   Compiling clipboard-win v5.4.3
+   Compiling schemars v1.2.3
+   Compiling tokio v1.54.1
+   Compiling accesskit_windows v0.35.2
+   Compiling digest v0.10.7
+   Compiling icu_properties v2.4.0
+   Compiling icu_normalizer v2.4.0
+   Compiling walkdir v2.5.0
+   Compiling fancy-regex v0.16.2
+   Compiling concurrent-queue v2.5.0
+   Compiling bincode v1.3.3
+   Compiling hashbrown v0.14.5
+   Compiling glutin-winit v0.5.0
+   Compiling rfd v0.18.0
+   Compiling memmap2 v0.9.12
+   Compiling base64 v0.22.1
+   Compiling futures-io v0.3.34
+   Compiling web-time v1.1.0
+   Compiling muda v0.21.2
+   Compiling atomic-waker v1.1.2
+   Compiling rustls v0.23.46
+   Compiling rustc-hash v2.1.3
+   Compiling bitflags v1.3.2
+   Compiling percent-encoding v2.3.2
+   Compiling cpufeatures v0.2.17
+   Compiling fnv v1.0.7
+   Compiling yaac-transport v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-transport)
+   Compiling syntect v5.3.0
+   Compiling sha2 v0.10.9
+   Compiling png v0.17.16
+   Compiling type-map v0.5.1
+   Compiling piper v0.2.5
+   Compiling hashlink v0.9.1
+   Compiling polling v3.11.0
+   Compiling tempfile v3.27.0
+   Compiling idna_adapter v1.2.2
+   Compiling accesskit_winit v0.34.2
+   Compiling rustls-webpki v0.103.17
+   Compiling arboard v3.7.0
+   Compiling http v1.5.0
+   Compiling crossbeam-channel v0.5.17
+   Compiling vte v0.15.0
+   Compiling windows-sys v0.59.0
+   Compiling miow v0.6.1
+   Compiling home v0.5.12
+   Compiling keyboard-types v0.8.3
+   Compiling tray-icon v0.26.1
+   Compiling subtle v2.6.1
+   Compiling yaac-hub v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-hub)
+   Compiling base64 v0.23.1
+   Compiling pulldown-cmark v0.13.6
+   Compiling cpal v0.17.3
+   Compiling fallible-iterator v0.3.0
+   Compiling tinyvec v1.13.3
+   Compiling fallible-streaming-iterator v0.1.9
+   Compiling fontdb v0.24.0
+   Compiling ureq-proto v0.7.1
+   Compiling alacritty_terminal v0.26.0
+   Compiling egui-winit v0.37.0
+   Compiling idna v1.1.0
+   Compiling egui-wgpu v0.37.0
+   Compiling yaac-app v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-app)
+   Compiling two-face v0.5.2+bat-0.26.1
+   Compiling form_urlencoded v1.2.3
+   Compiling yaac-winsys v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-winsys)
+   Compiling webpki-roots v1.0.12
+   Compiling egui_glow v0.37.0
+   Compiling fs4 v0.12.0
+   Compiling similar v3.2.1
+   Compiling chrono v0.4.45
+   Compiling rusqlite v0.32.1
+   Compiling unicase v2.10.0
+   Compiling dasp_sample v0.11.0
+   Compiling utf8-zero v0.8.1
+   Compiling pollster v1.0.3
+   Compiling eframe v0.37.0
+   Compiling ureq v3.5.2
+   Compiling yaac-code v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-code)
+   Compiling url v2.5.9
+   Compiling yaac-core v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-core)
+   Compiling yaac-preview v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-preview)
+   Compiling yaac-term v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/crates/yaac-term)
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/dialog_view.rs:672:5
+    |
+672 | /     pub struct TableColumns {
+673 | |         pub content_columns: usize,
+674 | |         pub equal_shares: usize,
+675 | |     }
+    | |_____^
+    |
+    = note: requested on the command line with `-W missing-debug-implementations`
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/dialog_view.rs:717:5
+    |
+717 | /     pub struct SelectOption<'a> {
+718 | |         pub id: String,
+719 | |         pub value: &'a str,
+720 | |         pub label: &'a str,
+721 | |         pub detail: Option<&'a str>,
+722 | |     }
+    | |_____^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:836:1
+    |
+836 | / pub struct NavigationEntry {
+837 | |     pub id: &'static str,
+838 | |     pub command: crate::commands::Cmd,
+839 | |     pub label: String,
+840 | |     pub enabled: bool,
+841 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar_discovery.rs:195:1
+    |
+195 | / pub enum OlderLine {
+196 | |     Fetch,
+197 | |     Status(String, bool),
+198 | |     Result(ThreadKey, String),
+199 | | }
+    | |_^
+
+   Compiling zeno v0.3.3
+warning: unused import: `Base`
+  --> crates/yaac-app/src/custom_themes.rs:18:14
+   |
+18 |     themes::{Base, MAX_BYTES, Theme},
+   |              ^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Avail`
+ --> crates/yaac-app/src/wpf/navigation.rs:3:33
+  |
+3 | use yaac_core::commands::{self, Avail};
+  |                                 ^^^^^
+
+warning: function `info` is never used
+   --> crates/yaac-app/src/icons.rs:236:15
+    |
+236 | pub(crate) fn info(p: &Painter, c: Pos2, d: f32, col: Color32) {
+    |               ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `chevron` is never used
+   --> crates/yaac-app/src/icons.rs:267:15
+    |
+267 | pub(crate) fn chevron(p: &Painter, c: Pos2, d: f32, open: bool, col: Color32) {
+    |               ^^^^^^^
+
+warning: field `image` is never read
+  --> crates/yaac-app/src/theme_capture.rs:47:16
+   |
+43 | pub(crate) struct Capture {
+   |                   ------- field in this struct
+...
+47 |     pub(crate) image: egui::ColorImage,
+   |                ^^^^^
+
+warning: function `selector` is never used
+   --> crates/yaac-app/src/widgets.rs:108:15
+    |
+108 | pub(crate) fn selector(ui: &mut Ui, p: &Palette, label: &str, enabled: bool) -> Response {
+    |               ^^^^^^^^
+
+warning: function `unavailable` is never used
+   --> crates/yaac-app/src/widgets.rs:182:15
+    |
+182 | pub(crate) fn unavailable(ui: &mut Ui, p: &Palette, label: &str, reason: &str) {
+    |               ^^^^^^^^^^^
+
+warning: function `switch` is never used
+   --> crates/yaac-app/src/widgets.rs:215:15
+    |
+215 | pub(crate) fn switch(ui: &mut Ui, p: &Palette, on: bool) -> Response {
+    |               ^^^^^^
+
+warning: function `menu_row` is never used
+   --> crates/yaac-app/src/widgets.rs:344:15
+    |
+344 | pub(crate) fn menu_row(ui: &mut Ui, p: &Palette, selected: bool, enabled: bool) -> (Response, Rect) {
+    |               ^^^^^^^^
+
+warning: `yaac-core` (lib) generated 4 warnings
+warning: `yaac-app` (lib) generated 9 warnings (run `cargo fix --lib -p yaac-app` to apply 2 suggestions)
+    Finished `release` profile [optimized] target(s) in 7m 04s
+built /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/dist/windows/yaac.exe (59095552 bytes), build 1
+bb2fcc865475c874b514e988708fc10442654f63ed7077e1f1f5aba62aa5c7e3  /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/dist/windows/yaac.exe
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/dist/wpf-capture/dc35cb42a9cb9a06bbef61656de0e4716541031f/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-ref-02/dist/wpf-capture/dc35cb42a9cb9a06bbef61656de0e4716541031f
+Controller source dc35cb42a9cb9a06bbef61656de0e4716541031f

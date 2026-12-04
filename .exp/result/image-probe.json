@@ -1,0 +1,38 @@
+{
+  "focusId": "dialog.inbox.field.verdict.yes",
+  "watchIds": [
+    "dialog.inbox.action.later",
+    "dialog.inbox.field.verdict.yes",
+    "dialog.inbox.field.verdict.no"
+  ],
+  "steps": [
+    {
+      "key": "Space",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "focused": "dialog.inbox.field.verdict.yes"
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "focused": "dialog.inbox.field.verdict.no"
+    },
+    {
+      "key": "Space",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "focused": "dialog.inbox.field.verdict.no"
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "dialog.inbox.action.later"
+      ],
+      "focused": "dialog.inbox.field.verdict.yes"
+    }
+  ]
+}
