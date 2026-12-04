@@ -171,9 +171,8 @@
     </DataTemplate>
     <DataTemplate x:Key="ComposerVoiceIcon">
       <Grid Width="16" Height="16">
-        <Path x:Name="Microphone" StrokeThickness="1.4" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
-              Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
-              Data="M 5.6,4.5 A 2.4,2.4 0 0 1 10.4,4.5 V 7.7 A 2.4,2.4 0 0 1 5.6,7.7 Z M 3.7,7 A 4.3,4.3 0 0 0 12.3,7 M 8,11.3 V 14.7" />
+        <TextBlock x:Name="Microphone" Text="{DynamicResource Design.icons.mic}" FontFamily="{DynamicResource YaacIconFont}"
+                   FontSize="{DynamicResource Design.row.icon}" HorizontalAlignment="Center" VerticalAlignment="Center" />
         <Ellipse x:Name="RecordingHalo" Fill="{DynamicResource YaacFailure}"
                  Opacity="{DynamicResource Design.dictation.alpha}" RenderTransformOrigin="0.5,0.5" Visibility="Collapsed">
           <Ellipse.RenderTransform>

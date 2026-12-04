@@ -45,6 +45,7 @@ public partial class ComposerView
                         TimeSpan.FromMilliseconds(DesignResources.Number("dictation.pulseHalfMs")))
                     {
                         AutoReverse = true,
+                        EasingFunction = new SineEase { EasingMode = EasingMode.EaseOut },
                         RepeatBehavior = RepeatBehavior.Forever,
                     };
                     VoiceButton.BeginAnimation(VoicePulseScaleProperty, pulse);
