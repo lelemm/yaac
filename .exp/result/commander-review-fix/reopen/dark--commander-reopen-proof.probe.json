@@ -1,0 +1,101 @@
+{
+    "pid":  3600,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xfe00d4",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "menu.item.commander":  {
+                                                                    "name":  "Commander",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "menu.item.fork":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0xfe00d4",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "menu.item.commander":  {
+                                                                    "name":  "Commander",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "menu.item.fork":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "menu.item.commander"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.item.fork"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xfe00d4",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "menu.item.commander":  {
+                                                                    "name":  "Commander",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "menu.item.fork":  {
+                                                               "name":  "Fork…",
+                                                               "itemStatus":  ""
+                                                           }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "menu.item.commander",
+                                                        "menu.item.fork"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xfe00d4",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "commander.query":  null,
+                                        "menu.item.commander":  null,
+                                        "menu.item.fork":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "commander.query"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xfe00d4",
+    "title":  "YAAC · WPF demo"
+}

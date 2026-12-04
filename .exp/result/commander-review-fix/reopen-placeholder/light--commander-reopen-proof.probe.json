@@ -1,0 +1,111 @@
+{
+    "pid":  9328,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1f900dc",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.placeholder":  null,
+                                        "menu.item.commander":  {
+                                                                    "name":  "Commander",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "menu.item.fork":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x1f900dc",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.placeholder":  null,
+                                        "menu.item.commander":  {
+                                                                    "name":  "Commander",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "menu.item.fork":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "menu.item.commander"
+                                                    ],
+                                        "absent":  [
+                                                       "commander.placeholder",
+                                                       "menu.item.fork"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1f900dc",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.placeholder":  {
+                                                                      "name":  "Type a command…",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "menu.item.commander":  {
+                                                                    "name":  "Commander",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "menu.item.fork":  {
+                                                               "name":  "Fork…",
+                                                               "itemStatus":  ""
+                                                           }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "commander.placeholder",
+                                                        "menu.item.commander",
+                                                        "menu.item.fork"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x1f900dc",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "commander.query":  null,
+                                        "commander.placeholder":  null,
+                                        "menu.item.commander":  null,
+                                        "menu.item.fork":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "commander.query",
+                                                       "commander.placeholder"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1f900dc",
+    "title":  "YAAC · WPF demo"
+}

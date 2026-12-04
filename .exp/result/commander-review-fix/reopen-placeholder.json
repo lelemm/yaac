@@ -1,0 +1,9 @@
+{
+  "focusId": "commander.query",
+  "watchIds": ["commander.query", "commander.placeholder", "menu.item.commander", "menu.item.fork"],
+  "steps": [
+    {"key":"Shift+F10","focused":"commander.query","present":["menu.item.commander"],"absent":["commander.placeholder","menu.item.fork"]},
+    {"key":"Enter","focused":"commander.query","present":["commander.placeholder","menu.item.commander","menu.item.fork"]},
+    {"key":"Escape","absent":["commander.query","commander.placeholder"]}
+  ]
+}

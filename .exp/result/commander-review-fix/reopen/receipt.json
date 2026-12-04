@@ -1,0 +1,24 @@
+{
+    "job":  "1726d12809044c53be9e9c6dcb35c3b2",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "commander-reopen-proof",
+                         "passed":  true,
+                         "controllerToRendererBytes":  189888,
+                         "rendererToControllerBytes":  1274,
+                         "seconds":  15.376
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "commander-reopen-proof",
+                         "passed":  true,
+                         "controllerToRendererBytes":  179815,
+                         "rendererToControllerBytes":  1274,
+                         "seconds":  10.351
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  28.575
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "theme": "dark",
+    "renderer": "egui",
+    "crop": [
+      580,
+      48
+    ],
+    "changedMask": 2508,
+    "exactFocusInk": [
+      201,
+      206,
+      214
+    ],
+    "topTwoRows": 1150
+  },
+  {
+    "theme": "dark",
+    "renderer": "before",
+    "crop": [
+      580,
+      48
+    ],
+    "changedMask": 2516,
+    "exactFocusInk": [
+      201,
+      206,
+      214
+    ],
+    "topTwoRows": 1150
+  },
+  {
+    "theme": "dark",
+    "renderer": "after",
+    "crop": [
+      580,
+      48
+    ],
+    "changedMask": 2516,
+    "exactFocusInk": [
+      201,
+      206,
+      214
+    ],
+    "topTwoRows": 1150
+  },
+  {
+    "theme": "dark",
+    "wpfMaskSymmetricDifference": 0,
+    "candidateVsEguiMaskSymmetricDifference": 8
+  },
+  {
+    "theme": "light",
+    "renderer": "egui",
+    "crop": [
+      580,
+      48
+    ],
+    "changedMask": 2510,
+    "exactFocusInk": [
+      58,
+      64,
+      80
+    ],
+    "topTwoRows": 1150
+  },
+  {
+    "theme": "light",
+    "renderer": "before",
+    "crop": [
+      580,
+      48
+    ],
+    "changedMask": 2516,
+    "exactFocusInk": [
+      58,
+      64,
+      80
+    ],
+    "topTwoRows": 1150
+  },
+  {
+    "theme": "light",
+    "renderer": "after",
+    "crop": [
+      580,
+      48
+    ],
+    "changedMask": 2516,
+    "exactFocusInk": [
+      58,
+      64,
+      80
+    ],
+    "topTwoRows": 1150
+  },
+  {
+    "theme": "light",
+    "wpfMaskSymmetricDifference": 0,
+    "candidateVsEguiMaskSymmetricDifference": 6
+  }
+]

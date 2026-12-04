@@ -1,0 +1,9 @@
+{
+  "focusId": "composer.editor",
+  "watchIds": ["composer.editor", "commander.query"],
+  "steps": [
+    {"key":"Ctrl+Space","focused":"commander.query","present":["commander.query"]},
+    {"key":"Shift+F10","focused":"commander.query","present":["commander.query"]},
+    {"key":"Escape","focused":"composer.editor","absent":["commander.query"]}
+  ]
+}

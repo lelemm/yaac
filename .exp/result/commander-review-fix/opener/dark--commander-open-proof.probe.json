@@ -1,0 +1,91 @@
+{
+    "pid":  9352,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x19f01ba",
+                       "focusedId":  "composer.editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.query":  null
+                                    }
+                   },
+                   {
+                       "key":  "Ctrl+Space",
+                       "foregroundHwnd":  "0x19f01ba",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Ctrl+Space",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "commander.query"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x19f01ba",
+                       "focusedId":  "commander.query",
+                       "focusedName":  "Search commands",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.query":  {
+                                                                "name":  "Search commands",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "commander.query"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x19f01ba",
+                       "focusedId":  "composer.editor",
+                       "focusedName":  "Message Codex…",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "commander.query":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "composer.editor",
+                                        "absent":  [
+                                                       "commander.query"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x19f01ba",
+    "title":  "YAAC · WPF demo"
+}
