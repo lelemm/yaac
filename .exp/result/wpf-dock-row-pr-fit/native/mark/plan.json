@@ -1,0 +1,8 @@
+{
+  "focusId": "agents.undock",
+  "watchIds": ["agents.undock", "agents.mark-read", "agents.dock.row.devbox:t-billing", "agents.dock.row.local:t-users", "agents.dock.row.gpu-box:t-search"],
+  "steps": [
+    {"key": "Tab", "focused": "agents.mark-read", "present": ["agents.dock.row.devbox:t-billing", "agents.dock.row.local:t-users", "agents.dock.row.gpu-box:t-search"]},
+    {"key": "Enter", "focused": "agents.undock", "absent": ["agents.mark-read"], "present": ["agents.dock.row.devbox:t-billing", "agents.dock.row.local:t-users", "agents.dock.row.gpu-box:t-search"]}
+  ]
+}

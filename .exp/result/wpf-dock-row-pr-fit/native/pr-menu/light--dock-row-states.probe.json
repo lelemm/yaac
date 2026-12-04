@@ -1,0 +1,84 @@
+{
+    "pid":  11220,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x2d0007e",
+                       "focusedId":  "agents.dock.row.devbox:t-billing.pr",
+                       "focusedName":  "Open pull request #33343",
+                       "elements":  {
+                                        "agents.dock.row.devbox:t-billing.pr":  {
+                                                                                    "name":  "Open pull request #33343",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "agents.dock.row.devbox:t-billing.pr.others":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x2d0007e",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "agents.dock.row.devbox:t-billing.pr":  {
+                                                                                    "name":  "Open pull request #33343",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "agents.dock.row.devbox:t-billing.pr.others":  {
+                                                                                           "name":  "Also from this branch",
+                                                                                           "itemStatus":  ""
+                                                                                       }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x2d0007e",
+                       "focusedId":  "agents.dock.row.devbox:t-billing.pr.others",
+                       "focusedName":  "Also from this branch",
+                       "elements":  {
+                                        "agents.dock.row.devbox:t-billing.pr":  {
+                                                                                    "name":  "Open pull request #33343",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "agents.dock.row.devbox:t-billing.pr.others":  {
+                                                                                           "name":  "Also from this branch",
+                                                                                           "itemStatus":  ""
+                                                                                       }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "agents.dock.row.devbox:t-billing.pr.others"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x2d0007e",
+                       "focusedId":  "agents.dock.row.devbox:t-billing.pr",
+                       "focusedName":  "Open pull request #33343",
+                       "elements":  {
+                                        "agents.dock.row.devbox:t-billing.pr":  {
+                                                                                    "name":  "Open pull request #33343",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "agents.dock.row.devbox:t-billing.pr.others":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "agents.dock.row.devbox:t-billing.pr",
+                                        "absent":  [
+                                                       "agents.dock.row.devbox:t-billing.pr.others"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x2d0007e",
+    "title":  "YAAC · WPF demo"
+}
