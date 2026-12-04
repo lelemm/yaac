@@ -601,6 +601,26 @@ public partial class TranscriptView : UserControl
 
     internal string[] FixtureRowProfile() => ChatOpenRowTiming.Finish(RealizedContainers());
 
+    internal void ValidateFixtureLazyEditors()
+    {
+        static TranscriptText? Preview(DependencyObject element)
+        {
+            if (element is TranscriptText { FixturePreviewPending: true } text)
+                return text;
+            for (var i = 0; i < VisualTreeHelper.GetChildrenCount(element); i++)
+                if (Preview(VisualTreeHelper.GetChild(element, i)) is { } match)
+                    return match;
+            return null;
+        }
+
+        foreach (var (id, keyboard) in new[] { ("chat-open-newest-reply", true), ("newest-prompt", false) })
+        {
+            var item = RealizedContainers().Single(entry => entry.Row.Id == id).Container;
+            var text = Preview(item) ?? throw new InvalidOperationException("The fixture did not defer its editor.");
+            text.ValidateFixturePromotion(keyboard);
+        }
+    }
+
     internal int FixtureRealizedRows()
     {
         if (panel is null || !double.IsFinite(panel.ViewportWidth) || !double.IsFinite(panel.ViewportHeight)
