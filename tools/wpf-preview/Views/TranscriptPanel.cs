@@ -168,7 +168,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
             if (!deferBuffer || viewportGeneration != generation)
                 return;
             deferBuffer = false;
-            if (IsLoaded && IsVisible)
+            if (IsLoaded && IsVisible && rows.Length > 0)
                 InvalidateMeasure();
         }));
     }
