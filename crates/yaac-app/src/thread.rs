@@ -1773,14 +1773,17 @@ fn render_block(ui: &mut egui::Ui, mut v: View<'_>, key: &ThreadKey, t: &Transcr
         Block::Task { index } => {
             let item = &t.items()[*index];
             let ItemBody::MeshReceived(r) = &item.body else { return None };
+            use yaac_core::design::{space, transcript};
+            let interact_height = ui.spacing().interact_size.y;
+            ui.spacing_mut().interact_size.y = transcript::TASK_HEADING_LINE;
             ui.horizontal(|ui| {
-                ui.spacing_mut().item_spacing.x = 4.0;
+                ui.spacing_mut().item_spacing.x = space::XS;
                 ui.label(widgets::secondary(yaac_core::requests::WORKER_FROM, &p));
                 peer_link(ui, &p, v.state, v.attention, &r.from, Some(&r.message.id), false,
                     &format!("transcript.agent.{}.from", item.id), actions);
                 ui.label(widgets::secondary(yaac_core::agentcall::peer_suffix(&r.from), &p));
             });
-            use yaac_core::design::{space, transcript};
+            ui.spacing_mut().interact_size.y = interact_height;
             ui.add_space(space::XS);
             widgets::faint_frame(&p).corner_radius(transcript::TASK_RADIUS)
                 .inner_margin(Margin::symmetric(transcript::TASK_PAD_X as i8, transcript::TASK_PAD_Y as i8)).show(ui, |ui| {

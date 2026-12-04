@@ -13,7 +13,7 @@ public sealed partial class TranscriptRowView
     private readonly ApprovalActionPanel approvalActions = new() { Visibility = Visibility.Collapsed };
     private readonly StackPanel approvalContent = new() { Visibility = Visibility.Collapsed };
     private readonly Border approvalEdge = new() { Visibility = Visibility.Collapsed, IsHitTestVisible = false, HorizontalAlignment = HorizontalAlignment.Left };
-    private readonly WrapPanel senderHeader = new() { Visibility = Visibility.Collapsed };
+    private readonly WrapPanel senderHeader = new() { Visibility = Visibility.Collapsed, UseLayoutRounding = false };
     private FrameworkElement? approvalOrigin;
 
     private void StyleSenderFrame()
@@ -33,7 +33,7 @@ public sealed partial class TranscriptRowView
         if (peer.ValueKind != JsonValueKind.Object) return;
         var prefix = RequestLabel(peer.Value("headingPrefix").Text(), "caption", TranscriptColors.Muted);
         prefix.SetResourceReference(MarginProperty, "Design.space.xs.right");
-        senderHeader.Children.Add(prefix);
+        AddSenderHeaderPart(prefix);
         var bound = row;
         var link = TranscriptActivity.AgentPill(peer, descriptor =>
         {
@@ -41,9 +41,19 @@ public sealed partial class TranscriptRowView
         }, anchor: peer.Value("anchor").OptionalText());
         link.SetResourceReference(MinHeightProperty, "Design.type.ui.line");
         link.SetResourceReference(MarginProperty, "Design.space.xs.right");
-        senderHeader.Children.Add(link);
-        senderHeader.Children.Add(RequestLabel(peer.Value("suffix").Text(), "caption", TranscriptColors.Muted));
+        AddSenderHeaderPart(link);
+        AddSenderHeaderPart(RequestLabel(peer.Value("suffix").Text(), "caption", TranscriptColors.Muted));
         senderHeader.Visibility = Visibility.Visible;
+    }
+
+    private void AddSenderHeaderPart(FrameworkElement part)
+    {
+        // The heading line reserves space around each piece, including at a wrap.
+        // The peer button keeps its own UI line as the focus and hit target.
+        part.VerticalAlignment = VerticalAlignment.Center;
+        var slot = new Border { Child = part };
+        slot.SetResourceReference(MinHeightProperty, "Design.transcript.taskHeadingLine");
+        senderHeader.Children.Add(slot);
     }
 
     private void StyleApprovalFrame(JsonElement data)

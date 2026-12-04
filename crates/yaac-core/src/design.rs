@@ -44,6 +44,8 @@ pub struct Interaction {
 
 /// The spacing scale. Every gap, inset and padding is one of these.
 pub mod transcript {
+    /// The sender heading centers its caption and UI link on this line.
+    pub const TASK_HEADING_LINE: f32 = 26.0;
     pub const TASK_RADIUS: f32 = 6.0;
     pub const TASK_PAD_X: f32 = 14.0;
     pub const TASK_PAD_Y: f32 = 10.0;
@@ -426,7 +428,10 @@ pub fn metrics() -> Value {
             "xl": space::XL, "xxl": space::XXL, "panelInset": space::PANEL_INSET,
             "chatGutter": space::CHAT_GUTTER, "sectionGap": space::SECTION_GAP, "labelGap": space::LABEL_GAP,
         },
-        "transcript": { "taskRadius": transcript::TASK_RADIUS, "taskPadX": transcript::TASK_PAD_X, "taskPadY": transcript::TASK_PAD_Y },
+        "transcript": {
+            "taskHeadingLine": transcript::TASK_HEADING_LINE,
+            "taskRadius": transcript::TASK_RADIUS, "taskPadX": transcript::TASK_PAD_X, "taskPadY": transcript::TASK_PAD_Y,
+        },
         "type": {
             "caption": type_json(text::CAPTION), "ui": type_json(text::UI), "rowTitle": type_json(text::ROW_TITLE),
             "message": type_json(text::MESSAGE), "section": type_json(text::SECTION), "title": type_json(text::TITLE),
