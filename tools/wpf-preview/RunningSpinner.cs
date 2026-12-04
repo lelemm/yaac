@@ -100,11 +100,15 @@ public sealed class RunningSpinner : ContentControl
         }
     }
 
+    internal double Phase => rotation.Angle;
+
     private void Advance(long now)
     {
-        var period = Ultrafast ? .35 : Fast ? 1.8 : 2.5;
+        var periodKey = Ultrafast ? "Design.drawn.spinner.periodUltrafast"
+            : Fast ? "Design.drawn.spinner.periodFast" : "Design.drawn.spinner.period";
         var elapsed = Stopwatch.GetElapsedTime(lastTick, now).TotalSeconds;
-        rotation.Angle = (rotation.Angle + elapsed * 360 / period) % 360;
         lastTick = now;
+        if (Application.Current.TryFindResource(periodKey) is double period)
+            rotation.Angle = (rotation.Angle + elapsed * 360 / period) % 360;
     }
 }

@@ -98,6 +98,7 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("feedback-1280-composer-footer-hover", "composer-footer-hover"),
     ("feedback-1280-composer-footer-pressed", "composer-footer-pressed"),
     ("feedback-1280-composer-footer-recording", "composer-footer-recording"),
+    ("feedback-1280-composer-footer-finishing", "composer-footer-finishing"),
     ("feedback-720-composer-fence", "composer-fence"),
     ("feedback-960-composer-fence", "composer-fence"),
     ("feedback-1280-composer-fence", "composer-fence"),
@@ -1101,7 +1102,7 @@ pub(crate) fn composer_footer_fixture(id: &str) -> bool {
     matches!(id,
         "feedback-1280-composer-footer-idle" | "feedback-1280-composer-footer-ready"
         | "feedback-1280-composer-footer-hover" | "feedback-1280-composer-footer-pressed"
-        | "feedback-1280-composer-footer-recording")
+        | "feedback-1280-composer-footer-recording" | "feedback-1280-composer-footer-finishing")
 }
 
 fn composer_footer(app: &mut YaacApp, id: &str) {
@@ -1155,6 +1156,11 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
             pressed: pressed && anchor != "composer.action.send",
             selected: (anchor == "composer.call" && (hovered || recording)) || (anchor == "composer.voice" && recording),
             ..Default::default()
+        });
+    }
+    if id == "feedback-1280-composer-footer-finishing" {
+        app.ui.forced.insert("composer.voice.finishing".into(), yaac_core::design::Interaction {
+            selected: true, ..Default::default()
         });
     }
     app.ui.scroll_to = None;

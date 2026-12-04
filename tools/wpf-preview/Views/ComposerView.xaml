@@ -180,9 +180,10 @@
         <Rectangle x:Name="RecordingStop" Width="8" Height="8" RadiusX="2" RadiusY="2"
                    Fill="{DynamicResource YaacFailure}" Opacity="{DynamicResource Design.dictation.glyphOpacity}"
                    Visibility="Collapsed" />
-        <Path x:Name="Finishing" StrokeThickness="1.4" StrokeStartLineCap="Round"
-              Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
-              Data="M 8,3 A 5,5 0 1 1 3,8" Visibility="Collapsed" />
+        <yaac:RunningSpinner x:Name="Finishing" Width="{DynamicResource Design.dictation.finishingSize}"
+                             Height="{DynamicResource Design.dictation.finishingSize}"
+                             Foreground="{DynamicResource YaacMuted}" Opacity="{DynamicResource Design.dictation.glyphOpacity}"
+                             HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed" />
       </Grid>
       <DataTemplate.Triggers>
         <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource AncestorType=Button}}" Value="recording">

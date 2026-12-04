@@ -17,6 +17,9 @@ use yaac_protocol::{InstanceId, StreamId, TargetId, VoiceFormat};
 use crate::attachments::DraftRef;
 use crate::state::AppState;
 
+/// Tooltip while the last words of a dictation are being transcribed.
+pub const FINISHING_TOOLTIP: &str = "Finishing the dictation…";
+
 /// Audio waiting for the stream or for credit, at most. Past it new audio is dropped (and
 /// counted): the target is not keeping up, and the user sees it end with an error.
 pub const MAX_QUEUED_AUDIO: usize = 2 * 1024 * 1024;

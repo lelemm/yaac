@@ -21,6 +21,7 @@ public partial class MainWindow
         var inboxEditorHitChecks = new Dictionary<string, object>();
         object? composerEditorHitChecks = null;
         object? forkBreadcrumbHitChecks = null;
+        object? composerVoiceFinishing = null;
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -373,6 +374,17 @@ public partial class MainWindow
                 Surface(id, button, button.IsEnabled);
         }
         Record("composer.actions", Rect.Intersect(actionBounds, new Rect(size)));
+        if (ComposerPane.CaptureFinishingVoice && IsIncludedInCapture(ComposerPane.VoiceButton, root))
+        {
+            var voice = ComposerPane.VoiceButton;
+            Surface("composer.voice.finishing", voice, voice.IsEnabled);
+            composerVoiceFinishing = new
+            {
+                enabled = voice.IsEnabled,
+                showDisabledTooltip = ToolTipService.GetShowOnDisabled(voice),
+                tooltip = voice.ToolTip as string,
+            };
+        }
         Surface("composer.hint", ComposerPane.Hint, label: ComposerPane.Hint);
         Surface("composer.controls", ComposerPane.ControlActions);
         Surface("composer.controls.context", ComposerPane.ContextMeter, label: ComposerPane.ContextLabel);
@@ -788,6 +800,7 @@ public partial class MainWindow
             viewport = new[] { size.Width, size.Height }, anchors, regions,
             composerEditorHitChecks,
             forkBreadcrumbHitChecks,
+            composerVoiceFinishing,
             inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
         }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
     }
