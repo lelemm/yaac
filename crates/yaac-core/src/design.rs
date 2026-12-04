@@ -449,7 +449,7 @@ fn shadow_json(s: Shadow) -> Value {
 /// The whole table, for a renderer that is not Rust. Revised together with the constants:
 /// a renderer that finds no value for a key keeps its default.
 pub fn metrics() -> Value {
-    json!({
+    let mut metrics = json!({
         "space": {
             "hair": space::HAIR, "xs": space::XS, "itemGapX": space::ITEM_GAP_X, "s": space::S, "m": space::M, "l": space::L,
             "xl": space::XL, "xxl": space::XXL, "panelInset": space::PANEL_INSET,
@@ -465,15 +465,15 @@ pub fn metrics() -> Value {
             },
         },
         "type": {
-            "caption": type_json(text::CAPTION), "ui": type_json(text::UI), "boldUi": type_json(text::BOLD_UI), "rowTitle": type_json(text::ROW_TITLE),
+            "caption": type_json(text::CAPTION), "ui": type_json(text::UI), "rowTitle": type_json(text::ROW_TITLE),
             "message": type_json(text::MESSAGE), "section": type_json(text::SECTION), "title": type_json(text::TITLE),
             "mono": type_json(text::MONO),
         },
-        "radius": { "iconCompact": radius::ICON_COMPACT, "control": radius::CONTROL, "card": radius::CARD, "modal": radius::MODAL },
+        "radius": { "control": radius::CONTROL, "card": radius::CARD, "modal": radius::MODAL },
         "row": {
             "one": row::ONE, "two": row::TWO, "three": row::THREE, "padY": row::PAD_Y, "padX": row::PAD_X,
             "slot": row::SLOT, "gap": row::GAP, "titleOffset": row::TITLE_OFFSET, "searchInset": row::TITLE_OFFSET,
-            "iconHit": row::ICON_HIT, "iconCompactHit": row::ICON_COMPACT_HIT, "icon": row::ICON, "iconInset": row::ICON_INSET, "indent": row::INDENT,
+            "iconHit": row::ICON_HIT, "icon": row::ICON, "iconInset": row::ICON_INSET, "indent": row::INDENT,
             "inset": row::INSET, "activity": row::ACTIVITY, "unreadDot": row::UNREAD_DOT, "menuInset": menu::PAD,
         },
         "line": { "hairline": line::HAIRLINE, "focus": line::FOCUS, "accent": line::ACCENT, "multi": line::MULTI },
@@ -507,8 +507,6 @@ pub fn metrics() -> Value {
             "mutedDash": crate::timeline::MUTED_DASH, "mutedBoundary": crate::timeline::MUTED_BOUNDARY,
             "dash": crate::timeline::DASH, "dashLit": crate::timeline::DASH_LIT,
             "boundaryWidth": crate::timeline::BOUNDARY_WIDTH, "boundaryHeight": crate::timeline::BOUNDARY_HEIGHT },
-        "dictation": { "pulseHalfMs": dictation::PULSE_HALF_MS, "minScale": 2.0 * dictation::PULSE_RADIUS * dictation::PULSE_MIN,
-            "maxScale": 2.0 * dictation::PULSE_RADIUS * (dictation::PULSE_MIN + dictation::PULSE_RANGE), "alpha": dictation::PULSE_ALPHA },
         "composer": { "editorMinHeight": crate::compose::MIN_ROWS as f32 * text::MESSAGE.line,
             "editorMaxLines": crate::compose::MAX_ROWS, "chatReflowWidth": crate::shell_layout::CHAT_REFLOW_WIDTH },
         "agentsPill": { "width": crate::agents::PILL_WIDTH, "radius": crate::agents::PILL_WIDTH / 2.0,
@@ -563,7 +561,17 @@ pub fn metrics() -> Value {
             "popoverBodyInset": usage::POPOVER_BODY_INSET, "railWidth": usage::RAIL_WIDTH, "rightInset": usage::RIGHT_INSET,
             "segmentRadius": usage::SEGMENT_RADIUS,
         },
-    })
+    });
+    metrics["type"]["boldUi"] = type_json(text::BOLD_UI);
+    metrics["radius"]["iconCompact"] = json!(radius::ICON_COMPACT);
+    metrics["row"]["iconCompactHit"] = json!(row::ICON_COMPACT_HIT);
+    metrics["dictation"] = json!({
+        "pulseHalfMs": dictation::PULSE_HALF_MS,
+        "minScale": 2.0 * dictation::PULSE_RADIUS * dictation::PULSE_MIN,
+        "maxScale": 2.0 * dictation::PULSE_RADIUS * (dictation::PULSE_MIN + dictation::PULSE_RANGE),
+        "alpha": dictation::PULSE_ALPHA,
+    });
+    metrics
 }
 
 #[cfg(test)]
