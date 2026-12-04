@@ -1,0 +1,17 @@
+scene	theme	same_size	identical_pixels	identical_sidebar_fields
+discovery-baseline	dark	True	True	True
+discovery-baseline	light	True	True	True
+discovery@long	dark	True	True	True
+discovery@long	light	True	True	True
+01	dark	True	True	True
+01	light	True	True	True
+narrow-720x600-chat	dark	True	True	True
+narrow-720x600-chat	light	True	True	True
+narrow-720x600-drawer	dark	True	True	True
+narrow-720x600-drawer	light	True	True	True
+36@usage	dark	True	True	True
+36@usage	light	True	True	True
+narrow-720x600-usage	dark	True	True	True
+narrow-720x600-usage	light	True	True	True
+07	dark	True	True	True
+07	light	True	True	True

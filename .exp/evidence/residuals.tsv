@@ -1,0 +1,389 @@
+scene	theme	anchor	field	reference	before	after	before_error	after_error
+discovery-baseline	dark	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+discovery-baseline	dark	sidebar.bar.collapse	text	[249.02, 10.5, 13.97, 19.0]				
+discovery-baseline	dark	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+discovery-baseline	dark	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+discovery-baseline	dark	sidebar.bar.new	text	[199.0, 11.5, 28.59, 17.0]				
+discovery-baseline	dark	sidebar.footer.status	hit	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery-baseline	dark	sidebar.footer.status	visual	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery-baseline	dark	sidebar.group.archived	hit	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery-baseline	dark	sidebar.group.archived	visual	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	[36.0, 392.0, 77.0, 32.0]				
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	[44.0, 401.0, 60.56, 14.0]				
+discovery-baseline	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	[36.0, 392.0, 77.0, 32.0]				
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	text	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	[36.0, 624.0, 77.0, 32.0]				
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	[44.0, 633.0, 60.56, 14.0]				
+discovery-baseline	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	[36.0, 624.0, 77.0, 32.0]				
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery-baseline	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	[36.0, 512.0, 77.0, 32.0]				
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	[44.0, 521.0, 60.56, 14.0]				
+discovery-baseline	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	[36.0, 512.0, 77.0, 32.0]				
+discovery-baseline	dark	sidebar.group.muted	hit	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	dark	sidebar.group.muted	text	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery-baseline	dark	sidebar.group.muted	visual	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	dark	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+discovery-baseline	dark	sidebar.scroll	hit	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery-baseline	dark	sidebar.scroll	visual	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.491	0.002
+discovery-baseline	light	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+discovery-baseline	light	sidebar.bar.collapse	text	[249.02, 10.5, 13.97, 19.0]				
+discovery-baseline	light	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+discovery-baseline	light	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+discovery-baseline	light	sidebar.bar.new	text	[199.0, 11.5, 28.59, 17.0]				
+discovery-baseline	light	sidebar.footer.status	hit	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery-baseline	light	sidebar.footer.status	visual	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery-baseline	light	sidebar.group.archived	hit	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery-baseline	light	sidebar.group.archived	visual	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	[36.0, 392.0, 77.0, 32.0]				
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	[44.0, 401.0, 60.56, 14.0]				
+discovery-baseline	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	[36.0, 392.0, 77.0, 32.0]				
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox	text	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	[36.0, 624.0, 77.0, 32.0]				
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	[44.0, 633.0, 60.56, 14.0]				
+discovery-baseline	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	[36.0, 624.0, 77.0, 32.0]				
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery-baseline	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	[36.0, 512.0, 77.0, 32.0]				
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	[44.0, 521.0, 60.56, 14.0]				
+discovery-baseline	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	[36.0, 512.0, 77.0, 32.0]				
+discovery-baseline	light	sidebar.group.muted	hit	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	light	sidebar.group.muted	text	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery-baseline	light	sidebar.group.muted	visual	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery-baseline	light	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+discovery-baseline	light	sidebar.scroll	hit	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery-baseline	light	sidebar.scroll	visual	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.491	0.002
+discovery@long	dark	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+discovery@long	dark	sidebar.bar.collapse	text	[249.02, 10.5, 13.97, 19.0]				
+discovery@long	dark	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+discovery@long	dark	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+discovery@long	dark	sidebar.bar.new	text	[199.0, 11.5, 28.59, 17.0]				
+discovery@long	dark	sidebar.footer.status	hit	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery@long	dark	sidebar.footer.status	visual	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery@long	dark	sidebar.group.archived	hit	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery@long	dark	sidebar.group.archived	visual	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox	text	[20.0, 177.0, 132.94, 14.0]	[20, 176.8, 142, 14.400000000000006]	[20, 176.8, 142, 14.400000000000006]	9.06	9.06
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	[36.0, 392.0, 77.0, 32.0]				
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	[44.0, 401.0, 60.56, 14.0]				
+discovery@long	dark	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	[36.0, 392.0, 77.0, 32.0]				
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox	text	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	[36.0, 624.0, 77.0, 32.0]				
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	[44.0, 633.0, 60.56, 14.0]				
+discovery@long	dark	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	[36.0, 624.0, 77.0, 32.0]				
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery@long	dark	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	[36.0, 512.0, 77.0, 32.0]				
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	[44.0, 521.0, 60.56, 14.0]				
+discovery@long	dark	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	[36.0, 512.0, 77.0, 32.0]				
+discovery@long	dark	sidebar.group.muted	hit	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	dark	sidebar.group.muted	text	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery@long	dark	sidebar.group.muted	visual	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	dark	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+discovery@long	dark	sidebar.scroll	hit	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery@long	dark	sidebar.scroll	visual	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.491	0.002
+discovery@long	light	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+discovery@long	light	sidebar.bar.collapse	text	[249.02, 10.5, 13.97, 19.0]				
+discovery@long	light	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+discovery@long	light	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+discovery@long	light	sidebar.bar.new	text	[199.0, 11.5, 28.59, 17.0]				
+discovery@long	light	sidebar.footer.status	hit	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery@long	light	sidebar.footer.status	visual	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+discovery@long	light	sidebar.group.archived	hit	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery@long	light	sidebar.group.archived	visual	[8.0, 744.0, 264.0, 8.0]		[8, 744, 264, 8]		0.0
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox	hit	[8.0, 168.0, 150.41, 32.0]	[8, 168, 264, 32]	[8, 168, 264, 32]	113.59	113.59
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox	text	[20.0, 177.0, 132.94, 14.0]	[20, 176.8, 142, 14.400000000000006]	[20, 176.8, 142, 14.400000000000006]	9.06	9.06
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.discovered	text	[172.42, 174.5, 31.52, 19.0]	[170, 173.9, 33.53333333333333, 19.200000000000017]	[170, 173.9, 33.53333333333333, 19.200000000000017]	2.42	2.42
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	hit	[36.0, 392.0, 77.0, 32.0]				
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	text	[44.0, 401.0, 60.56, 14.0]				
+discovery@long	light	sidebar.group.g|p:devbox/portal-api|m:devbox.older.fetch	visual	[36.0, 392.0, 77.0, 32.0]				
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox	text	[20.0, 601.0, 186.94, 14.0]	[20, 600.8, 198, 14.399999999999977]	[20, 600.8, 198, 14.399999999999977]	11.06	11.06
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	hit	[36.0, 624.0, 77.0, 32.0]				
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	text	[44.0, 633.0, 60.56, 14.0]				
+discovery@long	light	sidebar.group.g|p:devbox/warehouse|m:devbox.older.fetch	visual	[36.0, 624.0, 77.0, 32.0]				
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box	hit	[8.0, 552.0, 152.66, 32.0]	[8, 552, 264, 32]	[8, 552, 264, 32]	111.34	111.34
+discovery@long	light	sidebar.group.g|p:gpu-box/sdk|m:gpu-box.discovered	text	[174.67, 558.5, 24.77, 19.0]	[172, 557.9, 26.76666666666668, 19.200000000000045]	[172, 557.9, 26.76666666666668, 19.200000000000045]	2.67	2.67
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	hit	[8.0, 432.0, 157.41, 32.0]	[8, 432, 264, 32]	[8, 432, 264, 32]	106.59	106.59
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox	text	[20.0, 441.0, 124.94, 14.0]	[20, 440.8, 134, 14.399999999999977]	[20, 440.8, 134, 14.399999999999977]	9.06	9.06
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.discovered	text	[179.42, 438.5, 24.77, 19.0]	[177, 437.9, 26.76666666666668, 19.19999999999999]	[177, 437.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	hit	[36.0, 512.0, 77.0, 32.0]				
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	text	[44.0, 521.0, 60.56, 14.0]				
+discovery@long	light	sidebar.group.g|t:devbox:/work/integration/experiments|m:devbox.older.fetch	visual	[36.0, 512.0, 77.0, 32.0]				
+discovery@long	light	sidebar.group.muted	hit	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	light	sidebar.group.muted	text	[20.0, 713.0, 50.84, 14.0]	[20, 712.8, 50.85333333333334, 3.2000000000000455]	[20, 712.8, 50.85333333333334, 14.399999999999977]	10.8	0.4
+discovery@long	light	sidebar.group.muted	visual	[8.0, 704.0, 264.0, 32.0]	[8, 704, 264, 12]	[8, 704, 264, 32]	20.0	0.0
+discovery@long	light	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+discovery@long	light	sidebar.scroll	hit	[268.0, 80.0, 12.0, 672.0]	[268, 80, 12, 636]	[268, 80, 12, 672]	36.0	0.0
+discovery@long	light	sidebar.scroll	visual	[272.0, 80.0, 4.0, 648.83]	[272, 80, 4, 580.3385939741751]	[272, 80, 4, 648.8275862068965]	68.491	0.002
+01	dark	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+01	dark	sidebar.bar.collapse	text	[249.02, 10.5, 13.97, 19.0]				
+01	dark	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+01	dark	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+01	dark	sidebar.bar.new	text	[199.0, 11.5, 28.59, 17.0]				
+01	dark	sidebar.footer.status	hit	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+01	dark	sidebar.footer.status	visual	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 256.0, 157.41, 32.0]	[8, 256, 264, 32]	[8, 256, 264, 32]	106.59	106.59
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	[179.42, 262.5, 24.77, 19.0]	[177, 261.9, 26.76666666666668, 19.19999999999999]	[177, 261.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	[36.0, 336.0, 77.0, 32.0]				
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	[44.0, 345.0, 60.56, 14.0]				
+01	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	[36.0, 336.0, 77.0, 32.0]				
+01	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	[222.0, 380.0, 46.0, 24.0]				
+01	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	[222.0, 380.0, 46.0, 24.0]				
+01	dark	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+01	light	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+01	light	sidebar.bar.collapse	text	[249.02, 10.5, 13.97, 19.0]				
+01	light	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+01	light	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+01	light	sidebar.bar.new	text	[199.0, 11.5, 28.59, 17.0]				
+01	light	sidebar.footer.status	hit	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+01	light	sidebar.footer.status	visual	[127.0, 760.0, 137.0, 32.0]		[127, 760, 137, 32]		0.0
+01	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 256.0, 157.41, 32.0]	[8, 256, 264, 32]	[8, 256, 264, 32]	106.59	106.59
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	[179.42, 262.5, 24.77, 19.0]	[177, 261.9, 26.76666666666668, 19.19999999999999]	[177, 261.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	[36.0, 336.0, 77.0, 32.0]				
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	[44.0, 345.0, 60.56, 14.0]				
+01	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	[36.0, 336.0, 77.0, 32.0]				
+01	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	[222.0, 380.0, 46.0, 24.0]				
+01	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	[222.0, 380.0, 46.0, 24.0]				
+01	light	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+narrow-720x600-chat	dark	sidebar.bar.back	text	[16.0, 142.5, 16.0, 19.0]				
+narrow-720x600-chat	dark	sidebar.bar.expand	text	[17.02, 46.5, 13.97, 19.0]				
+narrow-720x600-chat	dark	sidebar.bar.forward	text	[16.0, 174.5, 16.0, 19.0]				
+narrow-720x600-chat	dark	sidebar.bar.needs	hit	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.needs	text	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-chat	dark	sidebar.bar.needs	visual	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	dark	sidebar.bar.new	text	[17.48, 110.5, 13.03, 19.0]				
+narrow-720x600-chat	dark	sidebar.bar.search	text	[17.52, 78.5, 12.97, 19.0]				
+narrow-720x600-chat	dark	sidebar.footer.settings	text	[17.3, 566.5, 13.41, 19.0]		[18, 565.9, 13, 19.200000000000003]		0.7
+narrow-720x600-chat	dark	sidebar.footer.status	hit	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-chat	dark	sidebar.footer.status	visual	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-chat	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-chat	dark	sidebar.group.g|p:staging/p1|m:staging	hit	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-chat	dark	sidebar.group.g|p:staging/p1|m:staging	visual	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-chat	dark	sidebar.group.pinned	hit	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.group.pinned	visual	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.row.devbox/t-ci	hit	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.row.devbox/t-ci	visual	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.row.devbox/t-fix	hit	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.row.devbox/t-fix	visual	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.row.local/t-orch	hit	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-chat	dark	sidebar.row.local/t-orch	visual	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.bar.back	text	[16.0, 142.5, 16.0, 19.0]				
+narrow-720x600-chat	light	sidebar.bar.expand	text	[17.02, 46.5, 13.97, 19.0]				
+narrow-720x600-chat	light	sidebar.bar.forward	text	[16.0, 174.5, 16.0, 19.0]				
+narrow-720x600-chat	light	sidebar.bar.needs	hit	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	light	sidebar.bar.needs	text	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-chat	light	sidebar.bar.needs	visual	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-chat	light	sidebar.bar.new	text	[17.48, 110.5, 13.03, 19.0]				
+narrow-720x600-chat	light	sidebar.bar.search	text	[17.52, 78.5, 12.97, 19.0]				
+narrow-720x600-chat	light	sidebar.footer.settings	text	[17.3, 566.5, 13.41, 19.0]		[18, 565.9, 13, 19.200000000000003]		0.7
+narrow-720x600-chat	light	sidebar.footer.status	hit	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-chat	light	sidebar.footer.status	visual	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-chat	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-chat	light	sidebar.group.g|p:staging/p1|m:staging	hit	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-chat	light	sidebar.group.g|p:staging/p1|m:staging	visual	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-chat	light	sidebar.group.pinned	hit	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.group.pinned	visual	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.row.devbox/t-ci	hit	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.row.devbox/t-ci	visual	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.row.devbox/t-fix	hit	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.row.devbox/t-fix	visual	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.row.local/t-orch	hit	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-chat	light	sidebar.row.local/t-orch	visual	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-drawer	dark	sidebar.bar.back	text	[78.97, 50.5, 16.0, 19.0]				
+narrow-720x600-drawer	dark	sidebar.bar.collapse	text	[249.02, 50.5, 13.97, 19.0]				
+narrow-720x600-drawer	dark	sidebar.bar.forward	text	[110.97, 50.5, 16.0, 19.0]				
+narrow-720x600-drawer	dark	sidebar.bar.needs	text	[149.81, 50.5, 19.94, 19.0]				
+narrow-720x600-drawer	dark	sidebar.bar.new	text	[199.0, 51.5, 28.59, 17.0]				
+narrow-720x600-drawer	dark	sidebar.footer.status	hit	[127.0, 560.0, 137.0, 32.0]		[127, 560, 137, 32]		0.0
+narrow-720x600-drawer	dark	sidebar.footer.status	visual	[127.0, 560.0, 137.0, 32.0]		[127, 560, 137, 32]		0.0
+narrow-720x600-drawer	dark	sidebar.group.discovered-projects	hit	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.discovered-projects	text	[20.0, 513.0, 121.47, 14.0]	[20, 512.8, 121.45666666666668, 3.2000000000000455]	[20, 512.8, 121.45666666666668, 14.399999999999977]	10.8	0.4
+narrow-720x600-drawer	dark	sidebar.group.discovered-projects	visual	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 296.0, 157.41, 32.0]	[8, 296, 264, 32]	[8, 296, 264, 32]	106.59	106.59
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	[179.42, 302.5, 24.77, 19.0]	[177, 301.9, 26.76666666666668, 19.19999999999999]	[177, 301.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	[36.0, 376.0, 77.0, 32.0]				
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	[44.0, 385.0, 60.56, 14.0]				
+narrow-720x600-drawer	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	[36.0, 376.0, 77.0, 32.0]				
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	[222.0, 420.0, 46.0, 24.0]				
+narrow-720x600-drawer	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	[222.0, 420.0, 46.0, 24.0]				
+narrow-720x600-drawer	dark	sidebar.group.muted	hit	[8.0, 544.0, 264.0, 8.0]		[8, 544, 264, 8]		0.0
+narrow-720x600-drawer	dark	sidebar.group.muted	visual	[8.0, 544.0, 264.0, 8.0]		[8, 544, 264, 8]		0.0
+narrow-720x600-drawer	dark	sidebar.list.viewport	visual			[8, 120, 272, 432]		
+narrow-720x600-drawer	dark	sidebar.scroll	hit	[268.0, 120.0, 12.0, 432.0]	[268, 120, 12, 396]	[268, 120, 12, 432]	36.0	0.0
+narrow-720x600-drawer	dark	sidebar.scroll	visual	[272.0, 120.0, 4.0, 376.26]	[272, 120, 4, 315.5251509054326]	[272, 120, 4, 376.258064516129]	60.735	0.002
+narrow-720x600-drawer	light	sidebar.bar.back	text	[78.97, 50.5, 16.0, 19.0]				
+narrow-720x600-drawer	light	sidebar.bar.collapse	text	[249.02, 50.5, 13.97, 19.0]				
+narrow-720x600-drawer	light	sidebar.bar.forward	text	[110.97, 50.5, 16.0, 19.0]				
+narrow-720x600-drawer	light	sidebar.bar.needs	text	[149.81, 50.5, 19.94, 19.0]				
+narrow-720x600-drawer	light	sidebar.bar.new	text	[199.0, 51.5, 28.59, 17.0]				
+narrow-720x600-drawer	light	sidebar.footer.status	hit	[127.0, 560.0, 137.0, 32.0]		[127, 560, 137, 32]		0.0
+narrow-720x600-drawer	light	sidebar.footer.status	visual	[127.0, 560.0, 137.0, 32.0]		[127, 560, 137, 32]		0.0
+narrow-720x600-drawer	light	sidebar.group.discovered-projects	hit	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	light	sidebar.group.discovered-projects	text	[20.0, 513.0, 121.47, 14.0]	[20, 512.8, 121.45666666666668, 3.2000000000000455]	[20, 512.8, 121.45666666666668, 14.399999999999977]	10.8	0.4
+narrow-720x600-drawer	light	sidebar.group.discovered-projects	visual	[8.0, 504.0, 264.0, 32.0]	[8, 504, 264, 12]	[8, 504, 264, 32]	20.0	0.0
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 296.0, 157.41, 32.0]	[8, 296, 264, 32]	[8, 296, 264, 32]	106.59	106.59
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	[179.42, 302.5, 24.77, 19.0]	[177, 301.9, 26.76666666666668, 19.19999999999999]	[177, 301.9, 26.76666666666668, 19.19999999999999]	2.42	2.42
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	[36.0, 376.0, 77.0, 32.0]				
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	[44.0, 385.0, 60.56, 14.0]				
+narrow-720x600-drawer	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	[36.0, 376.0, 77.0, 32.0]				
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	[222.0, 420.0, 46.0, 24.0]				
+narrow-720x600-drawer	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	[222.0, 420.0, 46.0, 24.0]				
+narrow-720x600-drawer	light	sidebar.group.muted	hit	[8.0, 544.0, 264.0, 8.0]		[8, 544, 264, 8]		0.0
+narrow-720x600-drawer	light	sidebar.group.muted	visual	[8.0, 544.0, 264.0, 8.0]		[8, 544, 264, 8]		0.0
+narrow-720x600-drawer	light	sidebar.list.viewport	visual			[8, 120, 272, 432]		
+narrow-720x600-drawer	light	sidebar.scroll	hit	[268.0, 120.0, 12.0, 432.0]	[268, 120, 12, 396]	[268, 120, 12, 432]	36.0	0.0
+narrow-720x600-drawer	light	sidebar.scroll	visual	[272.0, 120.0, 4.0, 376.26]	[272, 120, 4, 315.5251509054326]	[272, 120, 4, 376.258064516129]	60.735	0.002
+36@usage	dark	menu.header.sidebar.usage.hub	text	[209.0, 593.0, 22.25, 14.0]		[209, 592.8, 22.236666666666668, 14.4]		0.4
+36@usage	dark	menu.header.sidebar.usage.hub	visual	[197.0, 588.0, 300.0, 24.0]		[197, 588, 300, 24]		0.0
+36@usage	dark	menu.header.sidebar.usage.usage	text	[209.0, 329.0, 33.09, 14.0]		[209, 328.8, 33.093333333333334, 14.4]		0.4
+36@usage	dark	menu.header.sidebar.usage.usage	visual	[197.0, 324.0, 300.0, 24.0]		[197, 324, 300, 24]		0.0
+36@usage	dark	menu.item.shell.story	hit	[197.0, 716.0, 300.0, 32.0]		[197, 716, 300, 32]		0.0
+36@usage	dark	menu.item.shell.story	text	[209.0, 723.5, 85.44, 17.0]		[209, 724.1, 85, 16.8]		0.6
+36@usage	dark	menu.item.shell.story	visual	[197.0, 716.0, 300.0, 32.0]		[197, 716, 300, 32]		0.0
+36@usage	dark	menu.surface.sidebar.usage	visual	[189.0, 316.0, 316.0, 440.0]		[189, 316, 316, 440]		0.0
+36@usage	dark	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+36@usage	dark	sidebar.bar.collapse	text	[409.02, 10.5, 13.97, 19.0]				
+36@usage	dark	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+36@usage	dark	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+36@usage	dark	sidebar.bar.new	text	[359.0, 11.5, 28.59, 17.0]				
+36@usage	dark	sidebar.footer.status	hit	[189.0, 760.0, 235.0, 32.0]		[189, 760, 235, 32]		0.0
+36@usage	dark	sidebar.footer.status	visual	[189.0, 760.0, 235.0, 32.0]		[189, 760, 235, 32]		0.0
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 256.0, 317.41, 32.0]	[8, 256, 424, 32]	[8, 256, 424, 32]	106.59	106.59
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	[339.42, 262.5, 24.77, 19.0]	[337, 261.9, 26.76666666666665, 19.19999999999999]	[337, 261.9, 26.76666666666665, 19.19999999999999]	2.42	2.42
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	[36.0, 336.0, 77.0, 32.0]				
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	[44.0, 345.0, 60.56, 14.0]				
+36@usage	dark	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	[36.0, 336.0, 77.0, 32.0]				
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging.retry	hit	[382.0, 380.0, 46.0, 24.0]				
+36@usage	dark	sidebar.group.g|p:staging/p1|m:staging.retry	visual	[382.0, 380.0, 46.0, 24.0]				
+36@usage	dark	sidebar.list.viewport	visual			[8, 80, 432, 672]		
+36@usage	light	menu.header.sidebar.usage.hub	text	[209.0, 593.0, 22.25, 14.0]		[209, 592.8, 22.236666666666668, 14.4]		0.4
+36@usage	light	menu.header.sidebar.usage.hub	visual	[197.0, 588.0, 300.0, 24.0]		[197, 588, 300, 24]		0.0
+36@usage	light	menu.header.sidebar.usage.usage	text	[209.0, 329.0, 33.09, 14.0]		[209, 328.8, 33.093333333333334, 14.4]		0.4
+36@usage	light	menu.header.sidebar.usage.usage	visual	[197.0, 324.0, 300.0, 24.0]		[197, 324, 300, 24]		0.0
+36@usage	light	menu.item.shell.story	hit	[197.0, 716.0, 300.0, 32.0]		[197, 716, 300, 32]		0.0
+36@usage	light	menu.item.shell.story	text	[209.0, 723.5, 85.44, 17.0]		[209, 724.1, 85, 16.8]		0.6
+36@usage	light	menu.item.shell.story	visual	[197.0, 716.0, 300.0, 32.0]		[197, 716, 300, 32]		0.0
+36@usage	light	menu.surface.sidebar.usage	visual	[189.0, 316.0, 316.0, 440.0]		[189, 316, 316, 440]		0.0
+36@usage	light	sidebar.bar.back	text	[78.97, 10.5, 16.0, 19.0]				
+36@usage	light	sidebar.bar.collapse	text	[409.02, 10.5, 13.97, 19.0]				
+36@usage	light	sidebar.bar.forward	text	[110.97, 10.5, 16.0, 19.0]				
+36@usage	light	sidebar.bar.needs	text	[149.81, 10.5, 19.94, 19.0]				
+36@usage	light	sidebar.bar.new	text	[359.0, 11.5, 28.59, 17.0]				
+36@usage	light	sidebar.footer.status	hit	[189.0, 760.0, 235.0, 32.0]		[189, 760, 235, 32]		0.0
+36@usage	light	sidebar.footer.status	visual	[189.0, 760.0, 235.0, 32.0]		[189, 760, 235, 32]		0.0
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 256.0, 317.41, 32.0]	[8, 256, 424, 32]	[8, 256, 424, 32]	106.59	106.59
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.discovered	text	[339.42, 262.5, 24.77, 19.0]	[337, 261.9, 26.76666666666665, 19.19999999999999]	[337, 261.9, 26.76666666666665, 19.19999999999999]	2.42	2.42
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	hit	[36.0, 336.0, 77.0, 32.0]				
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	text	[44.0, 345.0, 60.56, 14.0]				
+36@usage	light	sidebar.group.g|p:devbox/p1|m:devbox.older.fetch	visual	[36.0, 336.0, 77.0, 32.0]				
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging.retry	hit	[382.0, 380.0, 46.0, 24.0]				
+36@usage	light	sidebar.group.g|p:staging/p1|m:staging.retry	visual	[382.0, 380.0, 46.0, 24.0]				
+36@usage	light	sidebar.list.viewport	visual			[8, 80, 432, 672]		
+narrow-720x600-usage	dark	menu.header.sidebar.usage.hub	text	[28.0, 325.0, 22.25, 14.0]		[28, 324.8, 22.236666666666668, 14.4]		0.4
+narrow-720x600-usage	dark	menu.header.sidebar.usage.hub	visual	[16.0, 320.0, 300.0, 24.0]		[16, 320, 300, 24]		0.0
+narrow-720x600-usage	dark	menu.header.sidebar.usage.usage	text	[28.0, 61.0, 33.09, 14.0]		[28, 60.8, 33.093333333333334, 14.4]		0.4
+narrow-720x600-usage	dark	menu.header.sidebar.usage.usage	visual	[16.0, 56.0, 300.0, 24.0]		[16, 56, 300, 24]		0.0
+narrow-720x600-usage	dark	menu.item.shell.story	hit	[16.0, 448.0, 300.0, 32.0]		[16, 448, 300, 32]		0.0
+narrow-720x600-usage	dark	menu.item.shell.story	text	[28.0, 455.5, 85.44, 17.0]		[28, 456.1, 85, 16.8]		0.6
+narrow-720x600-usage	dark	menu.item.shell.story	visual	[16.0, 448.0, 300.0, 32.0]		[16, 448, 300, 32]		0.0
+narrow-720x600-usage	dark	menu.surface.sidebar.usage	visual	[8.0, 48.0, 316.0, 440.0]		[8, 48, 316, 440]		0.0
+narrow-720x600-usage	dark	sidebar.bar.back	text	[16.0, 142.5, 16.0, 19.0]				
+narrow-720x600-usage	dark	sidebar.bar.expand	text	[17.02, 46.5, 13.97, 19.0]				
+narrow-720x600-usage	dark	sidebar.bar.forward	text	[16.0, 174.5, 16.0, 19.0]				
+narrow-720x600-usage	dark	sidebar.bar.needs	hit	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.needs	text	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-usage	dark	sidebar.bar.needs	visual	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	dark	sidebar.bar.new	text	[17.48, 110.5, 13.03, 19.0]				
+narrow-720x600-usage	dark	sidebar.bar.search	text	[17.52, 78.5, 12.97, 19.0]				
+narrow-720x600-usage	dark	sidebar.footer.settings	text	[17.3, 566.5, 13.41, 19.0]		[18, 565.9, 13, 19.200000000000003]		0.7
+narrow-720x600-usage	dark	sidebar.footer.status	hit	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-usage	dark	sidebar.footer.status	visual	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p1|m:devbox	visual	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	hit	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-usage	dark	sidebar.group.g|p:devbox/p2|m:devbox	visual	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-usage	dark	sidebar.group.g|p:staging/p1|m:staging	hit	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-usage	dark	sidebar.group.g|p:staging/p1|m:staging	visual	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-usage	dark	sidebar.group.pinned	hit	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.group.pinned	visual	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.row.devbox/t-ci	hit	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.row.devbox/t-ci	visual	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.row.devbox/t-fix	hit	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.row.devbox/t-fix	visual	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.row.local/t-orch	hit	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-usage	dark	sidebar.row.local/t-orch	visual	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-usage	light	menu.header.sidebar.usage.hub	text	[28.0, 325.0, 22.25, 14.0]		[28, 324.8, 22.236666666666668, 14.4]		0.4
+narrow-720x600-usage	light	menu.header.sidebar.usage.hub	visual	[16.0, 320.0, 300.0, 24.0]		[16, 320, 300, 24]		0.0
+narrow-720x600-usage	light	menu.header.sidebar.usage.usage	text	[28.0, 61.0, 33.09, 14.0]		[28, 60.8, 33.093333333333334, 14.4]		0.4
+narrow-720x600-usage	light	menu.header.sidebar.usage.usage	visual	[16.0, 56.0, 300.0, 24.0]		[16, 56, 300, 24]		0.0
+narrow-720x600-usage	light	menu.item.shell.story	hit	[16.0, 448.0, 300.0, 32.0]		[16, 448, 300, 32]		0.0
+narrow-720x600-usage	light	menu.item.shell.story	text	[28.0, 455.5, 85.44, 17.0]		[28, 456.1, 85, 16.8]		0.6
+narrow-720x600-usage	light	menu.item.shell.story	visual	[16.0, 448.0, 300.0, 32.0]		[16, 448, 300, 32]		0.0
+narrow-720x600-usage	light	menu.surface.sidebar.usage	visual	[8.0, 48.0, 316.0, 440.0]		[8, 48, 316, 440]		0.0
+narrow-720x600-usage	light	sidebar.bar.back	text	[16.0, 142.5, 16.0, 19.0]				
+narrow-720x600-usage	light	sidebar.bar.expand	text	[17.02, 46.5, 13.97, 19.0]				
+narrow-720x600-usage	light	sidebar.bar.forward	text	[16.0, 174.5, 16.0, 19.0]				
+narrow-720x600-usage	light	sidebar.bar.needs	hit	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	light	sidebar.bar.needs	text	[18.84, 454.5, 19.94, 19.0]	[18, 474.9, 12.766666666666666, 19.19999999999999]	[19, 453.9, 19.766666666666666, 19.19999999999999]	20.4	0.6
+narrow-720x600-usage	light	sidebar.bar.needs	visual	[4.0, 448.0, 40.0, 32.0]	[4, 469, 40, 32]	[4, 448, 40, 32]	21.0	0.0
+narrow-720x600-usage	light	sidebar.bar.new	text	[17.48, 110.5, 13.03, 19.0]				
+narrow-720x600-usage	light	sidebar.bar.search	text	[17.52, 78.5, 12.97, 19.0]				
+narrow-720x600-usage	light	sidebar.footer.settings	text	[17.3, 566.5, 13.41, 19.0]		[18, 565.9, 13, 19.200000000000003]		0.7
+narrow-720x600-usage	light	sidebar.footer.status	hit	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-usage	light	sidebar.footer.status	visual	[4.0, 480.0, 40.0, 80.0]		[4, 480, 40, 80]		0.0
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p1|m:devbox	hit	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p1|m:devbox	visual	[8.0, 345.0, 32.0, 40.0]				
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p2|m:devbox	hit	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-usage	light	sidebar.group.g|p:devbox/p2|m:devbox	visual	[8.0, 272.0, 32.0, 33.0]				
+narrow-720x600-usage	light	sidebar.group.g|p:staging/p1|m:staging	hit	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-usage	light	sidebar.group.g|p:staging/p1|m:staging	visual	[8.0, 425.0, 32.0, 23.0]				
+narrow-720x600-usage	light	sidebar.group.pinned	hit	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.group.pinned	visual	[8.0, 200.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.row.devbox/t-ci	hit	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.row.devbox/t-ci	visual	[8.0, 305.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.row.devbox/t-fix	hit	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.row.devbox/t-fix	visual	[8.0, 385.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.row.local/t-orch	hit	[8.0, 232.0, 32.0, 32.0]				
+narrow-720x600-usage	light	sidebar.row.local/t-orch	visual	[8.0, 232.0, 32.0, 32.0]				
+07	dark	sidebar.bar.back	hit		[71, 4, 32, 32]	[71, 4, 32, 32]		
+07	dark	sidebar.bar.back	visual		[71, 4, 32, 32]	[71, 4, 32, 32]		
+07	dark	sidebar.bar.collapse	hit		[240, 4, 32, 32]	[240, 4, 32, 32]		
+07	dark	sidebar.bar.collapse	visual		[240, 4, 32, 32]	[240, 4, 32, 32]		
+07	dark	sidebar.bar.forward	hit		[103, 4, 32, 32]	[103, 4, 32, 32]		
+07	dark	sidebar.bar.forward	visual		[103, 4, 32, 32]	[103, 4, 32, 32]		
+07	dark	sidebar.bar.new	hit		[187, 4, 53, 32]	[187, 4, 53, 32]		
+07	dark	sidebar.bar.new	visual		[187, 4, 53, 32]	[187, 4, 53, 32]		
+07	dark	sidebar.footer.status	hit	[219.0, 760.0, 45.0, 32.0]		[219, 760, 45, 32]		0.0
+07	dark	sidebar.footer.status	visual	[219.0, 760.0, 45.0, 32.0]		[219, 760, 45, 32]		0.0
+07	dark	sidebar.list.viewport	visual			[8, 80, 272, 672]		
+07	light	sidebar.bar.back	hit		[71, 4, 32, 32]	[71, 4, 32, 32]		
+07	light	sidebar.bar.back	visual		[71, 4, 32, 32]	[71, 4, 32, 32]		
+07	light	sidebar.bar.collapse	hit		[240, 4, 32, 32]	[240, 4, 32, 32]		
+07	light	sidebar.bar.collapse	visual		[240, 4, 32, 32]	[240, 4, 32, 32]		
+07	light	sidebar.bar.forward	hit		[103, 4, 32, 32]	[103, 4, 32, 32]		
+07	light	sidebar.bar.forward	visual		[103, 4, 32, 32]	[103, 4, 32, 32]		
+07	light	sidebar.bar.new	hit		[187, 4, 53, 32]	[187, 4, 53, 32]		
+07	light	sidebar.bar.new	visual		[187, 4, 53, 32]	[187, 4, 53, 32]		
+07	light	sidebar.footer.status	hit	[219.0, 760.0, 45.0, 32.0]		[219, 760, 45, 32]		0.0
+07	light	sidebar.footer.status	visual	[219.0, 760.0, 45.0, 32.0]		[219, 760, 45, 32]		0.0
+07	light	sidebar.list.viewport	visual			[8, 80, 272, 672]		

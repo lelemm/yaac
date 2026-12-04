@@ -1,0 +1,13 @@
+native pixels per point Some(1.0), screen [[0.0 0.0] - [720.0 600.0]], monitor None
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/narrow-720x600-usage-usage-popover-dark.png (720x600)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/narrow-720x600-usage-usage-popover-dark.anchors.json (63 anchors)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/narrow-720x600-usage-usage-popover-light.png (720x600)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/narrow-720x600-usage-usage-popover-light.anchors.json (63 anchors)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/07-first-run-dark.png (1280x800)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/07-first-run-dark.anchors.json (16 anchors)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/07-first-run-light.png (1280x800)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/07-first-run-light.anchors.json (16 anchors)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/36@usage-sidebar-wide-usage-dark.png (1280x800)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/36@usage-sidebar-wide-usage-dark.anchors.json (87 anchors)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/36@usage-sidebar-wide-usage-light.png (1280x800)
+wrote /home/leandro-menezes/yaac-ux-shots/wpf/parity/refactors/01-sidebar-footer/reference/36@usage-sidebar-wide-usage-light.anchors.json (87 anchors)

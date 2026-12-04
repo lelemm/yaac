@@ -1,0 +1,266 @@
+{
+  "anchors": {
+    "firstRun.addServer": {
+      "hit": [
+        668.0,
+        197.0,
+        106.0,
+        32.0
+      ],
+      "visual": [
+        668.0,
+        197.0,
+        106.0,
+        32.0
+      ]
+    },
+    "firstRun.computer": {
+      "visual": [
+        380.0,
+        105.0,
+        256.0,
+        262.0
+      ]
+    },
+    "firstRun.enableWsl": {
+      "visual": [
+        940.0,
+        197.0,
+        87.0,
+        32.0
+      ]
+    },
+    "firstRun.refresh": {
+      "hit": [
+        396.0,
+        279.0,
+        73.0,
+        32.0
+      ],
+      "visual": [
+        396.0,
+        279.0,
+        73.0,
+        32.0
+      ]
+    },
+    "firstRun.server": {
+      "visual": [
+        652.0,
+        105.0,
+        256.0,
+        262.0
+      ]
+    },
+    "firstRun.start": {
+      "hit": [
+        396.0,
+        319.0,
+        136.0,
+        32.0
+      ],
+      "visual": [
+        396.0,
+        319.0,
+        136.0,
+        32.0
+      ]
+    },
+    "firstRun.wsl": {
+      "visual": [
+        924.0,
+        105.0,
+        256.0,
+        262.0
+      ]
+    },
+    "shell.divider.sidebar": {
+      "visual": [
+        280.0,
+        0.0,
+        1.0,
+        800.0
+      ]
+    },
+    "shell.sidebar": {
+      "visual": [
+        0.0,
+        0.0,
+        280.0,
+        800.0
+      ]
+    },
+    "sidebar.bar.wordmark": {
+      "text": [
+        20.0,
+        10.5,
+        42.97,
+        19.0
+      ],
+      "visual": [
+        20.0,
+        10.5,
+        42.97,
+        19.0
+      ]
+    },
+    "sidebar.footer.settings": {
+      "hit": [
+        8.0,
+        760.0,
+        100.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        767.5,
+        51.59,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        760.0,
+        100.0,
+        32.0
+      ]
+    },
+    "sidebar.footer.status": {
+      "hit": [
+        219.0,
+        760.0,
+        45.0,
+        32.0
+      ],
+      "visual": [
+        219.0,
+        760.0,
+        45.0,
+        32.0
+      ]
+    },
+    "sidebar.search": {
+      "hit": [
+        8.0,
+        40.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        47.5,
+        56.0,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        40.0,
+        264.0,
+        32.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1251.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1218.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1186.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "shell.sidebar": "sidebar",
+    "sidebar.bar.wordmark": "sidebar",
+    "sidebar.footer.settings": "sidebar",
+    "sidebar.footer.status": "sidebar",
+    "sidebar.search": "sidebar",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar"
+  },
+  "regions": {
+    "chat": [
+      280.0,
+      40.0,
+      1000.0,
+      760.0
+    ],
+    "chat-surface": [
+      280.0,
+      40.0,
+      1000.0,
+      760.0
+    ],
+    "sidebar": [
+      0.0,
+      0.0,
+      280.0,
+      800.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      1280.0,
+      40.0
+    ]
+  },
+  "scene": "07",
+  "theme": "dark",
+  "unregisteredForeground": [],
+  "viewport": [
+    1280.0,
+    800.0
+  ]
+}

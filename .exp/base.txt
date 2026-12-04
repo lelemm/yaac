@@ -1,0 +1,3 @@
+Scope 01-sidebar-footer
+Code base b10d85246d99ad00898dae62bc55ff6897d19db6
+Reference f60551cd
