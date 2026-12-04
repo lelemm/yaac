@@ -84,7 +84,7 @@ fontdb = { version = "0.24", default-features = false, features = ["fs", "memmap
 cpal = { version = "0.17.3", default-features = false, optional = true }
 # The desktop updater reads the release archive and checks install permissions without elevation.
 flate2 = { version = "1.1", optional = true }
-rustix = { version = "1.1", features = ["fs"], optional = true }
+rustix = { version = "1.1", features = ["fs", "time"], optional = true }
 tar = { version = "0.4", default-features = false, optional = true }
 
 [target.'cfg(windows)'.dependencies]

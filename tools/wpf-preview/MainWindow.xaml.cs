@@ -426,6 +426,7 @@ public partial class MainWindow : Window
             SetRailData(sidebar);
         }
         if (views.TryGetProperty("transcript", out var transcript)) TranscriptPane.Render(transcript);
+        if (views.TryGetProperty("chatOpenProbe", out var probe)) ObserveChatOpen(probe);
         if (views.TryGetProperty("transcriptPreview", out var preview))
         {
             if (preview.ValueKind != JsonValueKind.Object)

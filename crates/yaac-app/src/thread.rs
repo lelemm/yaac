@@ -1119,9 +1119,13 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
         // fractional correction of the offset could round it a whole pixel the other way,
         // stepping the content against the wheel.
         let origin = viewport_top - view.top();
+        #[cfg(all(feature = "glow", target_os = "linux"))]
+        let mut partial_head_visible = false;
         if let Some(label) = partial_head.filter(|_| view.top() < head_height) {
             let rect = Rect::from_min_size(pos2(x0, origin), vec2(width, head_height));
             let response = ui.put(rect, egui::Label::new(egui::RichText::new(label).weak()).selectable(false));
+            #[cfg(all(feature = "glow", target_os = "linux"))]
+            { partial_head_visible = response.rect.intersect(ui.clip_rect()).is_positive(); }
             crate::anchors::record_visible(ui.ctx(), ui.clip_rect(), "transcript.partial-head",
                 crate::anchors::Anchor { visual: response.rect, hit: None, text: Some(response.rect) });
         }
@@ -1186,6 +1190,10 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
                 && let Some(item) = t.items().get(*index)
             {
                 let drawn = r.response.rect;
+                #[cfg(all(feature = "glow", target_os = "linux"))]
+                if item.id.as_str() == crate::chat_open_probe::LAST {
+                    crate::chat_open_probe::paint(ui, drawn, app.client.chat_open_probe, partial_head_visible);
+                }
                 crate::anchors::record_visible(ui.ctx(), ui.clip_rect(), format!("transcript.row.{}", item.id), crate::anchors::Anchor { visual: drawn, hit: None, text: None });
             }
             // Its time, while it is hovered, in the line kept free under it (D154).

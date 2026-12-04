@@ -595,6 +595,18 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
+    internal bool FixtureReplyInViewport()
+    {
+        if (!IsVisible || !IsArrangeValid)
+            return false;
+        var visible = RealizedRows().Where(row => row.Bottom > Math.Max(row.Top, 0) && row.Top < panel!.ViewportHeight);
+        if (!visible.Any(row => row.Row.Id == "chat-open-newest-reply"))
+            return false;
+        if (!visible.Any(row => row.Row.Kind == "historyEdge"))
+            throw new InvalidOperationException("Partial head must intersect the viewport at first reply paint.");
+        return true;
+    }
+
     private IEnumerable<(TranscriptRow Row, double Top, double Bottom)> RealizedRows()
     {
         foreach (var (row, item) in RealizedContainers())

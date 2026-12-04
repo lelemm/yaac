@@ -3609,6 +3609,8 @@ impl eframe::App for YaacApp {
     }
 
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
+        #[cfg(all(feature = "glow", target_os = "linux"))]
+        crate::chat_open_probe::start(self);
         self.paint_window(ui);
     }
 }
