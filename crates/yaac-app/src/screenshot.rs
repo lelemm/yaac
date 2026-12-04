@@ -2028,7 +2028,7 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
             }
         }
         "user-bubbles" => {
-            use yaac_protocol::{AgentMessageItem, InputPart, Item, ItemBody, ItemStatus,
+            use yaac_protocol::{AgentMessageItem, FilePart, InputPart, Item, ItemBody, ItemStatus,
                 MessageClientKind, MessageDevice, MessageSource, UserMessageItem};
 
             let key = threads::billing();
@@ -2061,6 +2061,13 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
                     "Confirm that the same ID arrives on every attempt and that the response explains what happened.",
                 ))),
                 item("bubble-code", "bubble-4", user("```text\nbilling_retry=enabled\n```")),
+                item("bubble-file", "bubble-5", ItemBody::UserMessage(UserMessageItem {
+                    parts: vec![InputPart::text("Check the attachment."), InputPart::File(FilePart {
+                        upload_id: "bubble-file".into(), name: Some("request.txt".into()), media_type: None,
+                    })],
+                    op_id: None,
+                    sent_from: Some(source.clone()),
+                })),
             ], transcript.revision + 1);
             transcript.prompts = None;
             app.ui.scroll_to = None;

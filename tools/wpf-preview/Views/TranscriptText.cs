@@ -17,6 +17,7 @@ internal sealed class TranscriptText : ContentControl
     private readonly TranscriptRowState state;
     private readonly Func<string?> copyMessage;
     private readonly Action<JsonElement> openPeer;
+    private readonly bool inUserBubble;
     private TextBox? plain;
     private RichTextBox? rich;
     private readonly List<Piece> pieces = new();
@@ -32,12 +33,14 @@ internal sealed class TranscriptText : ContentControl
 
     private static readonly object CodePadding = new();
 
-    public TranscriptText(string key, TranscriptRowState state, Func<string?> copyMessage, Action<JsonElement> openPeer)
+    public TranscriptText(string key, TranscriptRowState state, Func<string?> copyMessage, Action<JsonElement> openPeer,
+        bool inUserBubble = false)
     {
         this.key = key;
         this.state = state;
         this.copyMessage = copyMessage;
         this.openPeer = openPeer;
+        this.inUserBubble = inUserBubble;
         Visibility = Visibility.Collapsed;
     }
 
@@ -53,14 +56,23 @@ internal sealed class TranscriptText : ContentControl
         return box;
     }
 
+    private sealed class BubbleEditor : RichTextBox
+    {
+        public override void OnApplyTemplate()
+        {
+            base.OnApplyTemplate();
+            // The read-only bubble already supplies its own padding. WPF adds
+            // caret space when it attaches the FlowDocument render scope.
+            Document.PagePadding = new Thickness(0);
+        }
+    }
+
     private RichTextBox CreateRich()
     {
-        var box = new RichTextBox
-        {
-            Document = new FlowDocument { PagePadding = new Thickness(0), TextAlignment = TextAlignment.Left },
-            IsDocumentEnabled = true,
-            IsUndoEnabled = false,
-        };
+        var box = inUserBubble ? new BubbleEditor() : new RichTextBox();
+        box.Document = new FlowDocument { PagePadding = new Thickness(0), TextAlignment = TextAlignment.Left };
+        box.IsDocumentEnabled = true;
+        box.IsUndoEnabled = false;
         InitializeBox(box);
         BindingOperations.SetBinding(box.Document, TextElement.ForegroundProperty, new Binding(nameof(Foreground)) { Source = this });
         BindingOperations.SetBinding(box.Document, TextElement.FontFamilyProperty, new Binding(nameof(FontFamily)) { Source = this });
