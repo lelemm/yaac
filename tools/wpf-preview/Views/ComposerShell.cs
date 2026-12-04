@@ -88,7 +88,7 @@ public partial class ComposerView
     {
         var run = shellMode && shellRun is not null;
         var send = run ? shellRun : normalSend;
-        SetButton(SendButton, send, editingEnabled, sendKeyLabel, showShortcut: true);
+        SetButton(SendButton, send, editingEnabled, sendKeyLabel);
         AutomationProperties.SetAutomationId(SendButton, send?.Label switch
         {
             null or "Sending…" or "Starting…" => "",
@@ -97,25 +97,39 @@ public partial class ComposerView
             "Queue" => "composer.action.queue",
             _ => "composer.action.send",
         });
-        DecorateRunButton(run ? send?.Label : null, sendKeyLabel);
+        if (send is not null)
+            DecorateSubmitButton(send.Label, sendKeyLabel, run);
         SetButton(AttachButton, shellMode ? null : attachAction, editingEnabled);
         SetButton(SendNowButton, shellMode ? null : sendNowAction, editingEnabled, nowKeyLabel);
         UpdateSendButtons();
     }
 
-    /// The primary button in `!` mode: the terminal icon and "Run ↵" / "Queue run ↵".
-    private void DecorateRunButton(string? label, string shortcut)
+    /// The primary action's label and key hint. Shell commands also show a terminal icon.
+    private void DecorateSubmitButton(string label, string shortcut, bool run)
     {
-        if (label is null)
-            return;
         var row = new StackPanel { Orientation = Orientation.Horizontal };
-        var icon = PaneIcon.Draw("Terminal", 13);
-        icon.Margin = new Thickness(0, 0, 5, 0);
-        if (icon is Viewbox { Child: Canvas { Children: [System.Windows.Shapes.Path path] } })
-            path.SetBinding(System.Windows.Shapes.Shape.StrokeProperty,
-                new System.Windows.Data.Binding(nameof(Foreground)) { Source = SendButton });
-        row.Children.Add(icon);
-        row.Children.Add(new TextBlock { Text = $"{label}  {(shortcut == "Enter" ? "↵" : shortcut)}", VerticalAlignment = VerticalAlignment.Center });
+        if (run)
+        {
+            var icon = PaneIcon.Draw("Terminal", 13);
+            icon.Margin = new Thickness(0, 0, 5, 0);
+            if (icon is Viewbox { Child: Canvas { Children: [System.Windows.Shapes.Path path] } })
+                path.SetBinding(System.Windows.Shapes.Shape.StrokeProperty,
+                    new System.Windows.Data.Binding(nameof(Foreground)) { Source = SendButton });
+            row.Children.Add(icon);
+        }
+        row.Children.Add(new TextBlock { Text = label, VerticalAlignment = VerticalAlignment.Center });
+        var key = new TextBlock { FontWeight = FontWeights.Normal, VerticalAlignment = VerticalAlignment.Center };
+        key.SetResourceReference(FontSizeProperty, "Design.type.caption.size");
+        key.SetResourceReference(MarginProperty, "Design.row.gap.left");
+        if (shortcut == "Enter")
+        {
+            key.SetResourceReference(TextBlock.TextProperty, "Design.icons.return");
+            key.SetResourceReference(FontFamilyProperty, "YaacIconFont");
+            key.SetResourceReference(WidthProperty, "Design.type.caption.size");
+        }
+        else
+            key.Text = shortcut;
+        row.Children.Add(key);
         SendButton.Content = row;
     }
 

@@ -70,7 +70,7 @@ public partial class ComposerView
     }
 
     private static void SetButton(Button button, ComposerAction? action, bool available = true,
-        string? shortcut = null, bool showShortcut = false)
+        string? shortcut = null)
     {
         button.Visibility = VisibleWhen(action is not null);
         button.IsEnabled = available && action?.Enabled == true;
@@ -78,9 +78,7 @@ public partial class ComposerView
             return;
 
         if (button is not OptionButton { SpeedBolt: not null })
-            button.Content = showShortcut
-                ? $"{action.Label}  {(shortcut == "Enter" ? "↵" : shortcut)}"
-                : action.Children.Length > 0 ? action.Label + "  ▾" : action.Label;
+            button.Content = action.Children.Length > 0 ? action.Label + "  ▾" : action.Label;
         AutomationProperties.SetName(button, action.Label);
         AutomationProperties.SetAcceleratorKey(button, shortcut ?? "");
         var tip = action.Detail.Length == 0 ? action.Label : action.Detail;
