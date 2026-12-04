@@ -233,6 +233,13 @@ public partial class MainWindow
                 if (caption is { } text) visual.Union(text);
                 Record(AutomationProperties.GetAutomationId(source.Bubble), visual, true, caption, hitBounds: hit);
             }
+            if (element is Views.TranscriptRowView { ContextForCapture: { } context }
+                && IsIncludedInCapture(context.Control, root))
+            {
+                var clip = Rect.Intersect(BoundsIn(TranscriptPane.Rows, root), new Rect(size));
+                Record(AutomationProperties.GetAutomationId(context.Control), Rect.Intersect(BoundsIn(context.Control, root), clip),
+                    true, Rect.Intersect(TextBounds(context.Label, root), clip));
+            }
             var id = AutomationProperties.GetAutomationId(element);
             if (id == "timeline.tooltip" && element is FloatingPlate { Child: StackPanel body } && IsIncludedInCapture(element, root))
             {

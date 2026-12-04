@@ -103,6 +103,8 @@ internal sealed class TranscriptRow
     internal int Revision { get; private set; }
     public JsonElement Data { get; private set; }
     public string Kind { get; private set; } = "";
+    public bool HasDisclosure => Data.Value("messageSource").ValueKind == JsonValueKind.Object
+        || Data.Value("messageContext").ValueKind == JsonValueKind.Object;
     public string Prompt { get; private set; } = "";
     public TranscriptRowState State => state();
     public event Action? Changed;

@@ -465,6 +465,41 @@
       </Setter.Value>
     </Setter>
   </Style>
+  <Style x:Key="YaacContextDisclosure" TargetType="ToggleButton" BasedOn="{StaticResource YaacButtonBase}">
+    <Setter Property="Height" Value="{DynamicResource Design.row.activity}" />
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="Padding" Value="{DynamicResource Design.row.padX.horizontal}" />
+    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+    <Setter Property="FontSize" Value="{DynamicResource Design.type.ui.size}" />
+    <Setter Property="Foreground" Value="{DynamicResource YaacMuted}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ToggleButton">
+          <Grid>
+            <Border x:Name="Surface" Background="{TemplateBinding Background}"
+                    CornerRadius="{DynamicResource Design.radius.control.corners}" />
+            <ContentPresenter Margin="{TemplateBinding Padding}" VerticalAlignment="Center" />
+            <Border x:Name="FocusRing" BorderBrush="Transparent"
+                    CornerRadius="{DynamicResource Design.radius.control.corners}"
+                    BorderThickness="{DynamicResource Design.line.focus.thickness}" IsHitTestVisible="False" />
+          </Grid>
+          <ControlTemplate.Triggers>
+            <Trigger Property="IsMouseOver" Value="True">
+              <Setter TargetName="Surface" Property="Background" Value="{DynamicResource YaacHover}" />
+              <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+            </Trigger>
+            <Trigger Property="IsPressed" Value="True">
+              <Setter TargetName="Surface" Property="Background" Value="{DynamicResource YaacSelected}" />
+            </Trigger>
+            <Trigger Property="IsKeyboardFocused" Value="True">
+              <Setter TargetName="FocusRing" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+            </Trigger>
+          </ControlTemplate.Triggers>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+
   <Style x:Key="YaacTranscriptChevron" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
     <Setter Property="Template">
       <Setter.Value>

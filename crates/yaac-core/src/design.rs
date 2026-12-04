@@ -55,6 +55,13 @@ pub mod transcript {
     pub const USER_BUBBLE_WIDTH_SLACK: f32 = 2.0;
     pub const USER_BUBBLE_PAD_X: f32 = 12.0;
     pub const USER_BUBBLE_PAD_Y: f32 = 8.0;
+    pub const CONTEXT_GAP: f32 = super::space::XS;
+    pub const CONTEXT_INSET: f32 = super::space::L;
+    pub const CONTEXT_TOP: f32 = 2.0;
+    pub const CONTEXT_BOTTOM: f32 = 4.0;
+    pub const CONTEXT_LINE_GAP: f32 = 3.0;
+    pub const CONTEXT_SECTION_GAP: f32 = super::space::XS;
+    pub const CONTEXT_BODY_SIZE: f32 = super::text::CAPTION.size + 0.5;
 
     pub fn user_bubble_max(column: f32) -> f32 {
         (column * USER_BUBBLE_SHARE).max(column.min(USER_BUBBLE_MIN_WIDTH))
@@ -441,6 +448,12 @@ pub fn metrics() -> Value {
         "transcript": {
             "taskHeadingLine": transcript::TASK_HEADING_LINE,
             "taskRadius": transcript::TASK_RADIUS, "taskPadX": transcript::TASK_PAD_X, "taskPadY": transcript::TASK_PAD_Y,
+            "context": {
+                "gap": transcript::CONTEXT_GAP, "inset": transcript::CONTEXT_INSET,
+                "top": transcript::CONTEXT_TOP, "bottom": transcript::CONTEXT_BOTTOM,
+                "lineGap": transcript::CONTEXT_LINE_GAP, "sectionGap": transcript::CONTEXT_SECTION_GAP,
+                "bodySize": transcript::CONTEXT_BODY_SIZE,
+            },
             "userBubble": {
                 "share": transcript::USER_BUBBLE_SHARE, "minWidth": transcript::USER_BUBBLE_MIN_WIDTH,
                 "minContent": transcript::USER_BUBBLE_MIN_CONTENT, "widthSlack": transcript::USER_BUBBLE_WIDTH_SLACK,

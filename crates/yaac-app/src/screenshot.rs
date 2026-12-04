@@ -482,6 +482,8 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("36@usage-hover", "sidebar-wide-usage-hover"),
     ("103", "message-time"),
     ("user-bubbles", "user-bubble-widths"),
+    ("context-attached", "message-context"),
+    ("context-expanded", "message-context-expanded"),
     ("source-hover", "message-source-hover"),
     ("source-expanded", "message-source-expanded"),
     ("source-native-hover", "message-source-native-hover"),
@@ -2098,6 +2100,31 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
             transcript.prompts = None;
             app.ui.scroll_to = None;
             app.ui.scroll_end = true;
+        }
+        "context-attached" | "context-expanded" => {
+            use yaac_protocol::{InputPart, ItemId, MessageClientKind, MessageDevice, MessageSource, TextRole};
+
+            play(app, Scene::LongConversation);
+            let key = threads::parser();
+            let standalone = ItemId::new("pl30-u");
+            let attached = ItemId::new("pl31-u");
+            app.client.state.hub.message_source = true;
+            if let Some(hub) = &hub {
+                hub.set_message_context_fixture(&key, &standalone,
+                    InputPart::text_as("The fixture uses a temporary repository.", TextRole::Context, Some("System reminder")), true);
+                hub.set_message_context_fixture(&key, &attached,
+                    InputPart::text_as("Available skill: Review a draft changelog.", TextRole::Context, Some("YAAC skill catalog")), false);
+                hub.set_message_source_fixture(&key, &attached, MessageSource::Device {
+                    device: MessageDevice { hostname: "workstation".into(), kind: MessageClientKind::Egui },
+                    client_id: app.client.state.client_id.clone().expect("demo login"),
+                });
+            }
+            app.open(&key, None);
+            app.pump_demo();
+            if id == "context-expanded" {
+                app.ui.expansion.toggle_context(&key, &standalone);
+                app.ui.expansion.toggle_context(&key, &attached);
+            }
         }
         "source-hover" | "source-expanded" | "source-native-hover" | "source-native-expanded" | "source-unattributed" => {
             use yaac_protocol::{ItemId, MessageClientKind, MessageDevice, MessageSource};
