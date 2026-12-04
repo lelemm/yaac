@@ -96,10 +96,10 @@ fn seed(paths: &HubPaths) {
         "text":format!("The fixture produced the following output.\n\n{fence}rust\nlet fixture = 1;\nprintln!(\"{{fixture}}\");\n{fence}"),
     }));
     append(&mut items, "newest-prompt".into(), "newest", json!({
-        "kind":"userMessage", "parts":[{"type":"text", "text":"The synthetic report is ready. All fixture steps passed."}],
+        "kind":"userMessage", "parts":[{"type":"text", "text":"The synthetic report is ready. Café Ω 中文."}],
     }));
     append(&mut items, "chat-open-newest-reply".into(), "newest", json!({
-        "kind":"agentMessage", "text":"The synthetic report is ready. All fixture steps passed.",
+        "kind":"agentMessage", "text":"The synthetic report is ready. Café Ω 中文.",
     }));
     let target = TargetId::new(TARGET);
     let mut cache = Cache::open(&paths.cache_file()).unwrap();
