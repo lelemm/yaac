@@ -360,6 +360,8 @@ internal sealed class TranscriptSelection
             {
                 var index = part++;
                 if (!InRange(row, index, first, last)) continue;
+                if (fragment is TranscriptText selectedEditor)
+                    selectedEditor.MaterializePreview();
                 var length = Length(fragment);
                 var start = ReferenceEquals(row, first.Row) && index == first.Part ? Math.Min(first.Offset, length) : 0;
                 var end = ReferenceEquals(row, last.Row) && index == last.Part ? Math.Min(last.Offset, length) : length;
