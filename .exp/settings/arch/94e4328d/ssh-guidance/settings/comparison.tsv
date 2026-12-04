@@ -1,0 +1,73 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+13 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13-settings-targets-dark.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/13-dark.png
+55 comparable anchors, 8 residual rows
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+whole	3.29% changed pixels	RGB mean abs. difference (1.82, 1.85, 1.89)
+region pixels	settings	3.29% changed pixels	RGB mean abs. difference (1.82, 1.85, 1.89)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+22 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/22-ssh-sign-in-dark.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22-dark.png
+49 comparable anchors, 5 residual rows
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+whole	4.86% changed pixels	RGB mean abs. difference (2.42, 2.46, 2.5)
+region pixels	settings	4.86% changed pixels	RGB mean abs. difference (2.42, 2.46, 2.5)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+22k dark: .exp/settings/egui/wpf-parity/f60551cd/settings/22k-ssh-key-file-dark.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22k-dark.png
+48 comparable anchors, 4 residual rows
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+whole	6.34% changed pixels	RGB mean abs. difference (3.15, 3.2, 3.24)
+region pixels	settings	6.34% changed pixels	RGB mean abs. difference (3.15, 3.2, 3.24)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+13 light: .exp/settings/egui/wpf-parity/f60551cd/settings/13-settings-targets-light.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/13-light.png
+55 comparable anchors, 8 residual rows
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+whole	3.32% changed pixels	RGB mean abs. difference (1.94, 1.88, 1.79)
+region pixels	settings	3.32% changed pixels	RGB mean abs. difference (1.94, 1.88, 1.79)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+22 light: .exp/settings/egui/wpf-parity/f60551cd/settings/22-ssh-sign-in-light.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22-light.png
+49 comparable anchors, 5 residual rows
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+whole	4.87% changed pixels	RGB mean abs. difference (2.4, 2.33, 2.21)
+region pixels	settings	4.87% changed pixels	RGB mean abs. difference (2.4, 2.33, 2.21)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+22k light: .exp/settings/egui/wpf-parity/f60551cd/settings/22k-ssh-key-file-light.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22k-light.png
+48 comparable anchors, 4 residual rows
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+whole	6.36% changed pixels	RGB mean abs. difference (3.02, 2.95, 2.81)
+region pixels	settings	6.36% changed pixels	RGB mean abs. difference (3.02, 2.95, 2.81)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

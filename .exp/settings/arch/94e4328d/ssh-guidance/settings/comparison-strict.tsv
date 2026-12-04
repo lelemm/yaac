@@ -1,0 +1,62 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+13 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13-settings-targets-dark.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/13-dark.png
+55 comparable anchors, 8 residual rows
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+22 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/22-ssh-sign-in-dark.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22-dark.png
+49 comparable anchors, 7 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+22k dark: .exp/settings/egui/wpf-parity/f60551cd/settings/22k-ssh-key-file-dark.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22k-dark.png
+48 comparable anchors, 6 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+13 light: .exp/settings/egui/wpf-parity/f60551cd/settings/13-settings-targets-light.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/13-light.png
+55 comparable anchors, 8 residual rows
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+22 light: .exp/settings/egui/wpf-parity/f60551cd/settings/22-ssh-sign-in-light.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22-light.png
+49 comparable anchors, 7 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+22k light: .exp/settings/egui/wpf-parity/f60551cd/settings/22k-ssh-key-file-light.png | .exp/settings/arch/94e4328d/ssh-guidance/settings/22k-light.png
+48 comparable anchors, 6 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only

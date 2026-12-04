@@ -1,0 +1,147 @@
+{
+    "pid":  7048,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1c400dc",
+                       "focusedId":  "settings.flow.signIn.field.keyPath",
+                       "focusedName":  "Key file",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.browse":  {
+                                                                                   "name":  "Browse for key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.field.passphrase":  {
+                                                                                      "name":  "Passphrase (optional)",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c400dc",
+                       "focusedId":  "settings.flow.signIn.action.browse",
+                       "focusedName":  "Browse for key file",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.browse":  {
+                                                                                   "name":  "Browse for key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.field.passphrase":  {
+                                                                                      "name":  "Passphrase (optional)",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.signIn.action.browse"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1c400dc",
+                       "focusedId":  "settings.flow.signIn.field.passphrase",
+                       "focusedName":  "Passphrase (optional)",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.browse":  {
+                                                                                   "name":  "Browse for key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.field.passphrase":  {
+                                                                                      "name":  "Passphrase (optional)",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.signIn.field.passphrase"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1c400dc",
+                       "focusedId":  "settings.flow.signIn.action.browse",
+                       "focusedName":  "Browse for key file",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.browse":  {
+                                                                                   "name":  "Browse for key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.field.passphrase":  {
+                                                                                      "name":  "Passphrase (optional)",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.signIn.action.browse"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x1c400dc",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Targets",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.flow.signIn.field.keyPath":  null,
+                                        "settings.flow.signIn.action.browse":  null,
+                                        "settings.flow.signIn.field.passphrase":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "settings.title"
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.signIn.field.keyPath",
+                                                       "settings.flow.signIn.action.browse",
+                                                       "settings.flow.signIn.field.passphrase"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1c400dc",
+    "title":  "YAAC · WPF demo"
+}

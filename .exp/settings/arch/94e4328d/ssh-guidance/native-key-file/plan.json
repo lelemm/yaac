@@ -1,0 +1,10 @@
+{
+  "focusId": "settings.flow.signIn.field.keyPath",
+  "watchIds": ["settings.title", "settings.flow.signIn.field.keyPath", "settings.flow.signIn.action.browse", "settings.flow.signIn.field.passphrase"],
+  "steps": [
+    {"key":"Tab","focused":"settings.flow.signIn.action.browse"},
+    {"key":"Tab","focused":"settings.flow.signIn.field.passphrase"},
+    {"key":"Shift+Tab","focused":"settings.flow.signIn.action.browse"},
+    {"key":"Escape","present":["settings.title"],"absent":["settings.flow.signIn.field.keyPath","settings.flow.signIn.action.browse","settings.flow.signIn.field.passphrase"]}
+  ]
+}
