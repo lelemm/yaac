@@ -10,6 +10,7 @@
         Background="{DynamicResource YaacCanvas}" Foreground="{DynamicResource YaacText}"
         FontFamily="{DynamicResource YaacUiFont}" FontSize="13.5"
         UseLayoutRounding="True" SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Ideal" TextOptions.TextRenderingMode="ClearType"
         PreviewKeyDown="WindowKey" PreviewMouseDown="WindowMouse">
   <shell:WindowChrome.WindowChrome>
     <shell:WindowChrome CaptionHeight="40" ResizeBorderThickness="5" GlassFrameThickness="0"
