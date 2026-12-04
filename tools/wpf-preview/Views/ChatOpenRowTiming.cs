@@ -89,17 +89,21 @@ internal static class ChatOpenRowTiming
         totals.VisualCount++;
         totals.VisualDepth = Math.Max(totals.VisualDepth, depth);
         if (element is RichTextBox rich)
-        {
-            var end = rich.Document.ContentEnd;
-            for (var pointer = rich.Document.ContentStart; pointer is not null && pointer.CompareTo(end) < 0;
-                pointer = pointer.GetNextContextPosition(LogicalDirection.Forward))
-            {
-                if (pointer.GetPointerContext(LogicalDirection.Forward) == TextPointerContext.ElementStart
-                    && pointer.GetAdjacentElement(LogicalDirection.Forward) is Run)
-                    totals.RunCount++;
-            }
-        }
+            totals.RunCount += CountRuns(rich.Document);
         for (int i = 0; i < VisualTreeHelper.GetChildrenCount(element); i++)
             CountVisuals(VisualTreeHelper.GetChild(element, i), depth + 1, totals);
     }
+    private static int CountRuns(DependencyObject element)
+    {
+        var runs = 0;
+        foreach (var child in LogicalTreeHelper.GetChildren(element))
+        {
+            if (child is Run)
+                runs++;
+            else if (child is TextElement nested)
+                runs += CountRuns(nested);
+        }
+        return runs;
+    }
+
 }
