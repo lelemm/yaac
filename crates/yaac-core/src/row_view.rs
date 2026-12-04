@@ -237,13 +237,19 @@ pub struct RowView {
 /// Narrow, the pull request's state words leave first, then its number, the git summary and
 /// the provider caption. The branch then ellipsizes.
 pub fn sidebar_row(state: &AppState, section: &Section, row: &ThreadRow) -> RowView {
+    let badge = crate::pr::badge_of(state, &row.key);
+    sidebar_row_with_badge(state, section, row, badge.as_ref())
+}
+
+/// Projects the row when the caller already has the pull request badge.
+pub fn sidebar_row_with_badge(state: &AppState, section: &Section, row: &ThreadRow, badge: Option<&PrBadge>) -> RowView {
     let trailing = match &row.right {
         RowRight::Age(a) => a.clone(),
         RowRight::Machine { name, muted } => if *muted { format!("{name} · muted") } else { name.clone() },
         RowRight::Until(u) => u.clone(),
         RowRight::WorkerFlags(flags) => (*flags).to_owned(),
     };
-    let pr = crate::pr::badge_of(state, &row.key).as_ref().and_then(PrItem::of);
+    let pr = badge.and_then(PrItem::of);
     let forked = state.summary(&row.key).is_some_and(|s| s.forked_from.is_some());
     let (meta, meta_trailing) = match &row.line2 {
         Some(l) => {
