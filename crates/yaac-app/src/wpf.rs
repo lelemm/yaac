@@ -290,8 +290,8 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
     let mut agent_rows_visible = false;
     let mut next_pr_check = None;
     let mut selection_epoch = 0;
-    let mut markdown = markdown_view::MarkdownView::default();
-    let mut preview_markdown = markdown_view::MarkdownView::default();
+    let mut markdown = markdown_view::MarkdownView::with_fonts(&ctx);
+    let mut preview_markdown = markdown_view::MarkdownView::with_fonts(&ctx);
     let mut browser = browser::BrowserPipe::default();
     let mut refresh_browser = true;
     let mut browser_deadline = None;

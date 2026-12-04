@@ -754,7 +754,7 @@ fn guess(cache: &mut std::collections::HashMap<u64, (u64, f32, f32)>, ident: u64
         (Block::User { .. }, _) => {
             // In its bubble (D155): its share of the column, less the bubble's margins.
             let margin = crate::messages::BUBBLE_MARGIN;
-            let max = (m.width * crate::messages::BUBBLE_SHARE).max(m.width.min(240.0));
+            let max = yaac_core::design::transcript::user_bubble_max(m.width);
             text(max - f32::from(margin.left + margin.right), &message_text(item).unwrap_or_default()) + f32::from(margin.top + margin.bottom)
         }
         // "From …" above a frame.
@@ -1693,15 +1693,10 @@ fn render_block(ui: &mut egui::Ui, mut v: View<'_>, key: &ThreadKey, t: &Transcr
             // The bubble hugs a message that is only short typed text; anything else takes
             // the bubble's full width (D155).
             let pieces = yaac_core::message::pieces(u);
-            let plain = context.is_empty() && pieces.len() == 1 && !u.parts.iter().any(|x| matches!(x, InputPart::File(_) | InputPart::Image(_)));
-            let natural = match pieces.first() {
-                Some(yaac_core::message::Piece::Typed(text)) if plain && yaac_core::agentcall::references(v.state, key, text).is_empty() => {
-                    let parsed = v.md.get_typed(&item.id, text).clone();
-                    let refs: Vec<&markdown::Block> = parsed.blocks().collect();
-                    markdown::natural_width(ui, &refs, &p, size::PROSE)
-                }
-                _ => None,
-            };
+            let natural = crate::messages::bubble_typed_text(v.state, key, u, &pieces, !context.is_empty()).and_then(|text| {
+                let parsed = v.md.get_typed(&item.id, text).clone();
+                markdown::natural_width(ui.ctx(), parsed.blocks(), &p, size::PROSE)
+            });
             let bubble = crate::messages::bubble(ui, &p, natural, |ui| {
                 let mut first = true;
                 for (n, piece) in pieces.iter().enumerate() {

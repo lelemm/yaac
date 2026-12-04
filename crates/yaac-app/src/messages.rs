@@ -3,17 +3,31 @@
 
 use egui::{self, Margin, Rect, Sense, UiBuilder, pos2, vec2};
 use yaac_core::activity::Block;
+use yaac_core::design::{radius, transcript as design};
+use yaac_core::message::Piece;
 use yaac_core::time::Zone;
 use yaac_core::transcript::Transcript;
-use yaac_protocol::{Item, ItemBody};
+use yaac_protocol::{InputPart, Item, ItemBody, UserMessageItem};
 
 use crate::theme::{self, Palette, size};
 
-/// The widest a user's bubble gets, as a share of the column. It sits at the column's right
-/// edge and hugs a short message.
-pub(crate) const BUBBLE_SHARE: f32 = 0.75;
-/// The bubble's inner margins: 8 × 12 (spec-shell §4).
-pub(crate) const BUBBLE_MARGIN: Margin = Margin::symmetric(12, 8);
+/// The bubble's inner margins (D155).
+pub(crate) const BUBBLE_MARGIN: Margin = Margin::symmetric(design::USER_BUBBLE_PAD_X as i8, design::USER_BUBBLE_PAD_Y as i8);
+
+/// Only a single typed piece without attachments, model context or agent pills can hug its text.
+pub(crate) fn bubble_typed_text<'a>(
+    state: &yaac_core::state::AppState, key: &yaac_core::ThreadKey, message: &UserMessageItem,
+    pieces: &[Piece<'a>], has_context: bool,
+) -> Option<&'a str> {
+    let [Piece::Typed(text)] = pieces else { return None };
+    if has_context || message.parts.iter().any(|part| matches!(part, InputPart::File(_) | InputPart::Image(_)))
+        || !yaac_core::agentcall::references(state, key, text).is_empty()
+    {
+        return None;
+    }
+    Some(text)
+}
+
 /// The line kept free under every message for its time, so showing it moves nothing.
 pub(crate) const STAMP_LINE: f32 = yaac_core::design::text::CAPTION.line;
 
@@ -23,21 +37,22 @@ pub(crate) fn stamp_space(b: &Block) -> f32 {
 }
 
 /// The user's bubble: the `user_bg` fill, right-aligned in the column, as wide as its text
-/// (`natural`, from [`crate::markdown::natural_width`]) up to [`BUBBLE_SHARE`] of the column;
+/// (`natural`, from [`crate::markdown::natural_width`]) up to the shared width cap;
 /// a message with code, a table, a paste or files takes the full share.
 pub(crate) fn bubble(ui: &mut egui::Ui, p: &Palette, natural: Option<f32>, add: impl FnOnce(&mut egui::Ui)) -> Rect {
     let column = ui.available_width();
     let margin = f32::from(BUBBLE_MARGIN.left + BUBBLE_MARGIN.right);
-    let max = (column * BUBBLE_SHARE).max(column.min(240.0));
+    let max = design::user_bubble_max(column);
     // A little slack so a measured line never wraps on rounding.
-    let inner = natural.map_or(max - margin, |w| (w.ceil() + 2.0).min(max - margin)).max(16.0);
+    let inner = natural.map_or(max - margin, |w| (w.ceil() + design::USER_BUBBLE_WIDTH_SLACK).min(max - margin))
+        .max(design::USER_BUBBLE_MIN_CONTENT);
     let top = ui.cursor().min.y;
     let right = ui.max_rect().right();
     let rect = Rect::from_min_max(pos2(right - inner - margin, top), pos2(right, ui.max_rect().bottom().max(top + 1.0)));
     ui.scope_builder(UiBuilder::new().max_rect(rect), |ui| {
         egui::Frame::NONE
             .fill(p.user_bg)
-            .corner_radius(8)
+            .corner_radius(radius::CARD as u8)
             .inner_margin(BUBBLE_MARGIN)
             .show(ui, |ui| {
                 ui.set_width(inner);

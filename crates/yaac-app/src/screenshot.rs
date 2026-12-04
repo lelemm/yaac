@@ -476,6 +476,7 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("36@usage", "sidebar-wide-usage"),
     ("36@usage-hover", "sidebar-wide-usage-hover"),
     ("103", "message-time"),
+    ("user-bubbles", "user-bubble-widths"),
     ("source-hover", "message-source-hover"),
     ("source-expanded", "message-source-expanded"),
     ("source-native-hover", "message-source-native-hover"),
@@ -2025,6 +2026,45 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
             if id == "28" {
                 app.ui.panel = PanelMode::Card;
             }
+        }
+        "user-bubbles" => {
+            use yaac_protocol::{AgentMessageItem, InputPart, Item, ItemBody, ItemStatus,
+                MessageClientKind, MessageDevice, MessageSource, UserMessageItem};
+
+            let key = threads::billing();
+            app.open(&key, None);
+            app.pump_demo();
+            let state = &mut app.client.state;
+            state.hub.message_source = true;
+            let client_id = state.client_id.clone().expect("demo login");
+            let source = MessageSource::Device {
+                device: MessageDevice { hostname: "workstation".into(), kind: MessageClientKind::Egui },
+                client_id,
+            };
+            let at = yaac_core::time::timestamp(STORY_NOW - 7 * 60);
+            let item = |id: &str, turn: &str, body: ItemBody| Item {
+                id: id.into(), turn_id: turn.into(), status: ItemStatus::Completed,
+                started_at: Some(at.clone()), completed_at: Some(at.clone()), body,
+            };
+            let user = |text: &str| ItemBody::UserMessage(UserMessageItem {
+                parts: vec![InputPart::text(text)], op_id: None, sent_from: Some(source.clone()),
+            });
+            let transcript = state.transcripts.get_mut(&key).expect("billing fixture");
+            transcript.replace_all(vec![
+                item("bubble-short", "bubble-1", user("achei q era isso")),
+                item("bubble-agent", "bubble-1", ItemBody::AgentMessage(AgentMessageItem {
+                    text: "The existing reply stays aligned with the reading column.".into(),
+                })),
+                item("bubble-long", "bubble-2", user("Check the second attempt and keep the original request ID.")),
+                item("bubble-wrap", "bubble-3", user(concat!(
+                    "Check whether the retry keeps the original request ID after the first attempt times out. ",
+                    "Confirm that the same ID arrives on every attempt and that the response explains what happened.",
+                ))),
+                item("bubble-code", "bubble-4", user("```text\nbilling_retry=enabled\n```")),
+            ], transcript.revision + 1);
+            transcript.prompts = None;
+            app.ui.scroll_to = None;
+            app.ui.scroll_end = true;
         }
         "source-hover" | "source-expanded" | "source-native-hover" | "source-native-expanded" | "source-unattributed" => {
             use yaac_protocol::{ItemId, MessageClientKind, MessageDevice, MessageSource};
