@@ -255,7 +255,8 @@ public partial class PullRequestBadge : UserControl
             e.Handled = true;
             return;
         }
-        if (e.Key != Key.Apps && !(e.Key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))
+        var key = e.Key == Key.System ? e.SystemKey : e.Key;
+        if (key != Key.Apps && !(key == Key.F10 && Keyboard.Modifiers == ModifierKeys.Shift))
             return;
         OpenMenu(PlacementMode.Bottom);
         e.Handled = true;
@@ -271,6 +272,8 @@ public partial class PullRequestBadge : UserControl
         UpdateMenuItems(opened, badge);
         if (inlineKeyboard)
         {
+            AutomationProperties.SetAutomationId(opened, InlineAutomationId + ".menu");
+            Primary.ContextMenu = opened;
             opened.Opened += (_, _) =>
             {
                 if (opened.Items.OfType<MenuItem>().FirstOrDefault(item => item.IsEnabled) is { } first)
@@ -292,6 +295,8 @@ public partial class PullRequestBadge : UserControl
         opened.Closed += (_, _) =>
         {
             menu = null;
+            if (inlineKeyboard && Primary.ContextMenu == opened)
+                Primary.ClearValue(ContextMenuProperty);
             if (inlineKeyboard && Primary.IsVisible && Primary.IsEnabled)
                 Primary.Focus();
             FlyoutChanged?.Invoke(this, EventArgs.Empty);
