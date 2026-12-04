@@ -1,4 +1,4 @@
-<UserControl x:Class="Yaac.WpfPreview.Views.PullRequestBadge"
+<UserControl x:Class="Yaac.WpfPreview.Views.PullRequestBadge" x:Name="BadgeRoot"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:preview="clr-namespace:Yaac.WpfPreview"
@@ -22,7 +22,7 @@
                IsHitTestVisible="False" />
     <StackPanel Orientation="Horizontal">
       <Button x:Name="Primary" Style="{StaticResource BadgeButton}" Click="OnPrimary"
-              AutomationProperties.AutomationId="{Binding InlineAutomationId, RelativeSource={RelativeSource AncestorType=preview:PullRequestBadge}}">
+              AutomationProperties.AutomationId="{Binding InlineAutomationId, ElementName=BadgeRoot}">
         <StackPanel Orientation="Horizontal" IsHitTestVisible="False">
           <TextBlock x:Name="Prefix" Text="PR#" VerticalAlignment="Center" />
           <TextBlock x:Name="Number" VerticalAlignment="Center" Margin="4,0,0,0" />
