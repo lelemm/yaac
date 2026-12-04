@@ -14,7 +14,6 @@ namespace Yaac.WpfPreview.Views;
 internal sealed class TranscriptText : ContentControl
 {
     private readonly string key;
-    private readonly TranscriptRow? probeRow;
     private readonly TranscriptRowState state;
     private readonly Func<string?> copyMessage;
     private readonly Action<JsonElement> openPeer;
@@ -35,10 +34,9 @@ internal sealed class TranscriptText : ContentControl
     private static readonly object CodePadding = new();
 
     public TranscriptText(string key, TranscriptRowState state, Func<string?> copyMessage, Action<JsonElement> openPeer,
-        bool inUserBubble = false, TranscriptRow? probeRow = null)
+        bool inUserBubble = false)
     {
         this.key = key;
-        this.probeRow = probeRow;
         this.state = state;
         this.copyMessage = copyMessage;
         this.openPeer = openPeer;
@@ -46,15 +44,8 @@ internal sealed class TranscriptText : ContentControl
         Visibility = Visibility.Collapsed;
     }
 
-    protected override Size MeasureOverride(Size constraint)
-    {
-        using var probe = ChatOpenRowTiming.Time(probeRow, ChatOpenRowTiming.Stage.Text);
-        return base.MeasureOverride(constraint);
-    }
-
     private TextBox CreatePlain()
     {
-        using var probe = ChatOpenRowTiming.Time(probeRow, ChatOpenRowTiming.Stage.Editor);
         var box = new TextBox { TextWrapping = TextWrapping.Wrap, AcceptsReturn = true, IsUndoEnabled = false };
         InitializeBox(box);
         box.SelectionChanged += (_, _) =>
@@ -78,7 +69,6 @@ internal sealed class TranscriptText : ContentControl
 
     private RichTextBox CreateRich()
     {
-        using var probe = ChatOpenRowTiming.Time(probeRow, ChatOpenRowTiming.Stage.Editor);
         var box = inUserBubble ? new BubbleEditor() : new RichTextBox();
         box.Document = new FlowDocument { PagePadding = new Thickness(0), TextAlignment = TextAlignment.Left };
         box.IsDocumentEnabled = true;

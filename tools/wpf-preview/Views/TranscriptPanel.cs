@@ -152,7 +152,6 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
                     InsertInternalChild(childIndex, child);
                     generator.PrepareItemContainer(child);
                 }
-                ChatOpenRowTiming.Request(rows[i]);
                 child.Measure(new Size(width, double.PositiveInfinity));
                 var measurement = heights.GetOrCreateValue(rows[i]);
                 measurement.Width = width;
