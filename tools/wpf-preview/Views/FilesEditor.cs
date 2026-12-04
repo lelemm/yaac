@@ -156,7 +156,7 @@ internal sealed class FilesEditor : Grid
             double viewport = scroll.ViewportWidth;
             double range = scroll.ExtentWidth - viewport;
             double columnWidth = track.ActualWidth;
-            if (View(second)?.Rows is not null && textView.VisualLinesValid && range > 0 && columnWidth > 0)
+            if (layout?.Right is not null && textView.VisualLinesValid && range > 0 && columnWidth > 0)
             {
                 double textWidth = 0;
                 foreach (var line in textView.VisualLines)
