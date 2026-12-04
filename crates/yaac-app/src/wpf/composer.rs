@@ -22,6 +22,10 @@ fn menu(id: &str, label: &str, enabled: bool, children: Vec<Value>) -> Value {
 
 fn with_face(mut action: Value, face: SelectorFace<'_>) -> Value {
     action["face"] = json!({ "key": face.key, "value": face.value, "warning": face.warning });
+    // Android's existing compact model label and permission icon use the legacy fields.
+    if face.warning {
+        action["warn"] = json!(true);
+    }
     action
 }
 
@@ -75,7 +79,7 @@ fn controls(row: &ControlRow) -> Vec<Value> {
         let face = model.face();
         v.push(with_face(menu(
             "model",
-            &format!("{} {}", face.key, face.value),
+            &format!("{} · {}", face.key, face.value),
             model.changeable || !model.groups.is_empty(),
             groups,
         ), face));
