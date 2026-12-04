@@ -1,0 +1,7 @@
+Scene	Theme	Editor	Inside point	Gutter point	Interior resolves to editor	Gutter resolves to editor
+d-inbox-inputs	dark	dialog.inbox.field.replicas	[624, 378]	[390, 378]	True	False
+d-inbox-inputs	light	dialog.inbox.field.replicas	[624, 378]	[390, 378]	True	False
+d-inbox-nested	dark	dialog.inbox.field.repo	[624, 309]	[390, 309]	True	False
+d-inbox-nested	dark	dialog.inbox.field.token	[624, 445]	[390, 445]	True	False
+d-inbox-nested	light	dialog.inbox.field.repo	[624, 309]	[390, 309]	True	False
+d-inbox-nested	light	dialog.inbox.field.token	[624, 445]	[390, 445]	True	False

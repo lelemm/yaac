@@ -1,0 +1,11 @@
+Scene	Theme	PNG exact	Anchors exact
+d-inbox-inputs	dark	true	true
+d-inbox-inputs	light	true	true
+d-inbox-nested	dark	true	true
+d-inbox-nested	light	true	true
+d-inbox-table	dark	true	true
+d-inbox-table	light	true	true
+d-inbox-long	dark	true	true
+d-inbox-long	light	true	true
+d-inbox-many28@min	dark	true	true
+d-inbox-many28@min	light	true	true

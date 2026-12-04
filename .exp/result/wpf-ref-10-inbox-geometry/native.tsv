@@ -1,0 +1,5 @@
+Proof	Theme	Session	Native steps passed	Foreground matched	Clipboard restored
+validation	dark	2	16	true	n/a
+validation	light	2	16	true	n/a
+edit	dark	2	19	true	True
+edit	light	2	19	true	True

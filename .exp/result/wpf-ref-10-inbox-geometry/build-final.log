@@ -1,0 +1,34 @@
+5.33 4.84 4.20 4/2118 2028205
+               total        used        free      shared  buff/cache   available
+Mem:              31          19           1           0          11          12
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  0 16777188 1598836 254192 11632000 18 77 6694 10254 8930    7  7  2 88  3  0  0
+ 5  1 16777188 1575284 254284 11382768 0  0  8316 459132 24194 16995 15 4 67 4 0 10
+ 5  3 16777180 2131612 254320 10758184 0 148 5856 136068 23455 15583 20 4 54 14 0 8
+6.23 5.08 4.29 3/2115 2029219
+               total        used        free      shared  buff/cache   available
+Mem:              31          18           4           0           9          12
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 2  0 16777168 4219616 261732 9564652 18 77  6695 10259 8931    7  7  2 88  3  0  0
+ 5  0 16777040 4149540 261732 9579960 0   0   392     0 17005 16290 7 2 78  0  0 12
+ 2  0 16777036 4056288 261756 9624924 0   0  2412   848 28215 28588 9 4 71  0  0 16
+Host budget under build lock
+6.07 5.10 4.31 4/2122 2029789
+               total        used        free      shared  buff/cache   available
+Mem:              31          18           4           0           9          13
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 3  0 16777156 4220888 262340 10004772 18 77 6695 10260 8932    7  7  2 88  3  0  0
+ 0  0 16777020 4214304 262368 10011084 0  0   280  1080 15326 14057 0 6 83  0  0 11
+ 1  0 16776820 4168012 262464 10031232 116 0 6800 25140 26809 26941 5 8 75  1  0 12
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-10-inbox-geometry/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-ref-10-inbox-geometry/dist/wpf-capture/ccfcf5655c1729cde0ddbbb069fe6ea055c21a11/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-ref-10-inbox-geometry/dist/wpf-capture/ccfcf5655c1729cde0ddbbb069fe6ea055c21a11
+Controller source 78903c21d024f65c0e198d5b73f0805f668aab88
