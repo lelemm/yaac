@@ -164,6 +164,22 @@ public partial class MainWindow
                 if ((!id.StartsWith("sidebar.row.", StringComparison.Ordinal) &&
                      !id.StartsWith("sidebar.group.", StringComparison.Ordinal)) || !IsIncludedInCapture(element, root))
                     continue;
+                if (element.Name == "MoreAction")
+                {
+                    var olderLabel = CaptureDescendant<TextBlock>(element, "MoreActionLabel");
+                    Record(id, Rect.Intersect(BoundsIn(element, root), clip), true,
+                        olderLabel is null ? null : Rect.Intersect(TextBounds(olderLabel, root), clip));
+                    continue;
+                }
+                if (id.StartsWith("sidebar.row.", StringComparison.Ordinal))
+                {
+                    foreach (var (name, key) in new[] { ("RowFork", "fork"), ("RowWorkers", "workers"),
+                                                       ("RowBranch", "branch"), ("RowProviderCaption", "harness") })
+                    {
+                        if (CaptureDescendant<FrameworkElement>(element, name) is { } part && IsIncludedInCapture(part, root))
+                            Record(id + "." + key, Rect.Intersect(BoundsIn(part, root), clip));
+                    }
+                }
                 if (element.Name == "HeaderMore")
                 {
                     if (element.Opacity > 0)

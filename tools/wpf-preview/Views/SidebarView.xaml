@@ -347,10 +347,10 @@
                                     HorizontalAlignment="Center" VerticalAlignment="Center"
                                     Foreground="{DynamicResource YaacText}" />
             <DockPanel Grid.Column="2" HorizontalAlignment="Left" LastChildFill="False">
-              <TextBlock DockPanel.Dock="Right" Text="{DynamicResource Design.icons.fork}"
+              <TextBlock x:Name="RowFork" DockPanel.Dock="Right" Text="{DynamicResource Design.icons.fork}"
                          FontFamily="{DynamicResource YaacIconFont}" FontSize="{DynamicResource Design.type.caption.size}"
                          Width="{DynamicResource Design.type.caption.size}" TextAlignment="Center"
-                         Style="{StaticResource SidebarQuietLabel}" Margin="{DynamicResource Design.space.xs.left}" ToolTip="Forked thread"
+                         Style="{StaticResource SidebarQuietLabel}" Margin="{DynamicResource Design.space.xs.left}" ToolTip="{Binding State.ForkLabel}"
                          Visibility="{Binding State.Forked, Converter={StaticResource SidebarBooleanVisibility}}" />
               <TextBlock DockPanel.Dock="Right" Text="{DynamicResource Design.icons.lock}"
                          FontFamily="{DynamicResource YaacIconFont}" FontSize="{DynamicResource Design.type.caption.size}"
@@ -371,9 +371,17 @@
           </Grid>
           <DockPanel Grid.Row="2" Margin="{DynamicResource Design.row.titleOffset.left}"
                      Visibility="{Binding State.HasLine2, Converter={StaticResource SidebarBooleanVisibility}}">
-            <TextBlock DockPanel.Dock="Right" Text="{Binding State.Workers}" ToolTip="Direct workers"
-                       Style="{StaticResource SidebarOptionalLabel}" Margin="5,0,0,0" />
-            <Path DockPanel.Dock="Left" Width="13" Height="13" Stretch="Uniform" Margin="0,0,4,0"
+            <StackPanel x:Name="RowWorkers" DockPanel.Dock="Right" Orientation="Horizontal"
+                        Margin="{DynamicResource Design.row.gap.left}" ToolTip="{Binding State.WorkerLabel}"
+                        Visibility="{Binding State.HasWorkers, Converter={StaticResource SidebarBooleanVisibility}}">
+              <TextBlock Text="{DynamicResource Design.icons.people}" FontFamily="{DynamicResource YaacIconFont}"
+                         Width="{DynamicResource Design.type.caption.size}" FontSize="{DynamicResource Design.type.caption.size}"
+                         Margin="{DynamicResource Design.space.xs.right}" Style="{StaticResource SidebarQuietLabel}" />
+              <TextBlock Text="{Binding State.Workers}" FontSize="{DynamicResource Design.type.caption.size}"
+                         Style="{StaticResource SidebarQuietLabel}" />
+            </StackPanel>
+            <Path DockPanel.Dock="Left" Width="{DynamicResource Design.type.caption.size}" Height="{DynamicResource Design.type.caption.size}"
+                  Stretch="Uniform" Margin="{DynamicResource Design.space.xs.right}"
                   VerticalAlignment="Center" Data="{Binding State.ProviderLogo}"
                   Fill="{Binding State.ProviderLogoColor}" ToolTip="{Binding State.Provider}"
                   AutomationProperties.Name="{Binding State.Provider}">
@@ -387,7 +395,8 @@
                 </Style>
               </Path.Style>
             </Path>
-            <TextBlock DockPanel.Dock="Left" Text="{Binding State.Provider}" MaxWidth="68"
+            <TextBlock x:Name="RowProviderCaption" DockPanel.Dock="Left" Text="{Binding State.ProviderCaption}" MaxWidth="68"
+                       FontSize="{DynamicResource Design.type.caption.size}" Margin="{DynamicResource Design.space.s.right}"
                        ToolTip="{Binding State.Provider}" Style="{StaticResource SidebarOptionalLabel}" />
             <DockPanel HorizontalAlignment="Left">
               <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
@@ -400,8 +409,14 @@
                 <TextBlock Text="{Binding State.Ahead}" ToolTip="Commits ahead" Style="{StaticResource SidebarOptionalLabel}" />
                 <TextBlock Text="{Binding State.Behind}" ToolTip="Commits behind" Style="{StaticResource SidebarOptionalLabel}" />
               </StackPanel>
-              <TextBlock Text="{Binding State.BranchLabel}" ToolTip="{Binding State.Branch}"
-                         Style="{StaticResource SidebarOptionalLabel}" />
+              <DockPanel x:Name="RowBranch" Margin="{DynamicResource Design.space.s.right}" ToolTip="{Binding State.Branch}"
+                         Visibility="{Binding State.HasBranch, Converter={StaticResource SidebarBooleanVisibility}}">
+                <TextBlock DockPanel.Dock="Left" Text="{DynamicResource Design.icons.branch}" FontFamily="{DynamicResource YaacIconFont}"
+                           FontSize="{DynamicResource Design.type.caption.size}" Width="{DynamicResource Design.type.caption.size}"
+                           Margin="{DynamicResource Design.space.xs.right}" Style="{StaticResource SidebarQuietLabel}" />
+                <TextBlock Text="{Binding State.Branch}" FontSize="{DynamicResource Design.type.caption.size}"
+                           Style="{StaticResource SidebarQuietLabel}" />
+              </DockPanel>
             </DockPanel>
           </DockPanel>
         </Grid>
@@ -471,18 +486,27 @@
       </DataTemplate.Triggers>
     </DataTemplate>
     <DataTemplate x:Key="SidebarMoreTemplate">
-      <DockPanel Margin="24,0,5,0">
+      <DockPanel x:Name="MoreRow" Margin="24,0,5,0">
         <Button DockPanel.Dock="Right" MinWidth="{DynamicResource Design.row.iconHit}"
                 Style="{StaticResource SidebarSmallButton}" Content="{DynamicResource Design.icons.pin}"
                 FontFamily="{DynamicResource YaacCodeFont}" ToolTip="{Binding State.Secondary.Label}"
                 AutomationProperties.Name="{Binding State.Secondary.Label}" Click="OnDiscoverySecondary"
                 Visibility="{Binding State.HasSecondary, Converter={StaticResource SidebarBooleanVisibility}}" />
-        <Button HorizontalAlignment="Left" MaxWidth="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType=DockPanel}}"
+        <Button x:Name="MoreAction" HorizontalAlignment="Left" MaxWidth="{Binding ActualWidth, RelativeSource={RelativeSource AncestorType=DockPanel}}"
                 Style="{StaticResource SidebarSmallButton}" IsEnabled="{Binding State.Primary.Enabled}"
+                AutomationProperties.AutomationId="{Binding OlderFetchId}"
                 ToolTip="{Binding State.Primary.ToolTip}" Click="OnSearchMore">
-          <TextBlock Text="{Binding State.Title}" TextTrimming="CharacterEllipsis" />
+          <TextBlock x:Name="MoreActionLabel" Text="{Binding State.Title}" TextTrimming="CharacterEllipsis" />
         </Button>
       </DockPanel>
+      <DataTemplate.Triggers>
+        <DataTrigger Binding="{Binding State.IsOlderFetch}" Value="True">
+          <Setter TargetName="MoreRow" Property="Margin" Value="{DynamicResource Design.row.olderFetchInset.left}" />
+          <Setter TargetName="MoreAction" Property="FontSize" Value="{DynamicResource Design.type.caption.size}" />
+          <Setter TargetName="MoreAction" Property="Height" Value="{DynamicResource Design.control.heightSmall}" />
+          <Setter TargetName="MoreAction" Property="Padding" Value="{DynamicResource Design.control.padXSmall.horizontal}" />
+        </DataTrigger>
+      </DataTemplate.Triggers>
     </DataTemplate>
 
     <Style x:Key="SidebarContainer" TargetType="ListBoxItem">

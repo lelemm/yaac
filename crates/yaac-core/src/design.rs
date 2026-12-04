@@ -140,6 +140,8 @@ pub mod row {
     pub const GAP: f32 = 8.0;
     /// From the row's left edge to the title after its leading slot.
     pub const TITLE_OFFSET: f32 = PAD_X + SLOT + GAP;
+    /// The small Show older button's label aligns with the thread titles.
+    pub const OLDER_FETCH_INSET: f32 = TITLE_OFFSET - super::control::PAD_X_SMALL;
     /// An icon-only action: its hit area and its glyph.
     pub const ICON_HIT: f32 = 32.0;
     pub const ICON: f32 = 16.0;
@@ -474,7 +476,7 @@ pub fn metrics() -> Value {
             "one": row::ONE, "two": row::TWO, "three": row::THREE, "padY": row::PAD_Y, "padX": row::PAD_X,
             "slot": row::SLOT, "gap": row::GAP, "titleOffset": row::TITLE_OFFSET, "searchInset": row::TITLE_OFFSET,
             "iconHit": row::ICON_HIT, "icon": row::ICON, "iconInset": row::ICON_INSET, "indent": row::INDENT,
-            "headerMoreHit": row::HEADER_MORE_HIT, "headerMoreSlot": row::HEADER_MORE_SLOT,
+            "olderFetchInset": row::OLDER_FETCH_INSET, "headerMoreHit": row::HEADER_MORE_HIT, "headerMoreSlot": row::HEADER_MORE_SLOT,
             "inset": row::INSET, "activity": row::ACTIVITY, "unreadDot": row::UNREAD_DOT, "menuInset": menu::PAD,
         },
         "line": { "hairline": line::HAIRLINE, "focus": line::FOCUS, "accent": line::ACCENT, "multi": line::MULTI },
