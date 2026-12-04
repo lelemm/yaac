@@ -402,8 +402,10 @@
         <Button x:Name="NewButton" Click="OnNew" Style="{StaticResource YaacQuietButton}" Visibility="Collapsed"
                 Height="{DynamicResource Design.control.height}" FontSize="{DynamicResource Design.type.ui.size}"
                 Padding="{DynamicResource Design.control.padX.horizontal}"
+                AutomationProperties.AutomationId="sidebar.bar.new"
                 AutomationProperties.Name="New thread" ToolTip="New thread" />
         <Button x:Name="CollapseButton" Style="{StaticResource SidebarHeaderButton}" Content="{DynamicResource Design.icons.sidebar}"
+                AutomationProperties.AutomationId="sidebar.bar.collapse"
                 AutomationProperties.Name="Collapse sidebar" ToolTip="Collapse the sidebar (Ctrl+B)" />
       </StackPanel>
       <Border DockPanel.Dock="Left" Padding="{DynamicResource Design.row.padX.left}">
@@ -417,8 +419,10 @@
       <Grid x:Name="NavigationRoom" ClipToBounds="True" SizeChanged="OnNavigationSizeChanged">
         <StackPanel x:Name="NavigationButtons" Orientation="Horizontal">
           <Button x:Name="BackButton" Style="{StaticResource SidebarHeaderButton}" Content="{DynamicResource Design.icons.back}"
+                  AutomationProperties.AutomationId="sidebar.bar.back"
                   AutomationProperties.Name="Back" ToolTip="Back (Alt+Left)" />
           <Button x:Name="ForwardButton" Style="{StaticResource SidebarHeaderButton}" Content="{DynamicResource Design.icons.forward}"
+                  AutomationProperties.AutomationId="sidebar.bar.forward"
                   AutomationProperties.Name="Forward" ToolTip="Forward (Alt+Right)" />
           <Button x:Name="NeedsButton" Style="{StaticResource YaacQuietButton}" Visibility="Collapsed"
                   Foreground="{DynamicResource YaacFailure}" Height="{DynamicResource Design.row.iconHit}"
@@ -446,6 +450,7 @@
           <ColumnDefinition Width="Auto" />
         </Grid.ColumnDefinitions>
         <TextBox x:Name="SearchBox" FontSize="{DynamicResource Design.type.ui.size}"
+                 AutomationProperties.AutomationId="sidebar.search.input"
                  Padding="{DynamicResource Design.row.searchInset.left}" Background="Transparent"
                  BorderThickness="0" VerticalContentAlignment="Center" AutomationProperties.Name="Search threads"
                  TextChanged="OnSearchChanged" PreviewKeyDown="OnSearchKeyDown" />
@@ -467,9 +472,11 @@
           </TextBlock.Style>
         </TextBlock>
         <Button x:Name="OrderButton" Grid.Column="1" Content="{DynamicResource Design.icons.order}"
+                AutomationProperties.AutomationId="sidebar.search.order"
                 Style="{StaticResource SidebarSearchOption}" AutomationProperties.Name="Order" ToolTip="Order"
                 IsEnabled="False" Click="OnOrder" />
         <Button x:Name="GroupButton" Grid.Column="2" Content="{DynamicResource Design.icons.group}"
+                AutomationProperties.AutomationId="sidebar.search.group"
                 Style="{StaticResource SidebarSearchOption}" AutomationProperties.Name="Group" ToolTip="Group"
                 IsEnabled="False" Click="OnGroup" />
         <Button x:Name="ClearSearch" Grid.Column="2" Content="{DynamicResource Design.icons.close}"

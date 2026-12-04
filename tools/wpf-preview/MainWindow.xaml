@@ -244,6 +244,7 @@
                                     Height="{DynamicResource Design.row.icon}" Visibility="Collapsed" />
           </Grid>
           <TextBlock x:Name="ThreadTitle" VerticalAlignment="Center"
+                     AutomationProperties.AutomationId="thread.header.title"
                      FontSize="{DynamicResource Design.type.title.size}" FontWeight="Bold" TextTrimming="CharacterEllipsis" />
         </DockPanel>
         <Grid Grid.Row="1" x:Name="ThreadColumns" SizeChanged="ChatRegionSizeChanged">
