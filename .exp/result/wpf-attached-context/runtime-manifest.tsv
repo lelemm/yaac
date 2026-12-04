@@ -1,0 +1,5 @@
+Artifact	Source commit	SHA-256	Local binary
+yaac.exe	4dbc2be9dc6808f23733eb7d1f2b4d7ea9c363d1	f73ebcd247775ee54a4e720c4e4c5ea9ba1bd9fe3dd5c580ab1a6fc239bb0555	/home/leandro-menezes/yaac-exp/.wt/wpf-attached-context/dist/wpf-capture/4dbc2be9dc6808f23733eb7d1f2b4d7ea9c363d1/yaac.exe
+Yaac.WpfPreview.dll	4dbc2be9dc6808f23733eb7d1f2b4d7ea9c363d1	b1a3879a42ab8354ddd86e2ec43923ac17e811c40cda742d4945a85b8376ab38	/home/leandro-menezes/yaac-exp/.wt/wpf-attached-context/dist/wpf-capture/4dbc2be9dc6808f23733eb7d1f2b4d7ea9c363d1/wpf/Yaac.WpfPreview.dll
+yaac-egui-candidate	4dbc2be9dc6808f23733eb7d1f2b4d7ea9c363d1	b6f01a6776bb6e76037b3dbc105cf85513ff194615f272976c57c792a4e5574b	/home/leandro-menezes/yaac-exp/.wt/wpf-attached-context/target/verification/yaac-egui-candidate
+base-egui	6c9e24df0fd73edaf949c3b4d50512f9a9660108	26609500039018a988a5d2ed9f59246ed48a5cd9657e3c0f250693a7590b6d82	/home/leandro-menezes/yaac-exp/.wt/wpf-attached-context/target/verification/yaac-egui-base

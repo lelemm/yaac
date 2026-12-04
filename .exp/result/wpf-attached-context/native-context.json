@@ -1,0 +1,113 @@
+{
+  "focusId": "timeline",
+  "watchIds": [
+    "transcript.markup.pl31-u.context",
+    "transcript.markup.pl30-u.context",
+    "transcript.source.pl31-u",
+    "transcript.context.section.pl31-u.0",
+    "transcript.context.section.pl30-u.0",
+    "transcript.row.pl0-a"
+  ],
+  "steps": [
+    {
+      "key": "Shift+Tab",
+      "focused": "transcript.markup.pl31-u.context",
+      "absent": [
+        "transcript.context.section.pl31-u.0",
+        "transcript.context.section.pl30-u.0"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "transcript.markup.pl30-u.context"
+    },
+    {
+      "key": "Space",
+      "focused": "transcript.markup.pl30-u.context",
+      "present": [
+        "transcript.context.section.pl30-u.0"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.source.pl31-u",
+      "itemStatus": {
+        "id": "transcript.source.pl31-u",
+        "value": "14:53 \u00b7 Sent from workstation (egui)"
+      }
+    },
+    {
+      "key": "Tab",
+      "focused": "transcript.markup.pl31-u.context"
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.markup.pl31-u.context",
+      "present": [
+        "transcript.context.section.pl31-u.0"
+      ]
+    },
+    {
+      "key": "Space",
+      "focused": "transcript.markup.pl31-u.context",
+      "absent": [
+        "transcript.context.section.pl31-u.0"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.markup.pl31-u.context",
+      "present": [
+        "transcript.context.section.pl31-u.0"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "timeline"
+    },
+    {
+      "key": "Home",
+      "focused": "timeline"
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "present": [
+        "transcript.row.pl0-a"
+      ],
+      "absent": [
+        "transcript.context.section.pl31-u.0",
+        "transcript.source.pl31-u",
+        "transcript.markup.pl31-u.context",
+        "transcript.markup.pl30-u.context"
+      ]
+    },
+    {
+      "key": "End",
+      "focused": "timeline"
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "present": [
+        "transcript.markup.pl31-u.context",
+        "transcript.context.section.pl31-u.0"
+      ],
+      "absent": [
+        "transcript.row.pl0-a"
+      ],
+      "itemStatus": {
+        "id": "transcript.source.pl31-u",
+        "value": "14:53 \u00b7 Sent from workstation (egui)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "wpf": {
+    "dark--context-attached": {
+      "transcript.markup.pl30-u.context": {
+        "wpf": {
+          "visual": [
+            380,
+            320,
+            800,
+            28
+          ],
+          "hit": [
+            380,
+            320,
+            800,
+            28
+          ],
+          "text": [
+            392,
+            326.1,
+            106.41666666666669,
+            16.80000000000001
+          ]
+        },
+        "egui": {
+          "hit": [
+            380.0,
+            290.0,
+            800.0,
+            28.0
+          ],
+          "text": [
+            392.0,
+            295.5,
+            106.41,
+            17.0
+          ],
+          "visual": [
+            380.0,
+            290.0,
+            800.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.markup.pl31-u.context": {
+        "wpf": {
+          "visual": [
+            592,
+            465,
+            576,
+            28
+          ],
+          "hit": [
+            592,
+            465,
+            576,
+            28
+          ],
+          "text": [
+            604,
+            471.1,
+            50.57000000000005,
+            16.80000000000001
+          ]
+        },
+        "egui": {
+          "hit": [
+            592.0,
+            466.0,
+            576.0,
+            28.0
+          ],
+          "text": [
+            604.0,
+            471.5,
+            50.56,
+            17.0
+          ],
+          "visual": [
+            592.0,
+            466.0,
+            576.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.source.pl31-u": {
+        "wpf": {
+          "visual": [
+            580,
+            431,
+            600,
+            70
+          ],
+          "hit": [
+            580,
+            431,
+            600,
+            70
+          ]
+        },
+        "egui": {
+          "hit": [
+            580.0,
+            432.0,
+            600.0,
+            70.0
+          ],
+          "visual": [
+            380.0,
+            432.0,
+            800.0,
+            86.0
+          ]
+        }
+      },
+      "quietHeaderBackgroundVerified": true
+    },
+    "dark--context-expanded": {
+      "transcript.markup.pl30-u.context": {
+        "wpf": {
+          "visual": [
+            380,
+            244,
+            800,
+            28
+          ],
+          "hit": [
+            380,
+            244,
+            800,
+            28
+          ],
+          "text": [
+            392,
+            250.1,
+            106.41666666666669,
+            16.799999999999983
+          ]
+        },
+        "egui": {
+          "hit": [
+            380.0,
+            206.0,
+            800.0,
+            28.0
+          ],
+          "text": [
+            392.0,
+            211.5,
+            106.41,
+            17.0
+          ],
+          "visual": [
+            380.0,
+            206.0,
+            800.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.markup.pl31-u.context": {
+        "wpf": {
+          "visual": [
+            592,
+            427,
+            576,
+            28
+          ],
+          "hit": [
+            592,
+            427,
+            576,
+            28
+          ],
+          "text": [
+            604,
+            433.1,
+            50.57000000000005,
+            16.80000000000001
+          ]
+        },
+        "egui": {
+          "hit": [
+            592.0,
+            424.0,
+            576.0,
+            28.0
+          ],
+          "text": [
+            604.0,
+            429.5,
+            50.56,
+            17.0
+          ],
+          "visual": [
+            592.0,
+            424.0,
+            576.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.source.pl31-u": {
+        "wpf": {
+          "visual": [
+            580,
+            393,
+            600,
+            108
+          ],
+          "hit": [
+            580,
+            393,
+            600,
+            108
+          ]
+        },
+        "egui": {
+          "hit": [
+            580.0,
+            390.0,
+            600.0,
+            112.0
+          ],
+          "visual": [
+            380.0,
+            390.0,
+            800.0,
+            128.0
+          ]
+        }
+      },
+      "quietHeaderBackgroundVerified": true
+    },
+    "light--context-attached": {
+      "transcript.markup.pl30-u.context": {
+        "wpf": {
+          "visual": [
+            380,
+            320,
+            800,
+            28
+          ],
+          "hit": [
+            380,
+            320,
+            800,
+            28
+          ],
+          "text": [
+            392,
+            326.1,
+            106.41666666666669,
+            16.80000000000001
+          ]
+        },
+        "egui": {
+          "hit": [
+            380.0,
+            290.0,
+            800.0,
+            28.0
+          ],
+          "text": [
+            392.0,
+            295.5,
+            106.41,
+            17.0
+          ],
+          "visual": [
+            380.0,
+            290.0,
+            800.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.markup.pl31-u.context": {
+        "wpf": {
+          "visual": [
+            592,
+            465,
+            576,
+            28
+          ],
+          "hit": [
+            592,
+            465,
+            576,
+            28
+          ],
+          "text": [
+            604,
+            471.1,
+            50.57000000000005,
+            16.80000000000001
+          ]
+        },
+        "egui": {
+          "hit": [
+            592.0,
+            466.0,
+            576.0,
+            28.0
+          ],
+          "text": [
+            604.0,
+            471.5,
+            50.56,
+            17.0
+          ],
+          "visual": [
+            592.0,
+            466.0,
+            576.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.source.pl31-u": {
+        "wpf": {
+          "visual": [
+            580,
+            431,
+            600,
+            70
+          ],
+          "hit": [
+            580,
+            431,
+            600,
+            70
+          ]
+        },
+        "egui": {
+          "hit": [
+            580.0,
+            432.0,
+            600.0,
+            70.0
+          ],
+          "visual": [
+            380.0,
+            432.0,
+            800.0,
+            86.0
+          ]
+        }
+      },
+      "quietHeaderBackgroundVerified": true
+    },
+    "light--context-expanded": {
+      "transcript.markup.pl30-u.context": {
+        "wpf": {
+          "visual": [
+            380,
+            244,
+            800,
+            28
+          ],
+          "hit": [
+            380,
+            244,
+            800,
+            28
+          ],
+          "text": [
+            392,
+            250.1,
+            106.41666666666669,
+            16.799999999999983
+          ]
+        },
+        "egui": {
+          "hit": [
+            380.0,
+            206.0,
+            800.0,
+            28.0
+          ],
+          "text": [
+            392.0,
+            211.5,
+            106.41,
+            17.0
+          ],
+          "visual": [
+            380.0,
+            206.0,
+            800.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.markup.pl31-u.context": {
+        "wpf": {
+          "visual": [
+            592,
+            427,
+            576,
+            28
+          ],
+          "hit": [
+            592,
+            427,
+            576,
+            28
+          ],
+          "text": [
+            604,
+            433.1,
+            50.57000000000005,
+            16.80000000000001
+          ]
+        },
+        "egui": {
+          "hit": [
+            592.0,
+            424.0,
+            576.0,
+            28.0
+          ],
+          "text": [
+            604.0,
+            429.5,
+            50.56,
+            17.0
+          ],
+          "visual": [
+            592.0,
+            424.0,
+            576.0,
+            28.0
+          ]
+        }
+      },
+      "transcript.source.pl31-u": {
+        "wpf": {
+          "visual": [
+            580,
+            393,
+            600,
+            108
+          ],
+          "hit": [
+            580,
+            393,
+            600,
+            108
+          ]
+        },
+        "egui": {
+          "hit": [
+            580.0,
+            390.0,
+            600.0,
+            112.0
+          ],
+          "visual": [
+            380.0,
+            390.0,
+            800.0,
+            128.0
+          ]
+        }
+      },
+      "quietHeaderBackgroundVerified": true
+    }
+  },
+  "sameHostEguiControls": {
+    "76-message-markup-dark.png": {
+      "pixelDeltaBounds": null,
+      "anchorBytesEqual": true
+    },
+    "76-message-markup-light.png": {
+      "pixelDeltaBounds": null,
+      "anchorBytesEqual": true
+    },
+    "77-message-markup-open-dark.png": {
+      "pixelDeltaBounds": null,
+      "anchorBytesEqual": true
+    },
+    "77-message-markup-open-light.png": {
+      "pixelDeltaBounds": null,
+      "anchorBytesEqual": true
+    },
+    "source-hover-message-source-hover-dark.png": {
+      "pixelDeltaBounds": [
+        22,
+        122,
+        34,
+        133
+      ],
+      "anchorBytesEqual": true
+    },
+    "source-hover-message-source-hover-light.png": {
+      "pixelDeltaBounds": [
+        22,
+        122,
+        34,
+        134
+      ],
+      "anchorBytesEqual": true
+    }
+  },
+  "jobs": {
+    "wpf": "100b7e52e21347789f04026f6f4d917c",
+    "native": "d7f449ec4bc5453cabe2e5c81c546dc6"
+  }
+}

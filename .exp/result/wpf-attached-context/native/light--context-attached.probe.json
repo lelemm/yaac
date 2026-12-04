@@ -1,0 +1,519 @@
+{
+    "pid":  9896,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl31-u.context",
+                       "focusedName":  "Context",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "transcript.markup.pl31-u.context",
+                                        "absent":  [
+                                                       "transcript.context.section.pl31-u.0",
+                                                       "transcript.context.section.pl30-u.0"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "transcript.source.pl31-u"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl30-u.context",
+                       "focusedName":  "System reminder",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "transcript.markup.pl30-u.context"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl30-u.context",
+                       "focusedName":  "System reminder",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "transcript.markup.pl30-u.context",
+                                        "present":  [
+                                                        "transcript.context.section.pl30-u.0"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.source.pl31-u"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.source.pl31-u",
+                       "focusedName":  "Merge it when CI is green.",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.source.pl31-u",
+                                        "itemStatus":  {
+                                                           "id":  "transcript.source.pl31-u",
+                                                           "value":  "14:53 · Sent from workstation (egui)"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl31-u.context",
+                       "focusedName":  "Context",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.markup.pl31-u.context"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl31-u.context",
+                       "focusedName":  "Context",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  {
+                                                                                    "name":  "YAAC skill catalog",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.markup.pl31-u.context",
+                                        "present":  [
+                                                        "transcript.context.section.pl31-u.0"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl31-u.context",
+                       "focusedName":  "Context",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "transcript.markup.pl31-u.context",
+                                        "absent":  [
+                                                       "transcript.context.section.pl31-u.0"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "transcript.markup.pl31-u.context",
+                       "focusedName":  "Context",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  {
+                                                                                    "name":  "YAAC skill catalog",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.markup.pl31-u.context",
+                                        "present":  [
+                                                        "transcript.context.section.pl31-u.0"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  {
+                                                                                    "name":  "YAAC skill catalog",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  {
+                                                                                 "name":  "System reminder",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  {
+                                                                                    "name":  "YAAC skill catalog",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.context.section.pl30-u.0":  {
+                                                                                    "name":  "System reminder",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  null,
+                                        "transcript.markup.pl30-u.context":  null,
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.row.pl0-a"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.context.section.pl31-u.0",
+                                                       "transcript.source.pl31-u",
+                                                       "transcript.markup.pl31-u.context",
+                                                       "transcript.markup.pl30-u.context"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  null,
+                                        "transcript.markup.pl30-u.context":  null,
+                                        "transcript.source.pl31-u":  null,
+                                        "transcript.context.section.pl31-u.0":  null,
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x295028e",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "transcript.markup.pl31-u.context":  {
+                                                                                 "name":  "Context",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "transcript.markup.pl30-u.context":  null,
+                                        "transcript.source.pl31-u":  {
+                                                                         "name":  "Merge it when CI is green.",
+                                                                         "itemStatus":  "14:53 · Sent from workstation (egui)"
+                                                                     },
+                                        "transcript.context.section.pl31-u.0":  {
+                                                                                    "name":  "YAAC skill catalog",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.context.section.pl30-u.0":  null,
+                                        "transcript.row.pl0-a":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.markup.pl31-u.context",
+                                                        "transcript.context.section.pl31-u.0"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.row.pl0-a"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "transcript.source.pl31-u",
+                                                           "value":  "14:53 · Sent from workstation (egui)"
+                                                       }
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x295028e",
+    "title":  "YAAC · WPF demo"
+}
