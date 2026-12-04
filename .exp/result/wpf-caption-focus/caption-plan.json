@@ -1,0 +1,8 @@
+{
+  "focusId": "titlebar.add-pane",
+  "watchIds": ["titlebar.add-pane", "menu.surface.pane.add", "sidebar.rail.back", "sidebar.rail.forward"],
+  "steps": [
+    {"key": "Enter", "present": ["menu.surface.pane.add"]},
+    {"key": "Escape", "absent": ["menu.surface.pane.add"], "focused": "titlebar.add-pane"}
+  ]
+}

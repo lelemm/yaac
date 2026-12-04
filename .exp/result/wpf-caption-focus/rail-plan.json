@@ -1,0 +1,10 @@
+{
+  "focusId": "sidebar.rail.expand",
+  "watchIds": ["sidebar.rail.expand", "sidebar.rail.search", "sidebar.rail.new", "sidebar.rail.back", "sidebar.rail.forward", "sidebar.bar.collapse"],
+  "steps": [
+    {"key": "Tab", "focused": "sidebar.rail.search"},
+    {"key": "Shift+Tab", "focused": "sidebar.rail.expand"},
+    {"key": "Enter", "present": ["sidebar.bar.collapse"], "focused": "sidebar.bar.collapse"},
+    {"key": "Escape", "absent": ["sidebar.bar.collapse"], "focused": "sidebar.rail.expand"}
+  ]
+}

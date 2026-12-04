@@ -1,0 +1,223 @@
+{
+    "pid":  10356,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x38901ee",
+                       "focusedId":  "sidebar.rail.expand",
+                       "focusedName":  "Expand sidebar",
+                       "elements":  {
+                                        "sidebar.rail.expand":  {
+                                                                    "name":  "Expand sidebar",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.search":  {
+                                                                    "name":  "Search threads",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.new":  {
+                                                                 "name":  "New thread",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.collapse":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x38901ee",
+                       "focusedId":  "sidebar.rail.search",
+                       "focusedName":  "Search threads",
+                       "elements":  {
+                                        "sidebar.rail.expand":  {
+                                                                    "name":  "Expand sidebar",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.search":  {
+                                                                    "name":  "Search threads",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.new":  {
+                                                                 "name":  "New thread",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.collapse":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.rail.search"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x38901ee",
+                       "focusedId":  "sidebar.rail.expand",
+                       "focusedName":  "Expand sidebar",
+                       "elements":  {
+                                        "sidebar.rail.expand":  {
+                                                                    "name":  "Expand sidebar",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.search":  {
+                                                                    "name":  "Search threads",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.new":  {
+                                                                 "name":  "New thread",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.collapse":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.rail.expand"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x38901ee",
+                       "focusedId":  "sidebar.bar.collapse",
+                       "focusedName":  "Collapse sidebar",
+                       "elements":  {
+                                        "sidebar.rail.expand":  {
+                                                                    "name":  "Expand sidebar",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.search":  {
+                                                                    "name":  "Search threads",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.new":  {
+                                                                 "name":  "New thread",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "sidebar.bar.collapse"
+                                                    ],
+                                        "focused":  "sidebar.bar.collapse"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x38901ee",
+                       "focusedId":  "sidebar.rail.expand",
+                       "focusedName":  "Expand sidebar",
+                       "elements":  {
+                                        "sidebar.rail.expand":  {
+                                                                    "name":  "Expand sidebar",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.search":  {
+                                                                    "name":  "Search threads",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.rail.new":  {
+                                                                 "name":  "New thread",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.collapse":  null
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "sidebar.bar.collapse"
+                                                   ],
+                                        "focused":  "sidebar.rail.expand"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x38901ee",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

@@ -1,0 +1,90 @@
+{
+    "pid":  6772,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x2940224",
+                       "focusedId":  "titlebar.add-pane",
+                       "focusedName":  "Add pane",
+                       "elements":  {
+                                        "titlebar.add-pane":  {
+                                                                  "name":  "Add pane",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "menu.surface.pane.add":  null,
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x2940224",
+                       "focusedId":  "menu.surface.pane.add",
+                       "focusedName":  "",
+                       "elements":  {
+                                        "titlebar.add-pane":  {
+                                                                  "name":  "Add pane",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "menu.surface.pane.add":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.pane.add"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x2940224",
+                       "focusedId":  "titlebar.add-pane",
+                       "focusedName":  "Add pane",
+                       "elements":  {
+                                        "titlebar.add-pane":  {
+                                                                  "name":  "Add pane",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "menu.surface.pane.add":  null,
+                                        "sidebar.rail.back":  {
+                                                                  "name":  "Back",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "sidebar.rail.forward":  {
+                                                                     "name":  "Forward",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.pane.add"
+                                                   ],
+                                        "focused":  "titlebar.add-pane"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x2940224",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,1894 @@
+{
+  "dark--35": {
+    "baseline": {
+      "path": "baseline/rail/dark--35.png",
+      "sha256": "444d440a84cb0c057f28f1e7f116191cd0ac0fc963615ba4acf117675af1bf2c",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "titlebar.add-pane": {
+          "visual": [
+            1144,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            1144,
+            4,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "path": "candidate/rail/dark--35.png",
+      "sha256": "96d1829a86e2dcbe150c057f0e0aa9c0152ff0fb832405171b61d1e9fce49edc",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "titlebar.add-pane": {
+          "visual": [
+            1144,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            1144,
+            4,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/35-sidebar-strip-dark.png",
+      "sha256": "3d97bd602d52b4141b01766978dbf56d6f45bf4ade456cf8e19d8ec562ea95c1",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "hit": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.02,
+            46.5,
+            13.97,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.back": {
+          "hit": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            110.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.forward": {
+          "hit": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            142.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.add-pane": {
+          "hit": [
+            1144.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            1153.48,
+            10.5,
+            13.03,
+            19.0
+          ],
+          "visual": [
+            1144.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 84,
+    "wpf_crop_changed_pixels": {
+      "sidebar.bar.expand": 0,
+      "sidebar.bar.back": 42,
+      "sidebar.bar.forward": 42,
+      "titlebar.add-pane": 0
+    }
+  },
+  "light--35": {
+    "baseline": {
+      "path": "baseline/rail/light--35.png",
+      "sha256": "6664e96e593edc3518e06b06fc47a01df6becef4724700dd24e31620a38bcd43",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "titlebar.add-pane": {
+          "visual": [
+            1144,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            1144,
+            4,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "path": "candidate/rail/light--35.png",
+      "sha256": "9992480abf56ab0a9a3194b315edc5fe6a5a7db9b6e8d2b515e2e44167215a76",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "titlebar.add-pane": {
+          "visual": [
+            1144,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            1144,
+            4,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/35-sidebar-strip-light.png",
+      "sha256": "ec47f943ccf2ddc3daa19d41fd5df781523d8213754e27775e42caf348f3a30f",
+      "dimensions": [
+        1280,
+        800
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "hit": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.02,
+            46.5,
+            13.97,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.back": {
+          "hit": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            110.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.forward": {
+          "hit": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            142.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.add-pane": {
+          "hit": [
+            1144.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            1153.48,
+            10.5,
+            13.03,
+            19.0
+          ],
+          "visual": [
+            1144.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 100,
+    "wpf_crop_changed_pixels": {
+      "sidebar.bar.expand": 0,
+      "sidebar.bar.back": 50,
+      "sidebar.bar.forward": 50,
+      "titlebar.add-pane": 0
+    }
+  },
+  "dark--narrow-720x600-chat": {
+    "baseline": {
+      "path": "baseline/rail/dark--narrow-720x600-chat.png",
+      "sha256": "82d1e48640dc31e716c40af5c15e31f3b3b05b06535bf9c8a2454a49668286c7",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.search": {
+          "visual": [
+            8,
+            72,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            72,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.new": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "path": "candidate/rail/dark--narrow-720x600-chat.png",
+      "sha256": "5e91a3b29dfa737985ade3a727072d9bc0bbb94c03c2fecaac78f18d9e0fb603",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.search": {
+          "visual": [
+            8,
+            72,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            72,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.new": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/narrow-720x600-chat-conversation-dark.png",
+      "sha256": "2bc2d1ffb89eae49d55a6588e3c0447068d5592857d321c6fa79ce427d0c58b4",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "hit": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.02,
+            46.5,
+            13.97,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.search": {
+          "hit": [
+            8.0,
+            72.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.52,
+            78.5,
+            12.97,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            72.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.back": {
+          "hit": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            142.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.forward": {
+          "hit": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            174.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.new": {
+          "hit": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.48,
+            110.5,
+            13.03,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 84,
+    "wpf_crop_changed_pixels": {
+      "sidebar.bar.expand": 0,
+      "sidebar.bar.search": 0,
+      "sidebar.bar.back": 42,
+      "sidebar.bar.forward": 42,
+      "sidebar.bar.new": 0
+    }
+  },
+  "light--narrow-720x600-chat": {
+    "baseline": {
+      "path": "baseline/rail/light--narrow-720x600-chat.png",
+      "sha256": "652c3ea4b1ea82b0269b0fc8592fa838173c46d6de8e1559251e03fe21ad5107",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.search": {
+          "visual": [
+            8,
+            72,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            72,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.new": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "path": "candidate/rail/light--narrow-720x600-chat.png",
+      "sha256": "74998b35f80b7fb81f5593bd93455f901b4dc800ff1b3fa3c55370fc42ed91c5",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "visual": [
+            8,
+            40,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            40,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.search": {
+          "visual": [
+            8,
+            72,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            72,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.new": {
+          "visual": [
+            8,
+            104,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            104,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/narrow-720x600-chat-conversation-light.png",
+      "sha256": "cc4e660fa6c5c5bbf40e063e71e9dbbb2b2022ff84d0b6c22950030fd36c807c",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "sidebar.bar.expand": {
+          "hit": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.02,
+            46.5,
+            13.97,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            40.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.search": {
+          "hit": [
+            8.0,
+            72.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.52,
+            78.5,
+            12.97,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            72.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.back": {
+          "hit": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            142.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.forward": {
+          "hit": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            174.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.new": {
+          "hit": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            17.48,
+            110.5,
+            13.03,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            104.0,
+            32.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 100,
+    "wpf_crop_changed_pixels": {
+      "sidebar.bar.expand": 0,
+      "sidebar.bar.search": 0,
+      "sidebar.bar.back": 50,
+      "sidebar.bar.forward": 50,
+      "sidebar.bar.new": 0
+    }
+  },
+  "dark--02@compact-open": {
+    "baseline": {
+      "path": "baseline/caption/dark--02@compact-open.png",
+      "sha256": "ef394916092de85e8d1830fc0fee259b4890ce32c95b217ff0159da7ab66bb6a",
+      "dimensions": [
+        1000,
+        600
+      ],
+      "anchors": {
+        "agents.compact": {
+          "visual": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "text": [
+            621,
+            19.8,
+            6.7666666666666675,
+            14.4
+          ]
+        },
+        "agents.compact.card": null
+      }
+    },
+    "candidate": {
+      "path": "candidate/caption/dark--02@compact-open.png",
+      "sha256": "ef394916092de85e8d1830fc0fee259b4890ce32c95b217ff0159da7ab66bb6a",
+      "dimensions": [
+        1000,
+        600
+      ],
+      "anchors": {
+        "agents.compact": {
+          "visual": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "text": [
+            621,
+            19.8,
+            6.7666666666666675,
+            14.4
+          ]
+        },
+        "agents.compact.card": null
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/02@compact-open-compact-agents-open-dark.png",
+      "sha256": "058bb547d1ac13072b27935a49e2fe808ac9428a2af134d8f3e9aed64b73a93a",
+      "dimensions": [
+        1000,
+        600
+      ],
+      "anchors": {
+        "agents.compact": {
+          "hit": [
+            608.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            620.61,
+            21.0,
+            6.78,
+            14.0
+          ],
+          "visual": [
+            608.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "agents.compact.card": {
+          "visual": [
+            340.0,
+            64.0,
+            300.0,
+            520.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 0,
+    "wpf_crop_changed_pixels": {
+      "agents.compact": 0
+    }
+  },
+  "light--02@compact-open": {
+    "baseline": {
+      "path": "baseline/caption/light--02@compact-open.png",
+      "sha256": "4790fdca483d6a437ce37d8864415106c42b992d63621b354f096bb13f11a05f",
+      "dimensions": [
+        1000,
+        600
+      ],
+      "anchors": {
+        "agents.compact": {
+          "visual": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "text": [
+            621,
+            19.8,
+            6.7666666666666675,
+            14.4
+          ]
+        },
+        "agents.compact.card": null
+      }
+    },
+    "candidate": {
+      "path": "candidate/caption/light--02@compact-open.png",
+      "sha256": "4790fdca483d6a437ce37d8864415106c42b992d63621b354f096bb13f11a05f",
+      "dimensions": [
+        1000,
+        600
+      ],
+      "anchors": {
+        "agents.compact": {
+          "visual": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            608,
+            4,
+            32,
+            32
+          ],
+          "text": [
+            621,
+            19.8,
+            6.7666666666666675,
+            14.4
+          ]
+        },
+        "agents.compact.card": null
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/02@compact-open-compact-agents-open-light.png",
+      "sha256": "4ff45802fb8ce6b7ef6cf81f7d5cdcafcfb3947af80bd014c9c583a79d636011",
+      "dimensions": [
+        1000,
+        600
+      ],
+      "anchors": {
+        "agents.compact": {
+          "hit": [
+            608.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            620.61,
+            21.0,
+            6.78,
+            14.0
+          ],
+          "visual": [
+            608.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "agents.compact.card": {
+          "visual": [
+            340.0,
+            64.0,
+            300.0,
+            520.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 0,
+    "wpf_crop_changed_pixels": {
+      "agents.compact": 0
+    }
+  },
+  "dark--narrow-720-update": {
+    "baseline": {
+      "path": "baseline/caption/dark--narrow-720-update.png",
+      "sha256": "ba4add275ca63648ca2a4538b7129cec9c4c6727bc2f145cac1ef63a8330a5b6",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "titlebar.update": {
+          "visual": [
+            584,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            584,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.minimize": {
+          "visual": [
+            616,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            616,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.maximize": {
+          "visual": [
+            648,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            648,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.close": {
+          "visual": [
+            680,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            680,
+            4,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "path": "candidate/caption/dark--narrow-720-update.png",
+      "sha256": "08ddeeddfcf5af02547371db4dc24001cc6f4a78675d4e6958e224d1392dd6df",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "titlebar.update": {
+          "visual": [
+            584,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            584,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.minimize": {
+          "visual": [
+            616,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            616,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.maximize": {
+          "visual": [
+            648,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            648,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.close": {
+          "visual": [
+            680,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            680,
+            4,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/narrow-720-update-caption-update-dark.png",
+      "sha256": "3df469dd25bb789ae40a75fcbda2cefc5daa705ad8b7c166a3ca9fc96328fbe0",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "titlebar.update": {
+          "hit": [
+            584.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            592.5,
+            10.5,
+            15.0,
+            19.0
+          ],
+          "visual": [
+            584.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.minimize": {
+          "hit": [
+            616.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            626.98,
+            10.5,
+            10.03,
+            19.0
+          ],
+          "visual": [
+            616.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.maximize": {
+          "hit": [
+            648.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            658.03,
+            10.5,
+            11.94,
+            19.0
+          ],
+          "visual": [
+            648.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.close": {
+          "hit": [
+            680.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            691.52,
+            10.5,
+            8.97,
+            19.0
+          ],
+          "visual": [
+            680.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.back": {
+          "hit": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            142.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.forward": {
+          "hit": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            174.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 42,
+    "wpf_crop_changed_pixels": {
+      "titlebar.update": 0,
+      "titlebar.minimize": 0,
+      "titlebar.maximize": 0,
+      "titlebar.close": 0,
+      "sidebar.bar.back": 0,
+      "sidebar.bar.forward": 42
+    }
+  },
+  "light--narrow-720-update": {
+    "baseline": {
+      "path": "baseline/caption/light--narrow-720-update.png",
+      "sha256": "039b74114f50c621bab2f069641a3becfe6c7c3321d7bff262002f1fe8bff56a",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "titlebar.update": {
+          "visual": [
+            584,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            584,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.minimize": {
+          "visual": [
+            616,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            616,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.maximize": {
+          "visual": [
+            648,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            648,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.close": {
+          "visual": [
+            680,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            680,
+            4,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "candidate": {
+      "path": "candidate/caption/light--narrow-720-update.png",
+      "sha256": "27369e3af0b80b50f7be425b636969a421998d0dc36d3129aab63fbba3589095",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "titlebar.update": {
+          "visual": [
+            584,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            584,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.minimize": {
+          "visual": [
+            616,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            616,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.maximize": {
+          "visual": [
+            648,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            648,
+            4,
+            32,
+            32
+          ]
+        },
+        "titlebar.close": {
+          "visual": [
+            680,
+            4,
+            32,
+            32
+          ],
+          "hit": [
+            680,
+            4,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.back": {
+          "visual": [
+            8,
+            136,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            136,
+            32,
+            32
+          ]
+        },
+        "sidebar.bar.forward": {
+          "visual": [
+            8,
+            168,
+            32,
+            32
+          ],
+          "hit": [
+            8,
+            168,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "egui-pinned": {
+      "path": "egui-pinned/narrow-720-update-caption-update-light.png",
+      "sha256": "68a4e3f180b729d5aa1a13c89dd5e6c9a710fa140588293a4e188d33e85eace2",
+      "dimensions": [
+        720,
+        600
+      ],
+      "anchors": {
+        "titlebar.update": {
+          "hit": [
+            584.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            592.5,
+            10.5,
+            15.0,
+            19.0
+          ],
+          "visual": [
+            584.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.minimize": {
+          "hit": [
+            616.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            626.98,
+            10.5,
+            10.03,
+            19.0
+          ],
+          "visual": [
+            616.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.maximize": {
+          "hit": [
+            648.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            658.03,
+            10.5,
+            11.94,
+            19.0
+          ],
+          "visual": [
+            648.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "titlebar.close": {
+          "hit": [
+            680.0,
+            4.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            691.52,
+            10.5,
+            8.97,
+            19.0
+          ],
+          "visual": [
+            680.0,
+            4.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.back": {
+          "hit": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            142.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            136.0,
+            32.0,
+            32.0
+          ]
+        },
+        "sidebar.bar.forward": {
+          "hit": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ],
+          "text": [
+            16.0,
+            174.5,
+            16.0,
+            19.0
+          ],
+          "visual": [
+            8.0,
+            168.0,
+            32.0,
+            32.0
+          ]
+        }
+      }
+    },
+    "wpf_frame_changed_pixels": 50,
+    "wpf_crop_changed_pixels": {
+      "titlebar.update": 0,
+      "titlebar.minimize": 0,
+      "titlebar.maximize": 0,
+      "titlebar.close": 0,
+      "sidebar.bar.back": 0,
+      "sidebar.bar.forward": 50
+    }
+  }
+}
