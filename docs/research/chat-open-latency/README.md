@@ -57,8 +57,8 @@ build and is excluded. Commissioning attempts without a valid paired record are 
 The checked-in evidence fixture launches the actual hub with a new private SQLite cache and no
 enabled targets. It seeds 604 deterministic items, including 256 older prompt/reply turns,
 one older turn with 72 approximately 8 KiB tool outputs, and nine short prompt/reply turns at the
-tail. No provider, attachment uploads, user transcript, or real hub is involved. Both apps connect
-over TCP attach to the same temporary hub in each pair. The socket only listens on the Arch
+tail. The fixture serves generated items and cached metadata from its temporary database.
+Both apps connect over TCP attach to the same temporary hub in each pair. The socket only listens on the Arch
 libvirt bridge IP, accepts the exact guest and host IPs, and excludes the production attach port.
 
 - `wallMs` is time from dispatch of synthetic chat selection to the first renderer frame with the
@@ -97,11 +97,11 @@ both Linux clients with `cargo build --release --locked -j4 -p yaac-app --bin ya
 Use the shared build lock and target directory and preserve each built executable before the
 other build overwrites the shared output.
 
-The fixture takes `BIND_IP GUEST_PEER_IP LOCAL_PEER_IP`. Hold stdin open; stdout emits
-`{"endpoint":"IP:PORT"}` when ready. Closing stdin shuts it down. The approved serial VM job
+The fixture takes `BIND_IP GUEST_PEER_IP LOCAL_PEER_IP`. Hold stdin open and read
+`{"endpoint":"IP:PORT"}` from stdout when ready. Closing stdin shuts it down. The approved serial VM job
 starts the fixture, runs both renderers in fresh profiles, collects the single JSON metrics line
 for each, and shuts the fixture down. Preserve the exact job receipts and input hashes with
-the raw results. No physical display input or screenshots are needed.
+the raw results. The probe dispatches selection in the application and records JSON timings.
 
 ```sh
 control.py performance --package WINDOWS_PACKAGE --arch-yaac ARCH_BINARY \
