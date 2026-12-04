@@ -237,6 +237,8 @@ public partial class TranscriptView
                 OpenTimelineGroup(group);
             pendingRailGroup = null;
         }
+        if (Timeline.IsKeyboardFocused && railDashes.Length > 0 && !pendingRailReveal)
+            SetTimelineCursor(TimelineCursor());
     }
 
     private void ResumeRailFollowing()

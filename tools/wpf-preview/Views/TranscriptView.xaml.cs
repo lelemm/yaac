@@ -357,11 +357,13 @@ public partial class TranscriptView : UserControl
         }
         else if (nextScrollTarget != scrollTarget && FindRow(nextScrollTarget) is { } targetRow)
         {
+            ResumeRailFollowing();
             pageDirection = null;
             PinTimelineRow(targetRow);
         }
         else if (!focusApplied && FindRow(focusId) is { } requestedFocusRow)
         {
+            ResumeRailFollowing();
             focusApplied = true;
             pageDirection = null;
             requestedPin = null;
@@ -372,6 +374,7 @@ public partial class TranscriptView : UserControl
         }
         else if (requestedPin is { } toRestore && FindRow(toRestore.Id) is { } anchorRow)
         {
+            ResumeRailFollowing();
             requestedPin = null;
             pageDirection = null;
             seen = messages;
