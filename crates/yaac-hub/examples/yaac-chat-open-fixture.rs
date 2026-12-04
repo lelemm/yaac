@@ -14,7 +14,7 @@ use yaac_hub::tailnet::{Tailnet, ThisNode};
 use yaac_protocol::{Epoch, Item, JournalPosition, Seq, TargetId, ThreadId, ThreadSummary};
 use yaac_transport::{BoxFuture, LocalConfig};
 
-const BUILD: &str = "91087";
+const BUILD: &str = concat!(env!("CARGO_PKG_VERSION"), "+91087");
 const LOGIN: &str = "isolated-fixture";
 const TARGET: &str = "chat-open-fixture";
 const THREAD: &str = "chat-open-long";
