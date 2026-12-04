@@ -1,0 +1,19 @@
+{
+    "job":  "2f735cd157df43809ee6edf8b3da3784",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "seconds":  9.313,
+                         "exitCode":  0,
+                         "png":  true
+                     },
+                     {
+                         "theme":  "light",
+                         "seconds":  2.657,
+                         "exitCode":  0,
+                         "png":  true
+                     }
+                 ],
+    "seconds":  14.886
+}
