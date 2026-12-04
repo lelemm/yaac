@@ -71,7 +71,6 @@ public partial class ComposerView : UserControl
         var padding = DesignResources.Number(reflow ? "space.xs" : "space.m");
         EditorPlate.Padding = new Thickness(padding);
         EditorOutline.Margin = new Thickness(-padding);
-        Editor.MinHeight = DesignResources.Number(shortEditor ? "type.message.line" : "composer.editorMinHeight");
         Editor.MaxLines = shortEditor ? 1 : Math.Max(1, (int)DesignResources.Number("composer.editorMaxLines"));
     }
 
@@ -341,6 +340,7 @@ public partial class ComposerView : UserControl
         EnterShellIfTyped();
         ShellFieldEdited();
         ReportEditorEdit();
+        QueueCaretScroll();
     }
 
     private void ReportEditorEdit()
