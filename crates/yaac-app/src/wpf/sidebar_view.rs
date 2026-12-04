@@ -500,7 +500,8 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             })
         });
         let rows: Vec<_> = s.visible_rows().iter().map(|r| {
-            let rendered = row_view::sidebar_row(state, s, r);
+            let badge = yaac_core::pr::badge_of(state, &r.key);
+            let rendered = row_view::sidebar_row_with_badge(state, s, r, badge.as_ref());
             let line2 = rendered.meta.first().and_then(|meta| match &meta.kind {
                 MetaKind::Provider { kind, name } => {
                     let logo = kind.as_deref().and_then(crate::logos::for_kind);
@@ -539,7 +540,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             };
             let color = logo.and_then(|(_, color)| color)
                 .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
-            let badge = pull_requests::badge(state, &r.key);
+            let badge = badge.as_ref().and_then(pull_requests::badge_view);
             json!({
                 "id": r.key.address(), "copyId": yaac_core::thread_menu::copy_id(state, &r.key),
                 "title": rendered.title, "right": rendered.trailing, "status": display.mark.word(),

@@ -4,7 +4,10 @@ use yaac_core::state::AppState;
 use yaac_protocol::ChecksState;
 
 pub(super) fn badge(state: &AppState, key: &ThreadKey) -> Option<Value> {
-    let badge = pr::badge_of(state, key)?;
+    badge_view(&pr::badge_of(state, key)?)
+}
+
+pub(super) fn badge_view(badge: &pr::PrBadge) -> Option<Value> {
     let primary = badge.primary.as_ref()?;
     let hint = match badge.hint {
         Some(BadgeHint::Draft) => "draft",
@@ -25,7 +28,7 @@ pub(super) fn badge(state: &AppState, key: &ThreadKey) -> Option<Value> {
             "enabled": !pr.url.is_empty() })
         })
         .collect();
-    let actions: Vec<_> = pr::badge_menu(&badge)
+    let actions: Vec<_> = pr::badge_menu(badge)
         .into_iter()
         .map(|item| {
             let id = match item.action {
@@ -37,7 +40,7 @@ pub(super) fn badge(state: &AppState, key: &ThreadKey) -> Option<Value> {
         .collect();
     Some(json!({
         "number": primary.number, "hint": hint, "checks": checks, "detail": badge.tooltip(),
-        "enabled": matches!(pr::click(&badge), BadgeClick::Open(_)),
+        "enabled": matches!(pr::click(badge), BadgeClick::Open(_)),
         "more": badge.more_text(), "others": others, "actions": actions,
     }))
 }
