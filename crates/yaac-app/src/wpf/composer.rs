@@ -426,7 +426,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
                     } else {
                         &placeholder
                     });
-                    let pending = sending.then_some("The message before is still on its way.");
+                    let pending = sending.then_some(header::SUBMIT_PENDING_HINT);
                     v["hint"] = json!(if editing {
                         Some("Editing a queued message")
                     } else {

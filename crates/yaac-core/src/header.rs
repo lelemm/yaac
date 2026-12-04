@@ -430,6 +430,9 @@ pub enum ComposerView {
 /// What Queue does while a turn runs.
 pub const QUEUE_DELIVERY_HINT: &str = "Delivered when the running turn ends";
 
+/// Why submit waits for the previous message to be acknowledged.
+pub const SUBMIT_PENDING_HINT: &str = "The message before is still on its way.";
+
 /// Inline hint for a thread's normal message composer.
 pub fn message_composer_hint<'a>(
     request: Option<&'a str>,

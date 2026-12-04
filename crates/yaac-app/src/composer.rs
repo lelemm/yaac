@@ -796,7 +796,7 @@ pub(crate) fn bottom(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMap, k
             let dimmed = dimmed_hint.is_some() && !running;
             // The message before is still on its way: Send and Queue wait for its answer.
             let sending = !editing && app.client.sending(key);
-            let blocked = if sending { Some("The message before is still on its way.".to_owned()) } else { blocked };
+            let blocked = if sending { Some(yaac_core::header::SUBMIT_PENDING_HINT.to_owned()) } else { blocked };
             queue_strip(ui, app, key, send_now, actions);
             let d = DraftRef::Thread(key.clone());
             let id = composer_id(&d);
