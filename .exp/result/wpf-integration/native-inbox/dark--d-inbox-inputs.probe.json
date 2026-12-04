@@ -1,0 +1,199 @@
+{
+    "pid":  1648,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "menu.item.dialog.select.env.staging",
+                       "focusedName":  "Staging",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.staging":  {
+                                                                                    "name":  "Staging",
+                                                                                    "itemStatus":  ""
+                                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "dialog.inbox.field.env",
+                                                        "menu.surface.dialog.inbox.field.env"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "dialog.inbox.field.env",
+                                                        "dialog.inbox.field.replicas"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.dialog.inbox.field.env"
+                                                   ],
+                                        "focused":  "dialog.inbox.field.env"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "menu.item.dialog.select.env.staging",
+                       "focusedName":  "Staging",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Choose…"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  {
+                                                                                    "name":  "",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.dialog.select.env.staging":  {
+                                                                                    "name":  "Staging",
+                                                                                    "itemStatus":  ""
+                                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.dialog.inbox.field.env"
+                                                    ],
+                                        "focused":  "menu.item.dialog.select.env.staging"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "dialog.inbox.field.env"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.dialog.inbox.field.env"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "dialog.inbox.field.env",
+                                                           "value":  "Staging"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "dialog.inbox.field.replicas",
+                       "focusedName":  "Replicas",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.inbox.field.replicas"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x11301ee",
+                       "focusedId":  "dialog.inbox.field.env",
+                       "focusedName":  "Environment",
+                       "elements":  {
+                                        "dialog.inbox.field.env":  {
+                                                                       "name":  "Environment",
+                                                                       "itemStatus":  "Staging"
+                                                                   },
+                                        "dialog.inbox.field.replicas":  {
+                                                                            "name":  "Replicas",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.surface.dialog.inbox.field.env":  null,
+                                        "menu.item.dialog.select.env.staging":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "dialog.inbox.field.env"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x11301ee",
+    "title":  "YAAC · WPF demo"
+}

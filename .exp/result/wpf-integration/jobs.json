@@ -1,0 +1,329 @@
+{
+  "native-720": {
+    "job": "1cfa37525f504f11a85a518f50a14aca",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "narrow-720x600-chat",
+        "passed": true,
+        "controllerToRendererBytes": 172839,
+        "rendererToControllerBytes": 1692,
+        "seconds": 23.126
+      },
+      {
+        "theme": "light",
+        "scene": "narrow-720x600-chat",
+        "passed": true,
+        "controllerToRendererBytes": 172848,
+        "rendererToControllerBytes": 1692,
+        "seconds": 19.529
+      }
+    ],
+    "type": "probe",
+    "seconds": 45.428
+  },
+  "native-inbox": {
+    "job": "246aafdfa9574cca957cb93ec278a7c5",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "d-inbox-inputs",
+        "passed": true,
+        "controllerToRendererBytes": 84550,
+        "rendererToControllerBytes": 1495,
+        "seconds": 16.663
+      },
+      {
+        "theme": "light",
+        "scene": "d-inbox-inputs",
+        "passed": true,
+        "controllerToRendererBytes": 84552,
+        "rendererToControllerBytes": 1495,
+        "seconds": 12.17
+      }
+    ],
+    "type": "probe",
+    "seconds": 31.628
+  },
+  "wpf-batch-1": {
+    "job": "3218cebd00984eeaae18c369df2d4094",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "36@usage",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 151431,
+        "rendererToControllerBytes": 411,
+        "seconds": 6.748
+      },
+      {
+        "theme": "light",
+        "scene": "36@usage",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 146395,
+        "rendererToControllerBytes": 411,
+        "seconds": 2.731
+      },
+      {
+        "theme": "dark",
+        "scene": "d-inbox-inputs",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 79271,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.92
+      },
+      {
+        "theme": "light",
+        "scene": "d-inbox-inputs",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 79272,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.974
+      }
+    ],
+    "type": "capture",
+    "seconds": 18.198
+  },
+  "wpf-batch-2": {
+    "job": "8bb0f18d73024d26aa49e574f6845b57",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "02",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 143580,
+        "rendererToControllerBytes": 235,
+        "seconds": 6.963
+      },
+      {
+        "theme": "light",
+        "scene": "02",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 140954,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.823
+      },
+      {
+        "theme": "dark",
+        "scene": "narrow-720x600-chat",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 147363,
+        "rendererToControllerBytes": 235,
+        "seconds": 5.188
+      },
+      {
+        "theme": "light",
+        "scene": "narrow-720x600-chat",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 147364,
+        "rendererToControllerBytes": 235,
+        "seconds": 5.195
+      }
+    ],
+    "type": "capture",
+    "seconds": 22.955
+  },
+  "wpf-batch-3": {
+    "job": "87bc9fe2f0e04a5aa7134f3ecdd87d73",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "17@add",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 148315,
+        "rendererToControllerBytes": 235,
+        "seconds": 6.047
+      },
+      {
+        "theme": "light",
+        "scene": "17@add",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 144676,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.463
+      },
+      {
+        "theme": "dark",
+        "scene": "settings-skills@editor",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 138190,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.365
+      },
+      {
+        "theme": "light",
+        "scene": "settings-skills@editor",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 138192,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.351
+      }
+    ],
+    "type": "capture",
+    "seconds": 15.986
+  },
+  "wpf-batch-4": {
+    "job": "2729ede7bf9e47ddaf3e21772adc041a",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "49",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 141968,
+        "rendererToControllerBytes": 235,
+        "seconds": 6.09
+      },
+      {
+        "theme": "light",
+        "scene": "49",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 141970,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.525
+      },
+      {
+        "theme": "dark",
+        "scene": "pane-wide-diff",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 159818,
+        "rendererToControllerBytes": 235,
+        "seconds": 3.246
+      },
+      {
+        "theme": "light",
+        "scene": "pane-wide-diff",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 159819,
+        "rendererToControllerBytes": 235,
+        "seconds": 2.795
+      }
+    ],
+    "type": "capture",
+    "seconds": 17.424
+  },
+  "wpf-batch-5": {
+    "job": "8657b354c20442f4b67af16eafe466cf",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "scene": "term-panel-open",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 158551,
+        "rendererToControllerBytes": 594,
+        "seconds": 6.7
+      },
+      {
+        "theme": "light",
+        "scene": "term-panel-open",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 158506,
+        "rendererToControllerBytes": 595,
+        "seconds": 2.859
+      },
+      {
+        "theme": "dark",
+        "scene": "term-panel-fullchat",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 159393,
+        "rendererToControllerBytes": 594,
+        "seconds": 2.924
+      },
+      {
+        "theme": "light",
+        "scene": "term-panel-fullchat",
+        "passed": true,
+        "exitCode": 0,
+        "png": true,
+        "anchors": true,
+        "controllerToRendererBytes": 159351,
+        "rendererToControllerBytes": 595,
+        "seconds": 2.907
+      }
+    ],
+    "type": "capture",
+    "seconds": 18.59
+  },
+  "wpf-fleet": {
+    "job": "87998cd10d584aedb22b4ef851d73d83",
+    "session": 2,
+    "fixtures": [
+      {
+        "theme": "dark",
+        "seconds": 11.103,
+        "exitCode": 0,
+        "png": true
+      },
+      {
+        "theme": "light",
+        "seconds": 2.574,
+        "exitCode": 0,
+        "png": true
+      }
+    ],
+    "seconds": 16.504
+  }
+}

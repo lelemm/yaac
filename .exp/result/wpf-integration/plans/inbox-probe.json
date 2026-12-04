@@ -1,0 +1,57 @@
+{
+  "focusId": "dialog.inbox.field.env",
+  "watchIds": [
+    "dialog.inbox.field.env",
+    "dialog.inbox.field.replicas",
+    "menu.surface.dialog.inbox.field.env",
+    "menu.item.dialog.select.env.staging"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "present": [
+        "dialog.inbox.field.env",
+        "menu.surface.dialog.inbox.field.env"
+      ]
+    },
+    {
+      "key": "Escape",
+      "present": [
+        "dialog.inbox.field.env",
+        "dialog.inbox.field.replicas"
+      ],
+      "absent": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "focused": "dialog.inbox.field.env"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "focused": "menu.item.dialog.select.env.staging"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "dialog.inbox.field.env"
+      ],
+      "absent": [
+        "menu.surface.dialog.inbox.field.env"
+      ],
+      "itemStatus": {
+        "id": "dialog.inbox.field.env",
+        "value": "Staging"
+      }
+    },
+    {
+      "key": "Tab",
+      "focused": "dialog.inbox.field.replicas"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "dialog.inbox.field.env"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+scene	theme	dims	full-frame-changed-pixels	changed-anchors	changed-regions	missing-or-new-anchors
+02	dark	(1280, 800)	0	0	0	-
+02	light	(1280, 800)	0	0	0	-
+17@add	dark	(1280, 800)	0	0	0	-
+17@add	light	(1280, 800)	0	0	0	-
+36@usage	dark	(1280, 800)	0	0	0	-
+36@usage	light	(1280, 800)	0	0	0	-
+49	dark	(1280, 800)	0	0	0	-
+49	light	(1280, 800)	0	0	0	-
+d-inbox-inputs	dark	(1280, 800)	0	0	0	-
+d-inbox-inputs	light	(1280, 800)	0	0	0	-
+term-panel-fullchat	dark	(960, 587)	0	0	0	-
+term-panel-open	dark	(960, 587)	0	0	0	-
+pane-wide-diff	dark	(960, 587)	0	0	0	-
+term-panel-fullchat	light	(960, 587)	0	0	0	-
+term-panel-open	light	(960, 587)	0	0	0	-
+pane-wide-diff	light	(960, 587)	0	0	0	-
+narrow-720x600-chat	dark	(720, 600)	0	0	0	-
+narrow-720x600-chat	light	(720, 600)	0	0	0	-
+settings-skills@editor	dark	(1280, 800)	0	0	0	-
+settings-skills@editor	light	(1280, 800)	0	0	0	-

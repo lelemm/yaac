@@ -1,0 +1,10 @@
+36@usage
+d-inbox-inputs
+02
+narrow-720x600-chat
+17@add
+settings-skills@editor
+49
+pane-wide-diff
+term-panel-open
+term-panel-fullchat

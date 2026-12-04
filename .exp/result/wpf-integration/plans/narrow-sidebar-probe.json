@@ -1,0 +1,60 @@
+{
+  "focusId": "sidebar.footer.status",
+  "watchIds": [
+    "sidebar.footer.status",
+    "sidebar.footer.settings",
+    "menu.surface.sidebar.usage",
+    "menu.item.shell.story",
+    "menu.surface.sidebar.demo"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "sidebar.footer.settings"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.usage",
+        "menu.item.shell.story"
+      ],
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Escape",
+      "absent": [
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Space",
+      "present": [
+        "menu.surface.sidebar.usage",
+        "menu.item.shell.story"
+      ],
+      "focused": "menu.item.shell.story"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.demo"
+      ],
+      "absent": [
+        "menu.surface.sidebar.usage"
+      ]
+    },
+    {
+      "key": "Escape",
+      "absent": [
+        "menu.surface.sidebar.demo",
+        "menu.surface.sidebar.usage"
+      ],
+      "focused": "sidebar.footer.status"
+    }
+  ]
+}
