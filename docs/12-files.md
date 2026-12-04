@@ -202,7 +202,7 @@ recycling `TreeView` with lazy folder children from the Rust controller. File an
 read-only AvalonEdit (MIT). A document transformer applies YAAC's light and dark palette to the
 Rust syntax spans and changed-word ranges. Diff gutters show the original line numbers and
 change signs. Both editors in side-by-side mode have aligned rows and share a vertical scroll
-position. The horizontal thumb compares the whole column viewport with the measured extent
+position. Each split diff horizontal thumb compares the whole column viewport with the measured extent
 of the rendered lines, including the line-number and sign gutter. AvalonEdit pans the text
 independently of the fixed gutter and reserves room for the caret. Clicking a folded row
 expands it, and its gutter control collapses it again.
