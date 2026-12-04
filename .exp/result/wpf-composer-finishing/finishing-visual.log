@@ -1,0 +1,33 @@
+Job f96486d899834dd6be675843cc3d4cfb
+{
+  "job": "f96486d899834dd6be675843cc3d4cfb",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-finishing",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106377,
+      "rendererToControllerBytes": 345,
+      "seconds": 11.41
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-finishing",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106378,
+      "rendererToControllerBytes": 345,
+      "seconds": 2.745
+    }
+  ],
+  "type": "capture",
+  "seconds": 17.025
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-composer-footer/target/proof/finishing-wpf
+Host elapsed: 24.527 s

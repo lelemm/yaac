@@ -1,0 +1,27 @@
+Job f78350997ec24728a2475810023c6613
+{
+  "job": "f78350997ec24728a2475810023c6613",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "feedback-1280-composer-footer-finishing",
+      "passed": true,
+      "controllerToRendererBytes": 107931,
+      "rendererToControllerBytes": 1636,
+      "seconds": 20.527
+    },
+    {
+      "theme": "light",
+      "scene": "feedback-1280-composer-footer-finishing",
+      "passed": true,
+      "controllerToRendererBytes": 107932,
+      "rendererToControllerBytes": 1636,
+      "seconds": 9.518
+    }
+  ],
+  "type": "probe",
+  "seconds": 32.815
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-composer-footer/target/proof/finishing-native
+Host elapsed: 40.664 s

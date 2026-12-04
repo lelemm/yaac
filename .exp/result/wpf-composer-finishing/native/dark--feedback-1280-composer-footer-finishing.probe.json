@@ -1,0 +1,141 @@
+{
+    "pid":  7616,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x39d01ba",
+                       "focusedId":  "composer.action.send",
+                       "focusedName":  "Send",
+                       "elements":  {
+                                        "VoiceButton":  {
+                                                            "name":  "Finishing…",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x39d01ba",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "VoiceButton":  {
+                                                            "name":  "Finishing…",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.attach.pick",
+                                        "present":  [
+                                                        "VoiceButton"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x39d01ba",
+                       "focusedId":  "composer.action.send",
+                       "focusedName":  "Send",
+                       "elements":  {
+                                        "VoiceButton":  {
+                                                            "name":  "Finishing…",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "composer.action.send",
+                                        "present":  [
+                                                        "VoiceButton"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x39d01ba",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "VoiceButton":  {
+                                                            "name":  "Finishing…",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.attach.pick",
+                                        "present":  [
+                                                        "VoiceButton"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x39d01ba",
+                       "focusedId":  "composer.action.send",
+                       "focusedName":  "Send",
+                       "elements":  {
+                                        "VoiceButton":  {
+                                                            "name":  "Finishing…",
+                                                            "itemStatus":  ""
+                                                        },
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "composer.action.send",
+                                        "present":  [
+                                                        "VoiceButton"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x39d01ba",
+    "title":  "YAAC · WPF demo"
+}

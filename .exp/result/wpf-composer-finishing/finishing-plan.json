@@ -1,0 +1,38 @@
+{
+  "focusId": "composer.action.send",
+  "watchIds": [
+    "VoiceButton",
+    "composer.action.send",
+    "composer.attach.pick"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "composer.attach.pick",
+      "present": [
+        "VoiceButton"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "composer.action.send",
+      "present": [
+        "VoiceButton"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "composer.attach.pick",
+      "present": [
+        "VoiceButton"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "composer.action.send",
+      "present": [
+        "VoiceButton"
+      ]
+    }
+  ]
+}

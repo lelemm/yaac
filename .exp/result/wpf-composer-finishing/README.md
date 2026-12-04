@@ -1,0 +1,7 @@
+# Passive dictation finishing
+
+Source `8f209dcc41d99115863d5622b3fbc44536fdcb9d` adds a named inert finishing scene and shares the stopping tooltip, indicator size, and rotation timing. WPF uses its existing `RunningSpinner`, whose ticker stops when the presenter is hidden or its window is inactive. [Runtime hashes](runtime.tsv) · [Windows build](finishing-build.log) · [egui build](finishing-egui-build.log).
+
+The Guarded Windows capture `f96486d899834dd6be675843cc3d4cfb` and the same-source egui captures show a muted arc on the unfilled composer plate in both themes. The 24×24 DIP WPF indicator is disabled and has no action hit rectangle. WPF reports `ShowOnDisabled=true` with the shared `Finishing the dictation…` tooltip. Eligibility was verified through native metadata without a pointer input. [Dark comparison](dark--finishing.png) · [Light comparison](light--finishing.png) · [WPF anchor details](wpf/) · [Paint and tooltip checks](measured.tsv).
+
+Native keyboard probe `f78350997ec24728a2475810023c6613` found the passive indicator and skipped it on forward and reverse Tab between Send and attachment in both themes. The foreground production ticker advanced 32.8 degrees in dark and 32.4 degrees in light during the 250 ms observation. Synthetic scene commands were inert. The fixture started no recording, file picker, or sends. [Native receipt and traces](native/) · [Probe plan](finishing-plan.json).
