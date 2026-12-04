@@ -1,0 +1,1067 @@
+{
+  "anchors": {
+    "composer": {
+      "visual": [
+        80.0,
+        388.0,
+        320.0,
+        130.0
+      ]
+    },
+    "composer.action.send": {
+      "visual": [
+        311.0,
+        474.0,
+        77.0,
+        32.0
+      ]
+    },
+    "composer.actions": {
+      "visual": [
+        239.0,
+        474.0,
+        149.0,
+        32.0
+      ]
+    },
+    "composer.attach.pick": {
+      "hit": [
+        239.0,
+        474.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        239.0,
+        474.0,
+        32.0,
+        32.0
+      ]
+    },
+    "composer.controls": {
+      "visual": [
+        80.0,
+        522.0,
+        310.03,
+        68.0
+      ]
+    },
+    "composer.controls.agents": {
+      "hit": [
+        80.0,
+        558.0,
+        82.88,
+        32.0
+      ],
+      "text": [
+        88.0,
+        565.5,
+        66.53,
+        17.0
+      ],
+      "visual": [
+        80.0,
+        558.0,
+        82.88,
+        32.0
+      ]
+    },
+    "composer.controls.effort": {
+      "hit": [
+        218.75,
+        522.0,
+        84.84,
+        32.0
+      ],
+      "text": [
+        226.75,
+        529.5,
+        68.44,
+        17.0
+      ],
+      "visual": [
+        218.75,
+        522.0,
+        84.84,
+        32.0
+      ]
+    },
+    "composer.controls.fork": {
+      "hit": [
+        178.88,
+        558.0,
+        52.0,
+        32.0
+      ],
+      "visual": [
+        178.88,
+        558.0,
+        52.0,
+        32.0
+      ]
+    },
+    "composer.controls.mode": {
+      "hit": [
+        311.59,
+        522.0,
+        78.44,
+        32.0
+      ],
+      "text": [
+        319.59,
+        529.5,
+        62.0,
+        17.0
+      ],
+      "visual": [
+        311.59,
+        522.0,
+        78.44,
+        32.0
+      ]
+    },
+    "composer.controls.model": {
+      "hit": [
+        84.0,
+        522.0,
+        126.75,
+        32.0
+      ],
+      "text": [
+        92.0,
+        529.5,
+        110.75,
+        17.0
+      ],
+      "visual": [
+        84.0,
+        522.0,
+        126.75,
+        32.0
+      ]
+    },
+    "composer.editor": {
+      "hit": [
+        92.0,
+        400.0,
+        296.0,
+        66.0
+      ],
+      "visual": [
+        92.0,
+        400.0,
+        296.0,
+        66.0
+      ]
+    },
+    "pane.add": {
+      "hit": [
+        628.0,
+        60.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        637.48,
+        66.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        628.0,
+        60.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.browser.address": {
+      "hit": [
+        532.0,
+        100.0,
+        348.0,
+        32.0
+      ],
+      "text": [
+        568.0,
+        110.5,
+        138.13,
+        17.0
+      ],
+      "visual": [
+        532.0,
+        100.0,
+        348.0,
+        32.0
+      ]
+    },
+    "pane.browser.back": {
+      "hit": [
+        424.0,
+        100.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        432.0,
+        106.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        424.0,
+        100.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.browser.external": {
+      "hit": [
+        884.0,
+        100.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        893.02,
+        106.5,
+        13.97,
+        19.0
+      ],
+      "visual": [
+        884.0,
+        100.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.browser.forward": {
+      "hit": [
+        460.0,
+        100.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        468.0,
+        106.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        460.0,
+        100.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.browser.inspect": {
+      "hit": [
+        920.0,
+        100.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        929.48,
+        106.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        920.0,
+        100.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.browser.reload": {
+      "hit": [
+        496.0,
+        100.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        506.03,
+        106.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        496.0,
+        100.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.fullscreen": {
+      "hit": [
+        920.0,
+        60.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        929.97,
+        66.5,
+        12.06,
+        19.0
+      ],
+      "visual": [
+        920.0,
+        60.0,
+        32.0,
+        32.0
+      ]
+    },
+    "pane.strip": {
+      "visual": [
+        416.0,
+        56.0,
+        544.0,
+        40.0
+      ]
+    },
+    "pane.tab.1": {
+      "hit": [
+        424.0,
+        60.0,
+        168.0,
+        32.0
+      ],
+      "text": [
+        460.0,
+        67.5,
+        117.0,
+        17.0
+      ],
+      "visual": [
+        424.0,
+        60.0,
+        200.0,
+        32.0
+      ]
+    },
+    "pane.tab.1.close": {
+      "hit": [
+        592.0,
+        60.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        603.52,
+        66.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        592.0,
+        60.0,
+        32.0,
+        32.0
+      ]
+    },
+    "shell.divider.pane": {
+      "visual": [
+        416.0,
+        0.0,
+        1.0,
+        600.0
+      ]
+    },
+    "shell.divider.sidebar": {
+      "visual": [
+        48.0,
+        0.0,
+        1.0,
+        600.0
+      ]
+    },
+    "shell.sidebar": {
+      "visual": [
+        0.0,
+        0.0,
+        48.0,
+        600.0
+      ]
+    },
+    "sidebar.bar.back": {
+      "hit": [
+        8.0,
+        136.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        16.0,
+        142.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        136.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.expand": {
+      "hit": [
+        8.0,
+        40.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.02,
+        46.5,
+        13.97,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        40.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.forward": {
+      "hit": [
+        8.0,
+        168.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        16.0,
+        174.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        168.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.needs": {
+      "hit": [
+        4.0,
+        448.0,
+        40.0,
+        32.0
+      ],
+      "text": [
+        18.84,
+        454.5,
+        19.94,
+        19.0
+      ],
+      "visual": [
+        4.0,
+        448.0,
+        40.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.new": {
+      "hit": [
+        8.0,
+        104.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.48,
+        110.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        104.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.search": {
+      "hit": [
+        8.0,
+        72.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.52,
+        78.5,
+        12.97,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        72.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.wordmark": {
+      "text": [
+        18.88,
+        10.5,
+        10.25,
+        19.0
+      ],
+      "visual": [
+        18.88,
+        10.5,
+        10.25,
+        19.0
+      ]
+    },
+    "sidebar.footer.settings": {
+      "hit": [
+        8.0,
+        560.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.3,
+        566.5,
+        13.41,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        560.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.footer.status": {
+      "hit": [
+        4.0,
+        480.0,
+        40.0,
+        80.0
+      ],
+      "visual": [
+        4.0,
+        480.0,
+        40.0,
+        80.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p2|m:devbox": {
+      "hit": [
+        8.0,
+        272.0,
+        32.0,
+        33.0
+      ],
+      "visual": [
+        8.0,
+        272.0,
+        32.0,
+        33.0
+      ]
+    },
+    "sidebar.group.g|t:devbox:~/scratch/spike-7|m:devbox": {
+      "hit": [
+        8.0,
+        345.0,
+        32.0,
+        103.0
+      ],
+      "visual": [
+        8.0,
+        345.0,
+        32.0,
+        103.0
+      ]
+    },
+    "sidebar.group.pinned": {
+      "hit": [
+        8.0,
+        200.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        200.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.row.devbox/t-ci": {
+      "hit": [
+        8.0,
+        305.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        305.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.row.local/t-orch": {
+      "hit": [
+        8.0,
+        232.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        232.0,
+        32.0,
+        32.0
+      ]
+    },
+    "thread.subtitle": {
+      "text": [
+        80.0,
+        40.0,
+        140.38,
+        16.0
+      ],
+      "visual": [
+        80.0,
+        40.0,
+        140.38,
+        16.0
+      ]
+    },
+    "thread.title": {
+      "text": [
+        80.0,
+        8.0,
+        175.97,
+        24.0
+      ],
+      "visual": [
+        80.0,
+        8.0,
+        175.97,
+        24.0
+      ]
+    },
+    "thread.transcript": {
+      "hit": [
+        404.0,
+        72.0,
+        12.0,
+        308.0
+      ],
+      "visual": [
+        48.0,
+        72.0,
+        368.0,
+        308.0
+      ]
+    },
+    "timeline": {
+      "visual": [
+        48.0,
+        100.0,
+        32.0,
+        252.0
+      ]
+    },
+    "timeline.cell.parser-1": {
+      "hit": [
+        48.0,
+        114.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        114.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.cell.pl13-u": {
+      "hit": [
+        48.0,
+        210.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        210.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.cell.pl18-u": {
+      "hit": [
+        48.0,
+        242.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        242.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.cell.pl22-u": {
+      "hit": [
+        48.0,
+        274.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        274.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.cell.pl26-u": {
+      "hit": [
+        48.0,
+        306.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        306.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.cell.pl5-u": {
+      "hit": [
+        48.0,
+        146.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        146.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.cell.pl9-u": {
+      "hit": [
+        48.0,
+        178.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        48.0,
+        178.0,
+        32.0,
+        32.0
+      ]
+    },
+    "timeline.tooltip": {
+      "text": [
+        100.0,
+        156.05,
+        179.53,
+        33.5
+      ],
+      "visual": [
+        88.0,
+        142.55,
+        280.0,
+        60.0
+      ]
+    },
+    "titlebar.add-pane": {
+      "hit": [
+        824.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        833.48,
+        10.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        824.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        920.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        931.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        920.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        888.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        898.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        888.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        856.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        866.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        856.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "transcript.row.pl17-a": {
+      "visual": [
+        80.0,
+        194.0,
+        320.0,
+        44.0
+      ]
+    },
+    "transcript.row.pl17-u": {
+      "visual": [
+        80.0,
+        88.0,
+        320.0,
+        38.0
+      ]
+    },
+    "transcript.row.pl18-u": {
+      "visual": [
+        80.0,
+        262.0,
+        320.0,
+        60.0
+      ]
+    },
+    "transcript.row.~worked:p-long-17": {
+      "hit": [
+        80.0,
+        150.0,
+        324.0,
+        28.0
+      ],
+      "text": [
+        80.0,
+        155.5,
+        168.16,
+        17.0
+      ],
+      "visual": [
+        80.0,
+        150.0,
+        324.0,
+        28.0
+      ]
+    },
+    "transcript.row.~worked:p-long-18": {
+      "hit": [
+        80.0,
+        346.0,
+        324.0,
+        28.0
+      ],
+      "text": [
+        80.0,
+        351.5,
+        174.25,
+        17.0
+      ],
+      "visual": [
+        80.0,
+        346.0,
+        324.0,
+        28.0
+      ]
+    }
+  },
+  "overlaySurfaces": {
+    "timeline": {
+      "hit": [
+        48.0,
+        100.0,
+        32.0,
+        252.0
+      ],
+      "owner": "chat",
+      "policy": "clear",
+      "visual": [
+        48.0,
+        100.0,
+        32.0,
+        252.0
+      ]
+    },
+    "timeline.tooltip": {
+      "hit": null,
+      "owner": "timeline",
+      "policy": "paint-only",
+      "visual": [
+        88.0,
+        142.55,
+        280.0,
+        60.0
+      ]
+    }
+  },
+  "regionOwners": {
+    "composer": "composer",
+    "composer.action.send": "composer",
+    "composer.actions": "composer",
+    "composer.attach.pick": "composer",
+    "composer.controls": "composer",
+    "composer.controls.agents": "composer",
+    "composer.controls.effort": "composer",
+    "composer.controls.fork": "composer",
+    "composer.controls.mode": "composer",
+    "composer.controls.model": "composer",
+    "composer.editor": "composer",
+    "pane.add": "pane",
+    "pane.browser.address": "pane",
+    "pane.browser.back": "pane",
+    "pane.browser.external": "pane",
+    "pane.browser.forward": "pane",
+    "pane.browser.inspect": "pane",
+    "pane.browser.reload": "pane",
+    "pane.fullscreen": "pane",
+    "pane.strip": "pane",
+    "pane.tab.1": "pane",
+    "pane.tab.1.close": "pane",
+    "shell.sidebar": "sidebar",
+    "sidebar.bar.back": "sidebar",
+    "sidebar.bar.expand": "sidebar",
+    "sidebar.bar.forward": "sidebar",
+    "sidebar.bar.needs": "sidebar",
+    "sidebar.bar.new": "sidebar",
+    "sidebar.bar.search": "sidebar",
+    "sidebar.bar.wordmark": "sidebar",
+    "sidebar.footer.settings": "sidebar",
+    "sidebar.footer.status": "sidebar",
+    "sidebar.group.g|p:devbox/p2|m:devbox": "sidebar",
+    "sidebar.group.g|t:devbox:~/scratch/spike-7|m:devbox": "sidebar",
+    "sidebar.group.pinned": "sidebar",
+    "sidebar.row.devbox/t-ci": "sidebar",
+    "sidebar.row.local/t-orch": "sidebar",
+    "thread.subtitle": "chat",
+    "thread.title": "titlebar",
+    "thread.transcript": "chat",
+    "timeline": "chat",
+    "timeline.cell.parser-1": "chat",
+    "timeline.cell.pl13-u": "chat",
+    "timeline.cell.pl18-u": "chat",
+    "timeline.cell.pl22-u": "chat",
+    "timeline.cell.pl26-u": "chat",
+    "timeline.cell.pl5-u": "chat",
+    "timeline.cell.pl9-u": "chat",
+    "titlebar.add-pane": "titlebar",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar",
+    "transcript.row.pl17-a": "chat",
+    "transcript.row.pl17-u": "chat",
+    "transcript.row.pl18-u": "chat",
+    "transcript.row.~worked:p-long-17": "chat",
+    "transcript.row.~worked:p-long-18": "chat"
+  },
+  "regions": {
+    "chat": [
+      48.0,
+      40.0,
+      368.0,
+      560.0
+    ],
+    "chat-surface": [
+      48.0,
+      40.0,
+      368.0,
+      560.0
+    ],
+    "composer": [
+      80.0,
+      388.0,
+      320.0,
+      202.0
+    ],
+    "pane": [
+      416.0,
+      56.0,
+      544.0,
+      544.0
+    ],
+    "sidebar": [
+      0.0,
+      0.0,
+      48.0,
+      600.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      960.0,
+      40.0
+    ]
+  },
+  "scene": "100@e-pane",
+  "theme": "light",
+  "unregisteredForeground": [],
+  "viewport": [
+    960.0,
+    600.0
+  ]
+}

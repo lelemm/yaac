@@ -1,0 +1,4 @@
+artifact	source commit	sha256	local path
+egui	210f355bb3342cb57857b21726229d8212385724	6a8ecc041736e00f30b79297d75ce70e38f76a6281069ce28d6ac5214fbd9df6	/home/leandro-menezes/yaac-exp/.wt/egui-reference-210f355b/target/snapshot/yaac-egui
+egui	2d96f0b17a28d623e1b28f9a0eadcdbf746cc4ce	6fedb426814c8a2f39312889881fec6042881cca6d59b6ccfad294fbb5452ff6	/home/leandro-menezes/yaac-exp/.wt/wpf-round3-base/target/round3/snapshot/yaac-egui
+egui	f4b3e49ff4ba2188331783234de23f47f44758c0	fbc36d38354d8fdf19af6743f528cf58a146e03dec308f2dd6530a7a339a6f4b	/home/leandro-menezes/yaac-exp/.wt/wpf-ref-12-timeline-viewport/target/snapshot/yaac-egui

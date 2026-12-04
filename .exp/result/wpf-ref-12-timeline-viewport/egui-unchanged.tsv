@@ -1,0 +1,27 @@
+scene	theme	PNG bytes	decoded RGB	anchor sidecar JSON
+100	dark	True	True	True
+100	light	True	True	True
+100@group	dark	True	True	True
+100@group	light	True	True	True
+100@e-pane	dark	True	True	True
+100@e-pane	light	True	True	True
+100@group@e-pane	dark	True	True	True
+100@group@e-pane	light	True	True	True
+100@e-min	dark	True	True	True
+100@e-min	light	True	True	True
+narrow-720x600-chat	dark	True	True	True
+narrow-720x600-chat	light	True	True	True
+narrow-960x600-browser	dark	True	True	True
+narrow-960x600-browser	light	True	True	True
+pane-wide-browser	dark	True	True	True
+pane-wide-browser	light	True	True	True
+pane-wide-full-chat	dark	True	True	True
+pane-wide-full-chat	light	True	True	True
+pane-wide-full-browser	dark	True	True	True
+pane-wide-full-browser	light	True	True	True
+feedback-960-compaction	dark	True	True	True
+feedback-960-compaction	light	True	True	True
+feedback-1280-compaction	dark	True	True	True
+feedback-1280-compaction	light	True	True	True
+03@from	dark	True	True	True
+03@from	light	True	True	True

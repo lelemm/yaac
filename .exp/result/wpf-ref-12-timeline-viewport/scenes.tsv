@@ -1,0 +1,13 @@
+timeline	100	Timeline
+timeline	100@group	Timeline
+timeline	100@e-pane	Timeline
+timeline	100@group@e-pane	Timeline
+timeline	100@e-min	Timeline
+timeline	narrow-720x600-chat	Timeline
+timeline	narrow-960x600-browser	Timeline
+timeline	pane-wide-browser	Timeline
+timeline	pane-wide-full-chat	Timeline
+timeline	pane-wide-full-browser	Timeline
+timeline	feedback-960-compaction	Timeline
+timeline	feedback-1280-compaction	Timeline
+timeline	03@from	Sender control
