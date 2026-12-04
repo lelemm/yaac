@@ -202,6 +202,9 @@ public partial class MainWindow
             var hit = TranscriptPane.CaptureScrollbar is { } bar && IsIncludedInCapture(bar, root)
                 ? Rect.Intersect(BoundsIn(bar, root), new Rect(size)) : (Rect?)null;
             Record("thread.transcript", Rect.Intersect(view, new Rect(size)), hit.HasValue, hitBounds: hit);
+            if (hit is { } track && TranscriptPane.CaptureScrollbar is ScrollBar transcriptBar &&
+                CaptureDescendant<Border>(transcriptBar, "Grip") is { } grip)
+                Record("transcript.scrollbar", BoundsIn(grip, root), true, hitBounds: track);
             Region("transcript.viewport", transcriptViewport);
         }
         else Surface("thread.transcript", TranscriptPane);
@@ -271,6 +274,12 @@ public partial class MainWindow
                 Surface(id, element, !id.EndsWith(".raw", StringComparison.Ordinal));
         }
         Surface("composer", ComposerPane.EditorPlate);
+        var commandScroller = ComposerPane.CommandScroller;
+        if (IsIncludedInCapture(commandScroller, root) &&
+            commandScroller.Template.FindName("PART_VerticalScrollBar", commandScroller) is ScrollBar
+                { Visibility: Visibility.Visible } commandBar &&
+            CaptureDescendant<Border>(commandBar, "Grip") is { } commandGrip)
+            Record("composer.commands.scrollbar", BoundsIn(commandGrip, root), true, hitBounds: BoundsIn(commandBar, root));
         var composerEditor = ComposerPane.Editor;
         Surface("composer.editor", composerEditor, composerEditor.IsHitTestVisible && composerEditor.IsEnabled);
         if (CaptureDescendant<ScrollContentPresenter>(composerEditor, "PART_ScrollContentPresenter") is { } composerViewport &&

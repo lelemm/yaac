@@ -41,6 +41,8 @@ public partial class TranscriptView : UserControl
     private ScrollViewer? scroll;
     private double leadingGutter = 28;
     private double trailingGutter = 28;
+    private double readingLeft;
+    private double readingWidth = double.NaN;
     private ScrollContentPresenter? viewport;
     private TranscriptPanel? panel;
     private ScrollPin? pendingPin;
@@ -89,6 +91,7 @@ public partial class TranscriptView : UserControl
         Unloaded += (_, _) => reportTimer.Stop();
         SizeChanged += (_, _) =>
         {
+            ApplyChatPadding();
             UpdateLatest();
             MeasureTimelineViewport();
         };
@@ -147,6 +150,8 @@ public partial class TranscriptView : UserControl
     {
         leadingGutter = leading;
         trailingGutter = trailing;
+        readingLeft = left;
+        readingWidth = width;
         ReadingColumn.Width = width + leading + trailing;
         ReadingColumn.Margin = new Thickness(left - leading, 0, 0, 0);
         ReadingGutter.Width = new GridLength(leading);
@@ -155,14 +160,12 @@ public partial class TranscriptView : UserControl
 
     private void ApplyChatPadding()
     {
-        var rightPadding = trailingGutter;
-        if (scroll?.Template.FindName("PART_VerticalScrollBar", scroll) is ScrollBar scrollbar)
-        {
-            scrollbar.MaxWidth = trailingGutter;
-            if (scroll.ComputedVerticalScrollBarVisibility == Visibility.Visible)
-                rightPadding -= Math.Min(scrollbar.Width, trailingGutter);
-        }
-        Rows.Padding = new Thickness(0, 0, rightPadding, 16);
+        // The full-width viewport owns the fixed scrollbar gutter. The items
+        // presenter is inset to the same reading column as the composer.
+        if (double.IsNaN(readingWidth)) return;
+        var gutter = DesignResources.Number("scroll.gutter");
+        var rightPadding = Math.Max(0, ActualWidth - gutter - readingLeft - readingWidth);
+        Rows.Padding = new Thickness(readingLeft, 0, rightPadding, 16);
     }
 
     public void Render(JsonElement view)
@@ -679,7 +682,6 @@ public partial class TranscriptView : UserControl
     {
         if (scroll is null || e.OriginalSource != scroll || selectingThread)
             return;
-        ApplyChatPadding();
         selection.QueueRefresh();
         if (pendingPin is null)
         {

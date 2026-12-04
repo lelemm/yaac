@@ -67,36 +67,36 @@
     </Style>
   </UserControl.Resources>
   <Grid>
+    <ListBox x:Name="Rows" Tag="reserved-gutter" IsTabStop="False" FocusVisualStyle="{x:Null}"
+             Style="{StaticResource YaacVerticalList}"
+             Background="Transparent" BorderThickness="0" Padding="0,0,28,16"
+             Margin="{DynamicResource Design.space.l.top}"
+             ItemContainerStyle="{StaticResource TranscriptContainer}"
+             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+             ScrollViewer.VerticalScrollBarVisibility="Auto"
+             ScrollViewer.CanContentScroll="True"
+             ScrollViewer.ScrollChanged="RowsScrolled"
+             VirtualizingPanel.IsVirtualizing="True"
+             VirtualizingPanel.ScrollUnit="Pixel"
+             VirtualizingPanel.VirtualizationMode="Recycling"
+             PreviewMouseWheel="ScrollInput" PreviewMouseDown="ScrollInput" PreviewKeyDown="ScrollKey"
+             AutomationProperties.Name="Transcript">
+      <ListBox.ItemsPanel>
+        <ItemsPanelTemplate>
+          <local:TranscriptPanel ClipToBounds="True" />
+        </ItemsPanelTemplate>
+      </ListBox.ItemsPanel>
+      <ListBox.ItemTemplate>
+        <DataTemplate>
+          <local:TranscriptRowView />
+        </DataTemplate>
+      </ListBox.ItemTemplate>
+    </ListBox>
     <Grid x:Name="ReadingColumn" HorizontalAlignment="Left">
       <Grid.ColumnDefinitions>
         <ColumnDefinition x:Name="ReadingGutter" Width="28" />
         <ColumnDefinition Width="*" />
       </Grid.ColumnDefinitions>
-      <ListBox x:Name="Rows" Grid.Column="1" IsTabStop="False" FocusVisualStyle="{x:Null}"
-               Style="{StaticResource YaacVerticalList}"
-               Background="Transparent" BorderThickness="0" Padding="0,0,28,16"
-               Margin="{DynamicResource Design.space.l.top}"
-               ItemContainerStyle="{StaticResource TranscriptContainer}"
-               ScrollViewer.HorizontalScrollBarVisibility="Disabled"
-               ScrollViewer.VerticalScrollBarVisibility="Auto"
-               ScrollViewer.CanContentScroll="True"
-               ScrollViewer.ScrollChanged="RowsScrolled"
-               VirtualizingPanel.IsVirtualizing="True"
-               VirtualizingPanel.ScrollUnit="Pixel"
-               VirtualizingPanel.VirtualizationMode="Recycling"
-               PreviewMouseWheel="ScrollInput" PreviewMouseDown="ScrollInput" PreviewKeyDown="ScrollKey"
-               AutomationProperties.Name="Transcript">
-        <ListBox.ItemsPanel>
-          <ItemsPanelTemplate>
-            <local:TranscriptPanel ClipToBounds="True" />
-          </ItemsPanelTemplate>
-        </ListBox.ItemsPanel>
-        <ListBox.ItemTemplate>
-          <DataTemplate>
-            <local:TranscriptRowView />
-          </DataTemplate>
-        </ListBox.ItemTemplate>
-      </ListBox>
       <Border x:Name="MessageSourceTabStop" Grid.Column="1" Width="0" Height="0"
               Focusable="True" IsHitTestVisible="False" Visibility="Collapsed"
               GotKeyboardFocus="MessageSourceTabEntered" />
