@@ -311,13 +311,11 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             }
             drop(next);
             // An offscreen fixture still shows its conversation in the captured frame.
-            app.client.set_showing(
-                ((window_shown || scene.is_some()) && !app.ui.settings)
-                    .then(|| selected_thread(&app).filter(|key| app.browsers.chat_visible(key)).cloned())
-                    .flatten()
-                    .into_iter()
-                    .collect(),
-            );
+            let history_viewport = ((window_shown || scene.is_some()) && !app.ui.settings)
+                .then(|| selected_thread(&app).filter(|key| app.browsers.chat_visible(key)).cloned())
+                .flatten();
+            app.client.set_history_viewport(history_viewport.clone());
+            app.client.set_showing(history_viewport.into_iter().collect());
             let mut output = ctx.run_ui(
                 egui::RawInput {
                     system_theme,

@@ -57,6 +57,7 @@ pub(crate) struct OpeningHistory {
     pub(crate) queued: bool,
     pub(crate) resume_at: std::time::Instant,
     pub(crate) viewport_ready: bool,
+    pub(crate) retry_needed: bool,
     events: Vec<ThreadEventParams>,
     pub(crate) covered: HashMap<ItemId, Seq>,
 }
@@ -68,6 +69,7 @@ impl OpeningHistory {
             // Hidden windows and clients with no renderer still finish paging.
             resume_at: std::time::Instant::now() + std::time::Duration::from_millis(750),
             viewport_ready: false,
+            retry_needed: false,
             events: Vec::new(),
             covered: HashMap::new(),
         }
@@ -179,6 +181,11 @@ impl Transcript {
     /// Whether the opening reader can release the remaining continuation pages.
     pub fn opening_viewport_pending(&self) -> bool {
         self.opening_history.as_ref().is_some_and(|opening| !opening.viewport_ready)
+    }
+
+    /// Whether another read at the cut needs fresh scroll intent.
+    pub fn opening_retry_needed(&self) -> bool {
+        self.opening_history.as_ref().is_some_and(|opening| opening.retry_needed)
     }
 
     pub fn partial_head_label(&self) -> Option<&'static str> {
@@ -330,7 +337,7 @@ impl Transcript {
         }
         if covered { return false; }
         if let Some(opening) = &mut self.opening_history
-            && changed_item(&event.event).is_some()
+            && changed_item(&event.event).is_some_and(|id| !self.index.contains_key(id))
         {
             opening.events.push(event.clone());
         }
@@ -550,16 +557,18 @@ impl Transcript {
 
     /// Prepend an older page without overwriting records already updated by the live stream.
     pub fn prepend_history(&mut self, items: Vec<Item>, rev: u64) {
-        self.prepend_history_at(items, rev, false);
+        self.prepend_history_at(items, rev, false, None);
     }
 
     /// Extend the opening edge while retaining the live end.
     pub(crate) fn prepend_opening_history(&mut self, items: Vec<Item>, continued: bool, rev: u64) {
+        let previous_head = self.partial_head.take();
         self.partial_head = items.last().filter(|_| continued).map(|item| item.turn_id.clone());
-        self.prepend_history_at(items, rev, true);
+        let closed = previous_head.filter(|turn| self.partial_head.as_ref() != Some(turn));
+        self.prepend_history_at(items, rev, true, closed.as_ref());
     }
 
-    fn prepend_history_at(&mut self, items: Vec<Item>, rev: u64, keep_live_end: bool) {
+    fn prepend_history_at(&mut self, items: Vec<Item>, rev: u64, keep_live_end: bool, closed: Option<&TurnId>) {
         let mut opening = self.opening_history.take();
         let overlap = self.items.first().map(|item| item.turn_id.clone());
         let mut moved = BTreeSet::new();
@@ -591,15 +600,30 @@ impl Transcript {
         self.revs = older_revs;
         self.index = self.items.iter().enumerate().map(|(i, item)| (item.id.clone(), i)).collect();
         if let Some(opening) = &mut opening {
+            let mut completed_live = BTreeSet::new();
             opening.events.retain(|event| {
                 let Some(id) = changed_item(&event.event) else { return false };
-                if !inserted.contains(id) {
-                    return self.partial_head.is_some() && !self.index.contains_key(id);
+                if inserted.contains(id) {
+                    if opening.covered.get(id).is_some_and(|&seq| event.position_after().seq > seq) {
+                        self.apply_body(&event.event, rev);
+                    }
+                    return false;
                 }
-                if opening.covered.get(id).is_some_and(|&seq| event.position_after().seq > seq) {
+                if completed_live.contains(id) {
                     self.apply_body(&event.event, rev);
+                } else if !self.index.contains_key(id)
+                    && let ThreadEvent::ItemCompleted(e) = &event.event
+                    && closed == Some(&e.item.turn_id)
+                {
+                    // Once the head closes, a completion absent from every older page
+                    // belongs at the live end. Some items have no separate start event.
+                    self.apply_body(&event.event, rev);
+                    completed_live.insert(id.clone());
+                    if matches!(e.item.body, ItemBody::UserMessage(_) | ItemBody::AgentMessage(_)) {
+                        self.message_arrivals += 1;
+                    }
                 }
-                false
+                self.partial_head.is_some() && !self.index.contains_key(id)
             });
             let shown = self.position.map_or(Seq(0), |pos| pos.seq);
             for (id, seq) in std::mem::take(&mut opening.covered) {

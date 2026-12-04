@@ -1820,12 +1820,31 @@ impl YaacApp {
     }
 
     pub(crate) fn pump_demo(&mut self) -> bool {
+        let opening = self.client.state.selected_thread().and_then(|key| {
+            let transcript = self.client.state.transcripts.get(key)?;
+            let turn = transcript.partial_head.as_ref()?;
+            self.ui.expansion.runs.iter().any(|(thread, _)| thread == key)
+                .then(|| (key.clone(), turn.clone(), transcript.older_cursor.clone()))
+        });
         let mut any = false;
         for _ in 0..1000 {
             if !self.client.pump() {
                 break;
             }
             any = true;
+        }
+        if let Some((key, turn, edge)) = opening
+            && let Some(transcript) = self.client.state.transcripts.get(&key)
+            && transcript.older_cursor != edge
+        {
+            let expanded_turn = self.ui.expansion.runs.iter().any(|(thread, id)| {
+                thread == &key && transcript.item(id).is_some_and(|item| item.turn_id == turn)
+            });
+            if expanded_turn && transcript.partial_head.as_ref() != Some(&turn) && !self.ui.worked.is_open(&key, &turn) {
+                self.ui.worked.toggle(&key, &turn);
+            }
+            let map = AttentionMap::compute(&self.client.state);
+            yaac_core::activity::rebase_open_runs(&self.client.state, &map, &key, &mut self.ui.expansion);
         }
         any
     }
@@ -3546,6 +3565,10 @@ impl eframe::App for YaacApp {
         if self.shots.is_none() {
             crate::window_host::fit(ctx, frame);
         }
+        let history_viewport = (!self.ui.settings && !self.shell.hidden
+            && ctx.input(|i| i.viewport().minimized != Some(true) && i.viewport().visible() != Some(false)))
+            .then(|| self.client.state.selected_thread().filter(|key| self.browsers.chat_visible(key)).cloned()).flatten();
+        self.client.set_history_viewport(history_viewport);
         self.upkeep(ctx);
         if self.shell.hidden || !ctx.input(|i| i.focused) || ctx.input(|i| i.viewport().minimized == Some(true)) {
             self.client.set_visible_requests(Vec::new());
