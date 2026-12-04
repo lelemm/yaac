@@ -62,7 +62,7 @@ impl OpeningHistory {
     }
 }
 
-fn changed_item(event: &ThreadEvent) -> Option<&ItemId> {
+pub(crate) fn changed_item(event: &ThreadEvent) -> Option<&ItemId> {
     match event {
         ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e) => Some(&e.item.id),
         ThreadEvent::ItemUpdated(e) => Some(&e.item.id),
@@ -278,7 +278,11 @@ impl Transcript {
         }
     }
 
-    pub(crate) fn snapshot_covers(&self, event: &ThreadEventParams) -> bool {
+    pub(crate) fn snapshot_item_coverage(&self, id: &ItemId) -> Option<Seq> {
+        self.covered_items.get(id).copied()
+    }
+
+    fn snapshot_covers(&self, event: &ThreadEventParams) -> bool {
         self.position.is_some_and(|position| position.epoch == event.epoch)
             && changed_item(&event.event).and_then(|id| self.covered_items.get(id))
                 .is_some_and(|&seq| event.position_after().seq <= seq)

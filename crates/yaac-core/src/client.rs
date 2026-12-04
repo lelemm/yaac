@@ -1905,7 +1905,7 @@ impl Client {
                     {
                         for id in ids {
                             if let Some(item) = t.item(&id) {
-                                hints.observe_item(item);
+                                hints.observe_snapshot_item(item, t.snapshot_item_coverage(&id));
                             }
                         }
                         hints.stamp = rev;
@@ -4950,6 +4950,33 @@ mod history_tests {
         let hints = &client.state.hints[&key];
         assert_eq!(hints.position, Some(event.position_after()));
         assert!(hints.sent.is_empty());
+    }
+
+    #[test]
+    fn a_seek_snapshot_does_not_cover_items_the_hint_observer_never_saw() {
+        let (mut client, key) = opening_older_fixture(opening_message("old-end", "old", "Old"));
+        client.pending.clear();
+        client.state.transcripts.get_mut(&key).unwrap().begin_reset();
+        client.on_result(Call::ReadAround(key.clone(), "focus".into()), json!({
+            "items": [opening_message("focus", "old", "Focus")],
+            "position": {"epoch": 1, "seq": 5}, "newerCursor": "history-newer:focus", "continuesTurn": true,
+        }));
+        let tail = client.pending.drain().next().unwrap().1;
+        let mut delivered = opening_queued_message("old-end");
+        delivered["receipt"]["status"] = json!("delivered");
+        client.on_result(tail, json!({ "items": [delivered], "position": {"epoch": 1, "seq": 7} }));
+        let event = ThreadEventParams {
+            thread_id: key.thread.clone(), epoch: Epoch(1), seq: Seq(6),
+            event: ThreadEvent::ItemUpdated(yaac_protocol::ItemUpdatedEvent {
+                item: serde_json::from_value(opening_queued_message("old-end")).unwrap(), through_seq: None,
+            }),
+        };
+        client.state.apply_thread_event(&key.target, &event);
+        let hints = &client.state.hints[&key];
+        assert_eq!(hints.sent[&ItemId::new("old-end")].receipt.status, yaac_protocol::ReceiptStatus::Queued);
+        let t = &client.state.transcripts[&key];
+        assert!(matches!(&t.item(&"old-end".into()).unwrap().body, ItemBody::MeshSent(sent)
+            if sent.receipt.status == yaac_protocol::ReceiptStatus::Delivered));
     }
 
     #[test]
