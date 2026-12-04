@@ -2,7 +2,7 @@
 
 use std::path::PathBuf;
 use std::sync::OnceLock;
-use yaac_core::{client::Client, state::ThreadKey};
+use yaac_core::{client::Client, ThreadKey};
 
 pub(crate) const THREAD: &str = "chat-open-long";
 pub(crate) const TARGET: &str = "chat-open-fixture";
