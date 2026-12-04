@@ -1,0 +1,10 @@
+{
+    "pid":  5984,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x2dc01ee",
+    "error":  "Dedicated window 0x2dc01ee (PID 5984) lacks foreground; actual 0x40020 (PID 5192)."
+}

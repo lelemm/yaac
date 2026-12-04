@@ -1,0 +1,6 @@
+Artifact	Source commit	SHA-256	Arch path
+Baseline renderer	d9ec53981e0d416988030fd7bd62be57b829d99c	b4db790a140e695872a40eb2626c4cba66318ffae4040677e850e283d1e035e4	/home/leandro-menezes/yaac-exp/.wt/wpf-composer-review-fix/dist/wpf-capture/d9ec53981e0d416988030fd7bd62be57b829d99c/wpf/Yaac.WpfPreview.dll
+Baseline controller	d9ec53981e0d416988030fd7bd62be57b829d99c	0f8d3c33bb25390c04caebeeb2a40b38222528943fd7b9121aa70479947de296	/home/leandro-menezes/yaac-exp/.wt/wpf-composer-review-fix/dist/wpf-capture/d9ec53981e0d416988030fd7bd62be57b829d99c/yaac.exe
+Candidate renderer	05acd23a877fafaabac2e73357237fe359be48b4	48fe1d8052e838ab29e0af0a411d6615022fe62f6a13457ebcf9f0d9b1cc2214	/home/leandro-menezes/yaac-exp/.wt/wpf-composer-review-fix/dist/wpf-capture/05acd23a877fafaabac2e73357237fe359be48b4/wpf/Yaac.WpfPreview.dll
+Candidate controller	d9ec53981e0d416988030fd7bd62be57b829d99c	0f8d3c33bb25390c04caebeeb2a40b38222528943fd7b9121aa70479947de296	/home/leandro-menezes/yaac-exp/.wt/wpf-composer-review-fix/dist/wpf-capture/05acd23a877fafaabac2e73357237fe359be48b4/yaac.exe
+Approved egui	210f355bb3342cb57857b21726229d8212385724	6a8ecc041736e00f30b79297d75ce70e38f76a6281069ce28d6ac5214fbd9df6	/home/leandro-menezes/yaac-exp/.wt/egui-reference-210f355b/target/snapshot/yaac-egui

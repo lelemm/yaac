@@ -1,0 +1,13 @@
+Case	Theme	Plate	Editor before	Editor after	Hit after	Viewport after	Viewport width minus editor width	Hit checks	Interior before	Padding before	Interior after	Padding after	Interior changed pixels
+narrow-720x600-composer-proof	dark	[224, 360, 320, 162]	[236, 372, 296, 66]	[236, 372, 296, 66]	[236, 372, 296, 66]	[236, 372, 296, 66]	0	['left', 'center', 'right']	#1E2128	#1E2128	#1E2128	#1E2128	0
+narrow-720x600-composer-proof	light	[224, 360, 320, 162]	[236, 372, 296, 66]	[236, 372, 296, 66]	[236, 372, 296, 66]	[236, 372, 296, 66]	0	['left', 'center', 'right']	#F3F4F7	#F3F4F7	#F3F4F7	#F3F4F7	0
+narrow-720x600-chat	dark	[112, 396, 544, 130]	[124, 408, 520, 66]	[124, 408, 520, 66]	[124, 408, 520, 66]	[124, 408, 520, 66]	0	['left', 'center', 'right']	#1E2128	#1E2128	#1E2128	#1E2128	0
+narrow-720x600-chat	light	[112, 396, 544, 130]	[124, 408, 520, 66]	[124, 408, 520, 66]	[124, 408, 520, 66]	[124, 408, 520, 66]	0	['left', 'center', 'right']	#F3F4F7	#F3F4F7	#F3F4F7	#F3F4F7	0
+narrow-960x600-browser	dark	[112, 360, 320, 162]	[124, 372, 296, 66]	[124, 372, 296, 66]	[124, 372, 296, 66]	[124, 372, 296, 66]	0	['left', 'center', 'right']	#1E2128	#1E2128	#1E2128	#1E2128	0
+narrow-960x600-browser	light	[112, 360, 320, 162]	[124, 372, 296, 66]	[124, 372, 296, 66]	[124, 372, 296, 66]	[124, 372, 296, 66]	0	['left', 'center', 'right']	#F3F4F7	#F3F4F7	#F3F4F7	#F3F4F7	0
+140	dark	[380, 599, 800, 155]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	0	['left', 'center', 'right']	#272C2E	#272C2E	#272C2E	#272C2E	0
+140	light	[380, 599, 800, 155]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	0	['left', 'center', 'right']	#E7EBE9	#E7EBE9	#E7EBE9	#E7EBE9	0
+01	dark	[380, 624, 800, 130]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	0	['left', 'center', 'right']	#1E2128	#1E2128	#1E2128	#1E2128	0
+01	light	[380, 624, 800, 130]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	[392, 636, 776, 66]	0	['left', 'center', 'right']	#F3F4F7	#F3F4F7	#F3F4F7	#F3F4F7	0
+feedback-1280-composer-fence-long	dark	[312, 633, 644, 221]	[324, 645, 620, 157]	[324, 645, 620, 157]	[324, 645, 620, 157]	[324, 645, 620, 157]	0	['left', 'center', 'right']	#1E2128	#1E2128	#1E2128	#1E2128	0
+feedback-1280-composer-fence-long	light	[312, 633, 644, 221]	[324, 645, 620, 157]	[324, 645, 620, 157]	[324, 645, 620, 157]	[324, 645, 620, 157]	0	['left', 'center', 'right']	#F3F4F7	#F3F4F7	#F3F4F7	#F3F4F7	0

@@ -1,0 +1,7 @@
+Theme	Variant	State	Editor center RGB	Plate side RGB	Top stroke RGB	Interior RGB change from corresponding base	Interior RGB change from unfocused in same variant
+dark	base	focused	#1E1F21	#1E2128	#E6E8EC	0	19182
+dark	base	unfocused	#1E2128	#1E2128	#E6E8EC	0	0
+dark	candidate	focused	#1E2128	#1E2128	#C9CED6	19165	18
+dark	candidate	unfocused	#1E2128	#1E2128	#1E2128	0	0
+light	candidate	focused	#F3F4F7	#F3F4F7	#3A4050		18
+light	candidate	unfocused	#F3F4F7	#F3F4F7	#F3F4F7		0

@@ -1,0 +1,10 @@
+{
+    "pid":  8312,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x2b8004e",
+    "error":  "Dedicated window 0x2b8004e (PID 8312) lacks foreground; actual 0x40020 (PID 5192)."
+}

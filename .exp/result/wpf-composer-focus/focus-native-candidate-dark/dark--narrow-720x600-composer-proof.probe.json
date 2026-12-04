@@ -1,0 +1,10 @@
+{
+    "pid":  10740,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x20a007e",
+    "error":  "Dedicated window 0x20a007e (PID 10740) lacks foreground; actual 0x40020 (PID 5192)."
+}

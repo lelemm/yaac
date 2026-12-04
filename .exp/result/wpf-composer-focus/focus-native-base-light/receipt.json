@@ -1,0 +1,17 @@
+{
+    "job":  "c6a86e2bcdeb4fd8b37dbe7e17689b9d",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-composer-proof",
+                         "passed":  false,
+                         "composerFocusPngs":  true,
+                         "controllerToRendererBytes":  170802,
+                         "rendererToControllerBytes":  1186,
+                         "seconds":  8.314
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  11.154
+}
