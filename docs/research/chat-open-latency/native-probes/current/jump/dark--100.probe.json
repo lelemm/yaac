@@ -1,0 +1,51 @@
+{
+  "pid": 4716,
+  "session": 2,
+  "passed": true,
+  "events": [
+    {
+      "key": "Start",
+      "foregroundHwnd": "0x6400cc",
+      "focusedId": "transcript.jump",
+      "focusedName": "Jump to bottom",
+      "elements": {
+        "transcript.jump": {
+          "name": "Jump to bottom",
+          "itemStatus": ""
+        },
+        "transcript.row.pl17-u": {
+          "name": "",
+          "itemStatus": ""
+        },
+        "transcript.row.pl31-u": null
+      }
+    },
+    {
+      "key": "Enter",
+      "foregroundHwnd": "0x6400cc",
+      "focusedId": "transcript.jump",
+      "focusedName": "Jump to bottom",
+      "elements": {
+        "transcript.jump": null,
+        "transcript.row.pl17-u": null,
+        "transcript.row.pl31-u": {
+          "name": "",
+          "itemStatus": ""
+        }
+      },
+      "expected": {
+        "key": "Enter",
+        "present": [
+          "transcript.row.pl31-u"
+        ],
+        "absent": [
+          "transcript.row.pl17-u",
+          "transcript.jump"
+        ]
+      },
+      "matched": true
+    }
+  ],
+  "hwnd": "0x6400cc",
+  "title": "YAAC · WPF demo"
+}

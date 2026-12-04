@@ -187,6 +187,51 @@ and takes the realized count after reading the elapsed and UI CPU clocks.
 | Arch egui | `ae7052f88c588be640bad637844340bdcc4fac904165093e384bae7cbd32dc37` |
 | Fixture hub | `1ad8ba08866525454da80760afba2f23306e06c227b0c6f75c2a0035bac6e7d3` |
 
+### Buffer completion and keyboard behavior
+
+The separate build `43f451dc` starts its wall and UI CPU clocks at first content
+and ends them at the first rendering callback after the scheduled buffer has
+arranged. The probe resets the phase totals at the first marker. It checks that
+the realized row count increases and that the newest reply moves by less than
+1 DIP. One run measured 62.73 ms elapsed, 46.88 ms UI CPU, and 24.14 ms of panel
+measurement in that interval. The end frame had 12 realized rows and reflected
+one additional page of 61,300 bytes. The corresponding egui timing still starts
+at dispatch and ends at first content.
+
+Both native keyboard plans passed in dark and light on the exact-bottom package.
+The tests exercised the preserved pinned timeline, prompt navigation and Jump
+to bottom in the ordinary demo. [Rail receipt](native-probes/current/rail/receipt.json) · [Jump receipt](native-probes/current/jump/receipt.json)
+
+### Separate text-host and activity trials
+
+The ordinary lazy host `7e719d8f` previews plain text and a single supported
+paragraph with a TextBlock. It keeps the paragraph's native inline styles and
+line height, and promotes to the existing cached editor on hover, keyboard focus,
+selection, or a text automation request. It leaves hyperlinks, mini-controls,
+inline code and multi-block documents on the existing rich host.
+
+The code variant `34cdd210` adds a native FlowDocumentScrollViewer for the fenced
+code example. It keeps the Copy floater and syntax runs during preview. The
+row probe counts runs in RichTextBox only, so a viewer reports zero in that
+field even while showing syntax. [WPF text controls](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/optimizing-performance-text) · [Flow viewer](https://learn.microsoft.com/en-us/dotnet/api/system.windows.controls.flowdocumentscrollviewer?view=windowsdesktop-10.0)
+
+The isolated Worked variant `c5c8d480` assigns the simple collapsed disclosure
+the 28 DIP shared row height, accounting for the native top padding. Its
+original disclosure, trimming, and label still measure at the viewport width.
+The probe verified the final native row height within 1 DIP of the shared value.
+
+| Variant, one cold sample each | Wall ms | UI CPU ms | Panel measure ms | User row ms | Markdown row ms | Code row ms | Worked row ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Exact viewport | 262.97 | 234.38 | 127.23 | 2.46 | 42.34 | 7.47 | 0.50 |
+| Lazy ordinary paragraphs | 247.35 | 203.13 | 114.08 | 0.49 | 8.23 | 40.21 | 0.53 |
+| Lazy paragraphs plus code flow viewer | 300.84 | 218.75 | 156.96 | 0.50 | 8.00 | 47.24 | 0.46 |
+| Fixed Worked only | 257.19 | 218.75 | (see raw record) | 2.42 | 41.56 | 7.12 | 0.64 |
+
+All detailed trials reflected one page of 85,304 bytes and realized eight rows.
+The ordinary preview shifted the costly first native RichTextBox measurement
+to the code row. The code viewer and the fixed Worked trial show no improvement
+in their target scopes. These trials are evidence-only.
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,

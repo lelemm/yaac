@@ -897,5 +897,323 @@
         "runCount": 17
       }
     ]
+  },
+  {
+    "sample": "current-buffer-settle-01",
+    "job": "f4e3e383ad884d7fa4eff04c26c13135",
+    "rendererSource": "43f451dc71110c1d6e20c080b262ad427f119d3e",
+    "controllerSource": "2e68ceff0c848f131e3077bbd66d599c04f8bf88",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpfBoundary": "first-content marker to buffered viewport arranged",
+    "wpf": {
+      "wallMs": 62.7251,
+      "uiCpuMs": 46.875,
+      "pages": 1,
+      "pageBytes": 61300
+    },
+    "egui": {
+      "wallMs": 33.155035,
+      "uiCpuMs": 20.227741,
+      "pages": 2,
+      "pageBytes": 146604
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 14.3989
+      },
+      {
+        "phase": "timeline",
+        "ms": 11.7709
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 24.1448
+      },
+      {
+        "phase": "arrange",
+        "ms": 1.8265
+      },
+      {
+        "phase": "realized rows",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "sample": "current-lazy-host-01",
+    "job": "b2854eebd12f4abe9510960050c22e95",
+    "rendererSource": "7e719d8fa8c5bdb460cfb17fdcc757905cfd7f8a",
+    "controllerSource": "2e68ceff0c848f131e3077bbd66d599c04f8bf88",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpfBoundary": "dispatch to first-content marker",
+    "wpf": {
+      "wallMs": 247.3471,
+      "uiCpuMs": 203.125,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 34.582993,
+      "uiCpuMs": 21.689783,
+      "pages": 2,
+      "pageBytes": 146604
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 7.3413
+      },
+      {
+        "phase": "timeline",
+        "ms": 1.6282
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 114.0761
+      },
+      {
+        "phase": "arrange",
+        "ms": 7.8173
+      },
+      {
+        "phase": "realized rows",
+        "count": 8
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.4896,
+        "textMeasureMs": 0.2668,
+        "editorSetupMs": 0,
+        "visualCount": 41,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "activity",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.5273,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 55,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 8.2331,
+        "textMeasureMs": 7.8474,
+        "editorSetupMs": 0,
+        "visualCount": 38,
+        "visualDepth": 12,
+        "runCount": 0
+      },
+      {
+        "kind": "code",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 40.2094,
+        "textMeasureMs": 40.0482,
+        "editorSetupMs": 3.6142,
+        "visualCount": 71,
+        "visualDepth": 29,
+        "runCount": 17
+      }
+    ]
+  },
+  {
+    "sample": "current-lazy-code-01",
+    "job": "e0266f6c563d454cb2945cdf618ef072",
+    "rendererSource": "34cdd210db479224b563b57cfd90c53ecffc4eeb",
+    "controllerSource": "2e68ceff0c848f131e3077bbd66d599c04f8bf88",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpfBoundary": "dispatch to first-content marker",
+    "wpf": {
+      "wallMs": 300.8409,
+      "uiCpuMs": 218.75,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 33.60075,
+      "uiCpuMs": 20.903462,
+      "pages": 2,
+      "pageBytes": 146604
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 7.5095
+      },
+      {
+        "phase": "timeline",
+        "ms": 1.5678
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 156.9565
+      },
+      {
+        "phase": "arrange",
+        "ms": 7.9716
+      },
+      {
+        "phase": "realized rows",
+        "count": 8
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.5037,
+        "textMeasureMs": 0.2791,
+        "editorSetupMs": 0,
+        "visualCount": 41,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "activity",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.4649,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 55,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 7.9961,
+        "textMeasureMs": 7.6025,
+        "editorSetupMs": 0,
+        "visualCount": 38,
+        "visualDepth": 12,
+        "runCount": 0
+      },
+      {
+        "kind": "code",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 47.2361,
+        "textMeasureMs": 47.0654,
+        "editorSetupMs": 0,
+        "visualCount": 80,
+        "visualDepth": 31,
+        "runCount": 0
+      }
+    ]
+  },
+  {
+    "sample": "current-fixed-worked-01",
+    "job": "476e5e72daf64a6a8b45ddef10d30e84",
+    "rendererSource": "c5c8d480",
+    "controllerSource": "2e68ceff0c848f131e3077bbd66d599c04f8bf88",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpfBoundary": "dispatch to first-content marker",
+    "wpf": {
+      "wallMs": 257.1937,
+      "uiCpuMs": 218.75,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 33.517124,
+      "uiCpuMs": 20.614988,
+      "pages": 2,
+      "pageBytes": 146604
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 7.7164
+      },
+      {
+        "phase": "timeline",
+        "ms": 1.7235
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 125.3152
+      },
+      {
+        "phase": "arrange",
+        "ms": 8.0716
+      },
+      {
+        "phase": "realized rows",
+        "count": 8
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 2.4168,
+        "textMeasureMs": 2.234,
+        "editorSetupMs": 3.1889,
+        "visualCount": 58,
+        "visualDepth": 28,
+        "runCount": 1
+      },
+      {
+        "kind": "activity",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.6434,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 55,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 41.561,
+        "textMeasureMs": 41.2907,
+        "editorSetupMs": 3.9137,
+        "visualCount": 54,
+        "visualDepth": 24,
+        "runCount": 1
+      },
+      {
+        "kind": "code",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 7.1153,
+        "textMeasureMs": 6.9598,
+        "editorSetupMs": 0.7086,
+        "visualCount": 71,
+        "visualDepth": 29,
+        "runCount": 17
+      }
+    ]
   }
 ]
