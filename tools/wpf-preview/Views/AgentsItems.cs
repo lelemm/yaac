@@ -98,6 +98,9 @@ internal sealed record AgentsData
     public string Tooltip { get; init; } = "";
     public string LastAction { get; init; } = "";
     public string Metadata { get; init; } = "";
+    public JsonElement DockMeta { get; init; }
+    public string DockDoing { get; init; } = "";
+    public Brush DockStateColor { get; init; } = Palette.Brush("YaacMuted");
     public string Activity { get; init; } = "";
     public string Age { get; init; } = "";
     public string Flow { get; init; } = "";
@@ -186,6 +189,9 @@ internal sealed record AgentsRow(string Id, string CommandId, string Raw, Agents
             Tooltip = Joined("\n", title, info, row.StringField("markTip"), metadata, row.StringField("activity", last)),
             LastAction = last,
             Metadata = metadata,
+            DockMeta = row.Field("dockMeta").Snapshot(),
+            DockDoing = row.StringField("dockDoing"),
+            DockStateColor = row.BoolField("dockStateAlert") ? brush : Muted,
             Activity = row.StringField("activity"),
             Age = row.StringField("age"),
             Running = row.StringField("mark") == "running",

@@ -30,6 +30,7 @@ fn row(app: &YaacApp, row: &AgentRow, now: i64) -> Value {
     let badge = link.and_then(|key| pull_requests::badge(&app.client.state, key));
     let actions = link.map_or_else(Vec::new, |key| sidebar_view::menu(app, key));
     let pill_corner = agents::pill_corner(row);
+    let dock = yaac_core::row_view::agent_row(&app.client.state, row, now);
     json!({
         "id": row_id(row), "title": row.title, "canOpen": link.is_some(), "self": row.is_self, "provider": row.provider,
         "model": row.model, "target": row.target, "origin": row.origin, "subagent": row.subagent,
@@ -40,6 +41,7 @@ fn row(app: &YaacApp, row: &AgentRow, now: i64) -> Value {
         "markTip": link.filter(|_| row.display.mark == yaac_core::attention::Mark::Background).and_then(|key| yaac_core::attention::background_tip(&app.client.state, key)),
         "unseen": row.display.unseen, "pillUnseen": agents::pill_unseen(&app.client.state, row), "finished": row.finished, "readOnly": row.display.read_only,
         "fast": row.display.fast, "ultrafast": row.display.ultrafast, "git": git, "actions": actions,
+        "dockMeta": dock.meta, "dockDoing": dock.doing, "dockStateAlert": dock.state.is_some_and(|state| state.tone.is_some()),
         "logo": logo.map(|(logo, _)| crate::logos::source(logo).0), "logoColor": logo_color, "badge": badge,
         "flowGlyph": row.flow.map(Flow::glyph),
         "flow": row.flow.map(|flow| match flow { Flow::Sending => "sending", Flow::Receiving => "receiving" }),
