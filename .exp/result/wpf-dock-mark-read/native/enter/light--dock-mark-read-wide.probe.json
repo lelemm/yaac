@@ -1,0 +1,135 @@
+{
+    "pid":  9628,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x23d007e",
+                       "focusedId":  "agents.undock",
+                       "focusedName":  "Undock",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  {
+                                                                 "name":  "Mark all as read",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "agents.budget.time":  {
+                                                                   "name":  "3 h since you acted (limit 12 h)",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23d007e",
+                       "focusedId":  "agents.mark-read",
+                       "focusedName":  "Mark all as read",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  {
+                                                                 "name":  "Mark all as read",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "agents.budget.time":  {
+                                                                   "name":  "3 h since you acted (limit 12 h)",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "agents.mark-read"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23d007e",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "3 h since you acted (limit 12 h)",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  {
+                                                                 "name":  "Mark all as read",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "agents.budget.time":  {
+                                                                   "name":  "3 h since you acted (limit 12 h)",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "agents.budget.time",
+                                        "present":  [
+                                                        "agents.mark-read"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23d007e",
+                       "focusedId":  "agents.mark-read",
+                       "focusedName":  "Mark all as read",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  {
+                                                                 "name":  "Mark all as read",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "agents.budget.time":  {
+                                                                   "name":  "3 h since you acted (limit 12 h)",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "agents.mark-read"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x23d007e",
+                       "focusedId":  "agents.undock",
+                       "focusedName":  "Undock",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  null,
+                                        "agents.budget.time":  {
+                                                                   "name":  "3 h since you acted (limit 12 h)",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "agents.undock",
+                                        "absent":  [
+                                                       "agents.mark-read"
+                                                   ],
+                                        "present":  [
+                                                        "agents.budget.time"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x23d007e",
+    "title":  "YAAC · WPF demo"
+}

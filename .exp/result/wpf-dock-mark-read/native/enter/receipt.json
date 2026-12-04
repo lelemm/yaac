@@ -1,0 +1,40 @@
+{
+    "job":  "509e3d48bc8449de84f2ce868b5f3d75",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "dock-mark-read-wide",
+                         "passed":  true,
+                         "controllerToRendererBytes":  234795,
+                         "rendererToControllerBytes":  1645,
+                         "seconds":  15.192
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "dock-mark-read-wide",
+                         "passed":  true,
+                         "controllerToRendererBytes":  234794,
+                         "rendererToControllerBytes":  1645,
+                         "seconds":  10.732
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "dock-mark-read-narrow",
+                         "passed":  true,
+                         "controllerToRendererBytes":  229736,
+                         "rendererToControllerBytes":  1645,
+                         "seconds":  10.377
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "dock-mark-read-narrow",
+                         "passed":  true,
+                         "controllerToRendererBytes":  234794,
+                         "rendererToControllerBytes":  1645,
+                         "seconds":  10.534
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  49.641
+}

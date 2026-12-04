@@ -1,0 +1,35 @@
+{
+  "focusId": "agents.undock",
+  "watchIds": [
+    "agents.undock",
+    "agents.mark-read",
+    "agents.budget.time"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "agents.mark-read"
+    },
+    {
+      "key": "Tab",
+      "focused": "agents.budget.time",
+      "present": [
+        "agents.mark-read"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "agents.mark-read"
+    },
+    {
+      "key": "Enter",
+      "focused": "agents.undock",
+      "absent": [
+        "agents.mark-read"
+      ],
+      "present": [
+        "agents.budget.time"
+      ]
+    }
+  ]
+}
