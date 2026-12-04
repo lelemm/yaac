@@ -911,9 +911,24 @@ public partial class AgentsView : UserControl
             return;
 
         bool reverse = Keyboard.Modifiers == ModifierKeys.Shift;
-        var headerEnd = new[] { ContinueDock, DockBudgetTrigger, MarkDock, UndockButton }
-            .FirstOrDefault(IsDockTabStop);
-        if (headerEnd is null || (reverse ? !DockRows.IsKeyboardFocusWithin : !headerEnd.IsKeyboardFocused))
+        var header = new[] { UndockButton, MarkDock, DockBudgetTrigger, ContinueDock }
+            .Where(IsDockTabStop).ToArray();
+        if (header.Length == 0)
+            return;
+
+        int headerIndex = Array.FindIndex(header, button => button.IsKeyboardFocused);
+        if (headerIndex >= 0)
+        {
+            int next = headerIndex + (reverse ? -1 : 1);
+            if (next >= 0 && next < header.Length)
+            {
+                e.Handled = header[next].Focus();
+                return;
+            }
+        }
+
+        var headerEnd = header[^1];
+        if (reverse ? !DockRows.IsKeyboardFocusWithin : !headerEnd.IsKeyboardFocused)
             return;
 
         // Bridge the non-focusable list boundary through the first visible row action.
