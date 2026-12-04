@@ -29,6 +29,8 @@ const OPT_IN_SCREENS: &[(&str, &str)] = &[
     ("notice-result", "footer-capitalized-result"),
     ("commander-open-proof", "commander-open-proof"),
     ("commander-reopen-proof", "commander-reopen-proof"),
+    ("commander-type-enter-proof", "commander-type-enter-proof"),
+    ("commander-pointer-back-proof", "commander-pointer-back-proof"),
 ];
 
 /// The screens, by brief number and file name.
@@ -3128,6 +3130,14 @@ The target is offline. The hub retains its last provider list until the target r
             let mut commander = crate::commander::CommanderUi::at(None, None);
             commander.query = "Commander".into();
             commander.scene_cursor(Cmd::Commander, true);
+            app.ui.commander = Some(commander);
+        }
+        "commander-type-enter-proof" | "commander-pointer-back-proof" => {
+            use yaac_core::commands::Cmd;
+            app.open(&threads::orchestrator(), None);
+            let mut commander = crate::commander::CommanderUi::at(None, None);
+            let cursor = if id == "commander-pointer-back-proof" { Cmd::Model } else { Cmd::Fork };
+            commander.scene_cursor(cursor, true);
             app.ui.commander = Some(commander);
         }
         "64" | "64@min" | "64@keyboard" | "64@hover" | "64@scrolled" | "65" | "65@empty" | "66" | "66@back-hover" | "66@disabled" => {
