@@ -1,0 +1,37 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-wide-diff@side dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-diff@side.png | .exp/settings/arch/981740f7/document-scrollbars/pane/pane-wide-diff@side-dark.png
+44 comparable anchors, 2 residual rows
+pane.document.scrollbar.left	visual	[496.0, 577.0, 78.02, 4.0]	[496, 577, 68.41065148216379, 4]	[0.0, 0.0, -9.61, 0.0]
+pane.document.scrollbar.right	visual	[726.0, 577.0, 77.09, 4.0]	[726, 577, 71.95435879061819, 4]	[0.0, 0.0, -5.14, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.75% changed pixels	RGB mean abs. difference (9.22, 9.04, 8.87)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	5.00% changed pixels	RGB mean abs. difference (1.45, 1.51, 1.45)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.93, 14.43, 14.9)
+
+pane-wide-diff@side light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-diff@side.png | .exp/settings/arch/981740f7/document-scrollbars/pane/pane-wide-diff@side-light.png
+44 comparable anchors, 2 residual rows
+pane.document.scrollbar.left	visual	[496.0, 577.0, 78.02, 4.0]	[496, 577, 68.41065148216379, 4]	[0.0, 0.0, -9.61, 0.0]
+pane.document.scrollbar.right	visual	[726.0, 577.0, 77.09, 4.0]	[726, 577, 71.95435879061819, 4]	[0.0, 0.0, -5.14, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.02% changed pixels	RGB mean abs. difference (9.26, 9.33, 9.22)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	5.09% changed pixels	RGB mean abs. difference (1.51, 1.44, 1.48)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)

@@ -1,0 +1,52 @@
+{
+    "job":  "80d488ffef94414e98003cad7996109d",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "49@min-language",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  142230,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  10.226
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "49@min-language",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  132156,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.169
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "pane-wide-diff@side",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  163974,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.618
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "pane-wide-diff@side",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  163975,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.602
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  20.487
+}

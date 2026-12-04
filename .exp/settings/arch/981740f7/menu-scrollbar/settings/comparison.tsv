@@ -1,0 +1,15 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+49@min-language dark: .exp/settings/egui/wpf-parity/f60551cd/settings/49@min-language-settings-window-dark.png | .exp/settings/arch/981740f7/menu-scrollbar/settings/49@min-language-dark.png
+48 comparable anchors, 0 residual rows
+whole	5.73% changed pixels	RGB mean abs. difference (3.4, 3.43, 3.46)
+region pixels	settings	5.73% changed pixels	RGB mean abs. difference (3.4, 3.43, 3.46)
+region pixels	titlebar	2.45% changed pixels	RGB mean abs. difference (1.1, 1.13, 1.17)
+
+49@min-language light: .exp/settings/egui/wpf-parity/f60551cd/settings/49@min-language-settings-window-light.png | .exp/settings/arch/981740f7/menu-scrollbar/settings/49@min-language-light.png
+48 comparable anchors, 0 residual rows
+whole	5.99% changed pixels	RGB mean abs. difference (3.55, 3.47, 3.34)
+region pixels	settings	5.99% changed pixels	RGB mean abs. difference (3.55, 3.47, 3.34)
+region pixels	titlebar	2.50% changed pixels	RGB mean abs. difference (1.17, 1.12, 1.05)
