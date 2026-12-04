@@ -642,13 +642,13 @@ pub(crate) fn group_more_hit(ui: &Ui, rect: Rect, h: &GroupHead<'_>) -> Option<R
     })
 }
 
-pub(crate) fn discovery_eye_hit(ui: &Ui, rect: Rect, h: &GroupHead<'_>, count: usize) -> Rect {
+pub(crate) fn discovery_eye_hit(ui: &Ui, rect: Rect, h: &GroupHead<'_>, count: usize, reserve_more: bool) -> Rect {
     let a = ux::anatomy(rect, false, 0);
     let width = small_size(ui, &count.to_string()).x + row::ICON + space::XS;
     let retry = if h.retry { small_size(ui, "Retry").x - control::PAD_X_SMALL * 2.0 + row::GAP } else { 0.0 };
     let old = if h.older { META_GLYPH + row::GAP } else { 0.0 };
     let context = (width_of_target(ui, &group_target(h)) + old)
-        .max(if h.menu { row::HEADER_MORE_SLOT } else { 0.0 });
+        .max(if reserve_more { row::HEADER_MORE_SLOT } else { 0.0 });
     let cap = (a.right - a.text_x - retry - width - row::ICON_HIT - 2.0 * space::S).max(row::ICON);
     let right = a.right - retry - context.min(cap) - space::S;
     Rect::from_min_size(pos2(right - width, rect.top()), vec2(width, row::ONE))
