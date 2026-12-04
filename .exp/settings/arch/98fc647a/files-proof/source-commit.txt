@@ -1,0 +1,14 @@
+commit 98fc647ab0b4cbb7c3990d01a0d4dd821714469f
+Author:     Codex <codex@users.noreply.github.com>
+AuthorDate: Fri Dec 4 11:52:17 2026 -0300
+Commit:     Codex <codex@users.noreply.github.com>
+CommitDate: Fri Dec 4 11:55:41 2026 -0300
+
+    Keep the worktree inset and active pane tab aligned
+
+    (cherry picked from commit 9f8b96a696b72f128199c9d583af5a0ca2102cd2)
+
+ tools/wpf-preview/MainWindow.xaml.cs        | 2 ++
+ tools/wpf-preview/Views/BrowserView.Tabs.cs | 4 +++-
+ tools/wpf-preview/Views/FilesPane.cs        | 2 +-
+ 3 files changed, 6 insertions(+), 2 deletions(-)

@@ -1,0 +1,2 @@
+dark--pane-wide-files.probe.json actual file name and Git action exhibited both tab transitions on the guarded HWND
+light--pane-wide-files.probe.json actual file name and Git action exhibited both tab transitions on the guarded HWND

@@ -1,0 +1,32 @@
+{
+  "focusId": "pane.files.collapse.all",
+  "watchIds": [
+    "pane.files.collapse.all"
+  ],
+  "steps": [
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Shift+Tab"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Shift+Tab"
+    }
+  ]
+}

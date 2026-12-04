@@ -1,0 +1,149 @@
+{
+    "pid":  596,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "pane.files.collapse.all",
+                       "focusedName":  "Collapse all",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "FileNameAction",
+                       "focusedName":  "assets",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "FileNameAction",
+                       "focusedName":  "docs",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "FileNameAction",
+                       "focusedName":  "src",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "FileNameAction",
+                       "focusedName":  "app.rs",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "pane.files.row.src/app.rs.git",
+                       "focusedName":  "Modified\nShow the diff",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "FileNameAction",
+                       "focusedName":  "app.rs",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "pane.files.row.src/app.rs.git",
+                       "focusedName":  "Modified\nShow the diff",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x5c019a",
+                       "focusedId":  "FileNameAction",
+                       "focusedName":  "app.rs",
+                       "elements":  {
+                                        "pane.files.collapse.all":  {
+                                                                        "name":  "Collapse all",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x5c019a",
+    "title":  "YAAC · WPF demo"
+}
