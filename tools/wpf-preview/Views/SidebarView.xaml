@@ -272,24 +272,17 @@
                 MinHeight="{DynamicResource Design.row.headerMoreHit}"
                 Margin="{DynamicResource Design.row.padX.right}" Opacity="0"
                 Visibility="{Binding State.HasHeaderMore, Converter={StaticResource SidebarBooleanVisibility}}"
-                FocusVisualStyle="{x:Null}" Foreground="{DynamicResource YaacMuted}"
+                FocusVisualStyle="{StaticResource SidebarHeaderFocus}" Foreground="{DynamicResource YaacMuted}"
                 AutomationProperties.Name="{Binding State.MoreLabel}" ToolTip="{Binding State.MoreLabel}"
                 AutomationProperties.AutomationId="{Binding HeaderControlId, StringFormat={}{0}.more}"
-                Click="OnHeaderMore">
+                PreviewKeyDown="OnHeaderMoreKeyDown" Click="OnHeaderMore">
           <Button.Template>
             <ControlTemplate TargetType="Button">
-              <Border x:Name="MoreFocus" Background="Transparent"
-                      BorderThickness="{DynamicResource Design.line.focus.thickness}"
-                      CornerRadius="{DynamicResource Design.radius.control.corners}">
+              <Border Background="Transparent">
                 <TextBlock Text="{DynamicResource Design.icons.more}" FontFamily="{DynamicResource YaacIconFont}"
                            FontSize="{DynamicResource Design.row.icon}" Foreground="{TemplateBinding Foreground}"
                            HorizontalAlignment="Center" VerticalAlignment="Center" />
               </Border>
-              <ControlTemplate.Triggers>
-                <Trigger Property="IsKeyboardFocused" Value="True">
-                  <Setter TargetName="MoreFocus" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
-                </Trigger>
-              </ControlTemplate.Triggers>
             </ControlTemplate>
           </Button.Template>
         </Button>
