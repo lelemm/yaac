@@ -7,6 +7,9 @@
 //!
 //! Not glyphs, each one shared asset: the provider logos, the running spinner, the wordmark.
 
+/// High-emphasis opacity for a painted glyph.
+pub const PAINT_OPACITY: f32 = 0.87;
+
 macro_rules! icons {
     ($($konst:ident = $code:literal, $name:literal, $set:literal;)*) => {
         $(

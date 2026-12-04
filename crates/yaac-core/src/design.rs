@@ -570,6 +570,7 @@ pub fn metrics() -> Value {
         "minScale": 2.0 * dictation::PULSE_RADIUS * dictation::PULSE_MIN,
         "maxScale": 2.0 * dictation::PULSE_RADIUS * (dictation::PULSE_MIN + dictation::PULSE_RANGE),
         "alpha": dictation::PULSE_ALPHA,
+        "glyphOpacity": icon::PAINT_OPACITY,
     });
     metrics
 }
