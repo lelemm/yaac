@@ -1,0 +1,162 @@
+[
+  {
+    "sample": "baseline-01",
+    "job": "c5576261059f433895132974dc2405d0",
+    "wpf": {
+      "wallMs": 348.3612,
+      "uiCpuMs": 312.5,
+      "pages": 11,
+      "pageBytes": 654516
+    },
+    "egui": {
+      "wallMs": 100.046594,
+      "uiCpuMs": 34.629385,
+      "pages": 11,
+      "pageBytes": 654516
+    }
+  },
+  {
+    "sample": "baseline-02",
+    "job": "2e7cabef17ed4f7d95155d806ddc8436",
+    "wpf": {
+      "wallMs": 353.4825,
+      "uiCpuMs": 312.5,
+      "pages": 11,
+      "pageBytes": 654516
+    },
+    "egui": {
+      "wallMs": 88.258154,
+      "uiCpuMs": 34.63047,
+      "pages": 11,
+      "pageBytes": 654516
+    }
+  },
+  {
+    "sample": "baseline-03",
+    "job": "3f358b28c61d4c8d83c2f2f27689b957",
+    "wpf": {
+      "wallMs": 372.5247,
+      "uiCpuMs": 296.875,
+      "pages": 11,
+      "pageBytes": 654516
+    },
+    "egui": {
+      "wallMs": 90.69718,
+      "uiCpuMs": 34.182641,
+      "pages": 11,
+      "pageBytes": 654516
+    }
+  },
+  {
+    "sample": "candidate-01",
+    "job": "4cf9b6f73cd94308ac356e242846f49e",
+    "wpf": {
+      "wallMs": 328.5487,
+      "uiCpuMs": 312.5,
+      "pages": 1,
+      "pageBytes": 85072
+    },
+    "egui": {
+      "wallMs": 30.395278,
+      "uiCpuMs": 16.781854,
+      "pages": 2,
+      "pageBytes": 146517
+    }
+  },
+  {
+    "sample": "baseline-04",
+    "job": "33b15f431a574fe1902d580d28a8371d",
+    "wpf": {
+      "wallMs": 330.9509,
+      "uiCpuMs": 296.875,
+      "pages": 11,
+      "pageBytes": 654516
+    },
+    "egui": {
+      "wallMs": 80.723633,
+      "uiCpuMs": 30.359475,
+      "pages": 11,
+      "pageBytes": 654516
+    }
+  },
+  {
+    "sample": "candidate-02",
+    "job": "1f916dcaec7248cf9931089bbb17c9cc",
+    "wpf": {
+      "wallMs": 317.7081,
+      "uiCpuMs": 312.5,
+      "pages": 1,
+      "pageBytes": 85072
+    },
+    "egui": {
+      "wallMs": 33.687083,
+      "uiCpuMs": 19.251047,
+      "pages": 2,
+      "pageBytes": 146517
+    }
+  },
+  {
+    "sample": "baseline-05",
+    "job": "637ba5a867e147b5bbef71ceaad8b66e",
+    "wpf": {
+      "wallMs": 346.4074,
+      "uiCpuMs": 296.875,
+      "pages": 11,
+      "pageBytes": 654516
+    },
+    "egui": {
+      "wallMs": 94.587856,
+      "uiCpuMs": 31.210748,
+      "pages": 11,
+      "pageBytes": 654516
+    }
+  },
+  {
+    "sample": "candidate-03",
+    "job": "98c32bea25c04442aada5e8489cbacba",
+    "wpf": {
+      "wallMs": 301.63,
+      "uiCpuMs": 265.625,
+      "pages": 1,
+      "pageBytes": 85072
+    },
+    "egui": {
+      "wallMs": 31.572867,
+      "uiCpuMs": 18.145449,
+      "pages": 2,
+      "pageBytes": 146517
+    }
+  },
+  {
+    "sample": "candidate-04",
+    "job": "f99174a9896a4fb3b13f017d07ec902f",
+    "wpf": {
+      "wallMs": 328.9583,
+      "uiCpuMs": 312.5,
+      "pages": 1,
+      "pageBytes": 85072
+    },
+    "egui": {
+      "wallMs": 32.681376,
+      "uiCpuMs": 18.944719,
+      "pages": 2,
+      "pageBytes": 146517
+    }
+  },
+  {
+    "sample": "candidate-05",
+    "job": "31a074900b6a45a6911be95ce89aa590",
+    "wpf": {
+      "wallMs": 328.9708,
+      "uiCpuMs": 281.25,
+      "pages": 1,
+      "pageBytes": 85072
+    },
+    "egui": {
+      "wallMs": 31.686029999999995,
+      "uiCpuMs": 18.272918,
+      "pages": 2,
+      "pageBytes": 146517
+    }
+  }
+]

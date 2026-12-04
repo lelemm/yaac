@@ -1,0 +1,10 @@
+{
+  "Baseline Windows controller": "9e1299ad6d225ea456d91dafb0376b1a1b6ba9c03cfcbdcbcc90ccd3eb7ac275",
+  "Baseline renderer DLL": "6ff98817bc0e1d43a014a6ba8e3c24b8986dd30d793b71723694f67ed006424b",
+  "Baseline Arch binary": "06531c7d261829bcc5cf23a5cb1e1f14c401e0b8dd4bd19bd28bf797f664acab",
+  "Candidate Windows controller": "1e90bd4a5abc633228c5389ab44ef2166510c8101db12f5e2944dc114305b2bb",
+  "Candidate renderer DLL": "c5fe8e803dc669d6c8266704bbfc1163dcc3aa6af0836db3022e6d24af76728d",
+  "Candidate Arch binary": "42b3e1781112c939814d8dd5da41c1b3709f3d88108f9f874b2145ff88b379ee",
+  "Fixture listener": "6ec7612bfcf8638e03eb0c2886ac278f595d2b319ea4da575a74ed96e9f8ecfc",
+  "Xvfb 21.1.26-1": "68d288d1fc8c5ad684cf6f122e4bbabf2afc8135654e70a814e37aa9ca42f333"
+}
