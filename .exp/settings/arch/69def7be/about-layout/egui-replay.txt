@@ -1,0 +1,20 @@
+17@target-settings-providers-dark.png unchanged
+17@target-settings-providers-light.png unchanged
+49-settings-window-dark.png unchanged
+49-settings-window-light.png unchanged
+49@language-settings-window-dark.png unchanged
+49@language-settings-window-light.png unchanged
+49@min-language-settings-window-dark.png unchanged
+49@min-language-settings-window-light.png unchanged
+67-settings-keyboard-dark.png unchanged
+67-settings-keyboard-light.png unchanged
+68-settings-about-dark.png only real build metadata changed in settings.row.applicationBuild.value, settings.row.component.0.value, settings.row.component.1.value
+68-settings-about-light.png only real build metadata changed in settings.row.applicationBuild.value, settings.row.component.0.value, settings.row.component.1.value
+68@diagnosis-error-settings-about-dark.png only real build metadata changed in settings.row.component.0.value, settings.row.component.1.value
+68@diagnosis-error-settings-about-light.png only real build metadata changed in settings.row.component.0.value, settings.row.component.1.value
+68@min-settings-about-dark.png only real build metadata changed in settings.row.applicationBuild.value, settings.row.component.0.value, settings.row.component.1.value
+68@min-settings-about-light.png only real build metadata changed in settings.row.applicationBuild.value, settings.row.component.0.value, settings.row.component.1.value
+68@report-settings-about-dark.png unchanged
+68@report-settings-about-light.png unchanged
+settings-advanced-settings-advanced-dark.png unchanged
+settings-advanced-settings-advanced-light.png unchanged

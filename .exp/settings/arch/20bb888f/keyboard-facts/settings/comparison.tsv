@@ -1,0 +1,83 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+67 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/67-settings-keyboard-dark.png | .exp/settings/arch/20bb888f/keyboard-facts/settings/67-dark.png
+102 comparable anchors, 2 residual rows
+settings.row.key.commander.caption	text	[244.0, 213.0, 422.94, 14.0]	[244, 212.8, 430, 14.400000000000006]	[0.0, -0.2, 7.06, 0.4]
+settings.row.key.forward.shortcut	text	[690.53, 729.5, 146.47, 17.0]	[697, 729.6, 141, 16.799999999999955]	[6.47, 0.1, -5.47, -0.2]
+whole	5.80% changed pixels	RGB mean abs. difference (2.28, 2.32, 2.36)
+card	7.68% changed pixels	RGB mean abs. difference (5.62, 5.61, 5.56)
+outside card	5.64% changed pixels	RGB mean abs. difference (1.99, 2.03, 2.08)
+region pixels	settings	5.80% changed pixels	RGB mean abs. difference (2.28, 2.32, 2.36)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.44, 0.46, 0.48)
+
+68 dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68-settings-about-dark.png | .exp/settings/arch/20bb888f/keyboard-facts/settings/68-dark.png
+42 comparable anchors, 8 residual rows
+settings.row.applicationBuild.value	visual	[313.59, 184.0, 190.44, 17.0]	[316, 184, 54.26666666666665, 16.80000000000001]	[2.41, 0.0, -136.17, -0.2]
+settings.row.applicationBuild.value	text	[313.59, 184.0, 190.44, 17.0]	[316, 184, 54.26666666666665, 16.80000000000001]	[2.41, 0.0, -136.17, -0.2]
+settings.row.applicationVersion.value	visual	[313.59, 148.0, 30.56, 17.0]	[316, 148, 30.576666666666654, 16.80000000000001]	[2.41, 0.0, 0.02, -0.2]
+settings.row.applicationVersion.value	text	[313.59, 148.0, 30.56, 17.0]	[316, 148, 30.576666666666654, 16.80000000000001]	[2.41, 0.0, 0.02, -0.2]
+settings.row.component.0.value	visual	[397.22, 340.0, 190.44, 17.0]	[399, 340, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 340.0, 190.44, 17.0]	[399, 340, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 387.0, 190.44, 17.0]	[399, 387, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 387.0, 190.44, 17.0]	[399, 387, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+whole	2.47% changed pixels	RGB mean abs. difference (1.67, 1.69, 1.72)
+region pixels	settings	2.47% changed pixels	RGB mean abs. difference (1.67, 1.69, 1.72)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-advanced dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-advanced-settings-advanced-dark.png | .exp/settings/arch/20bb888f/keyboard-facts/settings/settings-advanced-dark.png
+47 comparable anchors, 10 residual rows
+settings.row.diagnostic.0.value	visual	[369.78, 610.0, 66.34, 17.0]	[372, 610, 66.34333333333336, 16.799999999999955]	[2.22, 0.0, 0.0, -0.2]
+settings.row.diagnostic.0.value	text	[369.78, 610.0, 66.34, 17.0]	[372, 610, 66.34333333333336, 16.799999999999955]	[2.22, 0.0, 0.0, -0.2]
+settings.row.diagnostic.1.value	visual	[369.78, 646.0, 20.56, 17.0]	[372, 646, 20.55000000000001, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.1.value	text	[369.78, 646.0, 20.56, 17.0]	[372, 646, 20.55000000000001, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.2.value	visual	[369.78, 682.0, 7.91, 17.0]	[372, 682, 7.896666666666647, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.2.value	text	[369.78, 682.0, 7.91, 17.0]	[372, 682, 7.896666666666647, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.3.value	visual	[369.78, 718.0, 38.59, 17.0]	[372, 718, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+settings.row.diagnostic.3.value	text	[369.78, 718.0, 38.59, 17.0]	[372, 718, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+settings.row.diagnostic.4.value	visual	[369.78, 754.0, 38.59, 17.0]	[372, 754, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+settings.row.diagnostic.4.value	text	[369.78, 754.0, 38.59, 17.0]	[372, 754, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+whole	2.95% changed pixels	RGB mean abs. difference (1.92, 1.95, 1.97)
+region pixels	settings	2.95% changed pixels	RGB mean abs. difference (1.92, 1.95, 1.97)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+67 light: .exp/settings/egui/wpf-parity/f60551cd/settings/67-settings-keyboard-light.png | .exp/settings/arch/20bb888f/keyboard-facts/settings/67-light.png
+102 comparable anchors, 2 residual rows
+settings.row.key.commander.caption	text	[244.0, 213.0, 422.94, 14.0]	[244, 212.8, 430, 14.400000000000006]	[0.0, -0.2, 7.06, 0.4]
+settings.row.key.forward.shortcut	text	[690.53, 729.5, 146.47, 17.0]	[697, 729.6, 141, 16.799999999999955]	[6.47, 0.1, -5.47, -0.2]
+whole	6.43% changed pixels	RGB mean abs. difference (2.99, 2.89, 2.75)
+card	7.73% changed pixels	RGB mean abs. difference (6.26, 6.14, 5.91)
+outside card	6.31% changed pixels	RGB mean abs. difference (2.7, 2.61, 2.47)
+region pixels	settings	6.43% changed pixels	RGB mean abs. difference (2.99, 2.89, 2.75)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.59, 0.57, 0.53)
+
+68 light: .exp/settings/egui/wpf-parity/f60551cd/settings/68-settings-about-light.png | .exp/settings/arch/20bb888f/keyboard-facts/settings/68-light.png
+42 comparable anchors, 8 residual rows
+settings.row.applicationBuild.value	visual	[313.59, 184.0, 190.44, 17.0]	[316, 184, 54.26666666666665, 16.80000000000001]	[2.41, 0.0, -136.17, -0.2]
+settings.row.applicationBuild.value	text	[313.59, 184.0, 190.44, 17.0]	[316, 184, 54.26666666666665, 16.80000000000001]	[2.41, 0.0, -136.17, -0.2]
+settings.row.applicationVersion.value	visual	[313.59, 148.0, 30.56, 17.0]	[316, 148, 30.576666666666654, 16.80000000000001]	[2.41, 0.0, 0.02, -0.2]
+settings.row.applicationVersion.value	text	[313.59, 148.0, 30.56, 17.0]	[316, 148, 30.576666666666654, 16.80000000000001]	[2.41, 0.0, 0.02, -0.2]
+settings.row.component.0.value	visual	[397.22, 340.0, 190.44, 17.0]	[399, 340, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 340.0, 190.44, 17.0]	[399, 340, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 387.0, 190.44, 17.0]	[399, 387, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 387.0, 190.44, 17.0]	[399, 387, 54.26666666666665, 16.80000000000001]	[1.78, 0.0, -136.17, -0.2]
+whole	2.48% changed pixels	RGB mean abs. difference (1.69, 1.65, 1.58)
+region pixels	settings	2.48% changed pixels	RGB mean abs. difference (1.69, 1.65, 1.58)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-advanced light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-advanced-settings-advanced-light.png | .exp/settings/arch/20bb888f/keyboard-facts/settings/settings-advanced-light.png
+47 comparable anchors, 10 residual rows
+settings.row.diagnostic.0.value	visual	[369.78, 610.0, 66.34, 17.0]	[372, 610, 66.34333333333336, 16.799999999999955]	[2.22, 0.0, 0.0, -0.2]
+settings.row.diagnostic.0.value	text	[369.78, 610.0, 66.34, 17.0]	[372, 610, 66.34333333333336, 16.799999999999955]	[2.22, 0.0, 0.0, -0.2]
+settings.row.diagnostic.1.value	visual	[369.78, 646.0, 20.56, 17.0]	[372, 646, 20.55000000000001, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.1.value	text	[369.78, 646.0, 20.56, 17.0]	[372, 646, 20.55000000000001, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.2.value	visual	[369.78, 682.0, 7.91, 17.0]	[372, 682, 7.896666666666647, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.2.value	text	[369.78, 682.0, 7.91, 17.0]	[372, 682, 7.896666666666647, 16.799999999999955]	[2.22, 0.0, -0.01, -0.2]
+settings.row.diagnostic.3.value	visual	[369.78, 718.0, 38.59, 17.0]	[372, 718, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+settings.row.diagnostic.3.value	text	[369.78, 718.0, 38.59, 17.0]	[372, 718, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+settings.row.diagnostic.4.value	visual	[369.78, 754.0, 38.59, 17.0]	[372, 754, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+settings.row.diagnostic.4.value	text	[369.78, 754.0, 38.59, 17.0]	[372, 754, 38.59666666666669, 16.799999999999955]	[2.22, 0.0, 0.01, -0.2]
+whole	2.97% changed pixels	RGB mean abs. difference (2.02, 1.97, 1.88)
+region pixels	settings	2.97% changed pixels	RGB mean abs. difference (2.02, 1.97, 1.88)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

@@ -1,0 +1,55 @@
+{
+    "pid":  8876,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xb000c6",
+                       "focusedId":  "settings.flow.troubleshoot.field.symptom",
+                       "focusedName":  "Symptom",
+                       "elements":  {
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Hide",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.flow.troubleshoot.field.symptom":  {
+                                                                                         "name":  "Symptom",
+                                                                                         "itemStatus":  ""
+                                                                                     },
+                                        "settings.row.diagnose.action.activate":  {
+                                                                                      "name":  "Diagnose",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    }
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xb000c6",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "settings.section.troubleshoot.action.show":  {
+                                                                                          "name":  "Show",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.flow.troubleshoot.field.symptom":  null,
+                                        "settings.row.diagnose.action.activate":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "settings.title",
+                                                        "settings.section.troubleshoot.action.show"
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.troubleshoot.field.symptom",
+                                                       "settings.row.diagnose.action.activate"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xb000c6",
+    "title":  "YAAC · WPF demo"
+}

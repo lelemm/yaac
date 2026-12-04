@@ -1,0 +1,109 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+68@diagnosis-error dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@diagnosis-error-settings-about-dark.png | .exp/settings/arch/69def7be/about-layout/settings/68@diagnosis-error-dark.png
+40 comparable anchors, 5 residual rows
+settings.row.component.0.value	visual	[397.22, 111.0, 190.44, 17.0]	[397, 110, 54.26666666666665, 16.799999999999997]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 111.0, 190.44, 17.0]	[397, 110, 54.26666666666665, 16.799999999999997]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 158.0, 190.44, 17.0]	[397, 157, 54.26666666666665, 16.80000000000001]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 158.0, 190.44, 17.0]	[397, 157, 54.26666666666665, 16.80000000000001]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.diagnose	text	[260.0, 735.5, 112.5, 17.0]	[260, 735.6, 118.27333333333331, 16.799999999999955]	[0.0, 0.1, 5.77, -0.2]
+whole	3.20% changed pixels	RGB mean abs. difference (2.04, 2.07, 2.13)
+region pixels	settings	3.20% changed pixels	RGB mean abs. difference (2.04, 2.07, 2.13)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+68@report dark: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-dark.png | .exp/settings/arch/69def7be/about-layout/settings/68@report-dark.png
+30 comparable anchors, 36 residual rows
+settings.flow.troubleshoot	visual	[244.0, 278.0, 800.0, 498.0]	[244, 267, 800, 509]	[0.0, -11.0, 0.0, 11.0]
+settings.flow.troubleshoot.action.copy	visual	[940.0, 544.0, 100.0, 32.0]	[260, 722, 99, 32]	[-680.0, 178.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	hit	[940.0, 544.0, 100.0, 32.0]	[260, 722, 99, 32]	[-680.0, 178.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	text	[952.0, 551.5, 75.13, 17.0]	[272, 730.1, 75, 16.799999999999955]	[-680.0, 178.6, -0.13, -0.2]
+settings.flow.troubleshoot.field.report	visual	[260.0, 576.0, 768.0, 184.0]	[260, 538, 768, 184]	[0.0, -38.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.report	hit	[260.0, 576.0, 768.0, 184.0]	[260, 538, 768, 184]	[0.0, -38.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.symptom	visual	[260.0, 378.0, 768.0, 104.0]	[260, 368, 768, 104]	[0.0, -10.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.symptom	hit	[260.0, 378.0, 768.0, 104.0]	[260, 368, 768, 104]	[0.0, -10.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	visual	[260.0, 294.0, 768.0, 24.0]	[260, 283, 768, 24]	[0.0, -11.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	text	[260.0, 296.5, 162.38, 19.0]	[260, 285.4, 162.37666666666667, 19.19999999999999]	[0.0, -11.1, -0.0, 0.2]
+settings.row.component.3	egui only
+settings.row.component.3.value	egui only
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 62, 131, 20]	[0.0, -11.0, -0.22, 0.0]
+settings.row.component.4	text	[244.0, 74.5, 110.16, 17.0]	[244, 63.6, 110.16666666666669, 16.800000000000004]	[0.0, -10.9, 0.01, -0.2]
+settings.row.component.4.value	visual	[397.22, 73.0, 13.94, 17.0]	[397, 62, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.4.value	text	[397.22, 73.0, 13.94, 17.0]	[397, 62, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 109, 131, 20]	[0.0, -11.0, -0.22, 0.0]
+settings.row.component.5	text	[244.0, 121.5, 104.72, 17.0]	[244, 110.6, 104.71000000000004, 16.799999999999997]	[0.0, -10.9, -0.01, -0.2]
+settings.row.component.5.value	visual	[397.22, 120.0, 13.94, 17.0]	[397, 109, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.5.value	text	[397.22, 120.0, 13.94, 17.0]	[397, 109, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 156, 131, 20]	[0.0, -11.0, -0.22, 0.0]
+settings.row.component.6	text	[244.0, 168.5, 131.0, 17.0]	[244, 157.6, 131, 16.80000000000001]	[0.0, -10.9, 0.0, -0.2]
+settings.row.component.6.value	visual	[397.22, 167.0, 13.94, 17.0]	[397, 156, 13.943333333333328, 16.80000000000001]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.6.value	text	[397.22, 167.0, 13.94, 17.0]	[397, 156, 13.943333333333328, 16.80000000000001]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.diagnose	visual	[260.0, 496.0, 669.0, 32.0]	[260, 488, 669, 32]	[0.0, -8.0, 0.0, 0.0]
+settings.row.diagnose	text	[260.0, 503.5, 112.5, 17.0]	[260, 495.6, 118.27333333333331, 16.799999999999955]	[0.0, -7.9, 5.77, -0.2]
+settings.row.diagnose.action.activate	visual	[945.0, 496.0, 83.0, 32.0]	[945, 488, 83, 32]	[0.0, -8.0, 0.0, 0.0]
+settings.row.diagnose.action.activate	hit	[945.0, 496.0, 83.0, 32.0]	[945, 488, 83, 32]	[0.0, -8.0, 0.0, 0.0]
+settings.row.diagnose.action.activate	text	[957.0, 503.5, 58.53, 17.0]	[957, 496.1, 58.51999999999998, 16.799999999999955]	[0.0, -7.4, -0.01, -0.2]
+settings.scroll	visual	[1272.0, 324.61, 4.0, 475.39]	[1272, 328.8743882544861, 4, 471.1256117455139]	[0.0, 4.26, 0.0, -4.26]
+settings.section.developerHandoff	egui only
+settings.section.troubleshoot	visual	[244.0, 230.0, 742.0, 32.0]	[244, 219, 742, 32]	[0.0, -11.0, 0.0, 0.0]
+settings.section.troubleshoot	text	[244.0, 236.5, 101.81, 19.0]	[244, 225.4, 101.81333333333333, 19.200000000000017]	[0.0, -11.1, 0.0, 0.2]
+settings.section.troubleshoot.action.show	visual	[1002.0, 230.0, 54.0, 32.0]	[1002, 219, 54, 32]	[0.0, -11.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	hit	[1002.0, 230.0, 54.0, 32.0]	[1002, 219, 54, 32]	[0.0, -11.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	text	[1014.0, 237.5, 29.06, 17.0]	[1014, 227.1, 29, 16.80000000000001]	[0.0, -10.4, -0.06, -0.2]
+whole	11.98% changed pixels	RGB mean abs. difference (4.44, 4.58, 4.74)
+region pixels	settings	11.98% changed pixels	RGB mean abs. difference (4.44, 4.58, 4.74)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+68@diagnosis-error light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@diagnosis-error-settings-about-light.png | .exp/settings/arch/69def7be/about-layout/settings/68@diagnosis-error-light.png
+40 comparable anchors, 5 residual rows
+settings.row.component.0.value	visual	[397.22, 111.0, 190.44, 17.0]	[397, 110, 54.26666666666665, 16.799999999999997]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.component.0.value	text	[397.22, 111.0, 190.44, 17.0]	[397, 110, 54.26666666666665, 16.799999999999997]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.component.1.value	visual	[397.22, 158.0, 190.44, 17.0]	[397, 157, 54.26666666666665, 16.80000000000001]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.component.1.value	text	[397.22, 158.0, 190.44, 17.0]	[397, 157, 54.26666666666665, 16.80000000000001]	[-0.22, -1.0, -136.17, -0.2]
+settings.row.diagnose	text	[260.0, 735.5, 112.5, 17.0]	[260, 735.6, 118.27333333333331, 16.799999999999955]	[0.0, 0.1, 5.77, -0.2]
+whole	3.22% changed pixels	RGB mean abs. difference (2.13, 2.07, 1.95)
+region pixels	settings	3.22% changed pixels	RGB mean abs. difference (2.13, 2.07, 1.95)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+68@report light: .exp/settings/egui/wpf-parity/f60551cd/settings/68@report-settings-about-light.png | .exp/settings/arch/69def7be/about-layout/settings/68@report-light.png
+30 comparable anchors, 36 residual rows
+settings.flow.troubleshoot	visual	[244.0, 278.0, 800.0, 498.0]	[244, 267, 800, 509]	[0.0, -11.0, 0.0, 11.0]
+settings.flow.troubleshoot.action.copy	visual	[940.0, 544.0, 100.0, 32.0]	[260, 722, 99, 32]	[-680.0, 178.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	hit	[940.0, 544.0, 100.0, 32.0]	[260, 722, 99, 32]	[-680.0, 178.0, -1.0, 0.0]
+settings.flow.troubleshoot.action.copy	text	[952.0, 551.5, 75.13, 17.0]	[272, 730.1, 75, 16.799999999999955]	[-680.0, 178.6, -0.13, -0.2]
+settings.flow.troubleshoot.field.report	visual	[260.0, 576.0, 768.0, 184.0]	[260, 538, 768, 184]	[0.0, -38.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.report	hit	[260.0, 576.0, 768.0, 184.0]	[260, 538, 768, 184]	[0.0, -38.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.symptom	visual	[260.0, 378.0, 768.0, 104.0]	[260, 368, 768, 104]	[0.0, -10.0, 0.0, 0.0]
+settings.flow.troubleshoot.field.symptom	hit	[260.0, 378.0, 768.0, 104.0]	[260, 368, 768, 104]	[0.0, -10.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	visual	[260.0, 294.0, 768.0, 24.0]	[260, 283, 768, 24]	[0.0, -11.0, 0.0, 0.0]
+settings.flow.troubleshoot.title	text	[260.0, 296.5, 162.38, 19.0]	[260, 285.4, 162.37666666666667, 19.19999999999999]	[0.0, -11.1, -0.0, 0.2]
+settings.row.component.3	egui only
+settings.row.component.3.value	egui only
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 62, 131, 20]	[0.0, -11.0, -0.22, 0.0]
+settings.row.component.4	text	[244.0, 74.5, 110.16, 17.0]	[244, 63.6, 110.16666666666669, 16.800000000000004]	[0.0, -10.9, 0.01, -0.2]
+settings.row.component.4.value	visual	[397.22, 73.0, 13.94, 17.0]	[397, 62, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.4.value	text	[397.22, 73.0, 13.94, 17.0]	[397, 62, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 109, 131, 20]	[0.0, -11.0, -0.22, 0.0]
+settings.row.component.5	text	[244.0, 121.5, 104.72, 17.0]	[244, 110.6, 104.71000000000004, 16.799999999999997]	[0.0, -10.9, -0.01, -0.2]
+settings.row.component.5.value	visual	[397.22, 120.0, 13.94, 17.0]	[397, 109, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.5.value	text	[397.22, 120.0, 13.94, 17.0]	[397, 109, 13.943333333333328, 16.799999999999997]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 156, 131, 20]	[0.0, -11.0, -0.22, 0.0]
+settings.row.component.6	text	[244.0, 168.5, 131.0, 17.0]	[244, 157.6, 131, 16.80000000000001]	[0.0, -10.9, 0.0, -0.2]
+settings.row.component.6.value	visual	[397.22, 167.0, 13.94, 17.0]	[397, 156, 13.943333333333328, 16.80000000000001]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.component.6.value	text	[397.22, 167.0, 13.94, 17.0]	[397, 156, 13.943333333333328, 16.80000000000001]	[-0.22, -11.0, 0.0, -0.2]
+settings.row.diagnose	visual	[260.0, 496.0, 669.0, 32.0]	[260, 488, 669, 32]	[0.0, -8.0, 0.0, 0.0]
+settings.row.diagnose	text	[260.0, 503.5, 112.5, 17.0]	[260, 495.6, 118.27333333333331, 16.799999999999955]	[0.0, -7.9, 5.77, -0.2]
+settings.row.diagnose.action.activate	visual	[945.0, 496.0, 83.0, 32.0]	[945, 488, 83, 32]	[0.0, -8.0, 0.0, 0.0]
+settings.row.diagnose.action.activate	hit	[945.0, 496.0, 83.0, 32.0]	[945, 488, 83, 32]	[0.0, -8.0, 0.0, 0.0]
+settings.row.diagnose.action.activate	text	[957.0, 503.5, 58.53, 17.0]	[957, 496.1, 58.51999999999998, 16.799999999999955]	[0.0, -7.4, -0.01, -0.2]
+settings.scroll	visual	[1272.0, 324.61, 4.0, 475.39]	[1272, 328.8743882544861, 4, 471.1256117455139]	[0.0, 4.26, 0.0, -4.26]
+settings.section.developerHandoff	egui only
+settings.section.troubleshoot	visual	[244.0, 230.0, 742.0, 32.0]	[244, 219, 742, 32]	[0.0, -11.0, 0.0, 0.0]
+settings.section.troubleshoot	text	[244.0, 236.5, 101.81, 19.0]	[244, 225.4, 101.81333333333333, 19.200000000000017]	[0.0, -11.1, 0.0, 0.2]
+settings.section.troubleshoot.action.show	visual	[1002.0, 230.0, 54.0, 32.0]	[1002, 219, 54, 32]	[0.0, -11.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	hit	[1002.0, 230.0, 54.0, 32.0]	[1002, 219, 54, 32]	[0.0, -11.0, 0.0, 0.0]
+settings.section.troubleshoot.action.show	text	[1014.0, 237.5, 29.06, 17.0]	[1014, 227.1, 29, 16.80000000000001]	[0.0, -10.4, -0.06, -0.2]
+whole	11.99% changed pixels	RGB mean abs. difference (4.95, 4.75, 4.39)
+region pixels	settings	11.99% changed pixels	RGB mean abs. difference (4.95, 4.75, 4.39)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

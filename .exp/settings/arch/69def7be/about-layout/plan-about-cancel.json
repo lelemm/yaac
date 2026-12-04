@@ -1,0 +1,7 @@
+{
+  "focusId": "settings.flow.troubleshoot.field.symptom",
+  "watchIds": ["settings.section.troubleshoot.action.show", "settings.flow.troubleshoot.field.symptom", "settings.row.diagnose.action.activate"],
+  "steps": [
+    {"key":"Escape","present":["settings.title","settings.section.troubleshoot.action.show"],"absent":["settings.flow.troubleshoot.field.symptom","settings.row.diagnose.action.activate"]}
+  ]
+}
