@@ -1,0 +1,598 @@
+[
+  {
+    "fixture": "dark--36@usage",
+    "matches": [
+      {
+        "component": "B04",
+        "reference_sha256": "8232f199bb00f77b45ff3d9223d05f9635688a650cc91f47a7c15be8a83532df",
+        "anchor": "sidebar.group.g|p:devbox/p1|m:devbox",
+        "expected": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            317,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        },
+        "combined": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            317,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        },
+        "exact": true
+      },
+      {
+        "component": "B04",
+        "reference_sha256": "8232f199bb00f77b45ff3d9223d05f9635688a650cc91f47a7c15be8a83532df",
+        "anchor": "sidebar.group.g|p:devbox/p1|m:devbox.discovered",
+        "expected": {
+          "visual": [
+            329,
+            260,
+            43,
+            24
+          ],
+          "hit": [
+            329,
+            256,
+            43,
+            32
+          ],
+          "text": [
+            337,
+            261.9,
+            26.76666666666665,
+            19.19999999999999
+          ]
+        },
+        "combined": {
+          "visual": [
+            329,
+            260,
+            43,
+            24
+          ],
+          "hit": [
+            329,
+            256,
+            43,
+            32
+          ],
+          "text": [
+            337,
+            261.9,
+            26.76666666666665,
+            19.19999999999999
+          ]
+        },
+        "exact": true
+      },
+      {
+        "component": "B08",
+        "reference_sha256": "0650d365950eb6a44bfaffbde534df66b1cd77a82c151ee1049de2ba2a4814aa",
+        "anchor": "composer.controls.agents",
+        "expected": {
+          "visual": [
+            805,
+            758,
+            80,
+            32
+          ],
+          "hit": [
+            805,
+            758,
+            80,
+            32
+          ]
+        },
+        "combined": {
+          "visual": [
+            805,
+            758,
+            80,
+            32
+          ],
+          "hit": [
+            805,
+            758,
+            80,
+            32
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "all_anchor_changes_vs": "B08",
+    "anchor_changes": {
+      "sidebar.group.g|p:devbox/p1|m:devbox": {
+        "component": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        },
+        "combined": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            317,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        }
+      }
+    },
+    "regions_exact": true,
+    "rgb_diff_box": null,
+    "changed_rgb_pixels": 0
+  },
+  {
+    "fixture": "light--36@usage",
+    "matches": [
+      {
+        "component": "B04",
+        "reference_sha256": "8232f199bb00f77b45ff3d9223d05f9635688a650cc91f47a7c15be8a83532df",
+        "anchor": "sidebar.group.g|p:devbox/p1|m:devbox",
+        "expected": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            317,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        },
+        "combined": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            317,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        },
+        "exact": true
+      },
+      {
+        "component": "B04",
+        "reference_sha256": "8232f199bb00f77b45ff3d9223d05f9635688a650cc91f47a7c15be8a83532df",
+        "anchor": "sidebar.group.g|p:devbox/p1|m:devbox.discovered",
+        "expected": {
+          "visual": [
+            329,
+            260,
+            43,
+            24
+          ],
+          "hit": [
+            329,
+            256,
+            43,
+            32
+          ],
+          "text": [
+            337,
+            261.9,
+            26.76666666666665,
+            19.19999999999999
+          ]
+        },
+        "combined": {
+          "visual": [
+            329,
+            260,
+            43,
+            24
+          ],
+          "hit": [
+            329,
+            256,
+            43,
+            32
+          ],
+          "text": [
+            337,
+            261.9,
+            26.76666666666665,
+            19.19999999999999
+          ]
+        },
+        "exact": true
+      },
+      {
+        "component": "B08",
+        "reference_sha256": "0650d365950eb6a44bfaffbde534df66b1cd77a82c151ee1049de2ba2a4814aa",
+        "anchor": "composer.controls.agents",
+        "expected": {
+          "visual": [
+            805,
+            758,
+            80,
+            32
+          ],
+          "hit": [
+            805,
+            758,
+            80,
+            32
+          ]
+        },
+        "combined": {
+          "visual": [
+            805,
+            758,
+            80,
+            32
+          ],
+          "hit": [
+            805,
+            758,
+            80,
+            32
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "all_anchor_changes_vs": "B08",
+    "anchor_changes": {
+      "sidebar.group.g|p:devbox/p1|m:devbox": {
+        "component": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        },
+        "combined": {
+          "visual": [
+            8,
+            256,
+            424,
+            32
+          ],
+          "hit": [
+            8,
+            256,
+            317,
+            32
+          ],
+          "text": [
+            20,
+            264.8,
+            23.696666666666673,
+            14.399999999999977
+          ]
+        }
+      }
+    },
+    "regions_exact": true,
+    "rgb_diff_box": null,
+    "changed_rgb_pixels": 0
+  },
+  {
+    "fixture": "dark--narrow-720x600-chat",
+    "matches": [
+      {
+        "component": "B08",
+        "reference_sha256": "dd363ca47d750bb052b840c888b573c09cfccfc017f8427ace503c7c142dfd51",
+        "anchor": "composer.controls.agents",
+        "expected": {
+          "visual": [
+            413,
+            530,
+            80,
+            32
+          ],
+          "hit": [
+            413,
+            530,
+            80,
+            32
+          ]
+        },
+        "combined": {
+          "visual": [
+            413,
+            530,
+            80,
+            32
+          ],
+          "hit": [
+            413,
+            530,
+            80,
+            32
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "all_anchor_changes_vs": "B08",
+    "anchor_changes": {},
+    "regions_exact": true,
+    "rgb_diff_box": null,
+    "changed_rgb_pixels": 0
+  },
+  {
+    "fixture": "light--narrow-720x600-chat",
+    "matches": [
+      {
+        "component": "B08",
+        "reference_sha256": "dd363ca47d750bb052b840c888b573c09cfccfc017f8427ace503c7c142dfd51",
+        "anchor": "composer.controls.agents",
+        "expected": {
+          "visual": [
+            413,
+            530,
+            80,
+            32
+          ],
+          "hit": [
+            413,
+            530,
+            80,
+            32
+          ]
+        },
+        "combined": {
+          "visual": [
+            413,
+            530,
+            80,
+            32
+          ],
+          "hit": [
+            413,
+            530,
+            80,
+            32
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "all_anchor_changes_vs": "B08",
+    "anchor_changes": {},
+    "regions_exact": true,
+    "rgb_diff_box": null,
+    "changed_rgb_pixels": 0
+  },
+  {
+    "fixture": "dark--term-panel-open",
+    "matches": [
+      {
+        "component": "A09",
+        "reference_sha256": "7f6c994ce5864c0c84dce1658905289d7f8f60cb97bc9f9edd2f9def858c289f",
+        "anchor": "composer.controls.terminal",
+        "expected": {
+          "visual": [
+            669,
+            370,
+            28,
+            28
+          ],
+          "hit": [
+            669,
+            370,
+            28,
+            28
+          ]
+        },
+        "combined": {
+          "visual": [
+            669,
+            370,
+            28,
+            28
+          ],
+          "hit": [
+            669,
+            370,
+            28,
+            28
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "all_anchor_changes_vs": "A09",
+    "anchor_changes": {
+      "composer.controls.agents": {
+        "component": {
+          "visual": [
+            413,
+            370,
+            80,
+            28
+          ],
+          "hit": [
+            413,
+            370,
+            80,
+            28
+          ]
+        },
+        "combined": {
+          "visual": [
+            413,
+            368,
+            80,
+            32
+          ],
+          "hit": [
+            413,
+            368,
+            80,
+            32
+          ]
+        }
+      }
+    },
+    "regions_exact": true,
+    "rgb_diff_box": null,
+    "changed_rgb_pixels": 0
+  },
+  {
+    "fixture": "light--term-panel-open",
+    "matches": [
+      {
+        "component": "A09",
+        "reference_sha256": "7f6c994ce5864c0c84dce1658905289d7f8f60cb97bc9f9edd2f9def858c289f",
+        "anchor": "composer.controls.terminal",
+        "expected": {
+          "visual": [
+            669,
+            370,
+            28,
+            28
+          ],
+          "hit": [
+            669,
+            370,
+            28,
+            28
+          ]
+        },
+        "combined": {
+          "visual": [
+            669,
+            370,
+            28,
+            28
+          ],
+          "hit": [
+            669,
+            370,
+            28,
+            28
+          ]
+        },
+        "exact": true
+      }
+    ],
+    "all_anchor_changes_vs": "A09",
+    "anchor_changes": {
+      "composer.controls.agents": {
+        "component": {
+          "visual": [
+            413,
+            370,
+            80,
+            28
+          ],
+          "hit": [
+            413,
+            370,
+            80,
+            28
+          ]
+        },
+        "combined": {
+          "visual": [
+            413,
+            368,
+            80,
+            32
+          ],
+          "hit": [
+            413,
+            368,
+            80,
+            32
+          ]
+        }
+      }
+    },
+    "regions_exact": true,
+    "rgb_diff_box": null,
+    "changed_rgb_pixels": 0
+  }
+]
