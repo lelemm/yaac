@@ -1,0 +1,86 @@
+[
+  {
+    "file": "64@hover-commander-dark.png",
+    "pinnedPngSha256": "ddb1b4a6d21074c46b24203451a6fdfb52a6408ccb7d514561dd318f98583cfa",
+    "candidatePngSha256": "ddb1b4a6d21074c46b24203451a6fdfb52a6408ccb7d514561dd318f98583cfa",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sameDimensions": true,
+    "changedRgbaPixels": 0,
+    "viewportExact": true,
+    "anchorsExact": true,
+    "regionsExact": true
+  },
+  {
+    "file": "64@hover-commander-light.png",
+    "pinnedPngSha256": "6ea374257d1cbae49216e7196fe7e0bd4b0536f734ed741625b92ad075251f4d",
+    "candidatePngSha256": "6ea374257d1cbae49216e7196fe7e0bd4b0536f734ed741625b92ad075251f4d",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sameDimensions": true,
+    "changedRgbaPixels": 0,
+    "viewportExact": true,
+    "anchorsExact": true,
+    "regionsExact": true
+  },
+  {
+    "file": "64@keyboard-commander-dark.png",
+    "pinnedPngSha256": "b8435b7d433a0c1b246c73a8cf4880ef2a927761f69ba5dd846fc9f219020f3b",
+    "candidatePngSha256": "b8435b7d433a0c1b246c73a8cf4880ef2a927761f69ba5dd846fc9f219020f3b",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sameDimensions": true,
+    "changedRgbaPixels": 0,
+    "viewportExact": true,
+    "anchorsExact": true,
+    "regionsExact": true
+  },
+  {
+    "file": "64@keyboard-commander-light.png",
+    "pinnedPngSha256": "06874f756e41adc518a6b6c6275c0ba0471a9e92ac0fa96b08f00071947adb58",
+    "candidatePngSha256": "06874f756e41adc518a6b6c6275c0ba0471a9e92ac0fa96b08f00071947adb58",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sameDimensions": true,
+    "changedRgbaPixels": 0,
+    "viewportExact": true,
+    "anchorsExact": true,
+    "regionsExact": true
+  },
+  {
+    "file": "66@disabled-commander-model-dark.png",
+    "pinnedPngSha256": "d42e517656261b888bd28e8b848a6c0da28f57fbc374046b198137b8f3d05ea0",
+    "candidatePngSha256": "d42e517656261b888bd28e8b848a6c0da28f57fbc374046b198137b8f3d05ea0",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sameDimensions": true,
+    "changedRgbaPixels": 0,
+    "viewportExact": true,
+    "anchorsExact": true,
+    "regionsExact": true
+  },
+  {
+    "file": "66@disabled-commander-model-light.png",
+    "pinnedPngSha256": "ad7009476f8f53354ddf41c24f231ad22e9367b0d0634dd6c124fc3cd3df391f",
+    "candidatePngSha256": "ad7009476f8f53354ddf41c24f231ad22e9367b0d0634dd6c124fc3cd3df391f",
+    "dimensions": [
+      1280,
+      800
+    ],
+    "sameDimensions": true,
+    "changedRgbaPixels": 0,
+    "viewportExact": true,
+    "anchorsExact": true,
+    "regionsExact": true
+  }
+]
