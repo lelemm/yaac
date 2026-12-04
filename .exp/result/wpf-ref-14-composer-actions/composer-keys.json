@@ -1,0 +1,19 @@
+{
+  "focusId": "composer.attach.pick",
+  "watchIds": [
+    "composer.editor",
+    "composer.action.stop",
+    "composer.action.sendNow",
+    "composer.action.queue",
+    "composer.attach.pick"
+  ],
+  "steps": [
+    {
+      "key": "Shift+Tab",
+      "present": ["composer.action.stop", "composer.action.sendNow", "composer.action.queue", "composer.attach.pick"]
+    },
+    { "key": "Tab", "focused": "composer.attach.pick" },
+    { "key": "Shift+Tab" },
+    { "key": "Tab", "focused": "composer.attach.pick" }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+    "pid":  5068,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1bf0290",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1bf0290",
+                       "focusedId":  "VoiceButton",
+                       "focusedName":  "Dictate",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "composer.action.stop",
+                                                        "composer.action.sendNow",
+                                                        "composer.action.queue",
+                                                        "composer.attach.pick"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1bf0290",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.attach.pick"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1bf0290",
+                       "focusedId":  "VoiceButton",
+                       "focusedName":  "Dictate",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1bf0290",
+                       "focusedId":  "composer.attach.pick",
+                       "focusedName":  "Attach files…",
+                       "elements":  {
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "composer.action.stop":  {
+                                                                     "name":  "Stop",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.action.sendNow":  {
+                                                                        "name":  "Send now",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "composer.action.queue":  {
+                                                                      "name":  "Queue",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "composer.attach.pick":  {
+                                                                     "name":  "Attach files…",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "composer.attach.pick"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1bf0290",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

@@ -1,0 +1,74 @@
+{
+    "job":  "d99d6dd0f82647b9b682e91e81b20182",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "36@usage",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157375,
+                         "rendererToControllerBytes":  516,
+                         "seconds":  6.669
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "36@usage",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  152337,
+                         "rendererToControllerBytes":  516,
+                         "seconds":  2.571
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-720x600-chat",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161446,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.59
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-720x600-chat",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  161447,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.73
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "narrow-960x600-browser",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157136,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.668
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "narrow-960x600-browser",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157137,
+                         "rendererToControllerBytes":  340,
+                         "seconds":  2.588
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  22.565
+}
