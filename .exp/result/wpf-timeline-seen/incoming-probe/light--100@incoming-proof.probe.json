@@ -1,0 +1,530 @@
+{
+    "pid":  9004,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "composer.action.send",
+                       "focusedName":  "Send",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "Jump to bottom",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "composer.action.send":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "1 new message",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "CloseButton",
+                       "focusedName":  "Close",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x23400c6",
+                       "focusedId":  "NewButton",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "composer.action.send":  {
+                                                                     "name":  "Send",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.jump":  {
+                                                                "name":  "2 new messages",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "transcript.row.pl17-u":  {
+                                                                      "name":  "",
+                                                                      "itemStatus":  ""
+                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "transcript.jump",
+                                                        "transcript.row.pl17-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x23400c6",
+    "title":  "YAAC · WPF demo"
+}

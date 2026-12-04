@@ -1,0 +1,12 @@
+{
+  "focusId": "timeline",
+  "watchIds": ["timeline", "transcript.jump", "transcript.row.pl17-u", "transcript.row.pl0-u", "transcript.row.pl31-u", "menu.surface.timeline.group"],
+  "steps": [
+    {"key":"Home","focused":"timeline","present":["transcript.row.pl17-u","transcript.jump"]},
+    {"key":"Space","focused":"menu.item.timeline.prompt.parser-1","present":["menu.surface.timeline.group"]},
+    {"key":"Down","focused":"menu.item.timeline.prompt.pl0-u"},
+    {"key":"Enter","focused":"timeline","present":["transcript.row.pl0-u","transcript.jump"],"absent":["menu.surface.timeline.group"]},
+    {"key":"End","focused":"timeline"},
+    {"key":"Enter","focused":"timeline","present":["transcript.row.pl31-u"],"absent":["transcript.row.pl0-u"]}
+  ]
+}

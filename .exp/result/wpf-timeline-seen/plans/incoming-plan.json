@@ -1,0 +1,123 @@
+{
+  "focusId": "composer.action.send",
+  "watchIds": [
+    "composer.action.send",
+    "composer.editor",
+    "transcript.jump",
+    "transcript.row.pl17-u"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    },
+    {
+      "key": "Tab",
+      "present": [
+        "transcript.jump",
+        "transcript.row.pl17-u"
+      ]
+    }
+  ]
+}
