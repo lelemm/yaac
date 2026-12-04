@@ -61,6 +61,19 @@ Jump to bottom button. [Rail probe](native-probes/rail/receipt.json) · [Jump pr
 The results cover work up to first content. Completion time and per-chunk
 buffer measurements remain a separate experiment.
 
+## Representative-row controls
+
+A second synthetic fixture adds a compact command summary and a fenced code reply near
+the newest messages. The newest prompt and reply contain identical short mixed-script
+text to compare the plain and rich native paths. The phase-and-count build passed on this
+fixture with 331.11 ms wall, 312.50 ms UI CPU, 190.53 ms panel measure, 17 realized rows,
+and one reflected page of 85,304 bytes. This is a fixture control and differs from the
+input used in the viewport-first table.
+
+The first row-instrumented Windows run exited with status 1 before the capture worker
+could validate its timing fields. The egui half completed. Windows stdout and stderr
+are discarded by the serial fixture runner, leaving no diagnostic beyond exit status.
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,

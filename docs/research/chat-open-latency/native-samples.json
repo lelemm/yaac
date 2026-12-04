@@ -310,5 +310,46 @@
         "count": 17
       }
     ]
+  },
+  {
+    "sample": "row-fixture-control",
+    "job": "7c8d6c6d0e21410b9633b5976d9fef49",
+    "rendererSource": "ab556032365901748de70f4a4763eca7a92e3335",
+    "controllerSource": "e9cf95eb68b2411130455538a9eae6023e4e597a",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpf": {
+      "wallMs": 331.1083,
+      "uiCpuMs": 312.5,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 52.160661,
+      "uiCpuMs": 24.223766,
+      "pages": 2,
+      "pageBytes": 146749
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 8.6234
+      },
+      {
+        "phase": "timeline",
+        "ms": 2.0302
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 190.5273
+      },
+      {
+        "phase": "arrange",
+        "ms": 17.1005
+      },
+      {
+        "phase": "realized rows",
+        "count": 17
+      }
+    ]
   }
 ]
