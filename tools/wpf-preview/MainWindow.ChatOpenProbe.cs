@@ -14,6 +14,10 @@ public partial class MainWindow
     private long chatOpenCpu;
     private int chatOpenPages;
     private int chatOpenBytes;
+    private double? firstReplyTop;
+    private int firstFrameRows;
+    private int firstFramePages;
+    private int firstFrameBytes;
 
     [DllImport("kernel32.dll")]
     private static extern IntPtr GetCurrentThread();
@@ -47,14 +51,34 @@ public partial class MainWindow
 
     private void CaptureFirstFixtureReply(object? sender, EventArgs args)
     {
-        if (!TranscriptPane.FixtureReplyInViewport())
+        var replyTop = TranscriptPane.FixtureReplyTop();
+        if (firstReplyTop is null)
+        {
+            if (replyTop is null)
+                return;
+            if (!TranscriptPane.FixtureBufferPending())
+                throw new InvalidOperationException("The fixture must show content before measuring its buffer.");
+
+            firstReplyTop = replyTop;
+            firstFrameRows = TranscriptPane.FixtureRealizedRows();
+            firstFramePages = chatOpenPages;
+            firstFrameBytes = chatOpenBytes;
+            chatOpenStart = Stopwatch.GetTimestamp();
+            chatOpenCpu = UiCpu();
+            ChatOpenNativeTiming.Start();
+            return;
+        }
+
+        if (TranscriptPane.FixtureBufferPending() || !TranscriptPane.IsArrangeValid)
             return;
         var elapsed = Stopwatch.GetElapsedTime(chatOpenStart).TotalMilliseconds;
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
         ChatOpenNativeTiming.Stop();
         var realizedRows = TranscriptPane.FixtureRealizedRows();
-        var pages = chatOpenPages;
-        var pageBytes = chatOpenBytes;
+        if (replyTop is null || Math.Abs(replyTop.Value - firstReplyTop.Value) >= 1 || realizedRows <= firstFrameRows)
+            throw new InvalidOperationException("The deferred buffer must add rows while keeping the reply anchored.");
+        var pages = chatOpenPages - firstFramePages;
+        var pageBytes = chatOpenBytes - firstFrameBytes;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
         Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
         {
