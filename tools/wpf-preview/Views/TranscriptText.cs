@@ -96,9 +96,9 @@ internal sealed class TranscriptText : ContentControl
             && TranscriptJson.Same(blocks, pending.Blocks))
             return true;
 
-        TextBlock label;
+        FrameworkElement preview;
         if (format == "text")
-            label = new TextBlock { Text = value };
+            preview = new TextBlock { Text = value };
         else if (format == "markdown" && blocks.ValueKind == JsonValueKind.Array && blocks.GetArrayLength() == 1
             && blocks[0].Value("kind").Text() == "paragraph"
             && !blocks[0].Value("spans").Elements().Any(span => span.Value("link").OptionalText() is not null
@@ -107,7 +107,7 @@ internal sealed class TranscriptText : ContentControl
             // Reuse the editor's native inline spans and font/line metrics for ordinary paragraphs.
             var block = blocks[0];
             var paragraph = (Paragraph)BlockFor(new Piece("paragraph", block.Value("text").Text(), Data: block));
-            label = new TextBlock
+            var label = new TextBlock
             {
                 LineHeight = paragraph.LineHeight,
                 LineStackingStrategy = paragraph.LineStackingStrategy,
@@ -118,18 +118,51 @@ internal sealed class TranscriptText : ContentControl
                 paragraph.Inlines.Remove(inline);
                 label.Inlines.Add(inline);
             }
+            preview = label;
         }
+        else if (format == "markdown" && blocks.ValueKind == JsonValueKind.Array
+            && blocks.EnumerateArray().Any(block => block.Value("kind").Text() == "code")
+            && blocks.EnumerateArray().All(block => block.Value("kind").Text() is "paragraph" or "code"))
+            preview = PreviewCodeDocument(value, blocks);
         else
             return false;
 
-        label.TextWrapping = TextWrapping.Wrap;
-        label.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.UiResource);
+        if (preview is TextBlock textPreview)
+        {
+            textPreview.TextWrapping = TextWrapping.Wrap;
+            textPreview.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.UiResource);
+        }
         deferredPresentation = new Presentation(value, format, blocks);
         Focusable = true;
-        Content = label;
+        Content = preview;
         Visibility = Visibility.Visible;
         return true;
     }
+
+    private FlowDocumentScrollViewer PreviewCodeDocument(string value, JsonElement blocks)
+    {
+        // Retain the Copy button's native floater, source runs and wrapping in the preview.
+        var document = new FlowDocument { PagePadding = new Thickness(0), TextAlignment = TextAlignment.Left };
+        BindingOperations.SetBinding(document, TextElement.ForegroundProperty, new Binding(nameof(Foreground)) { Source = this });
+        BindingOperations.SetBinding(document, TextElement.FontFamilyProperty, new Binding(nameof(FontFamily)) { Source = this });
+        BindingOperations.SetBinding(document, TextElement.FontSizeProperty, new Binding(nameof(FontSize)) { Source = this });
+        foreach (var piece in MarkdownPieces(value, blocks))
+            document.Blocks.Add(BlockFor(piece));
+        return new FlowDocumentScrollViewer
+        {
+            Document = document,
+            IsSelectionEnabled = false,
+            IsToolBarVisible = false,
+            VerticalScrollBarVisibility = ScrollBarVisibility.Disabled,
+            HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled,
+            Focusable = false,
+        };
+    }
+
+    private static List<Piece> MarkdownPieces(string value, JsonElement markdown) => markdown.ValueKind == JsonValueKind.Array
+        ? markdown.Elements().Select(block => new Piece(block.Value("kind").Text(), block.Value("text").Text(),
+            block.Value("language").OptionalText(), block)).ToList()
+        : [new Piece("paragraph", value)];
 
     protected override Size MeasureOverride(Size constraint)
     {
@@ -438,10 +471,7 @@ internal sealed class TranscriptText : ContentControl
                 Content = editor;
                 RenderRich(editor.Document.Blocks, format switch
                 {
-                    "markdown" => markdown.ValueKind == JsonValueKind.Array
-                        ? markdown.Elements().Select(block => new Piece(block.Value("kind").Text(), block.Value("text").Text(),
-                            block.Value("language").OptionalText(), block)).ToList()
-                        : [new Piece("paragraph", value)],
+                    "markdown" => MarkdownPieces(value, markdown),
                     "diff" => [new Piece("diff", value, Data: markdown)],
                     // A command's output (P346): the terminal's plain text, never highlighted.
                     "terminal" => [new Piece("code", value, "terminal")],
