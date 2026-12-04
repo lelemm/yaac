@@ -1,0 +1,94 @@
+{
+  "focusId": "sidebar.footer.status",
+  "watchIds": [
+    "timeline",
+    "transcript.source.pl31-u",
+    "transcript.source.pl30-u",
+    "transcript.row.pl0-a",
+    "transcript.row.pl31-u"
+  ],
+  "steps": [
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab",
+      "focused": "transcript.source.pl31-u",
+      "absent": [
+        "transcript.source.pl30-u"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Space",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Tab",
+      "focused": "timeline"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Shift+Tab"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.footer.status"
+    },
+    {
+      "key": "Tab"
+    },
+    {
+      "key": "Tab",
+      "focused": "transcript.source.pl31-u"
+    },
+    {
+      "key": "Tab",
+      "focused": "timeline"
+    },
+    {
+      "key": "Home",
+      "focused": "timeline"
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "absent": [
+        "transcript.source.pl31-u",
+        "transcript.row.pl31-u"
+      ],
+      "present": [
+        "transcript.row.pl0-a"
+      ]
+    },
+    {
+      "key": "End",
+      "focused": "timeline"
+    },
+    {
+      "key": "Enter",
+      "focused": "timeline",
+      "present": [
+        "transcript.row.pl31-u"
+      ],
+      "itemStatus": {
+        "id": "transcript.source.pl31-u",
+        "value": "14:53 \u00b7 Sent from workstation (egui)"
+      },
+      "absent": [
+        "transcript.row.pl0-a",
+        "transcript.source.pl30-u"
+      ]
+    }
+  ]
+}
