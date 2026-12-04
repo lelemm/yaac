@@ -874,7 +874,8 @@ public sealed partial class TranscriptRowView : UserControl
                 }
                 else
                 {
-                    var input = new TextBox { Text = draft.Other };
+                    var input = new QuestionAnswerInput(draft.Other);
+                    AutomationProperties.SetAutomationId(input, $"transcript.question.answer.{id}");
                     input.TextChanged += (_, _) => draft.Other = input.Text;
                     editor = input;
                 }
@@ -891,6 +892,31 @@ public sealed partial class TranscriptRowView : UserControl
         }
         questions.Visibility = questions.Children.Count == 0 ? Visibility.Collapsed : Visibility.Visible;
         RestoreFocus(questions, focus);
+    }
+
+    private sealed class QuestionAnswerInput : TextBox
+    {
+        internal QuestionAnswerInput(string text)
+        {
+            Text = text;
+            AcceptsReturn = true;
+            TextWrapping = TextWrapping.Wrap;
+            MaxLines = (int)DesignResources.Number("control.questionAnswerMaxRows");
+            VerticalScrollBarVisibility = ScrollBarVisibility.Auto;
+            HorizontalScrollBarVisibility = ScrollBarVisibility.Disabled;
+        }
+
+        public override void OnApplyTemplate()
+        {
+            base.OnApplyTemplate();
+            if (GetTemplateChild("PART_ContentHost") is not ScrollViewer viewport)
+                return;
+            viewport.Tag = "composer";
+            viewport.SetResourceReference(TemplateProperty, "YaacVerticalViewport");
+            // Track arranges its thumb against half the effective button-height resource.
+            viewport.Resources[SystemParameters.VerticalScrollBarButtonHeightKey] =
+                2 * DesignResources.Number("scroll.thumbMin");
+        }
     }
 
     // An external dialog (P418): the source line, a gone integrator, then the layout built at
