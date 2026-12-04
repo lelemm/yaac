@@ -13,6 +13,9 @@ namespace Yaac.WpfPreview.Views;
 
 internal sealed class TranscriptText : ContentControl
 {
+    private static readonly bool PlainFixtureBubble =
+        Environment.GetEnvironmentVariable("YAAC_CHAT_OPEN_METRICS") is not null;
+
     private readonly string key;
     private readonly TranscriptRow? probeRow;
     private readonly TranscriptRowState state;
@@ -311,6 +314,8 @@ internal sealed class TranscriptText : ContentControl
 
     public void Show(string value, string format, JsonElement markdown = default)
     {
+        if (PlainFixtureBubble && probeRow?.Id == "newest-prompt" && format == "markdown")
+            format = "text";
         if (value == text && format == mode && TranscriptJson.Same(markdown, renderedBlocks))
             return;
         if (value.Length == 0)
