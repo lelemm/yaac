@@ -1,0 +1,24 @@
+inbox	d-inbox-inputs	Inputs and selects
+inbox	d-inbox-nested	Nested actions
+inbox	d-inbox-table	Table
+inbox	d-inbox-long	Long label
+inbox	d-inbox-many28@min	28 actions, minimum width
+settings	17@target	Provider target
+settings	13d@menu	WSL chooser
+settings	34	WSL stopped
+settings	49	Window
+settings	settings-appearance@limits	Appearance limits
+settings	22k	SSH key file
+settings	settings-hubs@rename	Hubs rename
+pane	pane-narrow-many-tabs@scroll-hover	Overflow tab thumb
+pane	pane-wide-diff@side	Split diff
+terminal	term-panel-open	Open terminal
+terminal	term-panel-fullchat	Full chat terminal
+timeline	100	Timeline
+timeline	100@group	Timeline group
+sidebar	discovery@long	Discovery
+sidebar	36@usage	Usage
+approval	02	Approval
+approval	03@from	Approval sender
+agents	narrow-720x600-chat	720 chat
+agents	narrow-960x600-browser	960 browser

@@ -1,0 +1,5168 @@
+[
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-inputs",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "3a0b0ea59efd4f0c385c161fb7294dd9dc6c0547a6a33d902695b7b4e98f16b9",
+      "candidate": "3a0b0ea59efd4f0c385c161fb7294dd9dc6c0547a6a33d902695b7b4e98f16b9"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 159,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 22,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-inputs",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "21ab58a34d7dcc6c78508b21b8378cb4e68d7fd1231c7aea97379d31d0092fbf",
+      "candidate": "21ab58a34d7dcc6c78508b21b8378cb4e68d7fd1231c7aea97379d31d0092fbf"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 159,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 22,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-nested",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "0fa872f864f6027b4b0eb0f8021c876bd4ee772824c0972588f06384d56000e5",
+      "candidate": "0fa872f864f6027b4b0eb0f8021c876bd4ee772824c0972588f06384d56000e5"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 163,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 26,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-nested",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "4e7db0e98e004548c4126feccf05f96c8e394c2e6fe2421c41df222b050c1bf0",
+      "candidate": "4e7db0e98e004548c4126feccf05f96c8e394c2e6fe2421c41df222b050c1bf0"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 163,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 26,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-table",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "4770e94ff7dacb640bfd79696e6c0a3b2ed17278a9839a6dfbc7d67f2ffd12ed",
+      "candidate": "4770e94ff7dacb640bfd79696e6c0a3b2ed17278a9839a6dfbc7d67f2ffd12ed"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 152,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-table",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "330d7cf6947c6650b8e47c32abc40d5239324e332d5a4fead445e31f4b83bf16",
+      "candidate": "330d7cf6947c6650b8e47c32abc40d5239324e332d5a4fead445e31f4b83bf16"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 152,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-long",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "83e4502e3b950067f8b4fd677ecc740c7f99e68089aa3a45d5efdb15aecf815d",
+      "candidate": "83e4502e3b950067f8b4fd677ecc740c7f99e68089aa3a45d5efdb15aecf815d"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 152,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-long",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "f105351b5ddfe328afca6b969e48cc1ecd0096058b794cfb93614748a56e4e50",
+      "candidate": "f105351b5ddfe328afca6b969e48cc1ecd0096058b794cfb93614748a56e4e50"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 152,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "dark",
+    "scene": "d-inbox-many28@min",
+    "referenceSize": [
+      960,
+      600
+    ],
+    "candidateSize": [
+      960,
+      600
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "980d927f0ca15c8bfbef7e2286f2f1ab1bba7e2558dd2fa08bfbf3c2ef5338c0",
+      "candidate": "980d927f0ca15c8bfbef7e2286f2f1ab1bba7e2558dd2fa08bfbf3c2ef5338c0"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 137,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 35,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 1
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "inbox",
+    "theme": "light",
+    "scene": "d-inbox-many28@min",
+    "referenceSize": [
+      960,
+      600
+    ],
+    "candidateSize": [
+      960,
+      600
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          560
+        ],
+        "candidateSize": [
+          912,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "5941ed6611c6bd2cb410de32cfcd79cf47512b1339192bbe6ecb113e08e07988",
+      "candidate": "5941ed6611c6bd2cb410de32cfcd79cf47512b1339192bbe6ecb113e08e07988"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 137,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "dialog.inbox": 35,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 1
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "17@target",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "7e833c3afd4f46825b738fb089e39f71f48d33bf27545202535c7343dac4be11",
+      "candidate": "7e833c3afd4f46825b738fb089e39f71f48d33bf27545202535c7343dac4be11"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 178,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "menu.item": 18,
+        "menu.surface": 1,
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.nav": 39,
+        "settings.row": 92,
+        "settings.scroll": 2,
+        "settings.section": 10,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "17@target",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "f64ff7e9835a85491ec2be3bc9f48bd65ef64265b3ed1f0e324b36c26bb40fda",
+      "candidate": "f64ff7e9835a85491ec2be3bc9f48bd65ef64265b3ed1f0e324b36c26bb40fda"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 178,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "menu.item": 18,
+        "menu.surface": 1,
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.nav": 39,
+        "settings.row": 92,
+        "settings.scroll": 2,
+        "settings.section": 10,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "13d@menu",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "2ead49badf16ce8f70ad7d1f5a296150d472f8cfa3346adc47ea4d4bab06401f",
+      "candidate": "2ead49badf16ce8f70ad7d1f5a296150d472f8cfa3346adc47ea4d4bab06401f"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 170,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "menu.item": 9,
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.flow": 19,
+        "settings.nav": 39,
+        "settings.row": 74,
+        "settings.scroll": 2,
+        "settings.section": 13,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "13d@menu",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "2b5aaf632be260fb58068a580de2eed66b4851529f6dcebe1f0de1803f33de80",
+      "candidate": "2b5aaf632be260fb58068a580de2eed66b4851529f6dcebe1f0de1803f33de80"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 170,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "menu.item": 9,
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.flow": 19,
+        "settings.nav": 39,
+        "settings.row": 74,
+        "settings.scroll": 2,
+        "settings.section": 13,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "34",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          52
+        ],
+        "candidateSize": [
+          800,
+          52
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "3b504d956f3334d5ee8673e5f5a8a57a28769afaedd1e7d97f64a8d5c66cfa5d",
+      "candidate": "3b504d956f3334d5ee8673e5f5a8a57a28769afaedd1e7d97f64a8d5c66cfa5d"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 107,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 32,
+        "sidebar.row": 15,
+        "sidebar.search": 9,
+        "thread.connection": 2,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.row": 2
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "34",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          52
+        ],
+        "candidateSize": [
+          800,
+          52
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "9d8a08a5c6c781e0760c91b297475102b5bb80d0a4742d8d2b650e9e924e0412",
+      "candidate": "9d8a08a5c6c781e0760c91b297475102b5bb80d0a4742d8d2b650e9e924e0412"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 107,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 32,
+        "sidebar.row": 15,
+        "sidebar.search": 9,
+        "thread.connection": 2,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.row": 2
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "49",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "a08ada9947aa48a46534eee3291dd5aa18c8f3a15ddb74f0d5769ec02b134a13",
+      "candidate": "a08ada9947aa48a46534eee3291dd5aa18c8f3a15ddb74f0d5769ec02b134a13"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 85,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.nav": 39,
+        "settings.row": 24,
+        "settings.section": 6,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "49",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "fefd30e1457a32054ca412e6178fc56aadf0f4a0d17004598398f1dcf16c69a8",
+      "candidate": "fefd30e1457a32054ca412e6178fc56aadf0f4a0d17004598398f1dcf16c69a8"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 85,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.nav": 39,
+        "settings.row": 24,
+        "settings.section": 6,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "settings-appearance@limits",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "b42fec14d38fbd88c840fabb947b853f699ce4fbcfdb45ebd5a5b1af7f5cbc90",
+      "candidate": "b42fec14d38fbd88c840fabb947b853f699ce4fbcfdb45ebd5a5b1af7f5cbc90"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 112,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.action": 3,
+        "settings.back": 3,
+        "settings.nav": 39,
+        "settings.row": 46,
+        "settings.section": 8,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "settings-appearance@limits",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "8bb994fd82afac65e1cf4fdf566fd4a6da2bb7934578095c7ed5e7154e703ab2",
+      "candidate": "8bb994fd82afac65e1cf4fdf566fd4a6da2bb7934578095c7ed5e7154e703ab2"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 112,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.action": 3,
+        "settings.back": 3,
+        "settings.nav": 39,
+        "settings.row": 46,
+        "settings.section": 8,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "22k",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "b04559ab9342d0c6a8bd355b5f863daed17ccf4780b7b219547d5ba07d4372c9",
+      "candidate": "b04559ab9342d0c6a8bd355b5f863daed17ccf4780b7b219547d5ba07d4372c9"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 137,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.flow": 25,
+        "settings.nav": 39,
+        "settings.row": 49,
+        "settings.scroll": 2,
+        "settings.section": 8,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "22k",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "a8cc4c02084e56392d920e7023574c413b880e3d7cb26abc6a7f1d12066b7e86",
+      "candidate": "a8cc4c02084e56392d920e7023574c413b880e3d7cb26abc6a7f1d12066b7e86"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 137,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.flow": 25,
+        "settings.nav": 39,
+        "settings.row": 49,
+        "settings.scroll": 2,
+        "settings.section": 8,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "dark",
+    "scene": "settings-hubs@rename",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "f356f0f41ab6bee1a713785d9817cdd91dedae12075419df838b49b6b91d4eb8",
+      "candidate": "f356f0f41ab6bee1a713785d9817cdd91dedae12075419df838b49b6b91d4eb8"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 113,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.flow": 11,
+        "settings.nav": 39,
+        "settings.row": 42,
+        "settings.section": 5,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "settings",
+    "theme": "light",
+    "scene": "settings-hubs@rename",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "settings": {
+        "referenceSize": [
+          1280,
+          800
+        ],
+        "candidateSize": [
+          1280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "5e89f28cf38c286546a730f88d18eceff5cf754748d5535cf0b1168a5de43c16",
+      "candidate": "5e89f28cf38c286546a730f88d18eceff5cf754748d5535cf0b1168a5de43c16"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 113,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "region.settings": 1,
+        "region.titlebar": 1,
+        "settings.back": 3,
+        "settings.flow": 11,
+        "settings.nav": 39,
+        "settings.row": 42,
+        "settings.section": 5,
+        "settings.title": 2,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "pane",
+    "theme": "dark",
+    "scene": "pane-narrow-many-tabs@scroll-hover",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          611,
+          547
+        ],
+        "candidateSize": [
+          611,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          611,
+          547
+        ],
+        "candidateSize": [
+          611,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          483,
+          158
+        ],
+        "candidateSize": [
+          483,
+          158
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          301,
+          531
+        ],
+        "candidateSize": [
+          301,
+          531
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "eb1ad1dd044e828b563593167264b9a9fcccc74ead0ecc1894d593ce56b23a7a",
+      "candidate": "eb1ad1dd044e828b563593167264b9a9fcccc74ead0ecc1894d593ce56b23a7a"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 162,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.browser": 13,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 9,
+        "pane.tabs": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 12
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "pane",
+    "theme": "light",
+    "scene": "pane-narrow-many-tabs@scroll-hover",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          611,
+          547
+        ],
+        "candidateSize": [
+          611,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          611,
+          547
+        ],
+        "candidateSize": [
+          611,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          483,
+          158
+        ],
+        "candidateSize": [
+          483,
+          158
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          301,
+          531
+        ],
+        "candidateSize": [
+          301,
+          531
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "8dbadc8c4b1e819299823669394e8736dc9fcfb9a7315b0cfcd2374637f0cc46",
+      "candidate": "8dbadc8c4b1e819299823669394e8736dc9fcfb9a7315b0cfcd2374637f0cc46"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 162,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.browser": 13,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 9,
+        "pane.tabs": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 12
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "pane",
+    "theme": "dark",
+    "scene": "pane-wide-diff@side",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          448,
+          547
+        ],
+        "candidateSize": [
+          448,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          448,
+          547
+        ],
+        "candidateSize": [
+          448,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          320,
+          190
+        ],
+        "candidateSize": [
+          320,
+          190
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          464,
+          531
+        ],
+        "candidateSize": [
+          464,
+          531
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "5db0a5c82b55c0f06ff5dfd336a8fbaf2ad9c313293c6f6223c0780e93fdabae",
+      "candidate": "5db0a5c82b55c0f06ff5dfd336a8fbaf2ad9c313293c6f6223c0780e93fdabae"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 210,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.diff": 61,
+        "pane.document": 7,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 1
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "pane",
+    "theme": "light",
+    "scene": "pane-wide-diff@side",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          448,
+          547
+        ],
+        "candidateSize": [
+          448,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          448,
+          547
+        ],
+        "candidateSize": [
+          448,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          320,
+          190
+        ],
+        "candidateSize": [
+          320,
+          190
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          464,
+          531
+        ],
+        "candidateSize": [
+          464,
+          531
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "bc254de2e2481ddfd9a2a57095f8c1e034c7bdd2fb0c26978942bae54f62b2ee",
+      "candidate": "bc254de2e2481ddfd9a2a57095f8c1e034c7bdd2fb0c26978942bae54f62b2ee"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 210,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.diff": 61,
+        "pane.document": 7,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 1
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "terminal",
+    "theme": "dark",
+    "scene": "term-panel-open",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          784,
+          122
+        ],
+        "candidateSize": [
+          784,
+          122
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "5cd7f3a56e90cf5b98a17dd7d4455b385a9f44b2157af0c3e3f5633db439d02c",
+      "candidate": "5cd7f3a56e90cf5b98a17dd7d4455b385a9f44b2157af0c3e3f5633db439d02c"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 133,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 4,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 19,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "terminal.panel": 16,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "terminal",
+    "theme": "light",
+    "scene": "term-panel-open",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          784,
+          122
+        ],
+        "candidateSize": [
+          784,
+          122
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "28ed64041eb5a1ee587b62fc5719566331acf365e68b4694fd9c92096abdf21f",
+      "candidate": "28ed64041eb5a1ee587b62fc5719566331acf365e68b4694fd9c92096abdf21f"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 133,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 4,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 19,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "terminal.panel": 16,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "terminal",
+    "theme": "dark",
+    "scene": "term-panel-fullchat",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          784,
+          122
+        ],
+        "candidateSize": [
+          784,
+          122
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          912,
+          40
+        ],
+        "candidateSize": [
+          912,
+          40
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "10c95c897edd0e8a65f905f4aa6b3afe3098394d9fc4ed7a4396a0a5d8467891",
+      "candidate": "10c95c897edd0e8a65f905f4aa6b3afe3098394d9fc4ed7a4396a0a5d8467891"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 138,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 4,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 19,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 6,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "terminal.panel": 16,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 10
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "terminal",
+    "theme": "light",
+    "scene": "term-panel-fullchat",
+    "referenceSize": [
+      960,
+      587
+    ],
+    "candidateSize": [
+      960,
+      587
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          912,
+          547
+        ],
+        "candidateSize": [
+          912,
+          547
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          784,
+          122
+        ],
+        "candidateSize": [
+          784,
+          122
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          912,
+          40
+        ],
+        "candidateSize": [
+          912,
+          40
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          587
+        ],
+        "candidateSize": [
+          48,
+          587
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "e01d0ed6696e768e62e1fe0243d99becc136f21d0cae141699e1393bc0ae8442",
+      "candidate": "e01d0ed6696e768e62e1fe0243d99becc136f21d0cae141699e1393bc0ae8442"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 138,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 4,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 19,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 6,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "terminal.panel": 16,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 10
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "timeline",
+    "theme": "dark",
+    "scene": "100",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "7accf94f2203ab2874674ce158236b1689466f6214b453b60256048d3010e067",
+      "candidate": "7accf94f2203ab2874674ce158236b1689466f6214b453b60256048d3010e067"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 165,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 1,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 15,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 32,
+        "sidebar.row": 15,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "timeline": 1,
+        "timeline.cell": 18,
+        "timeline.tooltip": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.row": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "timeline",
+    "theme": "light",
+    "scene": "100",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "3fce455c527dcb425c63c23437e26ce5373b14e38c79c0e760f5677e215644a6",
+      "candidate": "3fce455c527dcb425c63c23437e26ce5373b14e38c79c0e760f5677e215644a6"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 165,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 1,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 15,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 32,
+        "sidebar.row": 15,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "timeline": 1,
+        "timeline.cell": 18,
+        "timeline.tooltip": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.row": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "timeline",
+    "theme": "dark",
+    "scene": "100@group",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "58896231fb971691d5a5c77ddd88dfebfef5191111674a20b93b25fb574103d5",
+      "candidate": "58896231fb971691d5a5c77ddd88dfebfef5191111674a20b93b25fb574103d5"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 178,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 1,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 15,
+        "composer.editor": 2,
+        "menu.header": 2,
+        "menu.item": 12,
+        "menu.surface": 1,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 32,
+        "sidebar.row": 15,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "timeline": 1,
+        "timeline.cell": 18,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.row": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "timeline",
+    "theme": "light",
+    "scene": "100@group",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "cc92564606f5a5d5d1894e5ad3fc173f3d77e87c8aebceef88e5644fdc1085d6",
+      "candidate": "cc92564606f5a5d5d1894e5ad3fc173f3d77e87c8aebceef88e5644fdc1085d6"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 178,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 1,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 15,
+        "composer.editor": 2,
+        "menu.header": 2,
+        "menu.item": 12,
+        "menu.surface": 1,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 32,
+        "sidebar.row": 15,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "timeline": 1,
+        "timeline.cell": 18,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.row": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "sidebar",
+    "theme": "dark",
+    "scene": "discovery@long",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "20c479ec558bfa712f2a5f6f3625255fce2d0a81a45c0d549e26b2b5d7ad72da",
+      "candidate": "20c479ec558bfa712f2a5f6f3625255fce2d0a81a45c0d549e26b2b5d7ad72da"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 157,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 41,
+        "sidebar.row": 18,
+        "sidebar.scroll": 2,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "sidebar",
+    "theme": "light",
+    "scene": "discovery@long",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          1000,
+          760
+        ],
+        "candidateSize": [
+          1000,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          800,
+          166
+        ],
+        "candidateSize": [
+          800,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "426ddb35f68446e35f5dfab12d09ec47e4547e290f5fc9887b9ae21962df8398",
+      "candidate": "426ddb35f68446e35f5dfab12d09ec47e4547e290f5fc9887b9ae21962df8398"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 157,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "composer": 1,
+        "composer.action": 3,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 41,
+        "sidebar.row": 18,
+        "sidebar.scroll": 2,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 11,
+        "transcript.row": 3
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "sidebar",
+    "theme": "dark",
+    "scene": "36@usage",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          840,
+          760
+        ],
+        "candidateSize": [
+          840,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          840,
+          760
+        ],
+        "candidateSize": [
+          840,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          712,
+          166
+        ],
+        "candidateSize": [
+          712,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          440,
+          800
+        ],
+        "candidateSize": [
+          440,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "cbed73de89180c54ac288d94120882a770fe0ccb58bbdc581d7a1aa91a0b720a",
+      "candidate": "cbed73de89180c54ac288d94120882a770fe0ccb58bbdc581d7a1aa91a0b720a"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 198,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 12,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "menu.header": 4,
+        "menu.item": 3,
+        "menu.surface": 1,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 34
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "sidebar",
+    "theme": "light",
+    "scene": "36@usage",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          840,
+          760
+        ],
+        "candidateSize": [
+          840,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          840,
+          760
+        ],
+        "candidateSize": [
+          840,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          712,
+          166
+        ],
+        "candidateSize": [
+          712,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          440,
+          800
+        ],
+        "candidateSize": [
+          440,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "b91c128d972eeabfa7326207c510797aa57c0ccb206336599896029d34c53b4a",
+      "candidate": "b91c128d972eeabfa7326207c510797aa57c0ccb206336599896029d34c53b4a"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 198,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 12,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "menu.header": 4,
+        "menu.item": 3,
+        "menu.surface": 1,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 34
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "approval",
+    "theme": "dark",
+    "scene": "02",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          644,
+          166
+        ],
+        "candidateSize": [
+          644,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "53a62e6fa31ed801fe79f99cace0430f9b0e3ed19d5bab33e609f6c9ec1e885d",
+      "candidate": "53a62e6fa31ed801fe79f99cace0430f9b0e3ed19d5bab33e609f6c9ec1e885d"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 217,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.budget": 3,
+        "agents.dock": 3,
+        "agents.row": 18,
+        "agents.section": 6,
+        "agents.title": 2,
+        "agents.undock": 3,
+        "composer": 1,
+        "composer.action": 6,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.agent": 4,
+        "transcript.card": 19,
+        "transcript.row": 32
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "approval",
+    "theme": "light",
+    "scene": "02",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          644,
+          166
+        ],
+        "candidateSize": [
+          644,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "7fa2eb2aa41fcb701014d1cf002bfb7b292bd8e6ae258fc0de62147b7e830a09",
+      "candidate": "7fa2eb2aa41fcb701014d1cf002bfb7b292bd8e6ae258fc0de62147b7e830a09"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 217,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.budget": 3,
+        "agents.dock": 3,
+        "agents.row": 18,
+        "agents.section": 6,
+        "agents.title": 2,
+        "agents.undock": 3,
+        "composer": 1,
+        "composer.action": 6,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.agent": 4,
+        "transcript.card": 19,
+        "transcript.row": 32
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "approval",
+    "theme": "dark",
+    "scene": "03@from",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          644,
+          166
+        ],
+        "candidateSize": [
+          644,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "18f5a449cb164318564db0d7c4285cce030c7811049bb3231bd8adf80ec35eab",
+      "candidate": "18f5a449cb164318564db0d7c4285cce030c7811049bb3231bd8adf80ec35eab"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 179,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.budget": 3,
+        "agents.dock": 3,
+        "agents.row": 9,
+        "agents.section": 4,
+        "agents.spawned-by": 3,
+        "agents.title": 2,
+        "agents.undock": 3,
+        "composer": 1,
+        "composer.action": 1,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 16,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.parent": 2,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.agent": 4,
+        "transcript.row": 25
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "approval",
+    "theme": "light",
+    "scene": "03@from",
+    "referenceSize": [
+      1280,
+      800
+    ],
+    "candidateSize": [
+      1280,
+      800
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          700,
+          760
+        ],
+        "candidateSize": [
+          700,
+          760
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          644,
+          166
+        ],
+        "candidateSize": [
+          644,
+          166
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          280,
+          800
+        ],
+        "candidateSize": [
+          280,
+          800
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          1280,
+          40
+        ],
+        "candidateSize": [
+          1280,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "d542c51265ca3f66c0b67e68ffd228734f6c675c958bffffaa340872cf341cfc",
+      "candidate": "d542c51265ca3f66c0b67e68ffd228734f6c675c958bffffaa340872cf341cfc"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 179,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.budget": 3,
+        "agents.dock": 3,
+        "agents.row": 9,
+        "agents.section": 4,
+        "agents.spawned-by": 3,
+        "agents.title": 2,
+        "agents.undock": 3,
+        "composer": 1,
+        "composer.action": 1,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 16,
+        "composer.editor": 2,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 17,
+        "sidebar.footer": 5,
+        "sidebar.group": 29,
+        "sidebar.row": 12,
+        "sidebar.search": 9,
+        "thread.parent": 2,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.agent": 4,
+        "transcript.row": 25
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "agents",
+    "theme": "dark",
+    "scene": "narrow-720x600-chat",
+    "referenceSize": [
+      720,
+      600
+    ],
+    "candidateSize": [
+      720,
+      600
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          672,
+          560
+        ],
+        "candidateSize": [
+          672,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          672,
+          560
+        ],
+        "candidateSize": [
+          672,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          544,
+          202
+        ],
+        "candidateSize": [
+          544,
+          202
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          672,
+          40
+        ],
+        "candidateSize": [
+          672,
+          40
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          720,
+          40
+        ],
+        "candidateSize": [
+          720,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "99c056a9408b59295fd38972d98e244db315d085fb8b7bed38b4a1a127b209e6",
+      "candidate": "99c056a9408b59295fd38972d98e244db315d085fb8b7bed38b4a1a127b209e6"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 141,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 1
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "agents",
+    "theme": "light",
+    "scene": "narrow-720x600-chat",
+    "referenceSize": [
+      720,
+      600
+    ],
+    "candidateSize": [
+      720,
+      600
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          672,
+          560
+        ],
+        "candidateSize": [
+          672,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          672,
+          560
+        ],
+        "candidateSize": [
+          672,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          544,
+          202
+        ],
+        "candidateSize": [
+          544,
+          202
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          672,
+          40
+        ],
+        "candidateSize": [
+          672,
+          40
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          720,
+          40
+        ],
+        "candidateSize": [
+          720,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "cc4e660fa6c5c5bbf40e063e71e9dbbb2b2022ff84d0b6c22950030fd36c807c",
+      "candidate": "cc4e660fa6c5c5bbf40e063e71e9dbbb2b2022ff84d0b6c22950030fd36c807c"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 141,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 15,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 1,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19,
+        "transcript.row": 1
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "agents",
+    "theme": "dark",
+    "scene": "narrow-960x600-browser",
+    "referenceSize": [
+      960,
+      600
+    ],
+    "candidateSize": [
+      960,
+      600
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          448,
+          560
+        ],
+        "candidateSize": [
+          448,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          448,
+          560
+        ],
+        "candidateSize": [
+          448,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          320,
+          234
+        ],
+        "candidateSize": [
+          320,
+          234
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          464,
+          544
+        ],
+        "candidateSize": [
+          464,
+          544
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "bd726df5f6ec4a710c4d2391ad1fcbf91ce673acefba93d405474dbe48f01473",
+      "candidate": "bd726df5f6ec4a710c4d2391ad1fcbf91ce673acefba93d405474dbe48f01473"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 156,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.browser": 18,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 12,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  },
+  {
+    "group": "agents",
+    "theme": "light",
+    "scene": "narrow-960x600-browser",
+    "referenceSize": [
+      960,
+      600
+    ],
+    "candidateSize": [
+      960,
+      600
+    ],
+    "changedRgbPixels": 0,
+    "changedRgbBoundsHalfOpen": null,
+    "regionPixels": {
+      "chat": {
+        "referenceSize": [
+          448,
+          560
+        ],
+        "candidateSize": [
+          448,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "chat-surface": {
+        "referenceSize": [
+          448,
+          560
+        ],
+        "candidateSize": [
+          448,
+          560
+        ],
+        "changedRgbPixels": 0
+      },
+      "composer": {
+        "referenceSize": [
+          320,
+          234
+        ],
+        "candidateSize": [
+          320,
+          234
+        ],
+        "changedRgbPixels": 0
+      },
+      "pane": {
+        "referenceSize": [
+          464,
+          544
+        ],
+        "candidateSize": [
+          464,
+          544
+        ],
+        "changedRgbPixels": 0
+      },
+      "sidebar": {
+        "referenceSize": [
+          48,
+          600
+        ],
+        "candidateSize": [
+          48,
+          600
+        ],
+        "changedRgbPixels": 0
+      },
+      "titlebar": {
+        "referenceSize": [
+          960,
+          40
+        ],
+        "candidateSize": [
+          960,
+          40
+        ],
+        "changedRgbPixels": 0
+      }
+    },
+    "changedRgbaPixels": 0,
+    "sha256": {
+      "reference": "e9a718824f434befb1d6274019bdb7c166c3f0a4f811d6a9650f537090f26702",
+      "candidate": "e9a718824f434befb1d6274019bdb7c166c3f0a4f811d6a9650f537090f26702"
+    },
+    "anchorJsonExact": true,
+    "geometry": {
+      "commonRectangles": 156,
+      "referenceOnly": [],
+      "candidateOnly": [],
+      "changedByDip": {},
+      "sharedByFamily": {
+        "agents.floating": 1,
+        "agents.pill": 6,
+        "composer": 1,
+        "composer.action": 4,
+        "composer.actions": 1,
+        "composer.attach": 2,
+        "composer.controls": 17,
+        "composer.editor": 2,
+        "pane.add": 3,
+        "pane.browser": 18,
+        "pane.fullscreen": 3,
+        "pane.strip": 1,
+        "pane.tab": 12,
+        "region.chat": 1,
+        "region.chat-surface": 1,
+        "region.composer": 1,
+        "region.pane": 1,
+        "region.sidebar": 1,
+        "region.titlebar": 1,
+        "shell.divider": 2,
+        "shell.sidebar": 1,
+        "sidebar.bar": 20,
+        "sidebar.footer": 5,
+        "sidebar.group": 8,
+        "sidebar.row": 6,
+        "thread.subtitle": 2,
+        "thread.title": 2,
+        "thread.transcript": 2,
+        "titlebar.add-pane": 3,
+        "titlebar.close": 3,
+        "titlebar.maximize": 3,
+        "titlebar.minimize": 3,
+        "transcript.card": 19
+      },
+      "familiesBeyond2Dip": {},
+      "maxDip": 0
+    }
+  }
+]
