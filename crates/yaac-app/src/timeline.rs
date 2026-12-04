@@ -62,9 +62,9 @@ pub(crate) struct NativeTimeline {
 }
 
 impl NativeTimeline {
-    pub fn select(&mut self, key: &ThreadKey) {
-        if self.thread.as_ref() != Some(key) {
-            *self = Self { thread: Some(key.clone()), ..Self::default() };
+    pub(crate) fn select(&mut self, key: Option<&ThreadKey>) {
+        if self.thread.as_ref() != key {
+            *self = Self { thread: key.cloned(), ..Self::default() };
         }
     }
 }

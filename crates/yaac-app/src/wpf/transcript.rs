@@ -944,6 +944,7 @@ fn work_focus<'a>(app: &'a YaacApp, key: &ThreadKey) -> Option<&'a ItemId> {
 pub(super) fn view(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdown_view::MarkdownView) -> Value {
     let selected = selected_thread(app);
     markdown.select(selected);
+    app.ui.timeline.native.borrow_mut().select(selected);
     let Some(key) = selected else {
         let state = &app.client.state;
         let empty = if matches!(state.selection, Selection::None)
@@ -969,13 +970,12 @@ pub(super) fn preview(app: &YaacApp, map: &AttentionMap, markdown: &mut super::m
     conversation(app, map, markdown, key, true)
 }
 
-fn project_timeline(app: &YaacApp, key: &ThreadKey, transcript: &yaac_core::transcript::Transcript, blocks: &[activity::Block]) -> Value {
+fn project_timeline(app: &YaacApp, transcript: &yaac_core::transcript::Transcript, blocks: &[activity::Block]) -> Value {
     use yaac_core::timeline as tl;
 
     let prompts = tl::entries(transcript, blocks);
     let markers = tl::markers(transcript, &prompts, blocks);
     let mut native = app.ui.timeline.native.borrow_mut();
-    native.select(key);
     let bounds = native.size;
     let height = bounds.filter(|(width, _)| !yaac_core::shell_layout::reflow_chat(*width))
         .map_or(0.0, |(_, height)| height - 2.0 * tl::END_INSET);
@@ -1043,7 +1043,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
         let blocks = activity::blocks(state, map, key, expansion);
         let blocks = turns::collapse(t, key, &blocks, &app.ui.worked, expansion, work_focus(app, key));
         let blocks = yaac_core::copies::with_copies(state, key, blocks);
-        let timeline = (!preview).then(|| project_timeline(app, key, t, &blocks));
+        let timeline = (!preview).then(|| project_timeline(app, t, &blocks));
         let mut open_runs = activity::open_runs(state, map, key, expansion);
         let mut projection = Projection {
             app, map, key, transcript: t, markdown, rows: Vec::new(), hidden_runs: Vec::new(),
@@ -1190,7 +1190,7 @@ pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), St
     }
     if matches!(name, "transcript.timelineViewport" | "transcript.timelineRail") {
         let mut native = app.ui.timeline.native.borrow_mut();
-        native.select(&k);
+        native.select(Some(&k));
         if name == "transcript.timelineViewport" {
             if let (Some(width), Some(height)) = (p["width"].as_f64(), p["height"].as_f64())
                 && (0.0..100_000.0).contains(&width) && (0.0..100_000.0).contains(&height)
@@ -1582,6 +1582,15 @@ mod tests {
         let remeasured = json!({ "width": 980, "height": 544, "first": "pl185-u", "last": "pl190-u" });
         command(&mut app, "transcript.timelineViewport", &remeasured).unwrap();
         assert_eq!(describe(&app, &mut markdown)["start"], browsed["start"]);
+
+        let selection = std::mem::replace(&mut app.client.state.selection, Selection::None);
+        assert!(describe(&app, &mut markdown).is_null());
+        app.client.state.selection = selection;
+        command(&mut app, "transcript.timelineViewport", &viewport).unwrap();
+        assert_eq!(describe(&app, &mut markdown)["start"], bottom["start"]);
+        rail_input(&mut app, "earlier");
+
+        command(&mut app, "transcript.timelineViewport", &remeasured).unwrap();
         rail_input(&mut app, "follow");
         assert!(describe(&app, &mut markdown)["start"].as_u64().unwrap() > browsed["start"].as_u64().unwrap());
         assert!(app.ui.timeline.go_to.is_none(), "the rail did not move the transcript");
