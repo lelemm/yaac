@@ -1,0 +1,23 @@
+{
+  "focusId": "agents.dock.row.devbox:t-billing.pr",
+  "watchIds": [
+    "agents.dock.row.devbox:t-billing.pr",
+    "agents.dock.row.devbox:t-billing.pr.others"
+  ],
+  "steps": [
+    {
+      "key": "Shift+F10"
+    },
+    {
+      "key": "End",
+      "focused": "agents.dock.row.devbox:t-billing.pr.others"
+    },
+    {
+      "key": "Escape",
+      "focused": "agents.dock.row.devbox:t-billing.pr",
+      "absent": [
+        "agents.dock.row.devbox:t-billing.pr.others"
+      ]
+    }
+  ]
+}

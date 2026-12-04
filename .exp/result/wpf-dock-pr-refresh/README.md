@@ -1,0 +1,5 @@
+# Inline PR menu refresh
+
+Source `07ab9918fca7478319c785d462030ce4778eeef1` closes a dock PR context menu when the open menu contains the inline Other PR fallback and refreshed branch PR entries differ. If the primary remains enabled and visible, focus returns to it. On reopen, the existing menu actions and any other branch PR entries come from the refreshed badge. [Source-state reproduction](source-state-repro.md).
+
+The official package reused the exact 9076dc3b Windows controller after checking Rust inputs. Both Windows paint cases from the synthetic Billing fixture match the approved 2111aef0 Billing frames in decoded RGB. In both themes the guarded keyboard sequence focused #33343, opened its context menu with Shift+F10, reached “Also from this branch” with End, and returned to the primary with Escape. The stable fixture exercises keyboard behavior across normal refreshes. The changed-Other case is the source-state reproduction. [Paint receipt](paint/receipt.json) · [Keyboard receipt](keyboard/receipt.json) · [Runtime hashes](runtime.sha256).
