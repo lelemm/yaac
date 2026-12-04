@@ -139,6 +139,11 @@ impl Hints {
 
     /// Apply one event, deduplicated by position.
     pub fn apply(&mut self, event: &ThreadEventParams, stamp: u64) -> HintChange {
+        self.apply_with_coverage(event, stamp, false)
+    }
+
+    /// Advance replay without re-observing an item already applied from its snapshot.
+    pub(crate) fn apply_with_coverage(&mut self, event: &ThreadEventParams, stamp: u64, covered: bool) -> HintChange {
         if let Some(pos) = self.position
             && (event.epoch != pos.epoch || event.position_after().seq <= pos.seq)
         {
@@ -147,6 +152,7 @@ impl Hints {
         let live = self.replay_until.is_none_or(|until| event.seq > until) && self.position.is_some();
         self.position = Some(event.position_after());
         let mut change = HintChange { applied: true, arrived: None };
+        if covered { return change; }
         match &event.event {
             ThreadEvent::TurnStarted(e) => self.running_turn = Some(e.turn_id.clone()),
             ThreadEvent::TurnCompleted(e) => {

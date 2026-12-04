@@ -4925,6 +4925,27 @@ mod history_tests {
     }
 
     #[test]
+    fn a_covered_receipt_event_does_not_resurrect_an_older_delivery_hint() {
+        let (mut client, key) = opening_older_fixture(opening_queued_message("old-end"));
+        let older = client.pending.drain().next().unwrap().1;
+        let mut delivered = opening_queued_message("old-end");
+        delivered["receipt"]["status"] = json!("delivered");
+        client.on_result(older, json!({
+            "items": [delivered], "position": {"epoch": 1, "seq": 7}, "newerCursor": "history-newer:old-end",
+        }));
+        let event = ThreadEventParams {
+            thread_id: key.thread.clone(), epoch: Epoch(1), seq: Seq(6),
+            event: ThreadEvent::ItemUpdated(yaac_protocol::ItemUpdatedEvent {
+                item: serde_json::from_value(opening_queued_message("old-end")).unwrap(), through_seq: None,
+            }),
+        };
+        client.state.apply_thread_event(&key.target, &event);
+        let hints = &client.state.hints[&key];
+        assert_eq!(hints.position, Some(event.position_after()));
+        assert!(hints.sent.is_empty());
+    }
+
+    #[test]
     fn edits_to_the_background_turn_are_replayed_at_its_older_position() {
         let (mut client, key) = opening_older_fixture(opening_message("old-end", "old", "Old"));
         let edit = ThreadEventParams {

@@ -152,6 +152,17 @@ fn trimming_history_skips_pending_sends_when_choosing_cursors() {
 }
 
 #[test]
+fn events_outside_a_historical_window_do_not_double_count_arrivals() {
+    let mut t = Transcript::new();
+    t.history_away = true;
+    t.newer_cursor = Some("history-newer:old".into());
+    t.apply(&ev(1, ThreadEvent::ItemStarted(ItemEvent { item: agent("new", "", ItemStatus::InProgress) })), 1);
+    t.apply(&ev(2, ThreadEvent::ItemCompleted(ItemEvent { item: agent("new", "text", ItemStatus::Completed) })), 2);
+    assert_eq!(t.message_arrivals, 0);
+    assert!(t.items().is_empty());
+}
+
+#[test]
 fn accepting_a_local_message_counts_one_live_arrival() {
     let mut t = Transcript::new();
     t.add_pending(yaac_core::sending::Pending::new(
