@@ -179,9 +179,9 @@
             <Style TargetType="Border">
               <Setter Property="BorderBrush" Value="Transparent" />
               <Style.Triggers>
-                <Trigger Property="IsKeyboardFocusWithin" Value="True">
-                  <Setter Property="BorderBrush" Value="{DynamicResource YaacAccent}" />
-                </Trigger>
+                <DataTrigger Binding="{Binding IsKeyboardFocused, ElementName=Editor}" Value="True">
+                  <Setter Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+                </DataTrigger>
               </Style.Triggers>
             </Style>
           </Border.Style>
@@ -212,19 +212,15 @@
               <Grid TextOptions.TextRenderingMode="Grayscale">
                 <TextBox x:Name="Editor" FontSize="{DynamicResource Design.type.message.size}" AcceptsReturn="True" TextWrapping="Wrap"
                          MinHeight="{DynamicResource Design.composer.editorMinHeight}"
-                         Padding="0" BorderThickness="0"
+                         Padding="0" BorderThickness="0" FocusVisualStyle="{x:Null}"
+                         Template="{StaticResource YaacTranscriptText}"
                          Background="Transparent" Foreground="{DynamicResource YaacText}"
                          VerticalScrollBarVisibility="Auto"
                          HorizontalScrollBarVisibility="Disabled" InputMethod.IsInputMethodEnabled="True"
                          PreviewKeyDown="EditorKeyDown" TextChanged="EditorTextChanged"
                          SelectionChanged="EditorComposerSelectionChanged" GotKeyboardFocus="EditorFileSelectionChanged"
                          LostKeyboardFocus="EditorLostFocus" AutomationProperties.Name="Message"
-                         AutomationProperties.AutomationId="composer.editor">
-                  <TextBox.Resources>
-                    <!-- EditorPlate draws the composer's focus border. -->
-                    <Thickness x:Key="TextControlBorderThemeThicknessFocused">0</Thickness>
-                  </TextBox.Resources>
-                </TextBox>
+                         AutomationProperties.AutomationId="composer.editor" />
                 <views:ComposerMarkdown x:Name="Markdown" Panel.ZIndex="-1" IsHitTestVisible="False" Focusable="False"
                                         AccentBrush="{DynamicResource YaacMuted}" CodeBrush="{DynamicResource YaacRaised}" />
                 <Popup x:Name="FilePopup" Placement="Top" PlacementTarget="{Binding ElementName=Editor}">
