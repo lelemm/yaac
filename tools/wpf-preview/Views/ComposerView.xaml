@@ -329,7 +329,6 @@
               </Grid.RowDefinitions>
               <Grid TextOptions.TextRenderingMode="Grayscale">
                 <TextBox x:Name="Editor" FontSize="{DynamicResource Design.type.message.size}" AcceptsReturn="True" TextWrapping="Wrap"
-                         MinHeight="{DynamicResource Design.composer.editorMinHeight}"
                          Padding="0" BorderThickness="0" FocusVisualStyle="{x:Null}"
                          Template="{StaticResource YaacTranscriptText}"
                          Background="Transparent" Foreground="{DynamicResource YaacText}"
@@ -338,7 +337,22 @@
                          PreviewKeyDown="EditorKeyDown" TextChanged="EditorTextChanged"
                          SelectionChanged="EditorComposerSelectionChanged" GotKeyboardFocus="EditorFileSelectionChanged"
                          LostKeyboardFocus="EditorLostFocus" AutomationProperties.Name="Message"
-                         AutomationProperties.AutomationId="composer.editor" />
+                         AutomationProperties.AutomationId="composer.editor">
+                  <TextBox.Style>
+                    <Style TargetType="TextBox">
+                      <!-- A local minimum disables TextBox's native MinLines/MaxLines sizing. -->
+                      <Setter Property="MinHeight" Value="{DynamicResource Design.composer.editorMinHeight}" />
+                      <Style.Triggers>
+                        <Trigger Property="MaxLines" Value="1">
+                          <Setter Property="MinHeight" Value="{DynamicResource Design.type.message.line}" />
+                        </Trigger>
+                      </Style.Triggers>
+                    </Style>
+                  </TextBox.Style>
+                  <TextBox.Resources>
+                    <Style TargetType="ScrollBar" BasedOn="{StaticResource YaacDocumentScrollbar}" />
+                  </TextBox.Resources>
+                </TextBox>
                 <views:ComposerMarkdown x:Name="Markdown" Panel.ZIndex="-1" IsHitTestVisible="False" Focusable="False"
                                         AccentBrush="{DynamicResource YaacMuted}" CodeBrush="{DynamicResource YaacRaised}" />
                 <Popup x:Name="FilePopup" Placement="Top" PlacementTarget="{Binding ElementName=Editor}">
