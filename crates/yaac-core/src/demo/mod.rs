@@ -295,6 +295,18 @@ impl DemoHub {
         });
     }
 
+    /// Attribute a synthetic prompt in the journal so history reloads keep the same source.
+    pub fn set_message_source_fixture(&self, key: &ThreadKey, id: &yaac_protocol::ItemId, source: yaac_protocol::MessageSource) {
+        let mut inner = self.inner.borrow_mut();
+        let mut item = inner.fleet.threads[key].items.iter().find(|item| &item.id == id)
+            .expect("demo source prompt").clone();
+        let ItemBody::UserMessage(message) = &mut item.body else {
+            panic!("demo source item must be a user prompt");
+        };
+        message.sent_from = Some(source);
+        inner.emit_now(key, ThreadEvent::ItemUpdated(ItemUpdatedEvent { item }));
+    }
+
     /// Every thread of the scenario — the window's "recently used" set, so their hints are
     /// warm as if it had been open before.
     pub fn all_threads(&self) -> Vec<ThreadKey> {
