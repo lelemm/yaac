@@ -1010,7 +1010,7 @@ fn dock_mark_read_dispatch_clears_related_unread_but_preserves_other_threads() {
     let ctx = egui::Context::default();
     let mut app = crate::app::tests::demo_app(&ctx);
     let root = threads::orchestrator();
-    let related = [threads::billing(), threads::search()];
+    let related = [threads::billing(), threads::users()];
     let unrelated = threads::handshake();
     app.open(&root, None);
     for key in related.iter().chain([&unrelated]) {
