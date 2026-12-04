@@ -19,6 +19,7 @@ public partial class MainWindow
         var anchors = new Dictionary<string, object>();
         var regions = new Dictionary<string, double[]>();
         var inboxEditorHitChecks = new Dictionary<string, object>();
+        object? composerEditorHitChecks = null;
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -270,7 +271,27 @@ public partial class MainWindow
                 Surface(id, element, !id.EndsWith(".raw", StringComparison.Ordinal));
         }
         Surface("composer", ComposerPane.EditorPlate);
-        Surface("composer.editor", ComposerPane.Editor, true);
+        var composerEditor = ComposerPane.Editor;
+        Surface("composer.editor", composerEditor, composerEditor.IsHitTestVisible && composerEditor.IsEnabled);
+        if (CaptureDescendant<ScrollContentPresenter>(composerEditor, "PART_ScrollContentPresenter") is { } composerViewport &&
+            IsIncludedInCapture(composerViewport, root))
+        {
+            var bounds = Rect.Intersect(BoundsIn(composerViewport, root), new Rect(size));
+            Record("composer.editor.viewport", bounds);
+            if (composerEditor.IsEnabled && composerEditor.IsHitTestVisible && !bounds.IsEmpty && bounds.Width > 1)
+            {
+                var midY = bounds.Top + bounds.Height / 2;
+                var left = new Point(bounds.Left + 0.5, midY);
+                var center = new Point(bounds.Left + bounds.Width / 2, midY);
+                var right = new Point(bounds.Right - 0.5, midY);
+                composerEditorHitChecks = new
+                {
+                    left = CheckCaptureHit(root, composerEditor, left),
+                    center = CheckCaptureHit(root, composerEditor, center),
+                    right = CheckCaptureHit(root, composerEditor, right),
+                };
+            }
+        }
         var actionBounds = Rect.Empty;
         foreach (var button in ComposerPane.EditorActions.Children.OfType<Button>().Where(button => IsIncludedInCapture(button, root)))
         {
@@ -596,23 +617,10 @@ public partial class MainWindow
                             var midY = hit.Top + hit.Height / 2;
                             var inside = new Point(hit.Left + hit.Width / 2, midY);
                             var gutter = new Point((bounds.Left + hit.Left) / 2, midY);
-                            bool HitsEditor(Point point)
-                            {
-                                Visual? target = null;
-                                VisualTreeHelper.HitTest(root,
-                                    visual => visual is UIElement { Visibility: not Visibility.Visible } or UIElement { IsHitTestVisible: false }
-                                        ? HitTestFilterBehavior.ContinueSkipSelfAndChildren : HitTestFilterBehavior.Continue,
-                                    result =>
-                                    {
-                                        target = result.VisualHit as Visual;
-                                        return HitTestResultBehavior.Stop;
-                                    }, new PointHitTestParameters(point));
-                                return target is not null && (ReferenceEquals(control, target) || control.IsAncestorOf(target));
-                            }
                             inboxEditorHitChecks[anchor] = new
                             {
-                                inside = new { point = new[] { inside.X, inside.Y }, editor = HitsEditor(inside) },
-                                gutter = new { point = new[] { gutter.X, gutter.Y }, editor = HitsEditor(gutter) },
+                                inside = CheckCaptureHit(root, control, inside),
+                                gutter = CheckCaptureHit(root, control, gutter),
                             };
                         }
                         if (control is TextBox { Text.Length: > 0, AcceptsReturn: false } box)
@@ -706,8 +714,25 @@ public partial class MainWindow
         File.WriteAllText(Path.ChangeExtension(file, ".anchors.json"), JsonSerializer.Serialize(new
         {
             viewport = new[] { size.Width, size.Height }, anchors, regions,
+            composerEditorHitChecks,
             inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
         }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
+    }
+
+    private static object CheckCaptureHit(Visual root, FrameworkElement editor, Point point)
+    {
+        // The capture tree is arranged offscreen, so test its visual geometry with input visibility.
+        Visual? target = null;
+        VisualTreeHelper.HitTest(root,
+            visual => visual is UIElement { Visibility: not Visibility.Visible } or UIElement { IsHitTestVisible: false }
+                ? HitTestFilterBehavior.ContinueSkipSelfAndChildren : HitTestFilterBehavior.Continue,
+            result =>
+            {
+                target = result.VisualHit as Visual;
+                return HitTestResultBehavior.Stop;
+            }, new PointHitTestParameters(point));
+        return new { point = new[] { point.X, point.Y }, editor = target is not null &&
+            (ReferenceEquals(editor, target) || editor.IsAncestorOf(target)) };
     }
 
     private static Rect BoundsIn(FrameworkElement control, Visual root) =>
