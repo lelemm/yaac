@@ -3489,7 +3489,7 @@ mod tests {
         };
         frame(&mut app);
         let drag_id = egui::Id::unique(("transcript-scroll-drag", key.to_string()));
-        ctx.data_mut(|d| d.insert_temp(drag_id, 157.0));
+        ctx.data_mut(|d| d.insert_temp(drag_id, 157.0_f32));
         frame(&mut app);
         let pin_id = egui::Id::unique("transcript-opening-run-pin");
         let before = ctx.data(|d| d.get_temp::<OpeningRunPin>(pin_id)).expect("an open run row pins the viewport");
