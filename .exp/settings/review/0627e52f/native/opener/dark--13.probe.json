@@ -1,0 +1,99 @@
+{
+    "pid":  1320,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x19b00d4",
+                       "focusedId":  "settings.section.ssh.action.addSsh",
+                       "focusedName":  "Add SSH server",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  null,
+                                        "settings.flow.form.field.user":  null
+                                    }
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x19b00d4",
+                       "focusedId":  "settings.flow.form.field.name",
+                       "focusedName":  "Name",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  {
+                                                                              "name":  "Name",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "settings.flow.form.field.user":  {
+                                                                              "name":  "User",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "settings.flow.form.field.name",
+                                                        "settings.flow.form.field.user"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x19b00d4",
+                       "focusedId":  "settings.flow.form.field.user",
+                       "focusedName":  "User",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  {
+                                                                              "name":  "Name",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "settings.flow.form.field.user":  {
+                                                                              "name":  "User",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.form.field.user"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x19b00d4",
+                       "focusedId":  "settings.section.ssh.action.addSsh",
+                       "focusedName":  "Add SSH server",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  null,
+                                        "settings.flow.form.field.user":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.section.ssh.action.addSsh",
+                                        "absent":  [
+                                                       "settings.flow.form.field.name",
+                                                       "settings.flow.form.field.user"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x19b00d4",
+    "title":  "YAAC · WPF demo"
+}

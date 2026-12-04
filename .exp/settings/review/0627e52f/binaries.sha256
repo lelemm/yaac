@@ -1,0 +1,6 @@
+9ccf4ca50160613b4e918b5a6eb2ebac8386bcd169d20bd4e51070fd3d8f9134  target/settings-review/yaac-egui
+6a8ecc041736e00f30b79297d75ce70e38f76a6281069ce28d6ac5214fbd9df6  ../egui-reference-210f355b/target/snapshot/yaac-egui
+370dd0026cfb3522b9607635ca24826e60c066aafa78fe2bfb6abf912b6f717b  dist/wpf-capture/0627e52f727f6196b08a6e2eea5f410010bd0baf/yaac.exe
+5ce2acc82747ee0c30504d91eed45c7837c27901b8c840f721f18aab00958ded  dist/wpf-capture/0627e52f727f6196b08a6e2eea5f410010bd0baf/wpf/Yaac.WpfPreview.dll
+ba492eeee856b6ec53cf83b51c04d81115f4b5c377727f6011577aad66db16e1  ../wpf-refactor-base-proof/dist/wpf-capture/78903c21d024f65c0e198d5b73f0805f668aab88/yaac.exe
+a4f9a6fdaeb64e5e95c56cb89a5bffa2403255619125fba57403bd0aee7a7d2e  ../wpf-refactor-base-proof/dist/wpf-capture/78903c21d024f65c0e198d5b73f0805f668aab88/wpf/Yaac.WpfPreview.dll

@@ -1,0 +1,338 @@
+   Compiling yaac-protocol v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-protocol)
+   Compiling yaac-transport v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-transport)
+   Compiling yaac-hub v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-hub)
+   Compiling yaac-app v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-app)
+   Compiling yaac-code v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-code)
+   Compiling yaac-term v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-term)
+   Compiling yaac-core v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-settings-review-fix/crates/yaac-core)
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/design.rs:270:5
+    |
+270 | /     pub struct ProviderFormLayout {
+271 | |         pub open_gap: f32,
+272 | |         pub field_gap: f32,
+273 | |         pub label_gap: f32,
+...   |
+282 | |         pub action_pad_x: f32,
+283 | |     }
+    | |_____^
+    |
+    = note: requested on the command line with `-W missing-debug-implementations`
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/dialog_view.rs:674:5
+    |
+674 | /     pub struct TableColumns {
+675 | |         pub content_columns: usize,
+676 | |         pub equal_shares: usize,
+677 | |     }
+    | |_____^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/dialog_view.rs:729:5
+    |
+729 | /     pub struct SelectOption<'a> {
+730 | |         pub id: String,
+731 | |         pub value: &'a str,
+732 | |         pub label: &'a str,
+733 | |         pub detail: Option<&'a str>,
+734 | |     }
+    | |_____^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/settings.rs:664:1
+    |
+664 | / pub enum ProviderFieldId {
+665 | |     Kind,
+666 | |     Name,
+667 | |     Socket,
+668 | |     Home,
+669 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/settings.rs:683:1
+    |
+683 | / pub struct ProviderField {
+684 | |     pub id: ProviderFieldId,
+685 | |     pub label: &'static str,
+686 | |     pub placeholder: &'static str,
+687 | |     pub compact_label: &'static str,
+688 | |     pub compact_placeholder: &'static str,
+689 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/settings/auxiliary.rs:29:1
+   |
+29 | / pub struct TroubleshootReportHeader {
+30 | |     pub id: &'static str,
+31 | |     pub name: &'static str,
+32 | |     pub action_anchor: &'static str,
+33 | |     pub action_label: &'static str,
+34 | |     pub gap_before: f32,
+35 | | }
+   | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/settings/hubs.rs:48:1
+   |
+48 | / pub struct HubFormLayout {
+49 | |     pub field_gap: f32,
+50 | |     pub note_gap: f32,
+51 | |     pub actions_gap: f32,
+52 | |     pub actions_spacing: f32,
+53 | |     pub rename_after: f32,
+54 | | }
+   | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/settings/skills.rs:26:1
+   |
+26 | / pub enum RowColumn {
+27 | |     Name,
+28 | |     Gap,
+29 | |     Status,
+30 | |     Action,
+31 | | }
+   | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/settings/skills.rs:35:1
+   |
+35 | / pub struct RowLayout {
+36 | |     pub columns: [RowColumn; 5],
+37 | |     pub column_gap: f32,
+38 | |     pub before_guidance: f32,
+...  |
+43 | |     pub status_sample: &'static str,
+44 | | }
+   | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/settings/skills.rs:67:1
+   |
+67 | / pub struct EditorField {
+68 | |     pub id: &'static str,
+69 | |     pub label: &'static str,
+70 | |     pub placeholder: &'static str,
+...  |
+74 | |     pub wrap_single_line: bool,
+75 | | }
+   | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/settings/skills.rs:94:1
+    |
+ 94 | / pub struct EditorLayout {
+ 95 | |     pub panel_gap: f32,
+ 96 | |     pub panel_padding: f32,
+ 97 | |     pub radius: f32,
+...   |
+107 | |     pub reveal_bottom_inset: f32,
+108 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/settings/targets_page.rs:261:1
+    |
+261 | / pub enum FlowStatusMark {
+262 | |     Connected,
+263 | |     Running,
+264 | |     Information,
+265 | |     Error,
+266 | |     Warning,
+267 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/settings/targets_page.rs:543:1
+    |
+543 | / pub struct SshFlowActionsLayout {
+544 | |     pub gap_before: f32,
+545 | |     pub spacing: f32,
+546 | |     pub note_gap: f32,
+547 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/settings/targets_page.rs:555:1
+    |
+555 | / pub struct SshSignInLayout {
+556 | |     pub column_gap: f32,
+557 | |     pub field_group_gap: f32,
+558 | |     pub field_width_at_least: f32,
+559 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/requests.rs:39:1
+   |
+39 | / pub enum ApprovalLine {
+40 | |     Explaining,
+41 | |     Change(String),
+42 | |     Note(String),
+43 | |     Metadata { folder: Option<String>, actor: Option<&'static str> },
+44 | | }
+   | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:897:1
+    |
+897 | / pub struct NavigationEntry {
+898 | |     pub id: &'static str,
+899 | |     pub command: crate::commands::Cmd,
+900 | |     pub label: String,
+901 | |     pub enabled: bool,
+902 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:964:1
+    |
+964 | / pub struct SurfaceRect {
+965 | |     pub left: f32,
+966 | |     pub top: f32,
+967 | |     pub width: f32,
+968 | |     pub height: f32,
+969 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:988:1
+    |
+988 | / pub struct UsagePopover {
+989 | |     pub content_width: f32,
+990 | |     pub max_content_height: f32,
+991 | |     pub body_position: Option<[f32; 2]>,
+992 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar_discovery.rs:195:1
+    |
+195 | / pub enum OlderLine {
+196 | |     Fetch,
+197 | |     Status(String, bool),
+198 | |     Result(ThreadKey, String),
+199 | | }
+    | |_^
+
+warning: `yaac-core` (lib) generated 19 warnings
+warning: unused import: `Base`
+  --> crates/yaac-app/src/custom_themes.rs:18:14
+   |
+18 |     themes::{Base, MAX_BYTES, Theme},
+   |              ^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `Avail`
+ --> crates/yaac-app/src/wpf/navigation.rs:3:33
+  |
+3 | use yaac_core::commands::{self, Avail};
+  |                                 ^^^^^
+
+warning: use of deprecated associated function `egui::Id::new`: Use `Id::unique` (for a globally unique id) or `IdSalt::new` (for a locally unique salt) instead
+    --> crates/yaac-app/src/composer.rs:2164:28
+     |
+2164 |         let id = egui::Id::new("dictation-field");
+     |                            ^^^
+     |
+     = note: `#[warn(deprecated)]` on by default
+
+warning: variable does not need to be mutable
+   --> crates/yaac-app/src/shell.rs:750:13
+    |
+750 |         let mut run = |app: &mut YaacApp, k: Option<egui::Key>| {
+    |             ----^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> crates/yaac-app/src/shell.rs:780:13
+    |
+780 |         let mut run = |app: &mut YaacApp, events: Vec<egui::Event>| {
+    |             ----^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+    --> crates/yaac-app/src/terminal_ui.rs:1575:13
+     |
+1575 |         let mut pass = |rig: &mut Rig, events: Vec<egui::Event>| {
+     |             ----^^^^
+     |             |
+     |             help: remove this `mut`
+
+warning: function `info` is never used
+   --> crates/yaac-app/src/icons.rs:236:15
+    |
+236 | pub(crate) fn info(p: &Painter, c: Pos2, d: f32, col: Color32) {
+    |               ^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `chevron` is never used
+   --> crates/yaac-app/src/icons.rs:267:15
+    |
+267 | pub(crate) fn chevron(p: &Painter, c: Pos2, d: f32, open: bool, col: Color32) {
+    |               ^^^^^^^
+
+warning: field `image` is never read
+  --> crates/yaac-app/src/theme_capture.rs:47:16
+   |
+43 | pub(crate) struct Capture {
+   |                   ------- field in this struct
+...
+47 |     pub(crate) image: egui::ColorImage,
+   |                ^^^^^
+
+warning: function `selector` is never used
+   --> crates/yaac-app/src/widgets.rs:108:15
+    |
+108 | pub(crate) fn selector(ui: &mut Ui, p: &Palette, label: &str, enabled: bool) -> Response {
+    |               ^^^^^^^^
+
+warning: function `unavailable` is never used
+   --> crates/yaac-app/src/widgets.rs:182:15
+    |
+182 | pub(crate) fn unavailable(ui: &mut Ui, p: &Palette, label: &str, reason: &str) {
+    |               ^^^^^^^^^^^
+
+warning: function `switch` is never used
+   --> crates/yaac-app/src/widgets.rs:215:15
+    |
+215 | pub(crate) fn switch(ui: &mut Ui, p: &Palette, on: bool) -> Response {
+    |               ^^^^^^
+
+warning: function `menu_row` is never used
+   --> crates/yaac-app/src/widgets.rs:344:15
+    |
+344 | pub(crate) fn menu_row(ui: &mut Ui, p: &Palette, selected: bool, enabled: bool) -> (Response, Rect) {
+    |               ^^^^^^^^
+
+warning: `yaac-app` (lib test) generated 13 warnings (run `cargo fix --lib -p yaac-app --tests` to apply 5 suggestions)
+    Finished `test` profile [unoptimized] target(s) in 1m 02s
+     Running unittests src/lib.rs (../target-shared/debug/build/yaac-app/4cb25a0ec0e0c55d/out/yaac_app-4cb25a0ec0e0c55d)
+
+running 15 tests
+test settings::targets::tests::both_reveal_states_keep_password_and_passphrase_out_of_serialized_and_accessible_views ... ok
+test settings::targets::tests::busy_probe_keeps_remove_confirmation_open_until_revoke_can_run ... ok
+test settings::targets::tests::closing_ssh_steps_returns_focus_to_the_opener_or_first_remaining_row_action ... ok
+test settings::targets::tests::connecting_without_a_key_path_shows_validation_and_stays_in_sign_in ... ok
+test settings::targets::tests::copy_preserves_the_entire_leftover_setup_line ... ok
+test settings::targets::tests::every_targets_action_fits_the_minimum_window_and_enabled_hits_are_unobstructed ... ok
+test settings::targets::tests::installed_key_remove_choices_dispatch_exactly_one_effect_to_the_displayed_target ... ok
+test settings::targets::tests::keyboard_adds_and_revokes_ssh_after_password_sign_in ... ok
+test settings::targets::tests::keyboard_reports_the_exact_key_when_revoke_fails_and_records_manual_removal ... ok
+test settings::targets::tests::keyboard_retries_after_setup_cleans_up_a_failed_key ... ok
+test settings::targets::tests::keyboard_toggles_a_target_and_adds_a_distro_for_an_explicit_user ... ok
+test settings::targets::tests::long_unbroken_entity_name_is_ellipsized_and_accessible_at_both_widths ... ok
+test settings::targets::tests::minimum_window_pointer_activation_through_the_ssh_steps ... ok
+test settings::targets::tests::target_retry_import_existing_setup_and_key_file_reach_their_bindings ... ok
+test settings::targets::tests::wsl_master_toggle_and_refresh_dispatch_once ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 666 filtered out; finished in 2.60s

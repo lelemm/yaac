@@ -1,0 +1,7 @@
+scenario	theme	job	pid	hwnd	after Escape	passed
+baseline-fallback	dark	aeb5529fa1584811afa0bed9c4730d64	532	0x12c02e8	YAAC · WPF demo	False
+baseline-fallback	light	aeb5529fa1584811afa0bed9c4730d64	3860	0x19100d4	YAAC · WPF demo	False
+fallback	dark	f66c000343584aa397b16f0aea4d7204	4552	0x1c7028e	settings.row.ssh:legacy.action.setUp	True
+fallback	light	f66c000343584aa397b16f0aea4d7204	2852	0x13b01ce	settings.row.ssh:legacy.action.setUp	True
+opener	dark	2b0c167064c74e72bcb4dab802962a54	1320	0x19b00d4	settings.section.ssh.action.addSsh	True
+opener	light	2b0c167064c74e72bcb4dab802962a54	2436	0x22001ee	settings.section.ssh.action.addSsh	True

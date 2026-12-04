@@ -1,0 +1,418 @@
+{
+  "anchors": {
+    "settings.back": {
+      "hit": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        11.5,
+        97.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.needs": {
+      "hit": [
+        252.0,
+        48.0,
+        43.0,
+        32.0
+      ],
+      "text": [
+        266.84,
+        54.5,
+        19.94,
+        19.0
+      ],
+      "visual": [
+        252.0,
+        48.0,
+        43.0,
+        32.0
+      ]
+    },
+    "settings.page-selector": {
+      "hit": [
+        24.0,
+        48.0,
+        220.0,
+        32.0
+      ],
+      "text": [
+        36.0,
+        55.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        24.0,
+        48.0,
+        220.0,
+        32.0
+      ]
+    },
+    "settings.row.local": {
+      "text": [
+        24.0,
+        195.5,
+        31.34,
+        17.0
+      ],
+      "visual": [
+        24.0,
+        188.0,
+        312.0,
+        80.0
+      ]
+    },
+    "settings.row.local.status": {
+      "text": [
+        267.59,
+        195.5,
+        68.41,
+        17.0
+      ],
+      "visual": [
+        267.0,
+        194.0,
+        69.0,
+        20.0
+      ]
+    },
+    "settings.row.local.toggle": {
+      "hit": [
+        300.0,
+        239.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        304.0,
+        243.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.row.ssh:devbox": {
+      "text": [
+        24.0,
+        363.5,
+        48.31,
+        17.0
+      ],
+      "visual": [
+        24.0,
+        356.0,
+        312.0,
+        80.0
+      ]
+    },
+    "settings.row.ssh:devbox.action.remove": {
+      "hit": [
+        212.0,
+        404.0,
+        76.0,
+        32.0
+      ],
+      "text": [
+        224.0,
+        411.5,
+        51.28,
+        17.0
+      ],
+      "visual": [
+        212.0,
+        404.0,
+        76.0,
+        32.0
+      ]
+    },
+    "settings.row.ssh:devbox.action.revoke": {
+      "hit": [
+        141.0,
+        404.0,
+        71.0,
+        32.0
+      ],
+      "text": [
+        153.0,
+        411.5,
+        46.28,
+        17.0
+      ],
+      "visual": [
+        141.0,
+        404.0,
+        71.0,
+        32.0
+      ]
+    },
+    "settings.row.ssh:devbox.status": {
+      "text": [
+        297.41,
+        363.5,
+        38.59,
+        17.0
+      ],
+      "visual": [
+        270.0,
+        362.0,
+        66.0,
+        20.0
+      ]
+    },
+    "settings.row.ssh:devbox.toggle": {
+      "hit": [
+        300.0,
+        407.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        304.0,
+        411.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.row.ssh:gpu-box": {
+      "text": [
+        24.0,
+        443.5,
+        53.78,
+        17.0
+      ],
+      "visual": [
+        24.0,
+        436.0,
+        312.0,
+        44.0
+      ]
+    },
+    "settings.row.ssh:gpu-box.status": {
+      "text": [
+        297.41,
+        443.5,
+        38.59,
+        17.0
+      ],
+      "visual": [
+        270.0,
+        442.0,
+        66.0,
+        20.0
+      ]
+    },
+    "settings.scroll": {
+      "hit": [
+        348.0,
+        80.0,
+        12.0,
+        400.0
+      ],
+      "visual": [
+        352.0,
+        80.0,
+        4.0,
+        154.14
+      ]
+    },
+    "settings.section.local": {
+      "text": [
+        24.0,
+        158.5,
+        147.44,
+        19.0
+      ],
+      "visual": [
+        24.0,
+        156.0,
+        312.0,
+        24.0
+      ]
+    },
+    "settings.section.ssh": {
+      "text": [
+        24.0,
+        294.5,
+        29.78,
+        19.0
+      ],
+      "visual": [
+        24.0,
+        292.0,
+        312.0,
+        24.0
+      ]
+    },
+    "settings.section.ssh.action.addSsh": {
+      "hit": [
+        12.0,
+        316.0,
+        120.0,
+        32.0
+      ],
+      "text": [
+        24.0,
+        323.5,
+        95.31,
+        17.0
+      ],
+      "visual": [
+        12.0,
+        316.0,
+        120.0,
+        32.0
+      ]
+    },
+    "settings.section.ssh.action.import": {
+      "hit": [
+        152.0,
+        316.0,
+        172.0,
+        32.0
+      ],
+      "text": [
+        164.0,
+        323.5,
+        147.28,
+        17.0
+      ],
+      "visual": [
+        152.0,
+        316.0,
+        172.0,
+        32.0
+      ]
+    },
+    "settings.title": {
+      "text": [
+        24.0,
+        106.0,
+        72.41,
+        24.0
+      ],
+      "visual": [
+        24.0,
+        104.0,
+        312.0,
+        28.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        320.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        331.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        320.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        288.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        298.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        288.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        256.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        266.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        256.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "settings.back": "settings",
+    "settings.needs": "settings",
+    "settings.page-selector": "settings",
+    "settings.row.local": "settings",
+    "settings.row.local.status": "settings",
+    "settings.row.local.toggle": "settings",
+    "settings.row.ssh:devbox": "settings",
+    "settings.row.ssh:devbox.action.remove": "settings",
+    "settings.row.ssh:devbox.action.revoke": "settings",
+    "settings.row.ssh:devbox.status": "settings",
+    "settings.row.ssh:devbox.toggle": "settings",
+    "settings.row.ssh:gpu-box": "settings",
+    "settings.row.ssh:gpu-box.status": "settings",
+    "settings.scroll": "settings",
+    "settings.section.local": "settings",
+    "settings.section.ssh": "settings",
+    "settings.section.ssh.action.addSsh": "settings",
+    "settings.section.ssh.action.import": "settings",
+    "settings.title": "settings",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar"
+  },
+  "regions": {
+    "settings": [
+      0.0,
+      0.0,
+      360.0,
+      480.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      360.0,
+      40.0
+    ]
+  },
+  "scene": "narrow-360x480-settings-targets",
+  "theme": "light",
+  "unregisteredForeground": [],
+  "viewport": [
+    360.0,
+    480.0
+  ]
+}

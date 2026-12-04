@@ -1,0 +1,10 @@
+{
+  "focusId": "settings.flow.signIn.action.connect",
+  "watchIds": ["settings.flow.signIn.field.keyPath", "settings.flow.signIn.action.connect", "settings.flow.signIn.action.close"],
+  "steps": [
+    {"key":"Tab","focused":"settings.flow.signIn.action.close"},
+    {"key":"Shift+Tab","focused":"settings.flow.signIn.action.connect"},
+    {"key":"Space","present":["settings.flow.signIn.field.keyPath","settings.flow.signIn.action.connect"]},
+    {"key":"Escape","focused":"settings.row.ssh:legacy.action.setUp","absent":["settings.flow.signIn.field.keyPath"]}
+  ]
+}

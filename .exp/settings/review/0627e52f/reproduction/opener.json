@@ -1,0 +1,9 @@
+{
+  "focusId": "settings.section.ssh.action.addSsh",
+  "watchIds": ["settings.section.ssh.action.addSsh", "settings.flow.form.field.name", "settings.flow.form.field.user"],
+  "steps": [
+    {"key":"Space","present":["settings.flow.form.field.name","settings.flow.form.field.user"]},
+    {"key":"Tab","focused":"settings.flow.form.field.user"},
+    {"key":"Escape","focused":"settings.section.ssh.action.addSsh","absent":["settings.flow.form.field.name","settings.flow.form.field.user"]}
+  ]
+}
