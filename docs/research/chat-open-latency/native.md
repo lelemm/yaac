@@ -70,6 +70,16 @@ fixture with 331.11 ms wall, 312.50 ms UI CPU, 190.53 ms panel measure, 17 reali
 and one reflected page of 85,304 bytes. This is a fixture control and differs from the
 input used in the viewport-first table.
 
+The row probe counts panel requests to measure a container separately from actual
+`TranscriptRowView.MeasureOverride` invocations. Multiple requests can reuse WPF's
+valid measurement. It records the number of distinct row model instances, inclusive
+row time, nested `TranscriptText.MeasureOverride` time and editor creation time.
+Editor creation can run during container preparation, outside the row override.
+The visual count and maximum depth describe the realized ListBox container after the
+marker. The Run count describes the rich editor's document structure. The timings
+include any font fallback during native text measurement but cannot isolate that
+work. Each category represents one deliberately placed fixture row.
+
 The first row-instrumented Windows run exited with status 1 before the capture worker
 could validate its timing fields. The egui half completed. Windows stdout and stderr
 are discarded by the serial fixture runner, leaving no diagnostic beyond exit status.
