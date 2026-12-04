@@ -3479,12 +3479,13 @@ mod tests {
                 screen_rect: Some(Rect::from_min_size(egui::Pos2::ZERO, vec2(600.0, 240.0))),
                 ..Default::default()
             };
-            let _ = ctx.run_ui(input, |ui| {
+            let mut output = ctx.run_ui(input, |ui| {
                 crate::anchors::clear(ui.ctx());
                 let map = AttentionMap::compute(&app.client.state);
                 let now = app.now();
                 transcript(ui, app, &map, &key, now, &mut Vec::new());
             });
+            output.textures_delta.clear();
         };
         frame(&mut app);
         let drag_id = egui::Id::unique(("transcript-scroll-drag", key.to_string()));
