@@ -1,0 +1,149 @@
+{
+    "pid":  5992,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x15b00bc",
+                       "focusedId":  "pane.browser.address.input",
+                       "focusedName":  "Address",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x15b00bc",
+                       "focusedId":  "pane.browser.external",
+                       "focusedName":  "Open in browser",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "pane.browser.external"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x15b00bc",
+                       "focusedId":  "pane.browser.inspect",
+                       "focusedName":  "Inspect",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "pane.browser.inspect"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x15b00bc",
+                       "focusedId":  "pane.browser.external",
+                       "focusedName":  "Open in browser",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "pane.browser.external"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x15b00bc",
+                       "focusedId":  "pane.browser.address.input",
+                       "focusedName":  "Address",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.external":  {
+                                                                      "name":  "Open in browser",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "pane.browser.inspect":  {
+                                                                     "name":  "Inspect",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "pane.browser.reload":  {
+                                                                    "name":  "Reload (F5)",
+                                                                    "itemStatus":  ""
+                                                                }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "pane.browser.address.input"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x15b00bc",
+    "title":  "YAAC · WPF demo"
+}

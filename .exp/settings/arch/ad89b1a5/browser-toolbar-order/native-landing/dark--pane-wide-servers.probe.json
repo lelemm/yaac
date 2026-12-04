@@ -1,0 +1,156 @@
+{
+    "pid":  10732,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x16100bc",
+                       "focusedId":  "pane.browser.address.input",
+                       "focusedName":  "Address",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.server.localhost:5173":  {
+                                                                                   "name":  "localhost:5173 · vite · web",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "pane.browser.server.localhost:8000":  {
+                                                                                   "name":  "localhost:8000 · python · project root",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x16100bc",
+                       "focusedId":  "pane.browser.server.localhost:5173",
+                       "focusedName":  "localhost:5173 · vite · web",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.server.localhost:5173":  {
+                                                                                   "name":  "localhost:5173 · vite · web",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "pane.browser.server.localhost:8000":  {
+                                                                                   "name":  "localhost:8000 · python · project root",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "pane.browser.server.localhost:5173"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x16100bc",
+                       "focusedId":  "pane.browser.server.localhost:8000",
+                       "focusedName":  "localhost:8000 · python · project root",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.server.localhost:5173":  {
+                                                                                   "name":  "localhost:5173 · vite · web",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "pane.browser.server.localhost:8000":  {
+                                                                                   "name":  "localhost:8000 · python · project root",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "pane.browser.server.localhost:8000"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x16100bc",
+                       "focusedId":  "pane.browser.server.localhost:5173",
+                       "focusedName":  "localhost:5173 · vite · web",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.server.localhost:5173":  {
+                                                                                   "name":  "localhost:5173 · vite · web",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "pane.browser.server.localhost:8000":  {
+                                                                                   "name":  "localhost:8000 · python · project root",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "pane.browser.server.localhost:5173"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x16100bc",
+                       "focusedId":  "pane.browser.address.input",
+                       "focusedName":  "Address",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.server.localhost:5173":  {
+                                                                                   "name":  "localhost:5173 · vite · web",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "pane.browser.server.localhost:8000":  {
+                                                                                   "name":  "localhost:8000 · python · project root",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "pane.browser.address.input"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x16100bc",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "pane.browser.address.input":  {
+                                                                           "name":  "Address",
+                                                                           "itemStatus":  ""
+                                                                       },
+                                        "pane.browser.server.localhost:5173":  {
+                                                                                   "name":  "localhost:5173 · vite · web",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "pane.browser.server.localhost:8000":  {
+                                                                                   "name":  "localhost:8000 · python · project root",
+                                                                                   "itemStatus":  ""
+                                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "pane.browser.address.input"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x16100bc",
+    "title":  "YAAC · WPF demo"
+}

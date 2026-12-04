@@ -1,0 +1,32 @@
+{
+  "focusId": "pane.browser.address.input",
+  "watchIds": [
+    "pane.browser.address.input",
+    "pane.browser.server.localhost:5173",
+    "pane.browser.server.localhost:8000"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "pane.browser.server.localhost:5173"
+    },
+    {
+      "key": "Tab",
+      "focused": "pane.browser.server.localhost:8000"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "pane.browser.server.localhost:5173"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "pane.browser.address.input"
+    },
+    {
+      "key": "Escape",
+      "present": [
+        "pane.browser.address.input"
+      ]
+    }
+  ]
+}
