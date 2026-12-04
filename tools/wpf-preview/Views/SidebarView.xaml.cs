@@ -1092,7 +1092,17 @@ public partial class SidebarView : UserControl
     private void OnHeaderMore(object sender, RoutedEventArgs e)
     {
         if (sender is Button { DataContext: SidebarItem item } button)
-            OpenItemMenu(item, button, PlacementMode.Bottom, keyboard: button.IsKeyboardFocused);
+            OpenItemMenu(item, button, PlacementMode.Bottom);
+    }
+
+    private void OnHeaderMoreKeyDown(object sender, KeyEventArgs e)
+    {
+        if (e.Key is not (Key.Enter or Key.Space) || Keyboard.Modifiers != ModifierKeys.None ||
+            sender is not Button { DataContext: SidebarItem item } button)
+            return;
+        e.Handled = true;
+        if (!e.IsRepeat)
+            OpenItemMenu(item, button, PlacementMode.Bottom, keyboard: true);
     }
 
     private void OnHeaderAction(object sender, RoutedEventArgs e)
