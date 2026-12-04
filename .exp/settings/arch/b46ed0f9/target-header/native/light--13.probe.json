@@ -1,0 +1,120 @@
+{
+    "pid":  1504,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xb9019a",
+                       "focusedId":  "settings.section.ssh.action.addSsh",
+                       "focusedName":  "Add SSH server",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.section.ssh.action.import":  {
+                                                                                   "name":  "Import from SSH config",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0xb9019a",
+                       "focusedId":  "settings.section.ssh.action.import",
+                       "focusedName":  "Import from SSH config",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.section.ssh.action.import":  {
+                                                                                   "name":  "Import from SSH config",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.section.ssh.action.import"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xb9019a",
+                       "focusedId":  "settings.section.ssh.action.addSsh",
+                       "focusedName":  "Add SSH server",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.section.ssh.action.import":  {
+                                                                                   "name":  "Import from SSH config",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.section.ssh.action.addSsh"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xb9019a",
+                       "focusedId":  "settings.flow.form.field.name",
+                       "focusedName":  "Name",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.section.ssh.action.import":  {
+                                                                                   "name":  "Import from SSH config",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  {
+                                                                              "name":  "Name",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.flow.form.field.name"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xb9019a",
+                       "focusedId":  "settings.section.ssh.action.addSsh",
+                       "focusedName":  "Add SSH server",
+                       "elements":  {
+                                        "settings.section.ssh.action.addSsh":  {
+                                                                                   "name":  "Add SSH server",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.section.ssh.action.import":  {
+                                                                                   "name":  "Import from SSH config",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.form.field.name":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.section.ssh.action.addSsh",
+                                        "absent":  [
+                                                       "settings.flow.form.field.name"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xb9019a",
+    "title":  "YAAC · WPF demo"
+}
