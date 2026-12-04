@@ -3479,7 +3479,7 @@ mod tests {
                 screen_rect: Some(Rect::from_min_size(egui::Pos2::ZERO, vec2(600.0, 240.0))),
                 ..Default::default()
             };
-            ctx.run_ui(input, |ui| {
+            let _ = ctx.run_ui(input, |ui| {
                 crate::anchors::clear(ui.ctx());
                 let map = AttentionMap::compute(&app.client.state);
                 let now = app.now();
