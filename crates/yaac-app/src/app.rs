@@ -232,7 +232,7 @@ pub(crate) struct UiState {
     /// Scroll the transcript to the end on the next frame.
     pub scroll_end: bool,
     /// The open thread is scrolled up from its newest message (D142): which thread, and how
-    /// many messages it had when the view left the bottom.
+    /// many live messages had arrived when the view left the bottom.
     pub away_from_end: Option<(ThreadKey, usize)>,
     /// The open thread's transcript ended its last pass scrolled to the very end: which
     /// thread, and the height of its view. The next pass starts at the end of its own layout
@@ -1820,12 +1820,42 @@ impl YaacApp {
     }
 
     pub(crate) fn pump_demo(&mut self) -> bool {
+        let opening = self.client.state.selected_thread().and_then(|key| {
+            let transcript = self.client.state.transcripts.get(key)?;
+            let turn = transcript.partial_head.as_ref()?;
+            let expanded = self.ui.expansion.runs.iter().any(|(thread, _)| thread == key);
+            let selection = self.ui.textsel.tracks_selection_in(key)
+                .then(|| transcript.items().iter().map(|item| item.id.clone()).collect::<Vec<_>>());
+            (expanded || selection.is_some())
+                .then(|| (key.clone(), turn.clone(), transcript.older_cursor.clone(), expanded, selection))
+        });
         let mut any = false;
         for _ in 0..1000 {
             if !self.client.pump() {
                 break;
             }
             any = true;
+        }
+        if let Some((key, turn, edge, expanded, selection)) = opening
+            && let Some(transcript) = self.client.state.transcripts.get(&key)
+            && transcript.older_cursor != edge
+        {
+            if let Some(ids) = selection {
+                self.ui.textsel.remap_items(|index| match ids.get(index) {
+                    Some(id) => transcript.index_of(id),
+                    None => Some(transcript.items().len() + (index - ids.len())),
+                });
+            }
+            if expanded {
+                let expanded_turn = self.ui.expansion.runs.iter().any(|(thread, id)| {
+                    thread == &key && transcript.item(id).is_some_and(|item| item.turn_id == turn)
+                });
+                if expanded_turn && transcript.partial_head.as_ref() != Some(&turn) && !self.ui.worked.is_open(&key, &turn) {
+                    self.ui.worked.toggle(&key, &turn);
+                }
+                let map = AttentionMap::compute(&self.client.state);
+                yaac_core::activity::rebase_open_runs(&self.client.state, &map, &key, &mut self.ui.expansion);
+            }
         }
         any
     }
@@ -3385,6 +3415,9 @@ impl YaacApp {
         // repaint. Arrivals from a real hub wake the window through the link's waker.
         self.updater.poll();
         let arrived = self.pump_demo();
+        if let Some(at) = self.client.history_prefetch_deadline() {
+            ctx.request_repaint_after(at.saturating_duration_since(std::time::Instant::now()));
+        }
         if let Some(open) = self.client.notification_open.pop_front() {
             if !self.client.notification_open.is_empty() { ctx.request_repaint(); }
             let (loc, item) = (open.location, open.item_id);
@@ -3543,6 +3576,10 @@ impl eframe::App for YaacApp {
         if self.shots.is_none() {
             crate::window_host::fit(ctx, frame);
         }
+        let history_viewport = (!self.ui.settings && !self.shell.hidden
+            && ctx.input(|i| i.viewport().minimized != Some(true) && i.viewport().visible() != Some(false)))
+            .then(|| self.client.state.selected_thread().filter(|key| self.browsers.chat_visible(key)).cloned()).flatten();
+        self.client.set_history_viewport(history_viewport);
         self.upkeep(ctx);
         if self.shell.hidden || !ctx.input(|i| i.focused) || ctx.input(|i| i.viewport().minimized == Some(true)) {
             self.client.set_visible_requests(Vec::new());

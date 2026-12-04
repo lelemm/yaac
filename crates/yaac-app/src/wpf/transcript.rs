@@ -836,7 +836,8 @@ impl Projection<'_> {
                 for line in lines {
                     let item = &items[line.index];
                     if let Some((text, failed, last)) = open_runs.remove(&line.id) {
-                        let row = run_row(&line.id, &text, failed, true);
+                        let mut row = run_row(&line.id, &text, failed, true);
+                        row["runTail"] = json!(items[last].id);
                         open_run = Some((string(&row, "id").to_owned(), last));
                         self.push(row, &item.turn_id);
                     }
@@ -846,7 +847,8 @@ impl Projection<'_> {
             }
             Block::Folded { first, text, failed, last_index, .. } => {
                 if let Some(index) = self.transcript.index_of(&first) {
-                    let row = run_row(&first, &text, failed, false);
+                    let mut row = run_row(&first, &text, failed, false);
+                    row["runTail"] = json!(items[last_index].id);
                     self.hidden_runs.push((index..=last_index, string(&row, "id").to_owned()));
                     self.push(row, &items[index].turn_id);
                 }
@@ -1032,6 +1034,12 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
             projection.block(block, &mut open_runs);
         }
         let anchor = (!preview).then(|| restore.and_then(|anchor| projection.anchor(anchor))).flatten();
+        if let Some(label) = t.partial_head_label() {
+            projection.rows.insert(0, json!({
+                "id": "~partial-head", "kind": "historyEdge",
+                "title": label,
+            }));
+        }
         (projection.rows, anchor, timeline)
     } else {
         (Vec::new(), None, None)
@@ -1064,7 +1072,9 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
     let anchor_token = restore.map(|a| format!("{}:{}", a.offset, a.item));
     let page = transcript.map(|t| json!({
         "older": t.older_cursor, "newer": t.newer_cursor,
-        "loading": t.loading.is_some() || t.loading_older || t.loading_newer,
+        "opening": t.opening_viewport_pending(),
+        "retryOlder": t.opening_retry_needed(),
+        "loading": t.loading.is_some() || t.loading_older || t.loading_newer || t.opening_page_queued(),
     }));
     let now = app.now();
     let prompts = transcript.and_then(|t| t.prompts.as_ref()).map(|prompts| prompts.iter().map(|p| {
@@ -1075,6 +1085,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
         "page": page, "prompts": prompts, "timeline": timeline, "historyAway": transcript.is_some_and(|t| t.history_away),
         "latestShortcut": app.ui.bindings.label(yaac_core::commands::Cmd::JumpToBottom),
         "latestCopy": { "latest": JUMP_LATEST, "bottom": JUMP_BOTTOM, "one": JUMP_ONE, "suffix": JUMP_NEW_SUFFIX },
+        "messageArrivals": transcript.map_or(0, |t| t.message_arrivals),
         "emptyText": "No messages yet", "focusId": focus, "focusToken": focus,
         "anchor": anchor, "anchorToken": anchor_token, "scrollTarget": scroll_target })
 }
@@ -1165,6 +1176,10 @@ pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), St
         {
             app.ui.timeline.native_viewport = Some((width as f32, height as f32));
         }
+        return Ok(());
+    }
+    if name == "transcript.historyViewportReady" {
+        app.client.history_viewport_ready(&k);
         return Ok(());
     }
     if name == "transcript.page" {

@@ -66,6 +66,7 @@ public partial class TranscriptView : UserControl
     private string latestShortcut = "";
     private JsonElement latestCopy;
     private bool latestQueued;
+    private bool openingViewportQueued;
 
     public event Action<string, object?>? Command;
 
@@ -88,7 +89,11 @@ public partial class TranscriptView : UserControl
             if (Mouse.LeftButton == MouseButtonState.Released)
                 EndScrollbarScroll();
         };
-        Unloaded += (_, _) => reportTimer.Stop();
+        Unloaded += (_, _) =>
+        {
+            reportTimer.Stop();
+            CancelOpeningViewportReport();
+        };
         SizeChanged += (_, _) =>
         {
             ApplyChatPadding();
@@ -177,6 +182,7 @@ public partial class TranscriptView : UserControl
         var oldIndex = anchored?.Index ?? -1;
         if (switched)
         {
+            CancelOpeningViewportReport();
             selection.Clear();
             scrollingBar = false;
             if (thread is not null)
@@ -205,13 +211,20 @@ public partial class TranscriptView : UserControl
         }
 
         historyAway = view.Value("historyAway").Flag();
+        messages = view.Value("messageArrivals") is { ValueKind: JsonValueKind.Number } count && count.TryGetInt32(out var arrivals) ? arrivals : 0;
+        if (switched)
+            seen = messages;
         latestShortcut = view.Value("latestShortcut").Text();
         latestCopy = view.Value("latestCopy").Snapshot();
         System.Windows.Automation.AutomationProperties.SetAcceleratorKey(Latest, latestShortcut);
         var pageData = view.Value("page");
         var pageChanged = !TranscriptJson.Same(page, pageData);
         if (pageChanged)
+        {
             page = pageData.Snapshot();
+            if (page.Value("retryOlder").Flag())
+                requestedPage = pageDirection = null;
+        }
 
         var indexData = view.Value("prompts");
         var indexChanged = indexData.ValueKind != JsonValueKind.Undefined;
@@ -307,9 +320,6 @@ public partial class TranscriptView : UserControl
                     loaded.Add((number, row.Index));
             }
             loadedPrompts = loaded.ToArray();
-            messages = items.Count(row => row.Kind is "user" or "agent");
-            if (switched)
-                seen = messages;
             UpdateTimeline();
         }
 
@@ -373,8 +383,10 @@ public partial class TranscriptView : UserControl
             if (removedAnchor)
             {
                 var run = anchored?.Data.Value("foldRun").OptionalText();
+                var tail = anchored?.Data.Value("runTail").OptionalText();
                 var turn = anchored?.Data.Value("turnId").OptionalText();
                 var fallback = (run is null ? null : byId.GetValueOrDefault(run))
+                    ?? (tail is null ? null : items.FirstOrDefault(row => row.Data.Value("runTail").OptionalText() == tail))
                     ?? (turn is null ? null : byId.GetValueOrDefault($"~worked:{turn}"));
                 pin = pin with
                 {
@@ -388,6 +400,13 @@ public partial class TranscriptView : UserControl
 
         scrollTarget = nextScrollTarget;
         selectingThread = false;
+        if (page.Value("opening").Flag() && IsVisible && !openingViewportQueued)
+        {
+            openingViewportQueued = true;
+            CompositionTarget.Rendering += ReportOpeningViewport;
+        }
+        else if (!page.Value("opening").Flag())
+            CancelOpeningViewportReport();
         if (structureChanged || dataChanged)
             selection.QueueRefresh();
         UpdateLatest();
@@ -573,7 +592,7 @@ public partial class TranscriptView : UserControl
         var height = panel?.ViewportHeight ?? 0;
         foreach (var visible in RealizedRows())
         {
-            if (visible.Bottom > 0 && visible.Top < height)
+            if (visible.Row.Kind != "historyEdge" && visible.Bottom > 0 && visible.Top < height)
                 return visible;
         }
         return null;
@@ -695,6 +714,25 @@ public partial class TranscriptView : UserControl
         UpdateLatest();
         UpdateTimeline();
         MaybePage();
+    }
+
+    private void CancelOpeningViewportReport()
+    {
+        if (!openingViewportQueued) return;
+        openingViewportQueued = false;
+        CompositionTarget.Rendering -= ReportOpeningViewport;
+    }
+
+    private void ReportOpeningViewport(object? sender, EventArgs args)
+    {
+        if (!IsVisible)
+            CancelOpeningViewportReport();
+        else if (IsArrangeValid && (items.Count == 0 || RealizedRows().Any(row => row.Bottom > 0
+            && row.Top < panel!.ViewportHeight)))
+        {
+            CancelOpeningViewportReport();
+            Command?.Invoke("transcript.historyViewportReady", new { threadId });
+        }
     }
 
     private void QueueAnchorReport()

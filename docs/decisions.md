@@ -667,3 +667,13 @@ indicator on the icon.
 - **Proposed — floating controls.** The agents pill hands focus to the card with Enter or
   Down and restores it on Esc. Menus take focus from their trigger while open and return it
   on Esc.
+
+
+- **Proposed — show the newest chat page immediately.** The owner asked to “pegar somente
+  o final de cada chat (+1 buffer) para mostrar em tela, e em background carregar mais”.
+  The shared controller publishes the first page on a fresh open, with the original
+  history cursor and an **Earlier in this turn…** label when the byte cap cuts a turn.
+  It fetches a buffer and waits for a visible viewport to display the opening before
+  following further continuation cursors. Hidden and headless clients use a short fallback. Background pages preserve the live end and do not count
+  as new messages. Both renderers anchor the reader as earlier rows join the same turn.
+  Explicit item seeks and copy loads retain whole-turn loading.
