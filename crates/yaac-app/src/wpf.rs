@@ -305,6 +305,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             || composer::markdown_deadline(&app).is_some_and(|at| at <= Instant::now())
             || app.client.history_prefetch_deadline().is_some_and(|at| at <= Instant::now());
         if once || due {
+            let frame_started = Instant::now();
             once = false;
             refresh_browser = true;
             let mut next = deadline.lock().expect("repaint deadline");
@@ -497,6 +498,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                 }
                 write_frame(&mut stdout, &frame)?;
                 previous = current;
+                app.client.observe_frame(frame_started.elapsed());
             }
         }
         let browser_woke = browser_dirty.swap(false, Ordering::AcqRel);
