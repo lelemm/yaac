@@ -84,6 +84,23 @@ The first row-instrumented Windows run exited with status 1 before the capture w
 could validate its timing fields. The egui half completed. Windows stdout and stderr
 are discarded by the serial fixture runner, leaving no diagnostic beyond exit status.
 
+The probe succeeded after switching the Run count from TextPointer traversal to the
+FlowDocument logical tree. The successful retry measured 343.29 ms wall, 281.25 ms UI
+CPU, 172.06 ms panel measure, and 17 realized rows. Its first frame reflected one page
+and 85,304 bytes.
+
+| Representative row | Requests / actual overrides / unique rows | Row ms | Text ms | Editor setup ms | Visuals / maximum depth / Runs |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| User bubble, plain content in RichTextBox | 3 / 3 / 1 | 9.24 | 8.91 | 0.72 | 54 / 28 / 1 |
+| Collapsed Worked | 3 / 3 / 1 | 0.89 | 0 | 0 | 52 / 16 / 0 |
+| Markdown reply | 3 / 3 / 1 | 2.49 | 2.25 | 0.71 | 51 / 24 / 1 |
+| Fenced code reply | 3 / 3 / 1 | 12.16 | 11.90 | 0.78 | 68 / 29 / 17 |
+
+The ordinary user message part takes the markdown path even for plain text. The
+`plain` sample key identifies the input content. The RichTextBox Run count verifies
+the native control in this build. The single collapsed row contributes less than
+1 ms and does not establish the cost of every activity or disclosure shape.
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,

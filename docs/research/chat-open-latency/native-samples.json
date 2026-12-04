@@ -351,5 +351,96 @@
         "count": 17
       }
     ]
+  },
+  {
+    "sample": "row-cold-logical-01",
+    "job": "6da8e5571584483c93aa14c8912db373",
+    "rendererSource": "a4eaa875b7934be3b3cf706d8a8f52208eb462a6",
+    "controllerSource": "e9cf95eb68b2411130455538a9eae6023e4e597a",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpf": {
+      "wallMs": 343.2908,
+      "uiCpuMs": 281.25,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 33.78064800000001,
+      "uiCpuMs": 21.038838,
+      "pages": 2,
+      "pageBytes": 146749
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 7.8008
+      },
+      {
+        "phase": "timeline",
+        "ms": 1.6282
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 172.0602
+      },
+      {
+        "phase": "arrange",
+        "ms": 14.8242
+      },
+      {
+        "phase": "realized rows",
+        "count": 17
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 9.2357,
+        "textMeasureMs": 8.9107,
+        "editorSetupMs": 0.7241,
+        "visualCount": 54,
+        "visualDepth": 28,
+        "runCount": 1
+      },
+      {
+        "kind": "activity",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.8916,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 52,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 2.4851,
+        "textMeasureMs": 2.247,
+        "editorSetupMs": 0.7084,
+        "visualCount": 51,
+        "visualDepth": 24,
+        "runCount": 1
+      },
+      {
+        "kind": "code",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 12.1564,
+        "textMeasureMs": 11.9029,
+        "editorSetupMs": 0.7793,
+        "visualCount": 68,
+        "visualDepth": 29,
+        "runCount": 17
+      }
+    ]
   }
 ]
