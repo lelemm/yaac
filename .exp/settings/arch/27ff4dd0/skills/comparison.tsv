@@ -1,0 +1,103 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+17@add dark: egui/wpf-parity/f60551cd/settings/17@add-settings-providers-dark.png | wpf/parity/settings/17@add-dark.png
+45 comparable anchors, 0 residual rows
+whole	2.39% changed pixels	RGB mean abs. difference (1.49, 1.51, 1.54)
+region pixels	settings	2.39% changed pixels	RGB mean abs. difference (1.49, 1.51, 1.54)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-skills dark: egui/wpf-parity/f60551cd/settings/settings-skills-settings-skills-dark.png | wpf/parity/settings/settings-skills-dark.png
+27 comparable anchors, 0 residual rows
+whole	1.76% changed pixels	RGB mean abs. difference (0.93, 0.94, 0.96)
+region pixels	settings	1.76% changed pixels	RGB mean abs. difference (0.93, 0.94, 0.96)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-skills@editor dark: egui/wpf-parity/f60551cd/settings/settings-skills@editor-settings-skills-dark.png | wpf/parity/settings/settings-skills@editor-dark.png
+37 comparable anchors, 0 residual rows
+whole	5.32% changed pixels	RGB mean abs. difference (2.41, 2.46, 2.51)
+region pixels	settings	5.32% changed pixels	RGB mean abs. difference (2.41, 2.46, 2.51)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-skills@long dark: egui/wpf-parity/f60551cd/settings/settings-skills@long-settings-skills-dark.png | wpf/parity/settings/settings-skills@long-dark.png
+28 comparable anchors, 0 residual rows
+whole	12.53% changed pixels	RGB mean abs. difference (8.51, 8.57, 8.59)
+region pixels	settings	12.53% changed pixels	RGB mean abs. difference (8.51, 8.57, 8.59)
+region pixels	titlebar	2.45% changed pixels	RGB mean abs. difference (1.1, 1.13, 1.17)
+
+settings-skills@min dark: egui/wpf-parity/f60551cd/settings/settings-skills@min-settings-skills-dark.png | wpf/parity/settings/settings-skills@min-dark.png
+27 comparable anchors, 0 residual rows
+whole	3.22% changed pixels	RGB mean abs. difference (1.97, 2.0, 2.04)
+region pixels	settings	3.22% changed pixels	RGB mean abs. difference (1.97, 2.0, 2.04)
+region pixels	titlebar	2.45% changed pixels	RGB mean abs. difference (1.1, 1.13, 1.17)
+
+settings-skills@name-hover dark: egui/wpf-parity/f60551cd/settings/settings-skills@name-hover-settings-skills-dark.png | wpf/parity/settings/settings-skills@name-hover-dark.png
+27 comparable anchors, 0 residual rows
+whole	2.83% changed pixels	RGB mean abs. difference (1.08, 1.11, 1.16)
+region pixels	settings	2.83% changed pixels	RGB mean abs. difference (1.08, 1.11, 1.16)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-skills@new dark: egui/wpf-parity/f60551cd/settings/settings-skills@new-settings-skills-dark.png | wpf/parity/settings/settings-skills@new-dark.png
+36 comparable anchors, 0 residual rows
+whole	2.46% changed pixels	RGB mean abs. difference (1.65, 1.67, 1.7)
+region pixels	settings	2.46% changed pixels	RGB mean abs. difference (1.65, 1.67, 1.7)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-skills@remove dark: egui/wpf-parity/f60551cd/settings/settings-skills@remove-settings-skills-dark.png | wpf/parity/settings/settings-skills@remove-dark.png
+41 comparable anchors, 0 residual rows
+whole	4.16% changed pixels	RGB mean abs. difference (1.36, 1.35, 1.35)
+card	8.19% changed pixels	RGB mean abs. difference (6.0, 5.56, 5.54)
+outside card	3.85% changed pixels	RGB mean abs. difference (1.0, 1.02, 1.03)
+region pixels	settings	4.16% changed pixels	RGB mean abs. difference (1.36, 1.35, 1.35)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.44, 0.46, 0.48)
+
+17@add light: egui/wpf-parity/f60551cd/settings/17@add-settings-providers-light.png | wpf/parity/settings/17@add-light.png
+45 comparable anchors, 0 residual rows
+whole	2.41% changed pixels	RGB mean abs. difference (1.58, 1.53, 1.46)
+region pixels	settings	2.41% changed pixels	RGB mean abs. difference (1.58, 1.53, 1.46)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-skills light: egui/wpf-parity/f60551cd/settings/settings-skills-settings-skills-light.png | wpf/parity/settings/settings-skills-light.png
+27 comparable anchors, 0 residual rows
+whole	1.77% changed pixels	RGB mean abs. difference (0.98, 0.95, 0.91)
+region pixels	settings	1.77% changed pixels	RGB mean abs. difference (0.98, 0.95, 0.91)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-skills@editor light: egui/wpf-parity/f60551cd/settings/settings-skills@editor-settings-skills-light.png | wpf/parity/settings/settings-skills@editor-light.png
+37 comparable anchors, 0 residual rows
+whole	5.34% changed pixels	RGB mean abs. difference (2.59, 2.51, 2.37)
+region pixels	settings	5.34% changed pixels	RGB mean abs. difference (2.59, 2.51, 2.37)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-skills@long light: egui/wpf-parity/f60551cd/settings/settings-skills@long-settings-skills-light.png | wpf/parity/settings/settings-skills@long-light.png
+28 comparable anchors, 0 residual rows
+whole	12.52% changed pixels	RGB mean abs. difference (8.1, 7.93, 7.61)
+region pixels	settings	12.52% changed pixels	RGB mean abs. difference (8.1, 7.93, 7.61)
+region pixels	titlebar	2.50% changed pixels	RGB mean abs. difference (1.17, 1.12, 1.05)
+
+settings-skills@min light: egui/wpf-parity/f60551cd/settings/settings-skills@min-settings-skills-light.png | wpf/parity/settings/settings-skills@min-light.png
+27 comparable anchors, 0 residual rows
+whole	3.24% changed pixels	RGB mean abs. difference (2.07, 2.01, 1.92)
+region pixels	settings	3.24% changed pixels	RGB mean abs. difference (2.07, 2.01, 1.92)
+region pixels	titlebar	2.50% changed pixels	RGB mean abs. difference (1.17, 1.12, 1.05)
+
+settings-skills@name-hover light: egui/wpf-parity/f60551cd/settings/settings-skills@name-hover-settings-skills-light.png | wpf/parity/settings/settings-skills@name-hover-light.png
+27 comparable anchors, 0 residual rows
+whole	2.85% changed pixels	RGB mean abs. difference (1.18, 1.13, 1.06)
+region pixels	settings	2.85% changed pixels	RGB mean abs. difference (1.18, 1.13, 1.06)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-skills@new light: egui/wpf-parity/f60551cd/settings/settings-skills@new-settings-skills-light.png | wpf/parity/settings/settings-skills@new-light.png
+36 comparable anchors, 0 residual rows
+whole	2.46% changed pixels	RGB mean abs. difference (1.76, 1.71, 1.61)
+region pixels	settings	2.46% changed pixels	RGB mean abs. difference (1.76, 1.71, 1.61)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-skills@remove light: egui/wpf-parity/f60551cd/settings/settings-skills@remove-settings-skills-light.png | wpf/parity/settings/settings-skills@remove-light.png
+41 comparable anchors, 0 residual rows
+whole	4.81% changed pixels	RGB mean abs. difference (1.65, 1.65, 1.58)
+card	8.18% changed pixels	RGB mean abs. difference (6.04, 6.4, 6.12)
+outside card	4.55% changed pixels	RGB mean abs. difference (1.31, 1.28, 1.23)
+region pixels	settings	4.81% changed pixels	RGB mean abs. difference (1.65, 1.65, 1.58)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.59, 0.57, 0.53)

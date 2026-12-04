@@ -1,0 +1,272 @@
+{
+    "pid":  660,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.row.skill.yaac.release-notes.action.edit",
+                       "focusedName":  "Edit",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  null,
+                                        "settings.row.skillActivation.choice":  null,
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.flow.skillEditor.field.description",
+                       "focusedName":  "Description",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "settings.row.skillActivation.choice":  {
+                                                                                    "name":  "Activation",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  {
+                                                                                         "name":  "SKILL.md",
+                                                                                         "itemStatus":  ""
+                                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.flow.skillEditor.field.description",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.row.skillActivation.choice",
+                       "focusedName":  "Activation",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "settings.row.skillActivation.choice":  {
+                                                                                    "name":  "Activation",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  {
+                                                                                         "name":  "SKILL.md",
+                                                                                         "itemStatus":  ""
+                                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.row.skillActivation.choice",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "menu.item.settings.skillActivation.manual",
+                       "focusedName":  "Manual",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "settings.row.skillActivation.choice":  {
+                                                                                    "name":  "Activation",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.skillActivation.manual":  {
+                                                                                          "name":  "Manual",
+                                                                                          "itemStatus":  ""
+                                                                                      },
+                                        "settings.flow.skillEditor.field.markdown":  {
+                                                                                         "name":  "SKILL.md",
+                                                                                         "itemStatus":  ""
+                                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ],
+                                        "focused":  "menu.item.settings.skillActivation.manual"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.row.skillActivation.choice",
+                       "focusedName":  "Activation",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "settings.row.skillActivation.choice":  {
+                                                                                    "name":  "Activation",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  {
+                                                                                         "name":  "SKILL.md",
+                                                                                         "itemStatus":  ""
+                                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.skillActivation.choice",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.flow.skillEditor.field.markdown",
+                       "focusedName":  "SKILL.md",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "settings.row.skillActivation.choice":  {
+                                                                                    "name":  "Activation",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  {
+                                                                                         "name":  "SKILL.md",
+                                                                                         "itemStatus":  ""
+                                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.skillEditor.field.markdown",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.row.skillActivation.choice",
+                       "focusedName":  "Activation",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  {
+                                                                                            "name":  "Description",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "settings.row.skillActivation.choice":  {
+                                                                                    "name":  "Activation",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  {
+                                                                                         "name":  "SKILL.md",
+                                                                                         "itemStatus":  ""
+                                                                                     }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.row.skillActivation.choice",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x27004c",
+                       "focusedId":  "settings.row.skill.yaac.release-notes.action.edit",
+                       "focusedName":  "Edit",
+                       "elements":  {
+                                        "settings.row.skill.yaac.release-notes.action.edit":  {
+                                                                                                  "name":  "Edit",
+                                                                                                  "itemStatus":  ""
+                                                                                              },
+                                        "settings.flow.skillEditor.field.description":  null,
+                                        "settings.row.skillActivation.choice":  null,
+                                        "menu.item.settings.skillActivation.manual":  null,
+                                        "settings.flow.skillEditor.field.markdown":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.skill.yaac.release-notes.action.edit",
+                                        "present":  [
+
+                                                    ],
+                                        "absent":  [
+                                                       "settings.flow.skillEditor.field.description",
+                                                       "settings.row.skillActivation.choice"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x27004c",
+    "title":  "YAAC · WPF demo"
+}

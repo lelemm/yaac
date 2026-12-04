@@ -1,0 +1,57 @@
+{
+  "focusId": "settings.row.skill.yaac.release-notes.action.edit",
+  "watchIds": [
+    "settings.row.skill.yaac.release-notes.action.edit",
+    "settings.flow.skillEditor.field.description",
+    "settings.row.skillActivation.choice",
+    "menu.item.settings.skillActivation.manual",
+    "settings.flow.skillEditor.field.markdown"
+  ],
+  "steps": [
+    {
+      "key": "Enter",
+      "focused": "settings.flow.skillEditor.field.description",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Enter",
+      "focused": "settings.row.skillActivation.choice",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Enter",
+      "present": [],
+      "absent": [],
+      "focused": "menu.item.settings.skillActivation.manual"
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.row.skillActivation.choice",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Tab",
+      "focused": "settings.flow.skillEditor.field.markdown",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "settings.row.skillActivation.choice",
+      "present": [],
+      "absent": []
+    },
+    {
+      "key": "Escape",
+      "focused": "settings.row.skill.yaac.release-notes.action.edit",
+      "present": [],
+      "absent": [
+        "settings.flow.skillEditor.field.description",
+        "settings.row.skillActivation.choice"
+      ]
+    }
+  ]
+}
