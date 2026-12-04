@@ -304,6 +304,7 @@ public partial class MainWindow
         Surface("composer.hint", ComposerPane.Hint, label: ComposerPane.Hint);
         Surface("composer.controls", ComposerPane.ControlActions);
         Surface("composer.controls.context", ComposerPane.ContextMeter, label: ComposerPane.ContextLabel);
+        Surface("composer.controls.context.bar", ComposerPane.ContextProgress);
         foreach (var button in CaptureControls(ComposerPane.ControlActions).OfType<Button>())
         {
             var id = AutomationProperties.GetAutomationId(button);

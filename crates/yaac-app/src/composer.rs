@@ -634,8 +634,8 @@ fn attachment_plate(
                 egui::pos2(body_left, y + (text::CAPTION.line - control::METER_H) / 2.0),
                 egui::vec2(control::METER_W, control::METER_H),
             );
-            ui.painter().rect_filled(track, control::METER_H / 2.0, p.pressed);
-            ui.painter().rect_filled(track.with_max_x(track.left() + track.width() * fraction), control::METER_H / 2.0, p.text2);
+            ui.painter().rect_filled(track, control::METER_RADIUS, p.pressed);
+            ui.painter().rect_filled(track.with_max_x(track.left() + track.width() * fraction), control::METER_RADIUS, p.text2);
         }
         if failed {
             ux::glyph(ui.painter(), egui::pos2(body_left + text::CAPTION.size / 2.0, y + text::CAPTION.line / 2.0), text::CAPTION.size, icon::ERROR, p.failed);

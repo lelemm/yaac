@@ -25,6 +25,15 @@
       </DataTemplate.Triggers>
     </DataTemplate>
 
+    <ControlTemplate x:Key="ComposerContextMeter" TargetType="ProgressBar">
+      <Grid>
+        <Border x:Name="PART_Track" Background="{DynamicResource YaacPressed}"
+                CornerRadius="{DynamicResource Design.control.meterRadius.corners}" />
+        <Border x:Name="PART_Indicator" Background="{TemplateBinding Foreground}" HorizontalAlignment="Left"
+                CornerRadius="{DynamicResource Design.control.meterRadius.corners}" />
+      </Grid>
+    </ControlTemplate>
+
     <Style x:Key="ComposerButton" TargetType="Button" BasedOn="{StaticResource YaacButtonBase}">
       <Setter Property="Padding" Value="8,3" />
       <Setter Property="Margin" Value="{DynamicResource Design.space.xs.right}" />
@@ -430,6 +439,7 @@
                       ToolTip="How full the context window is" Visibility="Collapsed">
             <ProgressBar x:Name="ContextProgress" Width="{DynamicResource Design.control.meterW}" Foreground="{DynamicResource YaacMuted}"
                          Height="{DynamicResource Design.control.meterH}" Maximum="100"
+                         Template="{StaticResource ComposerContextMeter}"
                          AutomationProperties.Name="Context used" />
             <TextBlock x:Name="ContextLabel" Style="{StaticResource ComposerQuietText}" Margin="{DynamicResource Design.space.s.left}" />
           </StackPanel>

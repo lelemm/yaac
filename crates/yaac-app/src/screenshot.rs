@@ -91,6 +91,9 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("feedback-960-compaction@hover", "context-compaction"),
     ("feedback-960-compaction@steps", "context-compaction"),
     ("feedback-1280-send-ready", "composer-send-ready"),
+    ("feedback-1280-composer-meter-zero", "composer-meter-zero"),
+    ("feedback-1280-composer-meter-mid", "composer-meter-mid"),
+    ("feedback-1280-composer-meter-full", "composer-meter-full"),
     ("feedback-1280-composer-footer-idle", "composer-footer-idle"),
     ("feedback-1280-composer-footer-ready", "composer-footer-ready"),
     ("feedback-1280-composer-footer-hover", "composer-footer-hover"),
@@ -1085,8 +1088,17 @@ pub(crate) fn scene_theme(id: &str, default: ThemeChoice) -> ThemeChoice {
     if id == "settings-appearance@custom" { ThemeChoice::Custom } else { default }
 }
 
+fn composer_meter_percent(id: &str) -> Option<u32> {
+    match id {
+        "feedback-1280-composer-meter-zero" => Some(0),
+        "feedback-1280-composer-meter-mid" => Some(38),
+        "feedback-1280-composer-meter-full" => Some(100),
+        _ => None,
+    }
+}
+
 pub(crate) fn composer_footer_fixture(id: &str) -> bool {
-    matches!(id,
+    composer_meter_percent(id).is_some() || matches!(id,
         "feedback-1280-composer-footer-idle" | "feedback-1280-composer-footer-ready"
         | "feedback-1280-composer-footer-hover" | "feedback-1280-composer-footer-pressed"
         | "feedback-1280-composer-footer-recording")
@@ -1152,6 +1164,15 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
 }
 
 pub(crate) fn setup(app: &mut YaacApp, id: &str) {
+    if let Some(percent) = composer_meter_percent(id) {
+        setup(app, "03");
+        app.pump_demo();
+        if let Some(transcript) = app.client.state.transcripts.get_mut(&threads::billing()) {
+            transcript.context = Some(yaac_protocol::ContextUsage { used: Some(u64::from(percent)), window: Some(100) });
+        }
+        app.ui.layout_size = scene_size(id).map(Into::into);
+        return;
+    }
     if composer_footer_fixture(id) {
         composer_footer(app, id);
         return;
