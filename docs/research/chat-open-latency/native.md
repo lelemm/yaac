@@ -240,6 +240,33 @@ Both native keyboard plans passed in dark and light on the exact-bottom package.
 The tests exercised the preserved pinned timeline, prompt navigation and Jump
 to bottom in the ordinary demo. [Rail receipt](native-probes/current/rail/receipt.json) · [Jump receipt](native-probes/current/jump/receipt.json)
 
+### Older reply application with steady overscan
+
+The separate probe `26c02e48` uses the reserved-gutter baseline's steady
+overscan. It starts immediately before `TranscriptView.Render` applies a
+view patch that includes a second accepted page, after the initial reply
+was visible with one page. It stops at the next WPF rendering callback
+with the reply visible in the arranged viewport. This clock covers renderer
+application and layout. Controller computation, the network reply, and the
+first-window buffer interval are outside it. Both samples applied one
+additional 61,300-byte result. The corresponding egui records still cover
+cold sidebar dispatch to first content.
+
+| Sample | Wall ms | UI CPU ms | Projection apply ms | Panel measure ms | Arrange ms | Realized rows at end |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 02 | 19.60 | 15.63 | 2.47 | 6.26 | 0.011 | 12 |
+| 03 | 17.15 | 15.63 | 2.42 | 7.51 | 0.009 | 12 |
+
+`TranscriptPanel` recalculates its offset table using estimated or previously
+measured heights. Native measurement and realization cover the viewport and
+nearby overscan. The remainder of the older rows stay outside that native
+window. The steady-overscan interval is an observed cost at the existing
+layout policy. The first-window buffer experiment received this same older
+reply before its deferred layout finished. The fixture provides no separate
+post-settle older reply on that path, so there is no matched comparison with
+the integrated variant for this interval. The first strict probe exited 1 and
+contributes no Windows timing.
+
 ### Separate text-host and activity trials
 
 The ordinary lazy host `7e719d8f` previews plain text and a single supported
