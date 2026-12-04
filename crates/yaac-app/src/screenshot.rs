@@ -453,6 +453,7 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("95", "harness-subagents"),
     ("96", "subagent-open"),
     ("100", "timeline"),
+    ("100@incoming-proof", "timeline"),
     ("100@e-min", "timeline"),
     ("100@e-pane", "timeline"),
     ("100@keyboard", "timeline"),
@@ -1372,6 +1373,12 @@ pub(crate) fn setup(app: &mut YaacApp, id: &str) {
         if id == "02@compact-open" {
             app.ui.compact_agents_open = Some(threads::orchestrator());
         }
+        return;
+    }
+    if id == "100@incoming-proof" {
+        setup(app, "100");
+        let draft = app.client.state.drafts.entry(threads::parser()).or_default();
+        draft.text = "Show the parser test summary.".into();
         return;
     }
     if matches!(id, "100@keyboard" | "100@group") {
