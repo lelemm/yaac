@@ -941,7 +941,8 @@ impl AppState {
             yaac_protocol::ThreadEvent::ItemUpdated(e) => matches!(e.item.body, yaac_protocol::ItemBody::Request(_)),
             _ => false,
         };
-        let change: HintChange = self.hints.entry(key.clone()).or_default().apply(event, stamp);
+        let covered = self.transcripts.get(&key).is_some_and(|t| t.snapshot_covers(event));
+        let change: HintChange = self.hints.entry(key.clone()).or_default().apply_with_coverage(event, stamp, covered);
         if let Some(kind) = change.arrived
             && self.selected_thread() != Some(&key)
             && self.may_answer(&key)

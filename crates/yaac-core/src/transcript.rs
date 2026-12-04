@@ -278,6 +278,12 @@ impl Transcript {
         }
     }
 
+    pub(crate) fn snapshot_covers(&self, event: &ThreadEventParams) -> bool {
+        self.position.is_some_and(|position| position.epoch == event.epoch)
+            && changed_item(&event.event).and_then(|id| self.covered_items.get(id))
+                .is_some_and(|&seq| event.position_after().seq <= seq)
+    }
+
     /// Apply one journaled event. Returns whether anything changed. Events at or before the
     /// current position are ignored (replay overlap), as are events from another epoch (a
     /// reset is needed; the caller re-subscribes).
@@ -290,27 +296,27 @@ impl Transcript {
             return false;
         }
         let position = event.position_after();
+        let covered = self.snapshot_covers(event);
         self.position = Some(position);
-        if !self.covered_items.is_empty() {
-            let covered = changed_item(&event.event).and_then(|id| self.covered_items.get(id)).is_some_and(|&seq| position.seq <= seq);
-            if position.seq >= self.covered_through {
-                self.covered_items.clear();
-            }
-            if covered { return false; }
+        if position.seq >= self.covered_through {
+            self.covered_items.clear();
         }
+        if covered { return false; }
         if let Some(opening) = &mut self.opening_history
             && changed_item(&event.event).is_some()
         {
             opening.events.push(event.clone());
         }
-        if let ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e) = &event.event
-            && matches!(e.item.body, ItemBody::UserMessage(_) | ItemBody::AgentMessage(_))
-            && !self.index.contains_key(&e.item.id)
-            && self.opening_history.as_ref().is_none_or(|opening| opening.turn != e.item.turn_id)
-        {
+        let arrival = match &event.event {
+            ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e)
+                if matches!(e.item.body, ItemBody::UserMessage(_) | ItemBody::AgentMessage(_))
+                    && !self.index.contains_key(&e.item.id) => Some(&e.item.id),
+            _ => None,
+        };
+        self.apply_body(&event.event, rev);
+        if arrival.is_some_and(|id| self.index.contains_key(id)) {
             self.message_arrivals += 1;
         }
-        self.apply_body(&event.event, rev);
         self.trim_history();
         self.revision = rev;
         true
