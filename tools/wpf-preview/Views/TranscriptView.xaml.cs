@@ -577,6 +577,8 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
+    internal int FixtureRealizedRows() => RealizedContainers().Count();
+
     internal bool FixtureReplyInViewport()
     {
         if (!IsVisible || !IsArrangeValid)
