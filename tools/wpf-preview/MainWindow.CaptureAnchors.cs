@@ -20,6 +20,7 @@ public partial class MainWindow
         var regions = new Dictionary<string, double[]>();
         var inboxEditorHitChecks = new Dictionary<string, object>();
         object? composerEditorHitChecks = null;
+        object? forkBreadcrumbHitChecks = null;
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -193,6 +194,36 @@ public partial class MainWindow
         {
             var bounds = Rect.Intersect(BoundsIn(ThreadSubtitle, root), new Rect(size));
             Record("thread.subtitle", bounds, text: bounds);
+        }
+        if (forkSourceLink is { } forkSource && IsIncludedInCapture(forkSource, root) &&
+            forkDetailCaption is { } forkDetail && IsIncludedInCapture(forkDetail, root))
+        {
+            var clip = Rect.Intersect(BoundsIn(HeaderLinks, root), new Rect(size));
+            var sourceBounds = Rect.Intersect(BoundsIn(forkSource, root), clip);
+            var detailBounds = Rect.Intersect(BoundsIn(forkDetail, root), clip);
+            Record(AutomationProperties.GetAutomationId(forkSource), sourceBounds, true);
+            Record(AutomationProperties.GetAutomationId(forkDetail), detailBounds);
+            var first = forkDetail.GetRectFromCharacterIndex(0);
+            var next = forkDetail.GetRectFromCharacterIndex(1);
+            if (!sourceBounds.IsEmpty && !first.IsEmpty && !next.IsEmpty)
+            {
+                var titlePoint = new Point(sourceBounds.Left + sourceBounds.Width / 2,
+                    sourceBounds.Top + sourceBounds.Height / 2);
+                var dotPoint = forkDetail.TransformToAncestor(root).Transform(
+                    new Point((first.X + next.X) / 2, first.Top + first.Height / 2));
+                forkBreadcrumbHitChecks = new
+                {
+                    title = CheckCaptureHit(root, forkSource, titlePoint),
+                    dot = CheckCaptureHit(root, forkDetail, dotPoint),
+                    titleAtDot = CheckCaptureHit(root, forkSource, dotPoint),
+                    titleCursor = forkSource.Cursor?.ToString(),
+                    detailCursor = forkDetail.Cursor?.ToString(),
+                    titleHasTooltip = forkSource.ToolTip is not null,
+                    detailHasTooltip = forkDetail.ToolTip is not null,
+                    detailIsTabStop = forkDetail.IsTabStop,
+                    detailIsReadOnly = forkDetail.IsReadOnly,
+                };
+            }
         }
         if (TranscriptPane.CaptureViewport is { } transcriptViewport && IsIncludedInCapture(transcriptViewport, root))
         {
@@ -731,6 +762,7 @@ public partial class MainWindow
         {
             viewport = new[] { size.Width, size.Height }, anchors, regions,
             composerEditorHitChecks,
+            forkBreadcrumbHitChecks,
             inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
         }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
     }

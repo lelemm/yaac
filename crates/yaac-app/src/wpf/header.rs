@@ -70,8 +70,18 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
             })
             .collect(),
         LinkLine::ForkedFrom { source, detail } => {
-            let mut parts = vec![label(header::FORKED_FROM), link(&source)];
-            parts.extend(detail.as_deref().map(label));
+            let mut source_link = link(&source);
+            if source.key.is_some() {
+                let anchor = header::FORK_SOURCE_ANCHOR;
+                let state = crate::ux_side::forced(anchor);
+                source_link["anchor"] = json!(anchor);
+                source_link["quiet"] = json!(true);
+                source_link["captureUnderline"] = json!(state.hovered || state.focused);
+            }
+            let mut parts = vec![label(header::FORKED_FROM), source_link];
+            parts.extend(detail.map(|detail| json!({
+                "label": detail, "anchor": header::FORK_DETAIL_ANCHOR, "selectable": true,
+            })));
             parts
         }
     };

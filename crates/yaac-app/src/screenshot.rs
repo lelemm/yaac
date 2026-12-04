@@ -206,6 +206,9 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("11", "fork"),
     ("11n", "fork-native"),
     ("12", "forked-thread"),
+    ("12@fork-link-hover", "forked-thread-link-hover"),
+    ("12@fork-link-focus", "forked-thread-link-focus"),
+    ("12@fork-dot-hover", "forked-thread-dot-hover"),
     ("13", "settings-targets"),
     ("13d", "settings-wsl-add"),
     ("13d@menu", "settings-wsl-distros"),
@@ -2323,7 +2326,7 @@ git diff --check
             app.pump_demo();
             app.ui.fork = Some(ForkDialog { key: fix, choice: dest, preview_open: true, keep_children: false, message: String::new() });
         }
-        "12" => {
+        "12" | "12@fork-link-hover" | "12@fork-link-focus" | "12@fork-dot-hover" => {
             let fix = threads::fix();
             app.open(&fix, None);
             app.client.fork(&fix, &ForkChoice { instance: "claude".into(), model: None }, Some("Carry on from here: add the regression test for the split frame."), false);
@@ -2331,6 +2334,15 @@ git diff --check
             if let Some(k) = app.client.state.selected_thread().cloned() {
                 app.open(&k, None);
             }
+            use yaac_core::design::Interaction;
+            use yaac_core::header::{FORK_DETAIL_ANCHOR, FORK_SOURCE_ANCHOR};
+            let forced = match id {
+                "12@fork-link-hover" => Some((FORK_SOURCE_ANCHOR, Interaction { hovered: true, ..Default::default() })),
+                "12@fork-link-focus" => Some((FORK_SOURCE_ANCHOR, Interaction { focused: true, ..Default::default() })),
+                "12@fork-dot-hover" => Some((FORK_DETAIL_ANCHOR, Interaction { hovered: true, ..Default::default() })),
+                _ => None,
+            };
+            crate::ux_side::set_forced(forced.into_iter().map(|(anchor, state)| (anchor.to_owned(), state)).collect());
         }
         "13" | "13d" | "13d@menu" | "13d@hover" | "13h" | "13f" | "13r" | "13t" | "13i" | "13n" | "13c" | "13l" | "13l@min" | "34s" => {
             play(app, Scene::WslConnections);
