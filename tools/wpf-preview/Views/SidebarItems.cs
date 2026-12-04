@@ -78,6 +78,7 @@ internal sealed class SidebarItem(SidebarItemKind kind, string id) : INotifyProp
     public SidebarItemKind Kind { get; } = kind;
     public string SectionId { get; private set; } = "";
     public bool GappedHeader { get; private set; }
+    public string OlderFetchId => State.IsOlderFetch ? "sidebar.group." + SectionId + ".older.fetch" : "";
     public string AutomationId => Kind switch
     {
         SidebarItemKind.Header => "sidebar.group." + Id,
@@ -109,6 +110,8 @@ internal sealed class SidebarItem(SidebarItemKind kind, string id) : INotifyProp
         GappedHeader = gapped;
         State = new(Kind, value, collapsed);
         Changed(nameof(State));
+        if (State.IsOlderFetch)
+            Changed(nameof(OlderFetchId));
         if (Height != oldHeight)
             Changed(nameof(Height));
         if (gapChanged)
@@ -150,6 +153,7 @@ internal sealed class SidebarItemState
         if (kind == SidebarItemKind.More)
         {
             Primary = SidebarAction.Read(value);
+            IsOlderFetch = Primary?.Id == "section.olderFetch";
             Secondary = SidebarAction.Read(value.Get("secondary"));
             Title = Primary?.Label ?? "";
             Detail = Primary?.Detail ?? "";
@@ -198,7 +202,7 @@ internal sealed class SidebarItemState
         Unseen = value.Flag("unseen");
         Muted = value.Flag("muted");
         ReadOnly = value.Flag("readOnly");
-        Forked = value.Flag("forked");
+        ForkLabel = value.Text("forkLabel");
         Draggable = value.Flag("draggable");
         Badge = PullRequestBadgeState.Read(value.Get("badge"));
         HarnessName = value.Text("providerName");
@@ -221,6 +225,7 @@ internal sealed class SidebarItemState
             return;
         HasLine2 = true;
         Provider = line.Text("provider");
+        ProviderCaption = line.Text("providerCaption");
         ProviderLogo = AgentsRow.ReadLogo(line.Text("logo"));
         ProviderLogoColor = line.Text("logoColor") is { Length: > 0 } color
             ? AgentsRow.ReadColor(color) : Palette.Brush("YaacMuted");
@@ -230,12 +235,21 @@ internal sealed class SidebarItemState
             HarnessColor = line.Text("logoColor") is { Length: > 0 } ? ProviderLogoColor : Palette.Brush("YaacText");
         }
         Branch = line.Text("branch");
-        Added = Count(line, "added", "+");
-        Modified = Count(line, "modified", "~");
-        Deleted = Count(line, "deleted", "−");
-        Ahead = Count(line, "ahead", "↑");
-        Behind = Count(line, "behind", "↓");
-        Workers = Count(line, "workers", "♟ ");
+        foreach (var part in line.Get("git").Items())
+        {
+            string text = part.Text("text");
+            switch (part.Text("kind"))
+            {
+                case "added": Added = text; break;
+                case "modified": Modified = text; break;
+                case "deleted": Deleted = text; break;
+                case "ahead": Ahead = text; break;
+                case "behind": Behind = text; break;
+            }
+        }
+        Workers = line.Get("workers") is { ValueKind: JsonValueKind.Number } count && count.TryGetUInt32(out uint number)
+            ? number.ToString(CultureInfo.CurrentCulture) : "";
+        WorkerLabel = line.Text("workerLabel");
     }
 
     public string Title { get; init; } = "";
@@ -249,7 +263,8 @@ internal sealed class SidebarItemState
     public bool Unseen { get; }
     public bool Muted { get; }
     public bool ReadOnly { get; }
-    public bool Forked { get; }
+    public string ForkLabel { get; } = "";
+    public bool Forked => ForkLabel.Length > 0;
     public bool Draggable { get; }
     public string Machine { get; } = "";
     public string TargetLabel { get; } = "";
@@ -273,6 +288,7 @@ internal sealed class SidebarItemState
     public bool CaptureEyePressed { get; }
     public SidebarAction? Toggle { get; }
     public SidebarAction? Primary { get; }
+    public bool IsOlderFetch { get; }
     public SidebarAction? Secondary { get; }
     public bool HasSecondary => Secondary is not null;
     public PullRequestBadgeState? Badge { get; }
@@ -284,16 +300,19 @@ internal sealed class SidebarItemState
     public IReadOnlyDictionary<string, SidebarAction> Drops { get; } = NoDrops;
     public bool HasLine2 { get; }
     public string Provider { get; } = "";
+    public string ProviderCaption { get; } = "";
     public Geometry? ProviderLogo { get; }
     public Brush? ProviderLogoColor { get; }
     public string Branch { get; } = "";
-    public string BranchLabel => Branch.Length == 0 ? "" : $"⑂ {Branch}";
+    public bool HasBranch => Branch.Length > 0;
     public string Added { get; } = "";
     public string Modified { get; } = "";
     public string Deleted { get; } = "";
     public string Ahead { get; } = "";
     public string Behind { get; } = "";
     public string Workers { get; } = "";
+    public bool HasWorkers => Workers.Length > 0;
+    public string WorkerLabel { get; } = "";
 
     public string Mark => Glyph.Length > 0 ? Glyph : Tone switch
     {
@@ -317,10 +336,4 @@ internal sealed class SidebarItemState
         Selected ? "Open thread" : "", Right,
     }.Where(part => part.Length > 0));
     public object? ToolTip => (Detail.Length > 0 ? Detail : AccessibilityStatus).Tip();
-
-    private static string Count(JsonElement value, string name, string prefix) =>
-        value.Get(name) is { ValueKind: JsonValueKind.Number } count
-        && count.TryGetUInt32(out uint number) && number > 0
-            ? prefix + number.ToString(CultureInfo.CurrentCulture) : "";
-
 }

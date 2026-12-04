@@ -345,7 +345,7 @@ fn meta_width(ui: &Ui, it: &MetaItem) -> f32 {
         MetaKind::Git { parts } => parts.iter().map(|g| symbols_width(ui, &g.text, &f)).sum::<f32>() + space::XS * parts.len().saturating_sub(1) as f32,
         MetaKind::Workers { count } => META_GLYPH + space::XS + width(ui, &count.to_string(), f),
         MetaKind::Pr(pr) => width(ui, &pr.text, font(BOLD_CAPTION)),
-        MetaKind::PrState { text: t } | MetaKind::Model { name: t } | MetaKind::Target { name: t } => width(ui, t, f),
+        MetaKind::ProviderCaption { text: t } | MetaKind::PrState { text: t } | MetaKind::Model { name: t } | MetaKind::Target { name: t } => width(ui, t, f),
     }
 }
 
@@ -403,7 +403,7 @@ fn meta_item(ui: &Ui, p: &Palette, x: f32, top: f32, it: &MetaItem, room: Option
             let ink = put(painter, galley(ui, &pr.text, font(BOLD_CAPTION), c), x, top, h, c);
             Rect::from_min_max(pos2(ink.left(), top), pos2(ink.right(), top + h))
         }
-        MetaKind::PrState { text: t } | MetaKind::Model { name: t } | MetaKind::Target { name: t } => put(painter, galley(ui, t, f, c2), x, top, h, c2),
+        MetaKind::ProviderCaption { text: t } | MetaKind::PrState { text: t } | MetaKind::Model { name: t } | MetaKind::Target { name: t } => put(painter, galley(ui, t, f, c2), x, top, h, c2),
     }
 }
 
@@ -435,8 +435,10 @@ fn meta_line(ui: &Ui, p: &Palette, x0: f32, right: f32, top: f32, items: &[MetaI
         if !keep {
             continue;
         }
-        if matches!(it.kind, MetaKind::PrState { .. }) && pr.is_some() {
-            // Right after its link.
+        if matches!(it.kind, MetaKind::ProviderCaption { .. })
+            || (matches!(it.kind, MetaKind::PrState { .. }) && pr.is_some())
+        {
+            // The caption belongs to its glyph and the state words to their PR link.
             x -= space::S - space::XS;
         }
         let (cut, w) = match &it.kind {

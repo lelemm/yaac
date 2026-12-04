@@ -2,7 +2,8 @@ use super::*;
 use yaac_core::attention::Mark;
 use yaac_core::bulk::{self, BulkKind, Click};
 use yaac_core::moving::{self, Drop};
-use yaac_core::sidebar::{Order, RowRight, Section, SectionKind};
+use yaac_core::row_view::{self, MetaKind};
+use yaac_core::sidebar::{Order, Section, SectionKind};
 use yaac_core::sidebar_discovery::{self as discovery, OlderLine};
 use yaac_core::thread_menu::{self, MenuAction};
 use yaac_protocol::TargetId;
@@ -152,6 +153,31 @@ fn wpf_project_header_turns_discovery_off_and_on_again() {
     // A yaacd that cannot change it: no item.
     app.client.state.projects.iter_mut().for_each(|p| p.discovery = None);
     assert_eq!(item(&app), None);
+}
+
+#[cfg(test)]
+#[test]
+fn wpf_sidebar_metadata_keeps_provider_identity_and_only_marks_actual_forks() {
+    let ctx = egui::Context::default();
+    let mut app = crate::app::tests::demo_app(&ctx);
+    let key = yaac_core::demo::threads::orchestrator();
+    let row = |app: &YaacApp| {
+        let snapshot = view(app, &AttentionMap::compute(&app.client.state), 0);
+        snapshot["sections"].as_array().unwrap().iter()
+            .flat_map(|section| section["rows"].as_array().unwrap())
+            .find(|row| row["id"] == key.address().as_str()).unwrap().clone()
+    };
+    let provider = app.client.state.provider_of(&key).unwrap();
+    let original = row(&app);
+    assert_eq!(original["line2"]["provider"], provider.display_name);
+    assert_eq!(original["line2"]["providerCaption"], provider.name.as_deref().unwrap_or(provider.kind.as_str()));
+    assert_eq!(original["line2"]["workers"], 3);
+    assert!(original["line2"]["branch"].is_string());
+    assert!(original["forkLabel"].is_null());
+    app.client.state.threads.get_mut(&key).unwrap().summary.forked_from = Some(yaac_core::demo::threads::fix().thread);
+    let fork = row(&app);
+    assert_eq!(fork["line2"], original["line2"]);
+    assert_eq!(fork["forkLabel"], row_view::FORKED_THREAD_LABEL);
 }
 
 #[cfg(test)]
@@ -474,20 +500,35 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             })
         });
         let rows: Vec<_> = s.visible_rows().iter().map(|r| {
-            let right = match &r.right {
-                RowRight::Age(s) | RowRight::Until(s) => s.clone(),
-                RowRight::WorkerFlags(flags) => (*flags).to_owned(),
-                RowRight::Machine { name, muted } => if *muted { format!("{name} · muted") } else { name.clone() },
-            };
-            let line2 = r.line2.as_ref().map(|l| {
-                let logo = l.kind.as_deref().and_then(crate::logos::for_kind);
-                let color = logo.and_then(|(_, color)| color)
-                    .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
-                json!({
-                    "provider": l.kind, "logo": logo.map(|(logo, _)| crate::logos::source(logo).0), "logoColor": color,
-                    "branch": l.branch, "added": l.added, "modified": l.modified,
-                    "deleted": l.deleted, "ahead": l.ahead, "behind": l.behind, "workers": l.workers,
-                })
+            let rendered = row_view::sidebar_row(state, s, r);
+            let line2 = rendered.meta.first().and_then(|meta| match &meta.kind {
+                MetaKind::Provider { kind, name } => {
+                    let logo = kind.as_deref().and_then(crate::logos::for_kind);
+                    let color = logo.and_then(|(_, color)| color)
+                        .map(|c| format!("#{:02X}{:02X}{:02X}", c.r(), c.g(), c.b()));
+                    let caption = rendered.meta.iter().find_map(|item| match &item.kind {
+                        MetaKind::ProviderCaption { text } => Some(text),
+                        _ => None,
+                    });
+                    let branch = rendered.meta.iter().find_map(|item| match &item.kind {
+                        MetaKind::Branch { name } => Some(name),
+                        _ => None,
+                    });
+                    let git = rendered.meta.iter().find_map(|item| match &item.kind {
+                        MetaKind::Git { parts } => Some(parts),
+                        _ => None,
+                    });
+                    let workers = rendered.meta_trailing.as_ref().and_then(|item| match item.kind {
+                        MetaKind::Workers { count } => Some(count),
+                        _ => None,
+                    });
+                    Some(json!({
+                        "provider": name, "providerCaption": caption, "logo": logo.map(|(logo, _)| crate::logos::source(logo).0),
+                        "logoColor": color, "branch": branch, "git": git, "workers": workers,
+                        "workerLabel": row_view::DIRECT_WORKERS_LABEL,
+                    }))
+                }
+                _ => None,
             });
             let display = r.display;
             let provider = state.provider_of(&r.key);
@@ -501,7 +542,8 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, selection_epoch: u64) -> V
             let badge = pull_requests::badge(state, &r.key);
             json!({
                 "id": r.key.address(), "copyId": yaac_core::thread_menu::copy_id(state, &r.key),
-                "title": r.title, "right": right, "status": display.mark.word(),
+                "title": rendered.title, "right": rendered.trailing, "status": display.mark.word(),
+                "forkLabel": rendered.forked.then_some(row_view::FORKED_THREAD_LABEL),
                 "tone": tone(display.mark), "detail": detail(state, &r.key, &display),
                 "selected": r.selected, "unseen": display.unseen, "readOnly": display.read_only,
                 "muted": r.muted, "fast": display.fast, "ultrafast": display.ultrafast, "draggable": moving::can_drag(grouping) && moving::blocked(state, &r.key).is_none(),

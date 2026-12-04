@@ -41,7 +41,7 @@ fn older_line(ui: &egui::Ui, app: &mut YaacApp, section: &Section, scope: &Older
         OlderLine::Fetch => {
             let label = sidebar_discovery::older_fetch_label(&app.client.state, scope);
             let anchor = format!("{anchor}.fetch");
-            let hit = Rect::from_min_size(pos2(a.text_x - control::PAD_X_SMALL, rect.top()),
+            let hit = Rect::from_min_size(pos2(rect.left() + row::OLDER_FETCH_INSET, rect.top()),
                 vec2(ux_side::small_size(ui, label).x, ROW));
             let reason = sidebar_discovery::older_unavailable(&app.client.state, scope);
             let clicked = older_button(ui, &p, &anchor, label, hit, reason);

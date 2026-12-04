@@ -151,12 +151,17 @@ impl PrItem {
 /// The fewest characters of a branch shown before its `…`.
 pub const BRANCH_MIN_CHARS: usize = 6;
 
+pub const FORKED_THREAD_LABEL: &str = "Forked thread";
+pub const DIRECT_WORKERS_LABEL: &str = "Direct workers";
+
 /// What a meta item is.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize)]
 #[serde(rename_all = "camelCase", tag = "type")]
 pub enum MetaKind {
     /// The provider's glyph (from its kind; an unknown kind's fallback from its name).
     Provider { kind: Option<String>, name: Option<String> },
+    /// The sidebar's short caption beside the harness logo.
+    ProviderCaption { text: String },
     /// The branch glyph and the branch; the one item that ellipsizes.
     Branch { name: String },
     /// The git summary, its parts in their git colours.
@@ -227,10 +232,10 @@ pub struct RowView {
     pub is_self: bool,
 }
 
-/// A sidebar thread row of `section`. Meta line: provider glyph · branch · git summary · the
-/// pull request; the worker count at its end, under the trailing text. Narrow, the pull
-/// request's state words leave first, then its number, then the git summary; then the branch
-/// ellipsizes.
+/// A sidebar thread row of `section`. The meta line has the provider glyph and caption,
+/// branch, git summary, and pull request. The worker count sits under the trailing text.
+/// Narrow, the pull request's state words leave first, then its number, the git summary and
+/// the provider caption. The branch then ellipsizes.
 pub fn sidebar_row(state: &AppState, section: &Section, row: &ThreadRow) -> RowView {
     let trailing = match &row.right {
         RowRight::Age(a) => a.clone(),
@@ -242,7 +247,12 @@ pub fn sidebar_row(state: &AppState, section: &Section, row: &ThreadRow) -> RowV
     let forked = state.summary(&row.key).is_some_and(|s| s.forked_from.is_some());
     let (meta, meta_trailing) = match &row.line2 {
         Some(l) => {
-            let mut m = vec![item(MetaKind::Provider { kind: l.kind.clone(), name: provider_name(state, &row.key) }, None)];
+            let provider = state.provider_of(&row.key);
+            let mut m = vec![item(MetaKind::Provider { kind: l.kind.clone(), name: provider.map(|p| p.display_name.clone()) }, None)];
+            if let Some(provider) = provider {
+                let caption = provider.name.as_deref().filter(|name| !name.is_empty()).unwrap_or(provider.kind.as_str());
+                m.push(item(MetaKind::ProviderCaption { text: caption.to_owned() }, Some(3)));
+            }
             if !l.branch.is_empty() {
                 m.push(item(MetaKind::Branch { name: l.branch.clone() }, None));
             }
@@ -278,10 +288,6 @@ pub fn sidebar_row(state: &AppState, section: &Section, row: &ThreadRow) -> RowV
         menu: true,
         is_self: false,
     }
-}
-
-fn provider_name(state: &AppState, key: &ThreadKey) -> Option<String> {
-    state.provider_of(key).map(|p| p.display_name.clone())
 }
 
 /// What a dock row's second line says: the request it waits on, in a sentence (`Waiting for
