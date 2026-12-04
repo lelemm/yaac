@@ -151,6 +151,42 @@ profile exited 1 in the Windows fixture before producing a timing record.
 The approved worker retained only the exit status. These runs contribute no
 Windows measurements.
 
+## Exact bottom viewport and deferred buffer
+
+The current-base candidate is the isolated WPF panel change `2e1a48ef`. On an
+ordinary bottom opening, it measures from the newest row toward older rows until
+their actual heights fill the viewport. After a rendering callback, it allows up
+to three additional older buffer rows in a Background dispatcher operation,
+until it reaches the same half-viewport overscan as before. Explicit pinned
+history keeps the existing layout path. Pending work retains neither row objects
+nor geometry snapshots. Item list changes, explicit pin changes, resize, hiding
+and unload cancel the pending callback or operation.
+
+| Detailed cold smoke, one run each | Wall ms | UI CPU ms | Panel measure ms | Arrange ms | Realized rows | Reflected pages / bytes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Current base | 290.49 | 250.00 | 154.21 | 13.18 | 17 | 1 / 85,304 |
+| Exact bottom viewport | 262.97 | 234.38 | 127.23 | 8.06 | 8 | 1 / 85,304 |
+
+Each sampled row still measured once and passed the same width guard. In the
+candidate's reversed realization order, the newest Markdown reply's nested text
+measure was 42.06 ms. It was 1.77 ms in the original sample, when other editors
+were measured before it. The user bubble's nested text measure fell from 8.24
+to 2.28 ms. These are order-sensitive local intervals; they do not isolate the
+cost of JIT, font fallback, or the native editor template.
+
+For the controlled A/B matrix, the evidence commits `805434b0` and `7758c219`
+differ only by the panel change. Both reuse the Rust controller
+`2e68ceff` and use its Arch binary. The fixture binary is built from
+`a8be2e4e` and passed in the approved runner's `yaac-chat-open-fixture` path.
+The input SHA-256 values are below. The WPF phase probe stops at first content
+and takes the realized count after reading the elapsed and UI CPU clocks.
+
+| Input | SHA-256 |
+| --- | --- |
+| Windows Rust controller | `4cc492d3b7a9e57d6cb413fd1331da7239fcebb597319987443301e415a65995` |
+| Arch egui | `ae7052f88c588be640bad637844340bdcc4fac904165093e384bae7cbd32dc37` |
+| Fixture hub | `1ad8ba08866525454da80760afba2f23306e06c227b0c6f75c2a0035bac6e7d3` |
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,
