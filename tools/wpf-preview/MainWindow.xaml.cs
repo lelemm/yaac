@@ -346,7 +346,6 @@ public partial class MainWindow : Window
 
     private void Receive(JsonElement frame, ImageViewerFrame? image, BrowserFrame? browserFrame)
     {
-        using var timing = ChatOpenNativeTiming.Measure(ChatOpenNativeTiming.Stage.Dispatch);
         if (closed) return;
         if (frame.TryGetProperty("terminalPasteConfirm", out var pastePrompt)) ConfirmTerminalPaste(pastePrompt);
         if (TopModal is null && frame.TryGetProperty("terminalFocus", out var focus))

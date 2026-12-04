@@ -4,9 +4,9 @@ namespace Yaac.WpfPreview;
 
 internal static class ChatOpenNativeTiming
 {
-    internal enum Stage { Dispatch, TranscriptModel, Timeline, Measure, Arrange }
+    internal enum Stage { TranscriptModel, Timeline, Measure, Arrange }
 
-    private static readonly long[] ticks = new long[5];
+    private static readonly long[] ticks = new long[4];
     private static bool active;
 
     internal static void Start() => active = true;
@@ -15,11 +15,10 @@ internal static class ChatOpenNativeTiming
         ? new Timing(stage, Stopwatch.GetTimestamp())
         : default;
 
-    internal static double Stop(Stage stage)
-    {
-        active = false;
-        return ticks[(int)stage] * 1000.0 / Stopwatch.Frequency;
-    }
+    internal static void Stop() => active = false;
+
+    internal static double Milliseconds(Stage stage) =>
+        ticks[(int)stage] * 1000.0 / Stopwatch.Frequency;
 
     internal readonly record struct Timing(Stage Stage, long Started) : IDisposable
     {

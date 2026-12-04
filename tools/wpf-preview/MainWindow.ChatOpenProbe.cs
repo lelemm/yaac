@@ -51,11 +51,7 @@ public partial class MainWindow
             return;
         var elapsed = Stopwatch.GetElapsedTime(chatOpenStart).TotalMilliseconds;
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
-        var dispatchMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Dispatch);
-        var transcriptModelMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.TranscriptModel);
-        var timelineMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Timeline);
-        var measureMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Measure);
-        var arrangeMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Arrange);
+        ChatOpenNativeTiming.Stop();
         var pages = chatOpenPages;
         var pageBytes = chatOpenBytes;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
@@ -63,9 +59,20 @@ public partial class MainWindow
         {
             File.WriteAllText(chatOpenMetrics!, JsonSerializer.Serialize(new
             {
-                wallMs = elapsed, uiCpuMs = cpuMs, pages, pageBytes,
-                dispatchMs, transcriptModelMs, timelineMs, measureMs, arrangeMs
+                wallMs = elapsed, uiCpuMs = cpuMs, pages, pageBytes
             }) + "\n");
+            var phases = new[]
+            {
+                ("projection apply", ChatOpenNativeTiming.Stage.TranscriptModel),
+                ("timeline", ChatOpenNativeTiming.Stage.Timeline),
+                ("transcript measure", ChatOpenNativeTiming.Stage.Measure),
+                ("arrange", ChatOpenNativeTiming.Stage.Arrange),
+            };
+            File.WriteAllLines(Path.ChangeExtension(chatOpenMetrics!, ".phases.jsonl"),
+                phases.Select(entry => JsonSerializer.Serialize(new
+                {
+                    phase = entry.Item1, ms = ChatOpenNativeTiming.Milliseconds(entry.Item2),
+                })));
             QuitWindow();
         }));
     }
