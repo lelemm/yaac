@@ -599,7 +599,13 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
-    internal string[] FixtureRowProfile() => ChatOpenRowTiming.Finish(RealizedContainers());
+    internal string[] FixtureRowProfile()
+    {
+        var worked = RealizedContainers().Single(entry => entry.Row.Id == "~worked:profile-code").Container;
+        if (Math.Abs(worked.ActualHeight - DesignResources.Number("row.activity")) >= 1)
+            throw new InvalidOperationException("The fixed Worked fixture row must match the shared line height.");
+        return ChatOpenRowTiming.Finish(RealizedContainers());
+    }
 
     internal int FixtureRealizedRows()
     {

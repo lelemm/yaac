@@ -352,6 +352,10 @@ public sealed partial class TranscriptRowView : UserControl
             UpdateApproval(approval, data.Value("taskPeer"), data.Value("requestId").Text());
         var activityWasOpen = activityRow?.IsExpanded == true;
         activityRow?.Render(data);
+        // Only the complete, one-line disclosure shares the fixed Worked descriptor.
+        var simpleWorked = kind == "worked" && data.Value("groupToggle").Value("enabled").Flag()
+            && !data.Value("groupOpen").Flag() && data.Value("groupError").OptionalText() is null;
+        activityRow?.SetFixedLineHeight(simpleWorked ? DesignResources.Number("row.activity") - plate.Padding.Top : null);
         if (!Same("rawTool", data))
             UpdateRaw(data);
         var format = data.Value("markdown").Flag(kind is "agent" or "task" or "handoff") ? "markdown" : "text";

@@ -42,6 +42,7 @@ internal sealed class TranscriptActivity : StackPanel
     private JsonElement groupToggle;
     private bool groupOpen;
     private string mark = "";
+    private double? fixedLineHeight;
 
     public TranscriptActivity(TranscriptRowState state, Func<string?> copy, Action<JsonElement> open,
         FrameworkElement details, Action showDetails, Action<bool> showRaw, bool call)
@@ -239,6 +240,30 @@ internal sealed class TranscriptActivity : StackPanel
     }
 
     public void DetachDetails(FrameworkElement details) => expanded.Children.Remove(details);
+
+    internal void SetFixedLineHeight(double? height)
+    {
+        if (fixedLineHeight == height)
+            return;
+        fixedLineHeight = height;
+        InvalidateMeasure();
+    }
+
+    protected override Size MeasureOverride(Size available)
+    {
+        if (fixedLineHeight is not { } height)
+            return base.MeasureOverride(available);
+        line.Measure(new Size(available.Width, height));
+        return new Size(line.DesiredSize.Width, height);
+    }
+
+    protected override Size ArrangeOverride(Size finalSize)
+    {
+        if (fixedLineHeight is null)
+            return base.ArrangeOverride(finalSize);
+        line.Arrange(new Rect(finalSize));
+        return finalSize;
+    }
 
     public bool IsExpanded => expandedArea.Visibility == Visibility.Visible;
     private bool HasRaw => current.Value("rawTool").ValueKind == JsonValueKind.Object;
