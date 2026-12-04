@@ -1,0 +1,9 @@
+# Transcript worker-origin headings and request cards
+
+Returns 11 and 18 agree at the row-composition level. In the captured WPF mirror, a command disclosure and a different placement of origin, metadata and actions change the approval card. WPF also mounts the worker-sender caption inside a task frame where egui places it above that frame. Sizes alone cannot fix these relationships. Match the visible request row and worker-origin heading composition for both primary and mirrored appearances. Include the actual logo/caption above the frame, origin link, the command and metadata, action order, confirmation behavior and WPF focus restoration. Preserve transcript paging, copy routing to the worker, raw menu action, markdown and existing provider capabilities.
+
+Scope WPF files Views/TranscriptRowView.cs and its request/sender-specific partials, crates/yaac-app/src/wpf/transcript.rs projection, and request/sender capture anchors in MainWindow.CaptureAnchors.cs. Copy and row order belong in shared yaac-core view descriptors where missing. Use crates/yaac-app/src/thread.rs, its approval/card helpers and shared copies::with_copies as the approved behavior. Leave timeline, scroll policy and unrelated rich text types outside the scope.
+
+Compare 02, 02@e-pane, 03@from, 25 and the corresponding plain/native worker request references in both themes. Add relevant 720/960 split and compact cases where the same row renders. Verify the displayed hierarchy and source/worker activation with native Tab, Enter/Space and level-aware Escape paths. Reuse the repaired mirror subscription when running the capture controller.
+
+[Approval evidence](../wpf-disparities-round2/11/brief.md) · [Sender evidence](../wpf-disparities-round2/18/brief.md) · [Pinned mirror reference](../../egui/wpf-parity/f60551cd/shell-mirrored/)
