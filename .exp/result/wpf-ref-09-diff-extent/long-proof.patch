@@ -1,0 +1,35 @@
+From d7854538eb15d2a55205466e983d7e7871dd051b Mon Sep 17 00:00:00 2001
+From: lelemm <lelemm@gmail.com>
+Date: Fri, 4 Dec 2026 15:01:42 -0300
+Subject: [PATCH] Position diagnostic caret on the long diff row
+
+
+diff --git a/tools/wpf-preview/Views/FilesEditor.cs b/tools/wpf-preview/Views/FilesEditor.cs
+index b72757a1..2239c010 100644
+--- a/tools/wpf-preview/Views/FilesEditor.cs
++++ b/tools/wpf-preview/Views/FilesEditor.cs
+@@ -132,6 +132,11 @@ internal sealed class FilesEditor : Grid
+         var textView = editor.TextArea.TextView;
+         Track? horizontalTrack = null;
+         textView.VisualLinesChanged += (_, _) => UpdateHorizontalThumb();
++        // Test-only UI Automation diagnostics for the guarded keyboard probe.
++        void ReportPan() => AutomationProperties.SetItemStatus(editor.TextArea,
++            textView.HorizontalOffset > 0 ? "panned" : "start");
++        ReportPan();
++        textView.ScrollOffsetChanged += (_, _) => ReportPan();
+         editor.Loaded += (_, _) => UpdateHorizontalThumb();
+         editor.AddHandler(ScrollViewer.ScrollChangedEvent, new ScrollChangedEventHandler((_, e) =>
+         {
+@@ -357,6 +362,12 @@ internal sealed class FilesEditor : Grid
+             : rightColumn ? ScrollBarVisibility.Visible : ScrollBarVisibility.Hidden;
+         view.Text.SetOwnerThread(Thread.CurrentThread);
+         editor.Document = view.Text;
++        // The fixed synthetic split fixture starts each keyboard probe on its long row.
++        if (paired && view.Text.Lines.MaxBy(line => line.Length) is { } longest)
++        {
++            editor.TextArea.Caret.Line = longest.LineNumber;
++            editor.TextArea.Caret.Column = 1;
++        }
+         margin.InvalidateMeasure();
+         margin.InvalidateVisual();
+     }

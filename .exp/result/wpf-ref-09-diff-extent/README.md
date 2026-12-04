@@ -55,3 +55,15 @@ The [instrumentation patch](native-proof.patch) exposes horizontal offset
 presence as UI Automation ItemStatus. The five Down presses and End key
 retained editor focus in both themes. The End assertion remained at the
 start offset, and this probe did not establish horizontal keyboard pan.
+
+The [original right probe](right-probe/receipt.json) confirmed that End
+panned the right pane independently in both themes. One Home press left
+a positive offset. The [targeted left](left-long-probe/receipt.json) and
+[targeted right](right-long-probe/receipt.json) traces used the exact
+production source plus the [long-row diagnostic patch](long-proof.patch)
+at `d7854538eb15d2a55205466e983d7e7871dd051b`, with DLL SHA-256
+`8ce21aab6bf2e730b69070c4814918c64b5736919c72ec249064d17eb683480b`.
+It initializes each caret on its longest synthetic row and exposes whether
+the native offset is positive. The right End checks passed in both themes.
+The right Home checks and the left End checks failed again. The original
+foreground traces retain these outcomes.

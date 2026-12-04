@@ -1,0 +1,88 @@
+{
+    "pid":  4820,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1ab024c",
+                       "focusedId":  "pane.document.editor.right",
+                       "focusedName":  "Working copy",
+                       "elements":  {
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "start"
+                                                                       },
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    }
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x1ab024c",
+                       "focusedId":  "pane.document.editor.right",
+                       "focusedName":  "Working copy",
+                       "elements":  {
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "panned"
+                                                                       },
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "pane.document.editor.right",
+                                        "itemStatus":  {
+                                                           "id":  "pane.document.editor.right",
+                                                           "value":  "panned"
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x1ab024c",
+                       "focusedId":  "pane.document.editor.right",
+                       "focusedName":  "Working copy",
+                       "elements":  {
+                                        "pane.document.editor.right":  {
+                                                                           "name":  "Working copy",
+                                                                           "itemStatus":  "panned"
+                                                                       },
+                                        "pane.document.editor.left":  {
+                                                                          "name":  "File or diff contents",
+                                                                          "itemStatus":  "start"
+                                                                      },
+                                        "pane.diff.fold.4.4":  {
+                                                                   "name":  "Show 12 unchanged lines",
+                                                                   "itemStatus":  ""
+                                                               }
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "pane.document.editor.right",
+                                        "itemStatus":  {
+                                                           "id":  "pane.document.editor.right",
+                                                           "value":  "start"
+                                                       }
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x1ab024c",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Home."
+}

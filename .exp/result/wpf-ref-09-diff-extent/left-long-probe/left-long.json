@@ -1,0 +1,26 @@
+{
+  "focusId": "pane.document.editor.left",
+  "watchIds": [
+    "pane.document.editor.left",
+    "pane.document.editor.right",
+    "pane.diff.fold.4.4"
+  ],
+  "steps": [
+    {
+      "key": "End",
+      "focused": "pane.document.editor.left",
+      "itemStatus": {
+        "id": "pane.document.editor.left",
+        "value": "panned"
+      }
+    },
+    {
+      "key": "Home",
+      "focused": "pane.document.editor.left",
+      "itemStatus": {
+        "id": "pane.document.editor.left",
+        "value": "start"
+      }
+    }
+  ]
+}

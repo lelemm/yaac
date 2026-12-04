@@ -1,0 +1,50 @@
+{
+  "focusId": "pane.document.editor.right",
+  "watchIds": [
+    "pane.document.editor.right",
+    "pane.document.editor.left",
+    "pane.diff.fold.4.4"
+  ],
+  "steps": [
+    {
+      "key": "Home",
+      "focused": "pane.document.editor.right"
+    },
+    {
+      "key": "Down",
+      "focused": "pane.document.editor.right"
+    },
+    {
+      "key": "Down",
+      "focused": "pane.document.editor.right"
+    },
+    {
+      "key": "Down",
+      "focused": "pane.document.editor.right"
+    },
+    {
+      "key": "Down",
+      "focused": "pane.document.editor.right"
+    },
+    {
+      "key": "Down",
+      "focused": "pane.document.editor.right"
+    },
+    {
+      "key": "End",
+      "focused": "pane.document.editor.right",
+      "itemStatus": {
+        "id": "pane.document.editor.right",
+        "value": "panned"
+      }
+    },
+    {
+      "key": "Home",
+      "focused": "pane.document.editor.right",
+      "itemStatus": {
+        "id": "pane.document.editor.right",
+        "value": "start"
+      }
+    }
+  ]
+}
