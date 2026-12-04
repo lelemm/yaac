@@ -477,6 +477,11 @@ impl Transcript {
 
     /// Prepend an older page without overwriting records already updated by the live stream.
     pub fn prepend_history(&mut self, items: Vec<Item>, rev: u64) {
+        self.prepend_history_at(items, rev, false);
+    }
+
+    /// Opening a chat keeps the live end even if the prefetched turn is large.
+    pub(crate) fn prepend_history_at(&mut self, items: Vec<Item>, rev: u64, keep_live_end: bool) {
         let mut older: Vec<_> = items.into_iter().rev().filter(|item| !self.index.contains_key(&item.id)).collect();
         if older.is_empty() {
             self.trim_history();
@@ -489,7 +494,7 @@ impl Transcript {
         self.revs.splice(..0, std::iter::repeat_n(rev, count));
         self.index = self.items.iter().enumerate().map(|(i, item)| (item.id.clone(), i)).collect();
         self.revision = rev;
-        if self.trim_history_from(true, overlap.as_ref()) {
+        if self.trim_history_from(!keep_live_end, overlap.as_ref()) && !keep_live_end {
             self.history_away = true;
         }
     }

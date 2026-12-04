@@ -138,7 +138,7 @@ enum Call {
     Subscribe(ThreadKey),
     Read(ThreadKey),
     ReadAround(ThreadKey, ItemId),
-    ReadOlder(ThreadKey, String),
+    ReadOlder(ThreadKey, String, bool),
     ReadNewer(ThreadKey, String),
     /// A turn exceeded one wire page. Keep the complete visible window until the rest arrives.
     HistoryTail { read: Box<Call>, page: Box<ThreadReadResult> },
@@ -1526,7 +1526,7 @@ impl Client {
                 }
                 self.refresh_budget_of(&key);
             }
-            read @ (Call::Read(_) | Call::ReadAround(_, _) | Call::ReadOlder(_, _) | Call::ReadNewer(_, _)) => {
+            read @ (Call::Read(_) | Call::ReadAround(_, _) | Call::ReadOlder(_, _, _) | Call::ReadNewer(_, _)) => {
                 self.on_history_page(read, None, result);
             }
             Call::HistoryTail { read, page } => self.on_history_page(*read, Some(*page), result),
@@ -1705,7 +1705,7 @@ impl Client {
         let (key, forward, edge) = match &read {
             Call::Read(key) => (key, false, None),
             Call::ReadAround(key, _) => (key, true, None),
-            Call::ReadOlder(key, cursor) => (key, false, Some(cursor)),
+            Call::ReadOlder(key, cursor, _) => (key, false, Some(cursor)),
             Call::ReadNewer(key, cursor) => (key, true, Some(cursor)),
             _ => unreachable!("only interactive history can be buffered"),
         };
@@ -1721,6 +1721,38 @@ impl Client {
             self.on_error(read, &ErrorObject::new(ErrorCode::InternalError, "The target returned an invalid history page."));
             return;
         };
+        // A wire page can end inside an older turn even when it already contains
+        // complete recent turns. Keep those recent turns usable while the older
+        // one is fetched, without ever exposing an unfinished history group.
+        if matches!(read, Call::Read(_)) && t.position.is_none() && buffered.is_none()
+            && page.continues_turn == Some(true) && page.cursor.is_some()
+            && !self.state.copies.following.contains(key)
+            && !self.state.focus_item.as_ref().is_some_and(|(focus, _)| focus == key)
+            && let Some(partial) = page.items.last()
+            && let Some(complete) = page.items.iter().rposition(|item| item.turn_id != partial.turn_id)
+        {
+            let visible = &page.items[..=complete];
+            let hidden = &page.items[complete + 1..];
+            // A worker's report can sit outside its only turn. Hold it together
+            // with that turn. Also keep any live item on the reset/replay path.
+            if visible.iter().any(|item| !item.turn_id.as_str().is_empty())
+                && !hidden.iter().any(|item| item.status == yaac_protocol::ItemStatus::InProgress
+                    || matches!(&item.body, ItemBody::Request(r) if matches!(r.state, RequestState::Pending | RequestState::Submitted)))
+            {
+                let key = key.clone();
+                let cursor = format!("history:{}", visible[complete].id);
+                page.items.truncate(complete + 1);
+                page.cursor = Some(yaac_protocol::PageCursor::new(&cursor));
+                page.continues_turn = None;
+                self.apply_history_page(read, page);
+                self.state.transcripts.get_mut(&key).expect("the reset transcript").loading_older = true;
+                // Re-read from the published edge so the hidden portion and its
+                // remainder come from the normal older-page snapshots.
+                let params = json!({ "threadId": key.thread, "cursor": cursor, "maxItems": 1, "wholeTurns": true });
+                self.routed(&key.target, m::THREAD_READ, params, Call::ReadOlder(key.clone(), cursor, true));
+                return;
+            }
+        }
         let resumed = buffered.is_some();
         if let Some(mut first) = buffered {
             let next_item = if forward { page.items.last() } else { page.items.first() };
@@ -1824,7 +1856,12 @@ impl Client {
                 }
                 self.load_history_focus(&key);
             }
-            Call::ReadOlder(key, cursor) | Call::ReadNewer(key, cursor) => {
+            read @ (Call::ReadOlder(..) | Call::ReadNewer(..)) => {
+                let (key, cursor, background) = match read {
+                    Call::ReadOlder(key, cursor, background) => (key, cursor, background),
+                    Call::ReadNewer(key, cursor) => (key, cursor, false),
+                    _ => unreachable!(),
+                };
                 let newer = cursor.strip_prefix("history-newer:");
                 let rev = self.state.next_stamp();
                 let Some(t) = self.state.transcripts.get_mut(&key) else { return };
@@ -1843,7 +1880,7 @@ impl Client {
                     t.append_history(&ItemId::new(anchor), r.items, rev);
                 } else {
                     t.older_cursor = r.cursor.map(|cursor| cursor.to_string());
-                    t.prepend_history(r.items, rev);
+                    t.prepend_history_at(r.items, rev, background);
                 }
                 self.load_history_focus(&key);
             }
@@ -2098,7 +2135,7 @@ impl Client {
                     }
                 }
             }
-            Call::ReadOlder(key, cursor) | Call::ReadNewer(key, cursor) => {
+            Call::ReadOlder(key, cursor, _) | Call::ReadNewer(key, cursor) => {
                 let Some(t) = self.state.transcripts.get_mut(&key) else { return };
                 let (edge, loading) = if cursor.starts_with("history-newer:") {
                     (&mut t.newer_cursor, &mut t.loading_newer)
@@ -2546,10 +2583,10 @@ impl Client {
         // A copy needs the outstanding requests and turn origin for the normal card.
         // thread/read includes older outstanding items alongside this newest whole turn.
         let max_items = if cursor.is_none() && self.state.copies.following.contains(key) { 1 } else { 120 };
-        let mut params = json!({ "threadId": key.thread, "maxBytes": 262_144, "maxItems": max_items, "wholeTurns": true });
+        let mut params = json!({ "threadId": key.thread, "maxBytes": 65_536, "maxItems": max_items, "wholeTurns": true });
         let call = if let Some(cursor) = cursor {
             params["cursor"] = json!(cursor);
-            if cursor.starts_with("history-newer:") { Call::ReadNewer(key.clone(), cursor) } else { Call::ReadOlder(key.clone(), cursor) }
+            if cursor.starts_with("history-newer:") { Call::ReadNewer(key.clone(), cursor) } else { Call::ReadOlder(key.clone(), cursor, false) }
         } else {
             Call::Read(key.clone())
         };
@@ -2583,7 +2620,7 @@ impl Client {
         if !t.is_loaded() || t.item(item).is_some() { return; }
         if t.prompts.is_some() {
             let item = item.clone();
-            let params = json!({ "threadId": key.thread, "maxBytes": 262_144, "maxItems": 120, "wholeTurns": true, "around": item });
+            let params = json!({ "threadId": key.thread, "maxBytes": 65_536, "maxItems": 120, "wholeTurns": true, "around": item });
             t.begin_reset();
             self.routed(&key.target, m::THREAD_READ, params, Call::ReadAround(key.clone(), item));
         } else {
@@ -4742,6 +4779,46 @@ mod history_tests {
 
         client.on_notification(attach::names::TARGET_STATE, json!({ "id": "wsl", "state": { "status": "connected" }, "enabled": true }));
         assert_eq!(subscribes(&mut client, &key), 1);
+    }
+
+    #[test]
+    fn opening_publishes_complete_recent_turns_while_an_older_turn_loads() {
+        let mut client = Client::new(Box::new(crate::link::DetachedLink), "test", ClientId::new("window"));
+        client.pending.clear();
+        let key = ThreadKey::new("local", "chat");
+        let mut transcript = Transcript::new();
+        transcript.begin_reset();
+        client.state.transcripts.insert(key.clone(), transcript);
+        let position = json!({ "epoch": 1, "seq": 5 });
+        let item = |id: &str, turn: &str| json!({
+            "id": id, "turnId": turn, "status": "completed", "kind": "agentMessage", "text": id,
+        });
+        let recent = item("recent", "new");
+        let old_end = item("old-end", "old");
+        client.on_result(Call::Read(key.clone()), json!({
+            "items": [&recent, &old_end], "position": position, "cursor": "history:old-end",
+            "continuesTurn": true, "prompts": [{ "itemId": "old-start", "title": "Start" }],
+        }));
+        let t = &client.state.transcripts[&key];
+        assert!(t.is_loaded() && t.loading_older && !t.history_away);
+        assert!(t.items().iter().map(|item| item.id.as_str()).eq(["recent"]));
+        assert_eq!(t.prompts.as_ref().unwrap()[0].item_id.as_str(), "old-start");
+        assert_eq!(t.older_cursor.as_deref(), Some("history:recent"));
+
+        let older = client.pending.drain().next().unwrap().1;
+        client.on_result(older, json!({
+            "items": [&old_end], "position": position,
+            "cursor": "history:old-end", "newerCursor": "history-newer:old-end", "continuesTurn": true,
+        }));
+        assert!(client.state.transcripts[&key].items().iter().map(|item| item.id.as_str()).eq(["recent"]));
+
+        let tail = client.pending.drain().next().unwrap().1;
+        client.on_result(tail, json!({
+            "items": [item("old-start", "old")], "position": position, "newerCursor": "history-newer:old-start",
+        }));
+        let t = &client.state.transcripts[&key];
+        assert!(t.items().iter().map(|item| item.id.as_str()).eq(["old-start", "old-end", "recent"]));
+        assert!(!t.loading_older && !t.history_away && t.older_cursor.is_none());
     }
 
     #[test]
