@@ -12,7 +12,7 @@ namespace Yaac.WpfPreview.Views;
 public sealed partial class TranscriptRowView : UserControl
 {
     private const double UserBubbleShare = 0.8;
-    private readonly Border plate = new() { CornerRadius = new CornerRadius(7) };
+    private readonly MessageBubble plate = new() { CornerRadius = new CornerRadius(7) };
     private readonly StackPanel content = new();
     private readonly Grid heading = new();
     private readonly TextBlock title = Label(semiBold: true);
@@ -23,6 +23,8 @@ public sealed partial class TranscriptRowView : UserControl
     private readonly WrapPanel taskHeader = new() { Margin = new Thickness(0, 0, 0, 5) };
     private readonly TextBlock handoffDivider = Label(color: TranscriptColors.Muted);
     internal TextBlock CompactionCaptionForCapture => handoffDivider;
+    internal (FrameworkElement Bubble, TextBlock Stamp)? SourceForCapture =>
+        plate.HasSource ? (plate, stamp) : null;
     private readonly Grid handoffRule = new() { Margin = new Thickness(0, 10, 0, 3) };
     private readonly WrapPanel attachments = new();
     private readonly WrapPanel actions = new();
@@ -113,6 +115,10 @@ public sealed partial class TranscriptRowView : UserControl
         Loaded += (_, _) => Bind();
         Unloaded += (_, _) => Unbind();
         PreviewKeyDown += CardKeyDown;
+        plate.SourceChanged += ShowStamp;
+        plate.MouseEnter += (_, _) => ShowStamp();
+        plate.MouseLeave += (_, _) => ShowStamp();
+        plate.IsKeyboardFocusedChanged += (_, _) => ShowStamp();
     }
 
     protected override Size MeasureOverride(Size constraint)
@@ -211,6 +217,7 @@ public sealed partial class TranscriptRowView : UserControl
             menu.IsOpen = false;
         CloseMenus(actions);
         CloseMenus(attachments);
+        plate.BindSource(null, default);
         row.Changed -= Refresh;
         row = null;
         ClearValue(AutomationProperties.AutomationIdProperty);
@@ -342,6 +349,9 @@ public sealed partial class TranscriptRowView : UserControl
             StyleApprovalFrame(approval);
         SetLabel(stamp, showStatusStamp ? statusText! : data.Value("stamp").Text(),
             showStatusStamp ? statusTone : TranscriptColors.Muted);
+        plate.BindSource(user ? row : null, data.Value("messageSource"));
+        stamp.TextWrapping = plate.HasSource ? TextWrapping.NoWrap : TextWrapping.Wrap;
+        stamp.TextTrimming = plate.HasSource ? TextTrimming.CharacterEllipsis : TextTrimming.None;
         stamp.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Left;
         ShowStamp();
         actions.HorizontalAlignment = specialApproval ? HorizontalAlignment.Stretch : user ? HorizontalAlignment.Right : HorizontalAlignment.Left;
@@ -387,9 +397,19 @@ public sealed partial class TranscriptRowView : UserControl
     private bool Same(string name, JsonElement data) =>
         previous.ValueKind != JsonValueKind.Undefined && TranscriptJson.Same(previous.Value(name), data.Value(name));
 
-    private void ShowStamp() => stamp.Visibility = showStatusStamp || stamp.Text.Length > 0 && IsMouseOver
-        ? Visibility.Visible
-        : reserveStamp || stamp.Text.Length > 0 ? Visibility.Hidden : Visibility.Collapsed;
+    private void ShowStamp()
+    {
+        if (row is null) return;
+        if (plate.HasSource && !showStatusStamp)
+        {
+            stamp.Text = plate.Caption;
+            stamp.Visibility = stamp.Text.Length > 0 && plate.ShowsSource ? Visibility.Visible : Visibility.Hidden;
+            return;
+        }
+        stamp.Visibility = showStatusStamp || stamp.Text.Length > 0 && (IsMouseOver || row.Data.Value("captureStamp").Flag())
+            ? Visibility.Visible
+            : reserveStamp || stamp.Text.Length > 0 ? Visibility.Hidden : Visibility.Collapsed;
+    }
 
     private void UpdateTaskHeader(JsonElement peer)
     {
