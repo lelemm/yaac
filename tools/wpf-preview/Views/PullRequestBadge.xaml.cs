@@ -62,6 +62,15 @@ public partial class PullRequestBadge : UserControl
         nameof(InlineLabel), typeof(string), typeof(PullRequestBadge),
         new PropertyMetadata("", (owner, _) => ((PullRequestBadge)owner).ApplyPresentation()));
 
+    public static readonly DependencyProperty InlineAutomationIdProperty = DependencyProperty.Register(
+        nameof(InlineAutomationId), typeof(string), typeof(PullRequestBadge), new PropertyMetadata(""));
+
+    public string InlineAutomationId
+    {
+        get => (string)GetValue(InlineAutomationIdProperty);
+        set => SetValue(InlineAutomationIdProperty, value);
+    }
+
     public string InlineLabel
     {
         get => (string)GetValue(InlineLabelProperty);
@@ -76,6 +85,7 @@ public partial class PullRequestBadge : UserControl
 
     private readonly DispatcherTimer closeTimer = new() { Interval = TimeSpan.FromMilliseconds(180) };
     private ContextMenu? menu;
+    private bool inlineTailVisible = true;
 
     public PullRequestBadge()
     {
@@ -162,7 +172,6 @@ public partial class PullRequestBadge : UserControl
             _ => null,
         };
         Mark.StrokeDashArray = ReferenceEquals(Mark.Data, PendingMark) ? Dots : null;
-        Mark.Visibility = Mark.Data is null ? Visibility.Collapsed : Visibility.Visible;
         Primary.ToolTip = badge.Detail.Tip();
         Primary.IsEnabled = badge.Enabled;
         AutomationProperties.SetName(Primary, $"Open pull request #{badge.Number}");
@@ -184,14 +193,48 @@ public partial class PullRequestBadge : UserControl
         Number.FontWeight = inline ? FontWeights.Bold : FontWeights.Normal;
         Outline.Opacity = inline ? 0 : 1;
         Prefix.Visibility = inline ? Visibility.Collapsed : Visibility.Visible;
-        More.Visibility = badge.More == "" ? Visibility.Collapsed : Visibility.Visible;
-        MoreRule.Visibility = inline ? Visibility.Collapsed : More.Visibility;
+        Primary.HorizontalContentAlignment = inline ? HorizontalAlignment.Left : HorizontalAlignment.Center;
+        ApplyTailVisibility(badge, inline);
         var style = (Style)FindResource(inline ? "InlineBadgeButton" : "BadgeButton");
         Primary.Style = More.Style = style;
         if (inline)
             More.SetResourceReference(MarginProperty, "Design.space.xs.left");
         else
             More.ClearValue(MarginProperty);
+    }
+
+    // Hidden parts retain their unrounded desired widths so the parent can fit them on a resize.
+    internal (double Number, double Tail) MeasureInlineParts(Size available)
+    {
+        Measure(available);
+        if (Badge is null)
+            return (0, 0);
+        return (Number.DesiredSize.Width, Math.Max(0, DesiredSize.Width - Number.DesiredSize.Width));
+    }
+
+    internal void SetInlineTailVisible(bool visible)
+    {
+        if (inlineTailVisible == visible)
+            return;
+        inlineTailVisible = visible;
+        if (Badge is { } badge)
+            ApplyTailVisibility(badge, !string.IsNullOrEmpty(InlineLabel));
+    }
+
+    private void ApplyTailVisibility(PullRequestBadgeState badge, bool inline)
+    {
+        var optional = !inline || inlineTailVisible ? Visibility.Visible : Visibility.Hidden;
+        if (optional == Visibility.Hidden && More.IsKeyboardFocusWithin)
+            Primary.Focus();
+        if (optional == Visibility.Hidden && Others.IsOpen)
+        {
+            if (OtherPanel.IsKeyboardFocusWithin)
+                Primary.Focus();
+            Others.IsOpen = false;
+        }
+        Mark.Visibility = Mark.Data is null ? Visibility.Collapsed : optional;
+        More.Visibility = badge.More.Length == 0 ? Visibility.Collapsed : optional;
+        MoreRule.Visibility = inline ? Visibility.Collapsed : More.Visibility;
     }
 
     protected override void OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)
@@ -245,6 +288,19 @@ public partial class PullRequestBadge : UserControl
             ToolTipService.SetShowOnDisabled(item, true);
             item.Click += (_, _) => Invoke(action.Id, badge.Number);
             opened.Items.Add(item);
+        }
+        if (!string.IsNullOrEmpty(InlineLabel) && !inlineTailVisible && badge.Others.Count > 0)
+        {
+            var others = new MenuItem { Header = OtherHeading.Text };
+            AutomationProperties.SetAutomationId(others, InlineAutomationId + ".others");
+            foreach (var other in badge.Others)
+            {
+                var item = new MenuItem { Header = other.Label, IsEnabled = other.Enabled, ToolTip = other.Label };
+                ToolTipService.SetShowOnDisabled(item, true);
+                item.Click += (_, _) => Invoke("openOther", other.Number);
+                others.Items.Add(item);
+            }
+            opened.Items.Add(others);
         }
     }
 

@@ -21,7 +21,8 @@
     <Rectangle x:Name="Outline" RadiusX="3" RadiusY="3" Stroke="{DynamicResource YaacRule}"
                IsHitTestVisible="False" />
     <StackPanel Orientation="Horizontal">
-      <Button x:Name="Primary" Style="{StaticResource BadgeButton}" Click="OnPrimary">
+      <Button x:Name="Primary" Style="{StaticResource BadgeButton}" Click="OnPrimary"
+              AutomationProperties.AutomationId="{Binding InlineAutomationId, RelativeSource={RelativeSource AncestorType=preview:PullRequestBadge}}">
         <StackPanel Orientation="Horizontal" IsHitTestVisible="False">
           <TextBlock x:Name="Prefix" Text="PR#" VerticalAlignment="Center" />
           <TextBlock x:Name="Number" VerticalAlignment="Center" Margin="4,0,0,0" />
@@ -41,7 +42,7 @@
               PreviewKeyDown="OnOtherKeyDown" LostKeyboardFocus="OnOtherFocusLost"
               KeyboardNavigation.TabNavigation="Cycle">
         <StackPanel>
-          <TextBlock Text="Also from this branch" FontSize="11" Margin="5,2"
+          <TextBlock x:Name="OtherHeading" Text="Also from this branch" FontSize="11" Margin="5,2"
                      FontFamily="{DynamicResource YaacUiFont}" Foreground="{DynamicResource YaacMuted}" />
           <ScrollViewer MaxHeight="240" VerticalScrollBarVisibility="Auto"
                         HorizontalScrollBarVisibility="Disabled" Focusable="False">

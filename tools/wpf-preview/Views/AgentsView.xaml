@@ -218,28 +218,36 @@
             </Grid>
           </Button>
           <Grid VerticalAlignment="Bottom" Margin="{DynamicResource Design.row.padY.bottom}">
-            <DockPanel Margin="{DynamicResource Design.row.titleOffset.left}"
+            <DockPanel x:Name="CardMetadata" Margin="{DynamicResource Design.row.titleOffset.left}"
                        Height="{DynamicResource Design.type.caption.line}">
-              <local:PullRequestBadge x:Name="RowPr" DockPanel.Dock="Right" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}"
+              <local:PullRequestBadge DockPanel.Dock="Right" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}"
                                       Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"
                                       Margin="{DynamicResource Design.row.padX.right}" />
-              <TextBlock x:Name="CardBehind" DockPanel.Dock="Right" Text="{Binding Data.Behind}" Foreground="{DynamicResource YaacMuted}"
+              <TextBlock DockPanel.Dock="Right" Text="{Binding Data.Behind}" Foreground="{DynamicResource YaacMuted}"
                          Margin="{DynamicResource Design.space.xs.right}" FontSize="{DynamicResource Design.type.caption.size}" IsHitTestVisible="False" />
-              <TextBlock x:Name="CardAhead" DockPanel.Dock="Right" Text="{Binding Data.Ahead}" Foreground="{DynamicResource YaacSuccess}"
+              <TextBlock DockPanel.Dock="Right" Text="{Binding Data.Ahead}" Foreground="{DynamicResource YaacSuccess}"
                          Margin="{DynamicResource Design.space.xs.right}" FontSize="{DynamicResource Design.type.caption.size}" IsHitTestVisible="False" />
-              <TextBlock x:Name="CardChanges" DockPanel.Dock="Right" Text="{Binding Data.Changes}" Foreground="{DynamicResource YaacWarning}"
+              <TextBlock DockPanel.Dock="Right" Text="{Binding Data.Changes}" Foreground="{DynamicResource YaacWarning}"
                          Margin="{DynamicResource Design.space.xs.right}" FontSize="{DynamicResource Design.type.caption.size}" IsHitTestVisible="False" />
-              <Viewbox x:Name="CardProvider" DockPanel.Dock="Left" Width="{DynamicResource Design.type.caption.size}"
+              <Viewbox DockPanel.Dock="Left" Width="{DynamicResource Design.type.caption.size}"
                        Height="{DynamicResource Design.type.caption.size}" Margin="{DynamicResource Design.space.xs.right}" IsHitTestVisible="False">
                 <ContentControl Content="{Binding Data}" ContentTemplate="{StaticResource AgentsHarness}"
                                 Focusable="False" IsTabStop="False" />
               </Viewbox>
-              <TextBlock x:Name="CardFooter" DockPanel.Dock="Left" Text="{Binding Data.Footer}"
+              <TextBlock DockPanel.Dock="Left" Text="{Binding Data.Footer}"
                          Style="{StaticResource AgentsMeta}" IsHitTestVisible="False" />
-              <local:DockAgentMetadata x:Name="DockFooter" Data="{Binding Data}" Visibility="Collapsed"
-                                       IsHitTestVisible="False" ClipToBounds="True"
-                                       AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.metadata}" />
             </DockPanel>
+            <Border x:Name="DockFooter" Margin="{DynamicResource Design.row.titleOffset.left}"
+                    Padding="{DynamicResource Design.row.padX.right}" Visibility="Collapsed">
+              <local:DockAgentMetadata Data="{Binding Data}" ClipToBounds="True">
+                <local:DockAgentMetadata.PullRequest>
+                  <local:PullRequestBadge Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}"
+                                          InlineLabel="{Binding Data.DockPrLabel}" ClipToBounds="True"
+                                          InlineAutomationId="{Binding AutomationId, StringFormat={}{0}.pr}"
+                                          Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged" />
+                </local:DockAgentMetadata.PullRequest>
+              </local:DockAgentMetadata>
+            </Border>
           </Grid>
           <Button x:Name="OptionsButton" Content="{DynamicResource Design.icons.more}" Click="OnOptions"
                   Style="{StaticResource AgentsLink}" FontFamily="{DynamicResource YaacIconFont}" Padding="0"
@@ -257,13 +265,8 @@
           <Setter TargetName="DockMark" Property="Visibility" Value="Visible" />
           <Setter TargetName="DockState" Property="Visibility" Value="Visible" />
           <Setter TargetName="LastAction" Property="Text" Value="{Binding Data.DockDoing}" />
-          <Setter TargetName="CardBehind" Property="Visibility" Value="Collapsed" />
-          <Setter TargetName="CardAhead" Property="Visibility" Value="Collapsed" />
-          <Setter TargetName="CardChanges" Property="Visibility" Value="Collapsed" />
-          <Setter TargetName="CardProvider" Property="Visibility" Value="Collapsed" />
-          <Setter TargetName="CardFooter" Property="Visibility" Value="Collapsed" />
+          <Setter TargetName="CardMetadata" Property="Visibility" Value="Collapsed" />
           <Setter TargetName="DockFooter" Property="Visibility" Value="Visible" />
-          <Setter TargetName="RowPr" Property="InlineLabel" Value="{Binding Data.DockPrLabel}" />
         </DataTrigger>
         <MultiDataTrigger>
           <MultiDataTrigger.Conditions>
