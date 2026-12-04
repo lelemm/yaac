@@ -442,5 +442,187 @@
         "runCount": 17
       }
     ]
+  },
+  {
+    "sample": "row-warm-logical-01",
+    "job": "33124d2b0c96424894eb2751c04f901e",
+    "rendererSource": "01d271f1233a71598780216ef50c9436cf787997",
+    "controllerSource": "e9cf95eb68b2411130455538a9eae6023e4e597a",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpf": {
+      "wallMs": 257.8075,
+      "uiCpuMs": 218.75,
+      "pages": 0,
+      "pageBytes": 0
+    },
+    "egui": {
+      "wallMs": 36.674175000000005,
+      "uiCpuMs": 21.469517,
+      "pages": 2,
+      "pageBytes": 146749
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 12.0625
+      },
+      {
+        "phase": "timeline",
+        "ms": 7.7431
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 145.5204
+      },
+      {
+        "phase": "arrange",
+        "ms": 28.6696
+      },
+      {
+        "phase": "realized rows",
+        "count": 17
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 5,
+        "overrides": 5,
+        "uniqueRows": 1,
+        "rowMeasureMs": 5.2458,
+        "textMeasureMs": 4.5365,
+        "editorSetupMs": 0.9503,
+        "visualCount": 54,
+        "visualDepth": 28,
+        "runCount": 1
+      },
+      {
+        "kind": "activity",
+        "requests": 5,
+        "overrides": 5,
+        "uniqueRows": 1,
+        "rowMeasureMs": 1.4354,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 52,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 5,
+        "overrides": 5,
+        "uniqueRows": 1,
+        "rowMeasureMs": 4.5224,
+        "textMeasureMs": 3.6778,
+        "editorSetupMs": 0.9514,
+        "visualCount": 51,
+        "visualDepth": 24,
+        "runCount": 1
+      },
+      {
+        "kind": "code",
+        "requests": 5,
+        "overrides": 5,
+        "uniqueRows": 1,
+        "rowMeasureMs": 12.1115,
+        "textMeasureMs": 11.6271,
+        "editorSetupMs": 0.9463,
+        "visualCount": 68,
+        "visualDepth": 29,
+        "runCount": 17
+      }
+    ]
+  },
+  {
+    "sample": "row-cold-plain-01",
+    "job": "69e76254c4da4e3383ef630a752fbc53",
+    "rendererSource": "ddf2fd55997015a089e1f008472f6ed9de446366",
+    "controllerSource": "e9cf95eb68b2411130455538a9eae6023e4e597a",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpf": {
+      "wallMs": 361.9681,
+      "uiCpuMs": 328.125,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 34.255689,
+      "uiCpuMs": 20.953798,
+      "pages": 2,
+      "pageBytes": 146749
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 7.1899
+      },
+      {
+        "phase": "timeline",
+        "ms": 1.5657
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 201.3999
+      },
+      {
+        "phase": "arrange",
+        "ms": 16.8316
+      },
+      {
+        "phase": "realized rows",
+        "count": 17
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 9.5933,
+        "textMeasureMs": 9.1662,
+        "editorSetupMs": 0.4335,
+        "visualCount": 47,
+        "visualDepth": 22,
+        "runCount": 0
+      },
+      {
+        "kind": "activity",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 1.014,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 52,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 2.8126,
+        "textMeasureMs": 2.4998,
+        "editorSetupMs": 0.8509,
+        "visualCount": 51,
+        "visualDepth": 24,
+        "runCount": 1
+      },
+      {
+        "kind": "code",
+        "requests": 3,
+        "overrides": 3,
+        "uniqueRows": 1,
+        "rowMeasureMs": 12.9092,
+        "textMeasureMs": 12.5716,
+        "editorSetupMs": 0.9151,
+        "visualCount": 68,
+        "visualDepth": 29,
+        "runCount": 17
+      }
+    ]
   }
 ]

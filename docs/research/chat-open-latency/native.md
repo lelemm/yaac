@@ -101,6 +101,25 @@ The ordinary user message part takes the markdown path even for plain text. The
 the native control in this build. The single collapsed row contributes less than
 1 ms and does not establish the cost of every activity or disclosure shape.
 
+A cold evidence-only variant changed only the synthetic user bubble's text host.
+The prompt text, shared wire projection, fixture and row template stayed the same.
+Each variant measured the bubble three times, realized 17 rows, and reflected one
+page of 85,304 bytes at first paint.
+
+| Bubble host, one cold run each | Row ms | Text ms | Editor setup ms | Visuals / maximum depth / Runs | Window wall ms |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| RichTextBox | 9.24 | 8.91 | 0.72 | 54 / 28 / 1 | 343.29 |
+| TextBox | 9.59 | 9.17 | 0.43 | 47 / 22 / 0 | 361.97 |
+
+The TextBox used fewer visuals and had cheaper editor construction in this sample.
+The measured layout interval did not improve.
+
+The first settled reopen on the representative-row fixture measured all four rows
+five times each with no reads. Inclusive row totals were 5.25 ms for the user bubble,
+1.44 ms for Worked, 4.52 ms for the Markdown reply and 12.11 ms for the code reply.
+The panel scope was 145.52 ms with the same 17 realized rows. This is a separate
+same-process measurement with more history present, as described above.
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,
