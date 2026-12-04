@@ -1,0 +1,21 @@
+{
+  "focusId": "commander.query",
+  "watchIds": [
+    "commander.query",
+    "commander.placeholder",
+    "menu.item.fork",
+    "menu.header.commander.recent"
+  ],
+  "steps": [
+    {
+      "key": "CommanderTypeEnter",
+      "focused": "commander.query",
+      "queryEmpty": true,
+      "present": [
+        "menu.item.fork",
+        "menu.header.commander.recent",
+        "commander.placeholder"
+      ]
+    }
+  ]
+}

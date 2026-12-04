@@ -1,0 +1,242 @@
+[
+  {
+    "frame": "dark--64.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--64@hover.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--64@keyboard.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--64.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--64@hover.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--64@keyboard.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--64@min.png",
+    "viewport": [
+      960,
+      600
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--64@scrolled.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--65.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--64@min.png",
+    "viewport": [
+      960,
+      600
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--64@scrolled.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--65.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--65@empty.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--66.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--65@empty.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--66.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--66@back-hover.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "dark--66@disabled.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--66@back-hover.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  },
+  {
+    "frame": "light--66@disabled.png",
+    "viewport": [
+      1280,
+      800
+    ],
+    "rgbChanged": 0,
+    "shortcutChanged": 0,
+    "outsideCommanderChanged": 0,
+    "diffBounds": null,
+    "anchorDeltas": {}
+  }
+]

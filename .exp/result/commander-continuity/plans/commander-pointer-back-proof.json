@@ -1,0 +1,28 @@
+{
+  "focusId": "commander.query",
+  "watchIds": [
+    "commander.query",
+    "commander.back",
+    "menu.item.model"
+  ],
+  "steps": [
+    {
+      "key": "CommanderClickModel",
+      "focused": "commander.query",
+      "present": [
+        "commander.back"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "commander.query",
+      "present": [
+        "menu.item.model"
+      ],
+      "absent": [
+        "commander.back"
+      ],
+      "keyboardCursor": false
+    }
+  ]
+}

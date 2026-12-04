@@ -1,0 +1,52 @@
+{
+    "pid":  9348,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xe101ce",
+                       "focusedId":  "commander.query",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "commander.query":  true,
+                                        "commander.placeholder":  true,
+                                        "menu.item.fork":  true,
+                                        "menu.header.commander.recent":  false
+                                    }
+                   },
+                   {
+                       "key":  "CommanderTypeEnter",
+                       "foregroundHwnd":  "0xe101ce",
+                       "focusedId":  "commander.query",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "commander.query":  true,
+                                        "commander.placeholder":  true,
+                                        "menu.item.fork":  true,
+                                        "menu.header.commander.recent":  true
+                                    },
+                       "queryEmpty":  true,
+                       "expected":  {
+                                        "key":  "CommanderTypeEnter",
+                                        "focused":  "commander.query",
+                                        "queryEmpty":  true,
+                                        "present":  [
+                                                        "menu.item.fork",
+                                                        "menu.header.commander.recent",
+                                                        "commander.placeholder"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xe101ce",
+    "queryEmptyBeforeAction":  true,
+    "recentBeforeAction":  false,
+    "forkBeforeAction":  true,
+    "inputAccepted":  true
+}

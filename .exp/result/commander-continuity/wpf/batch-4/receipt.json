@@ -1,0 +1,96 @@
+{
+    "job":  "64e993d2f46c40efb8d17dde56d16b9e",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "66@back-hover",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  144348,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  7.956
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "66@back-hover",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  141722,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.637
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "66@disabled",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  141225,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.655
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "66@disabled",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  141226,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.65
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "commander-type-enter-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157727,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  5.288
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "commander-type-enter-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157728,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.781
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "commander-pointer-back-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157728,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  5.226
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "commander-pointer-back-proof",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  157729,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.86
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  34.977
+}

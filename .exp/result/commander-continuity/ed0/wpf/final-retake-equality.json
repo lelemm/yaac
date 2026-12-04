@@ -1,0 +1,42 @@
+[
+  {
+    "file": "dark--64@keyboard.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "dark--66.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "dark--commander-pointer-back-proof.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "dark--commander-type-enter-proof.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "light--64@keyboard.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "light--66.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "light--commander-pointer-back-proof.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  },
+  {
+    "file": "light--commander-type-enter-proof.png",
+    "pngExact": true,
+    "anchorBytesExact": true
+  }
+]

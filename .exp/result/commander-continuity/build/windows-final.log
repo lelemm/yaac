@@ -1,0 +1,15 @@
+ 14:16:59 up 3 days, 16:57,  2 users,  load average: 3.81, 3.40, 2.53
+               total        used        free      shared  buff/cache   available
+Mem:              31          17           3           0          11          14
+Swap:             15          15           0
+procs -----------memory---------- ---swap-- -----io---- -system-- -------cpu-------
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st gu
+ 1  0 16777136 3941256 260900 11291520 18 77 6697 10167 8831    6  7  2 88  3  0  0
+ 1  0 16777132 3912392 260936 11312392 0  0    24  6972 17383 23661 8 2 90  0  0  0
+ 3  0 16777132 3901920 260972 11341232 0  0    40  1196 19975 29742 5 3 88  0  0  3
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-commander-continuity/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-commander-continuity/dist/wpf-capture/b48015bc8f2732198a4ad71313f13706945346dd/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-commander-continuity/dist/wpf-capture/b48015bc8f2732198a4ad71313f13706945346dd
+Controller source 763b4211a0d36e93a47d9907514687f6ec835f2f

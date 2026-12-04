@@ -1,0 +1,70 @@
+{
+    "pid":  6832,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1ca01ba",
+                       "focusedId":  "commander.query",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "commander.query":  true,
+                                        "commander.back":  false,
+                                        "menu.item.model":  true
+                                    }
+                   },
+                   {
+                       "key":  "CommanderClickModel",
+                       "foregroundHwnd":  "0x1ca01ba",
+                       "focusedId":  "commander.query",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "commander.query":  true,
+                                        "commander.back":  true,
+                                        "menu.item.model":  false
+                                    },
+                       "expected":  {
+                                        "key":  "CommanderClickModel",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "commander.back"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x1ca01ba",
+                       "focusedId":  "commander.query",
+                       "focusedName":  {
+
+                                       },
+                       "elements":  {
+                                        "commander.query":  true,
+                                        "commander.back":  false,
+                                        "menu.item.model":  true
+                                    },
+                       "keyboardCursor":  false,
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "commander.query",
+                                        "present":  [
+                                                        "menu.item.model"
+                                                    ],
+                                        "absent":  [
+                                                       "commander.back"
+                                                   ],
+                                        "keyboardCursor":  false
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1ca01ba",
+    "keyboardCursorBeforeAction":  true,
+    "inputAccepted":  true
+}

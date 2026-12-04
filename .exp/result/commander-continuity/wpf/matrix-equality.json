@@ -1,0 +1,102 @@
+[
+  {
+    "file": "dark--64.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--64@hover.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--64@keyboard.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--64.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--64@hover.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--64@keyboard.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--64@min.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--64@scrolled.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--65.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--64@min.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--64@scrolled.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--65.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--65@empty.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--66.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--65@empty.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--66.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--66@back-hover.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "dark--66@disabled.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--66@back-hover.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  },
+  {
+    "file": "light--66@disabled.png",
+    "rgbFileExact": true,
+    "anchorsEqual": true
+  }
+]
