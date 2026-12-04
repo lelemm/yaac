@@ -577,7 +577,13 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
-    internal int FixtureRealizedRows() => RealizedContainers().Count();
+    internal int FixtureRealizedRows()
+    {
+        if (panel is null || !double.IsFinite(panel.ViewportWidth) || !double.IsFinite(panel.ViewportHeight)
+            || panel.ViewportWidth <= 0 || panel.ViewportHeight <= 0)
+            throw new InvalidOperationException("The realized fixture transcript has an unbounded viewport.");
+        return RealizedContainers().Count();
+    }
 
     internal bool FixtureReplyInViewport()
     {
