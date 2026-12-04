@@ -390,10 +390,13 @@
                      AutomationProperties.AutomationId="agents.title" />
         </DockPanel>
         <Button x:Name="MarkDock" DockPanel.Dock="Top" Click="OnMarkRead"
-                Style="{StaticResource AgentsLink}" HorizontalAlignment="Left" Margin="0,0,0,3" />
+                HorizontalAlignment="Right" AutomationProperties.AutomationId="agents.mark-read"
+                MinHeight="{DynamicResource Design.control.height}" Padding="{DynamicResource Design.control.padX.horizontal}">
+          <TextBlock x:Name="MarkDockLabel" FontSize="{DynamicResource Design.type.ui.size}" TextWrapping="Wrap" />
+        </Button>
         <Border DockPanel.Dock="Top" Panel.ZIndex="1" Padding="{DynamicResource Design.row.padX.horizontal}">
           <StackPanel x:Name="DockBudget">
-            <TextBlock x:Name="DockBudgetTurns" FontSize="{DynamicResource Design.type.caption.size}"
+            <TextBlock x:Name="DockBudgetTurns" AutomationProperties.AutomationId="agents.budget.turns" FontSize="{DynamicResource Design.type.caption.size}"
                        Height="{DynamicResource Design.agentsPill.budget}" VerticalAlignment="Center"
                        TextTrimming="CharacterEllipsis" />
             <Button x:Name="DockBudgetTrigger" Style="{StaticResource AgentsLink}" HorizontalAlignment="Left"

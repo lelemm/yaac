@@ -335,7 +335,7 @@ public partial class AgentsView : UserControl
         UndockButton.ToolTip = labels.StringField("undockTip");
         FloatingGrip.ToolTip = labels.StringField("move");
         System.Windows.Automation.AutomationProperties.SetName(FloatingGrip, labels.StringField("move"));
-        MarkCard.Content = MarkDock.Content = labels.StringField("markRead");
+        MarkCard.Content = labels.StringField("markRead");
         _siblingsLabel = labels.StringField("siblings");
         _showFewerLabel = labels.StringField("showFewer");
         System.Windows.Automation.AutomationProperties.SetName(Pill, title);
@@ -360,9 +360,20 @@ public partial class AgentsView : UserControl
 
         _canDock = view.BoolField("canDock", true);
         UndockButton.IsEnabled = view.BoolField("canUndock", true);
-        bool canMark = view.BoolField("canMarkRead");
-        MarkCard.Visibility = Show(view.BoolField("canMarkReadCard", canMark));
-        MarkDock.Visibility = Show(canMark);
+        MarkCard.Visibility = Show(view.BoolField("canMarkReadCard"));
+        var mark = view.Field("dockMarkRead");
+        var markButton = mark.Field("button");
+        bool showMark = markButton.ValueKind == JsonValueKind.Object;
+        if (!showMark && MarkDock.IsKeyboardFocused)
+            UndockButton.Focus();
+        MarkDock.Visibility = Show(showMark);
+        if (showMark)
+        {
+            MarkDockLabel.Text = markButton.StringField("label");
+            AutomationProperties.SetName(MarkDock, MarkDockLabel.Text);
+            MarkDock.Style = (Style)FindResource(markButton.StringField("variant") == "primary" ? "YaacPrimaryButton" : "YaacQuietButton");
+            MarkDock.Margin = new Thickness(0, 0, 0, mark.Field("gapAfter").GetDouble());
+        }
         // Both limits, and which one ran out (P352).
         bool hasBudget = budget.StringField("turns").Length > 0;
         string reached = budget.StringField("reached");

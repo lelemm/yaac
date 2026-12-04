@@ -1001,6 +1001,36 @@ fn stopped_wsl_composer_owns_the_start_action_until_the_distro_recovers() {
     assert!(recovered["shell"]["status"].is_null());
 }
 
+#[cfg(test)]
+#[test]
+fn dock_mark_read_dispatch_clears_related_unread_but_preserves_other_threads() {
+    use yaac_core::demo::threads;
+    use yaac_core::state::ViewPatch;
+
+    let ctx = egui::Context::default();
+    let mut app = crate::app::tests::demo_app(&ctx);
+    let root = threads::orchestrator();
+    let related = [threads::notes(), threads::search()];
+    let unrelated = threads::handshake();
+    app.open(&root, None);
+    for key in related.iter().chain([&unrelated]) {
+        app.client.set_view(key, ViewPatch { unseen: Some(true), ..Default::default() });
+    }
+    app.pump_demo();
+    let descriptor = agents::view(&app, &AttentionMap::compute(&app.client.state), None);
+    assert_eq!(descriptor["dockMarkRead"]["button"]["variant"], "primary");
+
+    dispatch(&mut app, &ctx, &mut None, "agents.markRead", &json!({ "floating": false })).unwrap();
+    app.pump_demo();
+    let descriptor = agents::view(&app, &AttentionMap::compute(&app.client.state), None);
+    assert!(descriptor["dockMarkRead"].is_null());
+    for key in related {
+        assert!(!app.client.state.view.get(&key).is_some_and(|view| view.unseen));
+    }
+    assert!(app.client.state.view.get(&unrelated).is_some_and(|view| view.unseen));
+    assert_eq!(selected_thread(&app), Some(&root));
+}
+
 /// Rule 2 end to end (docs/17-updates.md): a `yaacd` waiting for idle is in
 /// `shell.updates.daemons`, and the phone's confirmed **Update now** (`updates.daemonNow`)
 /// asks the hub to update that target's daemon at once.
@@ -1284,7 +1314,7 @@ fn dispatch(
                 let keys = if payload["floating"] == true {
                     yaac_core::agents::card_groups(&panel).into_iter().flat_map(|(_, rows)| rows).filter_map(unseen).collect()
                 } else {
-                    panel.all().chain(&panel.siblings).filter_map(unseen).collect()
+                    yaac_core::agents::dock_mark_read(&panel).map_or_else(Vec::new, |mark| mark.targets)
                 };
                 Action::MarkRead(keys)
             })
