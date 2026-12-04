@@ -217,6 +217,16 @@ public partial class MainWindow
                 var viewport = Rect.Intersect(BoundsIn(TranscriptPane.Rows, root), new Rect(size));
                 Record("transcript.card." + request.Id, Rect.Intersect(BoundsIn(request.Plate, root), viewport));
             }
+            if (element is Views.TranscriptRowView { SourceForCapture: { } source })
+            {
+                var viewport = Rect.Intersect(BoundsIn(TranscriptPane.Rows, root), new Rect(size));
+                var hit = Rect.Intersect(BoundsIn(source.Bubble, root), viewport);
+                Rect? caption = IsIncludedInCapture(source.Stamp, root)
+                    ? Rect.Intersect(TextBounds(source.Stamp, root), viewport) : null;
+                var visual = hit;
+                if (caption is { } text) visual.Union(text);
+                Record(AutomationProperties.GetAutomationId(source.Bubble), visual, true, caption, hitBounds: hit);
+            }
             var id = AutomationProperties.GetAutomationId(element);
             if (id == "timeline.tooltip" && element is FloatingPlate { Child: StackPanel body } && IsIncludedInCapture(element, root))
             {

@@ -200,7 +200,11 @@ impl SourceDetails {
     /// The complete timestamp line while hovered or disclosed.
     pub fn caption(&self, time: &str, expanded: bool) -> String {
         let origin = if expanded { Some(self.expanded.as_str()) } else { self.hover.as_deref() };
-        origin.map_or_else(|| time.to_owned(), |origin| format!("{time} · {origin}"))
+        match origin {
+            Some(origin) if time.is_empty() => origin.to_owned(),
+            Some(origin) => format!("{time} · {origin}"),
+            None => time.to_owned(),
+        }
     }
 }
 

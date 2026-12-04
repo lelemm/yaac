@@ -565,6 +565,19 @@ fn render(app: &YaacApp, map: &AttentionMap, key: &ThreadKey, transcript: &Trans
     if matches!(string(&row, "kind"), "user" | "task" | "agent") {
         row["stamp"] = json!(crate::messages::item_time(item).map(|at| yaac_core::time::message_time(app.now(), at, app.zone)));
     }
+    if string(&row, "kind") == "user"
+        && let Some(source) = yaac_core::message::source_details(&app.client.state, key, item)
+    {
+        let time = row["stamp"].as_str().unwrap_or_default();
+        row["messageSource"] = json!({
+            "hover": source.caption(time, false),
+            "expanded": source.caption(time, true),
+            "captureHover": app.ui.timeline.force_stamp.as_ref() == Some(&item.id),
+            "captureExpanded": app.ui.timeline.force_source.as_ref() == Some(&item.id),
+        });
+    } else if app.client.state.hub.message_source && app.ui.timeline.force_stamp.as_ref() == Some(&item.id) {
+        row["captureStamp"] = json!(true);
+    }
     Some(row)
 }
 

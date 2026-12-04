@@ -478,6 +478,9 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("103", "message-time"),
     ("source-hover", "message-source-hover"),
     ("source-expanded", "message-source-expanded"),
+    ("source-native-hover", "message-source-native-hover"),
+    ("source-native-expanded", "message-source-native-expanded"),
+    ("source-unattributed", "message-source-unattributed"),
     ("103@e-min", "message-time"),
     ("103@e-pane", "message-time"),
     ("104", "worked-failed"),
@@ -2023,7 +2026,7 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
                 app.ui.panel = PanelMode::Card;
             }
         }
-        "source-hover" | "source-expanded" => {
+        "source-hover" | "source-expanded" | "source-native-hover" | "source-native-expanded" | "source-unattributed" => {
             use yaac_protocol::{ItemBody, ItemId};
 
             play(app, Scene::LongConversation);
@@ -2037,15 +2040,19 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
             let item_id = ItemId::new("pl31-u");
             let mut item = transcript.item(&item_id).unwrap().clone();
             if let ItemBody::UserMessage(message) = &mut item.body {
-                message.sent_from = Some(yaac_protocol::MessageSource::Device {
-                    device: yaac_protocol::MessageDevice {
-                        hostname: "workstation".into(), kind: yaac_protocol::MessageClientKind::Egui,
-                    },
-                    client_id,
-                });
+                message.sent_from = match id {
+                    "source-native-hover" | "source-native-expanded" => Some(yaac_protocol::MessageSource::OutsideYaac),
+                    "source-unattributed" => None,
+                    _ => Some(yaac_protocol::MessageSource::Device {
+                        device: yaac_protocol::MessageDevice {
+                            hostname: "workstation".into(), kind: yaac_protocol::MessageClientKind::Egui,
+                        },
+                        client_id,
+                    }),
+                };
             }
             transcript.upsert(item, transcript.revision + 1);
-            if id == "source-hover" {
+            if matches!(id, "source-hover" | "source-native-hover" | "source-unattributed") {
                 app.ui.timeline.force_stamp = Some(item_id);
             } else {
                 app.ui.timeline.force_source = Some(item_id);
