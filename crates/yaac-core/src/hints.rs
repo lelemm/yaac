@@ -97,6 +97,9 @@ pub struct Hints {
     pub sent: BTreeMap<ItemId, SentHint>,
     /// The running turn, when seen.
     pub running_turn: Option<TurnId>,
+    // Coverage is only granted for snapshot rows this observer has consumed.
+    covered_items: BTreeMap<ItemId, Seq>,
+    covered_through: Seq,
 }
 
 /// What applying an event to the hints revealed.
@@ -129,6 +132,8 @@ impl Hints {
         self.requests.clear();
         self.waits.clear();
         self.sent.clear();
+        self.covered_items.clear();
+        self.covered_through = Seq(0);
         for item in items {
             self.observe_item(item);
         }
@@ -139,18 +144,19 @@ impl Hints {
 
     /// Apply one event, deduplicated by position.
     pub fn apply(&mut self, event: &ThreadEventParams, stamp: u64) -> HintChange {
-        self.apply_with_coverage(event, stamp, false)
-    }
-
-    /// Advance replay without re-observing an item already applied from its snapshot.
-    pub(crate) fn apply_with_coverage(&mut self, event: &ThreadEventParams, stamp: u64, covered: bool) -> HintChange {
         if let Some(pos) = self.position
             && (event.epoch != pos.epoch || event.position_after().seq <= pos.seq)
         {
             return HintChange::default();
         }
         let live = self.replay_until.is_none_or(|until| event.seq > until) && self.position.is_some();
-        self.position = Some(event.position_after());
+        let position = event.position_after();
+        self.position = Some(position);
+        let covered = crate::transcript::changed_item(&event.event)
+            .and_then(|id| self.covered_items.get(id)).is_some_and(|&seq| position.seq <= seq);
+        if position.seq >= self.covered_through {
+            self.covered_items.clear();
+        }
         let mut change = HintChange { applied: true, arrived: None };
         if covered { return change; }
         match &event.event {
@@ -187,6 +193,17 @@ impl Hints {
         }
         self.stamp = stamp;
         change
+    }
+
+    /// Observe an item read ahead of its journal notification.
+    pub(crate) fn observe_snapshot_item(&mut self, item: &Item, coverage: Option<Seq>) {
+        self.observe_item(item);
+        if let Some(through) = coverage
+            && self.position.is_none_or(|position| through > position.seq)
+        {
+            self.covered_items.insert(item.id.clone(), through);
+            self.covered_through = self.covered_through.max(through);
+        }
     }
 
     /// Record what an item says about the thread.
