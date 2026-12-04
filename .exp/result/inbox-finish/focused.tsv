@@ -1,0 +1,33 @@
+dark geometry at 1 DIP and maximum per-coordinate residual
+visual 71/92 8.0 missing WPF 0 missing reference 8
+hit 54/70 5.0 missing WPF 0 missing reference 0
+text 48/68 23.2 missing WPF 0 missing reference 19
+light geometry at 1 DIP and maximum per-coordinate residual
+visual 71/92 8.0 missing WPF 0 missing reference 8
+hit 54/70 5.0 missing WPF 0 missing reference 0
+text 48/68 23.2 missing WPF 0 missing reference 19
+theme	source	scene	target	painted_xywh	anchors
+dark	egui	d-inbox-inputs	numeric glyph	(397, 370, 6, 10)	{'hit': [396.0, 365.0, 456.0, 26.0], 'visual': [384.0, 359.0, 480.0, 32.0]}
+dark	egui	d-inbox-many28@min	footer scrollbar	(752, 306, 4, 28)	{'hit': [748.0, 306.0, 12.0, 72.0], 'visual': [752.0, 306.0, 4.0, 28.0]}
+dark	egui	d-inbox-many@min	footer scrollbar	None	None
+dark	egui	d-inbox-long@min	footer scrollbar	None	None
+dark	prior WPF	d-inbox-inputs	numeric glyph	(411, 376, 6, 10)	{'visual': [384, 361, 481, 32], 'hit': [396, 367, 457, 26], 'text': [396, 371.6, 7.896666666666647, 16.80000000000001]}
+dark	prior WPF	d-inbox-many28@min	footer scrollbar	(728, 306, 4, 20)	None
+dark	prior WPF	d-inbox-many@min	footer scrollbar	None	None
+dark	prior WPF	d-inbox-long@min	footer scrollbar	None	None
+dark	final WPF	d-inbox-inputs	numeric glyph	(397, 370, 6, 10)	{'visual': [384, 361, 481, 32], 'hit': [394, 367, 461, 26], 'text': [396, 371.6, 7.896666666666647, 16.80000000000001]}
+dark	final WPF	d-inbox-many28@min	footer scrollbar	(752, 306, 4, 28)	{'visual': [752, 306, 4, 28], 'hit': [748, 306, 12, 72]}
+dark	final WPF	d-inbox-many@min	footer scrollbar	None	None
+dark	final WPF	d-inbox-long@min	footer scrollbar	None	None
+light	egui	d-inbox-inputs	numeric glyph	(397, 370, 6, 10)	{'hit': [396.0, 365.0, 456.0, 26.0], 'visual': [384.0, 359.0, 480.0, 32.0]}
+light	egui	d-inbox-many28@min	footer scrollbar	(752, 306, 4, 28)	{'hit': [748.0, 306.0, 12.0, 72.0], 'visual': [752.0, 306.0, 4.0, 28.0]}
+light	egui	d-inbox-many@min	footer scrollbar	None	None
+light	egui	d-inbox-long@min	footer scrollbar	None	None
+light	prior WPF	d-inbox-inputs	numeric glyph	(411, 376, 6, 10)	{'visual': [384, 361, 481, 32], 'hit': [396, 367, 457, 26], 'text': [396, 371.6, 7.896666666666647, 16.80000000000001]}
+light	prior WPF	d-inbox-many28@min	footer scrollbar	(728, 306, 4, 20)	None
+light	prior WPF	d-inbox-many@min	footer scrollbar	None	None
+light	prior WPF	d-inbox-long@min	footer scrollbar	None	None
+light	final WPF	d-inbox-inputs	numeric glyph	(397, 370, 6, 10)	{'visual': [384, 361, 481, 32], 'hit': [394, 367, 461, 26], 'text': [396, 371.6, 7.896666666666647, 16.80000000000001]}
+light	final WPF	d-inbox-many28@min	footer scrollbar	(752, 306, 4, 28)	{'visual': [752, 306, 4, 28], 'hit': [748, 306, 12, 72]}
+light	final WPF	d-inbox-many@min	footer scrollbar	None	None
+light	final WPF	d-inbox-long@min	footer scrollbar	None	None

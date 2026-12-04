@@ -1,0 +1,21 @@
+case	size_reference	size_actual	frame_changed_px	frame_bbox	crop_changed_px	crop_bbox	frame_anchor_equal
+d-inbox-image-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-image-light	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-inputs-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-inputs-light	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-long-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-long-light	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-long@min-dark	(960, 600)	(960, 600)	0	None	0	None	True
+d-inbox-long@min-light	(960, 600)	(960, 600)	0	None	0	None	True
+d-inbox-many-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-many-light	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-many28-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-many28-light	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-many28@min-dark	(960, 600)	(960, 600)	0	None	0	None	True
+d-inbox-many28@min-light	(960, 600)	(960, 600)	0	None	0	None	True
+d-inbox-many@min-dark	(960, 600)	(960, 600)	0	None	0	None	True
+d-inbox-many@min-light	(960, 600)	(960, 600)	0	None	0	None	True
+d-inbox-nested-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-nested-light	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-table-dark	(1280, 800)	(1280, 800)	0	None	0	None	True
+d-inbox-table-light	(1280, 800)	(1280, 800)	0	None	0	None	True

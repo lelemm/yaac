@@ -1,0 +1,96 @@
+{
+    "job":  "32cc8092a93248978adefb54fbd4d50a",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-image",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  78958,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  11.567
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-image",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  78959,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.615
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-long",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  78701,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.56
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-long",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  78702,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.556
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-many",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  79022,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.623
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-many",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  79023,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.952
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-nested",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  79315,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  3.154
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-nested",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  79316,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.604
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  33.573
+}

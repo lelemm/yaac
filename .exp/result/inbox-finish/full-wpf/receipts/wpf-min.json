@@ -1,0 +1,74 @@
+{
+    "job":  "b121e52a72a24703a9b8b5024a8912f6",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-long@min",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  78695,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  8.847
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-long@min",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  78696,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.698
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-many@min",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  79016,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.652
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-many@min",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  79017,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  4.001
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "d-inbox-many28",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  82249,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.636
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "d-inbox-many28",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  82250,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.684
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  26.34
+}
