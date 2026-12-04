@@ -130,12 +130,18 @@
         <TextBlock x:Name="SectionText" Text="{Binding Data.Title}" DockPanel.Dock="Left"
                    Margin="{DynamicResource Design.row.padX.left}" VerticalAlignment="Center"
                    FontSize="{DynamicResource Design.type.caption.size}" Style="{StaticResource AgentsMeta}" />
-        <Button x:Name="OpenParent" Style="{StaticResource AgentsLink}" Click="OpenAgent"
-                AutomationProperties.AutomationId="agents.spawned-by.link"
-                HorizontalAlignment="Left" Visibility="{Binding Data.CanOpen, Converter={StaticResource AgentsVisible}}">
-          <TextBlock Text="{Binding Data.Detail}" FontSize="{DynamicResource Design.type.caption.size}"
-                     FontWeight="Bold" Style="{StaticResource AgentsText}" />
-        </Button>
+        <Border Padding="{DynamicResource Design.row.padX.right}">
+          <local:AgentThreadLink Style="{StaticResource AgentsLink}" Click="OpenAgent"
+                                 AutomationProperties.AutomationId="agents.spawned-by.link"
+                                 AutomationProperties.Name="{Binding Data.Detail}"
+                                 ToolTip="{Binding Data.Detail}" Padding="0" MinHeight="0"
+                                 HorizontalAlignment="Left" VerticalAlignment="Center"
+                                 Margin="{DynamicResource Design.space.xs.left}"
+                                 Visibility="{Binding Data.CanOpen, Converter={StaticResource AgentsVisible}}">
+            <TextBlock Text="{Binding Data.Detail}" FontSize="{DynamicResource Design.type.caption.size}"
+                       FontWeight="Bold" Style="{StaticResource AgentsText}" />
+          </local:AgentThreadLink>
+        </Border>
       </DockPanel>
     </DataTemplate>
     <DataTemplate x:Key="AgentsFold">
@@ -384,17 +390,25 @@
         </DockPanel>
         <Button x:Name="MarkDock" DockPanel.Dock="Top" Click="OnMarkRead"
                 Style="{StaticResource AgentsLink}" HorizontalAlignment="Left" Margin="0,0,0,3" />
-        <StackPanel x:Name="DockBudget" DockPanel.Dock="Top" Margin="9,0,2,5">
-          <TextBlock x:Name="DockBudgetTurns" FontSize="12" LineHeight="19" TextWrapping="Wrap" />
-          <TextBlock x:Name="DockBudgetTime" FontSize="12" TextWrapping="Wrap" Focusable="True" HorizontalAlignment="Left"
-                     AutomationProperties.AutomationId="agents.budget.time"
-                     Background="Transparent" ContextMenuOpening="OnBudgetTimeMenu" />
-          <WrapPanel x:Name="DockBudgetReached">
-            <TextBlock x:Name="DockBudgetReachedText" FontSize="11" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
-            <Button x:Name="ContinueDock" Click="OnContinue" Style="{StaticResource AgentsLink}"
-                    Margin="3,0,0,0" ToolTipService.ShowOnDisabled="True" />
-          </WrapPanel>
-        </StackPanel>
+        <Border DockPanel.Dock="Top" Panel.ZIndex="1" Padding="{DynamicResource Design.row.padX.horizontal}">
+          <StackPanel x:Name="DockBudget" Margin="{DynamicResource Design.space.xs.top}">
+            <TextBlock x:Name="DockBudgetTurns" FontSize="{DynamicResource Design.type.caption.size}"
+                       Height="{DynamicResource Design.agentsPill.budget}" VerticalAlignment="Center"
+                       TextTrimming="CharacterEllipsis" />
+            <Button x:Name="DockBudgetTrigger" Style="{StaticResource AgentsLink}" HorizontalAlignment="Left"
+                    Height="{DynamicResource Design.row.one}" Padding="{DynamicResource Design.space.s.right}"
+                    AutomationProperties.AutomationId="agents.budget.time"
+                    Click="OnBudgetTimeClick" ContextMenuOpening="OnBudgetTimeMenu">
+              <TextBlock x:Name="DockBudgetTime" FontSize="{DynamicResource Design.type.caption.size}"
+                         TextTrimming="CharacterEllipsis" />
+            </Button>
+            <WrapPanel x:Name="DockBudgetReached">
+              <TextBlock x:Name="DockBudgetReachedText" FontSize="11" Foreground="{DynamicResource YaacFailure}" VerticalAlignment="Center" />
+              <Button x:Name="ContinueDock" Click="OnContinue" Style="{StaticResource AgentsLink}"
+                      Margin="3,0,0,0" ToolTipService.ShowOnDisabled="True" />
+            </WrapPanel>
+          </StackPanel>
+        </Border>
         <ListBox x:Name="DockRows" Style="{StaticResource AgentsList}" />
       </DockPanel>
     </Border>

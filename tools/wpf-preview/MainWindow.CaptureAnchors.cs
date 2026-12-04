@@ -324,7 +324,8 @@ public partial class MainWindow
                     element.IsEnabled, label is null ? null : TextBounds(label, root), Rect.Intersect(BoundsIn(element, root), clip));
             }
             else if (id.StartsWith("agents.", StringComparison.Ordinal))
-                Surface(id, element, element is ButtonBase, element as TextBlock ?? CaptureDescendant<TextBlock>(element, "SectionText"));
+                Surface(id, element, element is ButtonBase, element as TextBlock ?? (element as Button)?.Content as TextBlock
+                    ?? CaptureDescendant<TextBlock>(element, "SectionText"));
         }
         Region("chat", ChatRegion);
         if (panelOpen && !panelMaximised && IsIncludedInCapture(BrowserChat, root))
