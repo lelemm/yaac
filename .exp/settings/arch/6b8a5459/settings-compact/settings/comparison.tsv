@@ -1,0 +1,127 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+narrow-360x480-settings-targets dark: .exp/settings/egui/wpf-parity/f60551cd/settings/narrow-360x480-settings-targets-settings-targets-dark.png | .exp/settings/arch/6b8a5459/settings-compact/settings/narrow-360x480-settings-targets-dark.png
+19 comparable anchors, 34 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox	visual	[24.0, 356.0, 312.0, 80.0]	[24, 332, 312, 80]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox	text	[24.0, 363.5, 48.31, 17.0]	[24, 339.6, 48.31333333333333, 16.80000000000001]	[0.0, -23.9, 0.0, -0.2]
+settings.row.ssh:devbox.action.remove	visual	[212.0, 404.0, 76.0, 32.0]	[212, 380, 76, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	hit	[212.0, 404.0, 76.0, 32.0]	[212, 380, 76, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	text	[224.0, 411.5, 51.28, 17.0]	[224, 388.1, 51, 16.80000000000001]	[0.0, -23.4, -0.28, -0.2]
+settings.row.ssh:devbox.action.revoke	visual	[141.0, 404.0, 71.0, 32.0]	[141, 380, 71, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	hit	[141.0, 404.0, 71.0, 32.0]	[141, 380, 71, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	text	[153.0, 411.5, 46.28, 17.0]	[153, 388.1, 46, 16.80000000000001]	[0.0, -23.4, -0.28, -0.2]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:devbox.status	visual	[270.0, 362.0, 66.0, 20.0]	[270, 338, 66, 20]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.status	text	[297.41, 363.5, 38.59, 17.0]	[297.4033333333333, 339.6, 38.59666666666669, 16.80000000000001]	[-0.01, -23.9, 0.01, -0.2]
+settings.row.ssh:devbox.toggle	visual	[304.0, 411.0, 32.0, 18.0]	[304, 387, 32, 18]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.toggle	hit	[300.0, 407.0, 40.0, 26.0]	[300, 383, 40, 26]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	visual	[24.0, 436.0, 312.0, 44.0]	[24, 412, 312, 68]	[0.0, -24.0, 0.0, 24.0]
+settings.row.ssh:gpu-box	text	[24.0, 443.5, 53.78, 17.0]	[24, 419.6, 53.78666666666666, 16.80000000000001]	[0.0, -23.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.action.remove	WPF only
+settings.row.ssh:gpu-box.action.revoke	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:gpu-box.status	visual	[270.0, 442.0, 66.0, 20.0]	[270, 418, 66, 20]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.status	text	[297.41, 443.5, 38.59, 17.0]	[297.4033333333333, 419.6, 38.59666666666669, 16.80000000000001]	[-0.01, -23.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.toggle	WPF only
+settings.scroll	visual	[352.0, 80.0, 4.0, 154.14]	[352, 80, 4, 157.79092702169626]	[0.0, 0.0, 0.0, 3.65]
+settings.section.ssh	visual	[24.0, 292.0, 312.0, 24.0]	[24, 292, 316, 32]	[0.0, 0.0, 4.0, 8.0]
+settings.section.ssh	text	[24.0, 294.5, 29.78, 19.0]	[24, 298.4, 16, 19.19999999999999]	[0.0, 3.9, -13.78, 0.2]
+settings.section.ssh.action.addSsh	visual	[12.0, 316.0, 120.0, 32.0]	[40, 292, 120, 32]	[28.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.addSsh	hit	[12.0, 316.0, 120.0, 32.0]	[40, 292, 120, 32]	[28.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.addSsh	text	[24.0, 323.5, 95.31, 17.0]	[52, 300.1, 95, 16.80000000000001]	[28.0, -23.4, -0.31, -0.2]
+settings.section.ssh.action.import	visual	[152.0, 316.0, 172.0, 32.0]	[168, 292, 172, 32]	[16.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.import	hit	[152.0, 316.0, 172.0, 32.0]	[168, 292, 172, 32]	[16.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.import	text	[164.0, 323.5, 147.28, 17.0]	[180, 300.1, 147, 16.80000000000001]	[16.0, -23.4, -0.28, -0.2]
+whole	9.38% changed pixels	RGB mean abs. difference (10.02, 10.07, 10.18)
+region pixels	settings	9.38% changed pixels	RGB mean abs. difference (10.02, 10.07, 10.18)
+region pixels	titlebar	7.26% changed pixels	RGB mean abs. difference (6.83, 6.92, 7.01)
+
+narrow-720x480-settings-keys dark: .exp/settings/egui/wpf-parity/f60551cd/settings/narrow-720x480-settings-keys-settings-keyboard-dark.png | .exp/settings/arch/6b8a5459/settings-compact/settings/narrow-720x480-settings-keys-dark.png
+47 comparable anchors, 5 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.key.commander.caption	text	[24.0, 253.0, 298.94, 14.0]	[24, 252.8, 302, 14.399999999999977]	[0.0, -0.2, 3.06, 0.4]
+settings.row.key.find-thread.caption	text	[24.0, 349.0, 294.94, 14.0]	[24, 348.8, 302, 14.399999999999977]	[0.0, -0.2, 7.06, 0.4]
+whole	7.29% changed pixels	RGB mean abs. difference (3.32, 3.34, 3.37)
+card	7.66% changed pixels	RGB mean abs. difference (5.62, 5.61, 5.56)
+outside card	7.17% changed pixels	RGB mean abs. difference (2.59, 2.62, 2.68)
+region pixels	settings	7.29% changed pixels	RGB mean abs. difference (3.32, 3.34, 3.37)
+region pixels	titlebar	3.63% changed pixels	RGB mean abs. difference (1.84, 1.87, 1.89)
+
+narrow-720x600-settings-pages dark: .exp/settings/egui/wpf-parity/f60551cd/settings/narrow-720x600-settings-pages-settings-page-menu-dark.png | .exp/settings/arch/6b8a5459/settings-compact/settings/narrow-720x600-settings-pages-dark.png
+32 comparable anchors, 3 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+whole	5.38% changed pixels	RGB mean abs. difference (2.49, 2.52, 2.62)
+region pixels	settings	5.38% changed pixels	RGB mean abs. difference (2.49, 2.52, 2.62)
+region pixels	titlebar	3.63% changed pixels	RGB mean abs. difference (3.42, 3.46, 3.5)
+
+narrow-360x480-settings-targets light: .exp/settings/egui/wpf-parity/f60551cd/settings/narrow-360x480-settings-targets-settings-targets-light.png | .exp/settings/arch/6b8a5459/settings-compact/settings/narrow-360x480-settings-targets-light.png
+19 comparable anchors, 34 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox	visual	[24.0, 356.0, 312.0, 80.0]	[24, 332, 312, 80]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox	text	[24.0, 363.5, 48.31, 17.0]	[24, 339.6, 48.31333333333333, 16.80000000000001]	[0.0, -23.9, 0.0, -0.2]
+settings.row.ssh:devbox.action.remove	visual	[212.0, 404.0, 76.0, 32.0]	[212, 380, 76, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	hit	[212.0, 404.0, 76.0, 32.0]	[212, 380, 76, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	text	[224.0, 411.5, 51.28, 17.0]	[224, 388.1, 51, 16.80000000000001]	[0.0, -23.4, -0.28, -0.2]
+settings.row.ssh:devbox.action.revoke	visual	[141.0, 404.0, 71.0, 32.0]	[141, 380, 71, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	hit	[141.0, 404.0, 71.0, 32.0]	[141, 380, 71, 32]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	text	[153.0, 411.5, 46.28, 17.0]	[153, 388.1, 46, 16.80000000000001]	[0.0, -23.4, -0.28, -0.2]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:devbox.status	visual	[270.0, 362.0, 66.0, 20.0]	[270, 338, 66, 20]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.status	text	[297.41, 363.5, 38.59, 17.0]	[297.4033333333333, 339.6, 38.59666666666669, 16.80000000000001]	[-0.01, -23.9, 0.01, -0.2]
+settings.row.ssh:devbox.toggle	visual	[304.0, 411.0, 32.0, 18.0]	[304, 387, 32, 18]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:devbox.toggle	hit	[300.0, 407.0, 40.0, 26.0]	[300, 383, 40, 26]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	visual	[24.0, 436.0, 312.0, 44.0]	[24, 412, 312, 68]	[0.0, -24.0, 0.0, 24.0]
+settings.row.ssh:gpu-box	text	[24.0, 443.5, 53.78, 17.0]	[24, 419.6, 53.78666666666666, 16.80000000000001]	[0.0, -23.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.action.remove	WPF only
+settings.row.ssh:gpu-box.action.revoke	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:gpu-box.status	visual	[270.0, 442.0, 66.0, 20.0]	[270, 418, 66, 20]	[0.0, -24.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.status	text	[297.41, 443.5, 38.59, 17.0]	[297.4033333333333, 419.6, 38.59666666666669, 16.80000000000001]	[-0.01, -23.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.toggle	WPF only
+settings.scroll	visual	[352.0, 80.0, 4.0, 154.14]	[352, 80, 4, 157.79092702169626]	[0.0, 0.0, 0.0, 3.65]
+settings.section.ssh	visual	[24.0, 292.0, 312.0, 24.0]	[24, 292, 316, 32]	[0.0, 0.0, 4.0, 8.0]
+settings.section.ssh	text	[24.0, 294.5, 29.78, 19.0]	[24, 298.4, 16, 19.19999999999999]	[0.0, 3.9, -13.78, 0.2]
+settings.section.ssh.action.addSsh	visual	[12.0, 316.0, 120.0, 32.0]	[40, 292, 120, 32]	[28.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.addSsh	hit	[12.0, 316.0, 120.0, 32.0]	[40, 292, 120, 32]	[28.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.addSsh	text	[24.0, 323.5, 95.31, 17.0]	[52, 300.1, 95, 16.80000000000001]	[28.0, -23.4, -0.31, -0.2]
+settings.section.ssh.action.import	visual	[152.0, 316.0, 172.0, 32.0]	[168, 292, 172, 32]	[16.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.import	hit	[152.0, 316.0, 172.0, 32.0]	[168, 292, 172, 32]	[16.0, -24.0, 0.0, 0.0]
+settings.section.ssh.action.import	text	[164.0, 323.5, 147.28, 17.0]	[180, 300.1, 147, 16.80000000000001]	[16.0, -23.4, -0.28, -0.2]
+whole	9.40% changed pixels	RGB mean abs. difference (10.3, 10.12, 9.68)
+region pixels	settings	9.40% changed pixels	RGB mean abs. difference (10.3, 10.12, 9.68)
+region pixels	titlebar	7.24% changed pixels	RGB mean abs. difference (7.19, 7.0, 6.69)
+
+narrow-720x480-settings-keys light: .exp/settings/egui/wpf-parity/f60551cd/settings/narrow-720x480-settings-keys-settings-keyboard-light.png | .exp/settings/arch/6b8a5459/settings-compact/settings/narrow-720x480-settings-keys-light.png
+47 comparable anchors, 5 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.key.commander.caption	text	[24.0, 253.0, 298.94, 14.0]	[24, 252.8, 302, 14.399999999999977]	[0.0, -0.2, 3.06, 0.4]
+settings.row.key.find-thread.caption	text	[24.0, 349.0, 294.94, 14.0]	[24, 348.8, 302, 14.399999999999977]	[0.0, -0.2, 7.06, 0.4]
+whole	9.16% changed pixels	RGB mean abs. difference (4.16, 4.06, 3.87)
+card	7.73% changed pixels	RGB mean abs. difference (6.26, 6.15, 5.92)
+outside card	9.61% changed pixels	RGB mean abs. difference (3.5, 3.41, 3.23)
+region pixels	settings	9.16% changed pixels	RGB mean abs. difference (4.16, 4.06, 3.87)
+region pixels	titlebar	3.62% changed pixels	RGB mean abs. difference (2.44, 2.38, 2.27)
+
+narrow-720x600-settings-pages light: .exp/settings/egui/wpf-parity/f60551cd/settings/narrow-720x600-settings-pages-settings-page-menu-light.png | .exp/settings/arch/6b8a5459/settings-compact/settings/narrow-720x600-settings-pages-light.png
+32 comparable anchors, 3 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+whole	5.62% changed pixels	RGB mean abs. difference (2.64, 2.57, 2.42)
+region pixels	settings	5.62% changed pixels	RGB mean abs. difference (2.64, 2.57, 2.42)
+region pixels	titlebar	3.62% changed pixels	RGB mean abs. difference (3.59, 3.5, 3.35)

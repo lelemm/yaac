@@ -1,0 +1,830 @@
+{
+  "viewport": [
+    720,
+    480
+  ],
+  "anchors": {
+    "titlebar.close": {
+      "visual": [
+        680,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        680,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.maximize": {
+      "visual": [
+        648,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        648,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.minimize": {
+      "visual": [
+        616,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        616,
+        4,
+        32,
+        32
+      ]
+    },
+    "settings.scroll": {
+      "visual": [
+        712,
+        80,
+        4,
+        31.88521323236349
+      ],
+      "hit": [
+        708,
+        80,
+        12,
+        400
+      ]
+    },
+    "settings.back": {
+      "visual": [
+        8,
+        4,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        4,
+        204,
+        32
+      ],
+      "text": [
+        44,
+        11.9,
+        94,
+        16.200000000000003
+      ]
+    },
+    "settings.page-selector": {
+      "visual": [
+        24,
+        48,
+        220,
+        32
+      ],
+      "hit": [
+        24,
+        48,
+        220,
+        32
+      ]
+    },
+    "settings.needs": {
+      "visual": [
+        252,
+        48,
+        43,
+        32
+      ],
+      "hit": [
+        252,
+        48,
+        43,
+        32
+      ]
+    },
+    "settings.title": {
+      "visual": [
+        24,
+        104,
+        578,
+        32
+      ],
+      "text": [
+        24,
+        108,
+        90.5,
+        24
+      ]
+    },
+    "settings.action.resetAllShortcuts": {
+      "visual": [
+        618,
+        104,
+        78,
+        32
+      ],
+      "hit": [
+        618,
+        104,
+        78,
+        32
+      ],
+      "text": [
+        630,
+        111.6,
+        53.50666666666666,
+        16.80000000000001
+      ]
+    },
+    "settings.section.keys.go-to": {
+      "visual": [
+        24,
+        178,
+        672,
+        24
+      ],
+      "text": [
+        24,
+        180.4,
+        40.99666666666667,
+        19.200000000000017
+      ]
+    },
+    "settings.section.keys.go-to.shortcut": {
+      "visual": [
+        343,
+        202,
+        147,
+        16
+      ],
+      "text": [
+        443.4266666666667,
+        202.8,
+        46.57333333333332,
+        14.400000000000006
+      ]
+    },
+    "settings.section.keys.go-to.inTerminal": {
+      "visual": [
+        638,
+        202,
+        58,
+        16
+      ],
+      "text": [
+        638.0033333333333,
+        202.8,
+        57.99666666666667,
+        14.400000000000006
+      ]
+    },
+    "settings.row.key.commander": {
+      "visual": [
+        24,
+        226,
+        672,
+        48
+      ],
+      "text": [
+        24,
+        233.6,
+        77.35333333333334,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.commander.caption": {
+      "visual": [
+        24,
+        252,
+        302,
+        16
+      ],
+      "text": [
+        24,
+        252.8,
+        302,
+        14.399999999999977
+      ]
+    },
+    "settings.row.key.commander.shortcut": {
+      "visual": [
+        335,
+        234,
+        163,
+        32
+      ],
+      "hit": [
+        335,
+        234,
+        163,
+        32
+      ],
+      "text": [
+        422,
+        241.6,
+        67.91666666666669,
+        16.799999999999983
+      ]
+    },
+    "settings.row.key.commander.action.clear": {
+      "visual": [
+        506,
+        234,
+        56,
+        32
+      ],
+      "hit": [
+        506,
+        234,
+        56,
+        32
+      ],
+      "text": [
+        518,
+        241.6,
+        32,
+        16.799999999999983
+      ]
+    },
+    "settings.row.key.commander.action.reset": {
+      "visual": [
+        562,
+        234,
+        60,
+        32
+      ],
+      "hit": [
+        562,
+        234,
+        60,
+        32
+      ],
+      "text": [
+        574,
+        241.6,
+        35.76999999999998,
+        16.799999999999983
+      ]
+    },
+    "settings.row.key.commander.toggle": {
+      "visual": [
+        664,
+        241,
+        32,
+        18
+      ],
+      "hit": [
+        660,
+        237,
+        40,
+        26
+      ]
+    },
+    "settings.row.key.search-threads": {
+      "visual": [
+        24,
+        274,
+        672,
+        48
+      ],
+      "text": [
+        24,
+        281.6,
+        93.27000000000001,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.search-threads.caption": {
+      "visual": [
+        24,
+        300,
+        302,
+        16
+      ],
+      "text": [
+        24,
+        300.8,
+        169.95666666666668,
+        14.399999999999977
+      ]
+    },
+    "settings.row.key.search-threads.shortcut": {
+      "visual": [
+        335,
+        282,
+        163,
+        32
+      ],
+      "hit": [
+        335,
+        282,
+        163,
+        32
+      ],
+      "text": [
+        451,
+        289.6,
+        39,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.search-threads.action.clear": {
+      "visual": [
+        506,
+        282,
+        56,
+        32
+      ],
+      "hit": [
+        506,
+        282,
+        56,
+        32
+      ],
+      "text": [
+        518,
+        289.6,
+        32,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.search-threads.action.reset": {
+      "visual": [
+        562,
+        282,
+        60,
+        32
+      ],
+      "hit": [
+        562,
+        282,
+        60,
+        32
+      ],
+      "text": [
+        574,
+        289.6,
+        35.76999999999998,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.search-threads.toggle": {
+      "visual": [
+        664,
+        289,
+        32,
+        18
+      ],
+      "hit": [
+        660,
+        285,
+        40,
+        26
+      ]
+    },
+    "settings.row.key.find-thread": {
+      "visual": [
+        24,
+        322,
+        672,
+        48
+      ],
+      "text": [
+        24,
+        329.6,
+        96.42,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.find-thread.caption": {
+      "visual": [
+        24,
+        348,
+        302,
+        16
+      ],
+      "text": [
+        24,
+        348.8,
+        302,
+        14.399999999999977
+      ]
+    },
+    "settings.row.key.find-thread.shortcut": {
+      "visual": [
+        335,
+        330,
+        163,
+        32
+      ],
+      "hit": [
+        335,
+        330,
+        163,
+        32
+      ],
+      "text": [
+        451,
+        337.6,
+        39,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.find-thread.action.clear": {
+      "visual": [
+        506,
+        330,
+        56,
+        32
+      ],
+      "hit": [
+        506,
+        330,
+        56,
+        32
+      ],
+      "text": [
+        518,
+        337.6,
+        32,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.find-thread.action.reset": {
+      "visual": [
+        562,
+        330,
+        60,
+        32
+      ],
+      "hit": [
+        562,
+        330,
+        60,
+        32
+      ],
+      "text": [
+        574,
+        337.6,
+        35.76999999999998,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.find-thread.toggle": {
+      "visual": [
+        664,
+        337,
+        32,
+        18
+      ],
+      "hit": [
+        660,
+        333,
+        40,
+        26
+      ]
+    },
+    "settings.row.key.needs-next": {
+      "visual": [
+        24,
+        370,
+        672,
+        48
+      ],
+      "text": [
+        24,
+        377.6,
+        171.88000000000002,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.needs-next.caption": {
+      "visual": [
+        24,
+        396,
+        302,
+        16
+      ],
+      "text": [
+        24,
+        396.8,
+        277.43666666666667,
+        14.399999999999977
+      ]
+    },
+    "settings.row.key.needs-next.shortcut": {
+      "visual": [
+        335,
+        378,
+        163,
+        32
+      ],
+      "hit": [
+        335,
+        378,
+        163,
+        32
+      ],
+      "text": [
+        452,
+        385.6,
+        37.84333333333336,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.needs-next.action.clear": {
+      "visual": [
+        506,
+        378,
+        56,
+        32
+      ],
+      "hit": [
+        506,
+        378,
+        56,
+        32
+      ],
+      "text": [
+        518,
+        385.6,
+        32,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.needs-next.action.reset": {
+      "visual": [
+        562,
+        378,
+        60,
+        32
+      ],
+      "hit": [
+        562,
+        378,
+        60,
+        32
+      ],
+      "text": [
+        574,
+        385.6,
+        35.76999999999998,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.needs-next.toggle": {
+      "visual": [
+        664,
+        385,
+        32,
+        18
+      ],
+      "hit": [
+        660,
+        381,
+        40,
+        26
+      ]
+    },
+    "settings.row.key.jump-to-bottom": {
+      "visual": [
+        24,
+        418,
+        672,
+        48
+      ],
+      "text": [
+        24,
+        425.6,
+        127.35000000000002,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.jump-to-bottom.caption": {
+      "visual": [
+        24,
+        444,
+        302,
+        16
+      ],
+      "text": [
+        24,
+        444.8,
+        244.53333333333336,
+        14.399999999999977
+      ]
+    },
+    "settings.row.key.jump-to-bottom.shortcut": {
+      "visual": [
+        335,
+        426,
+        163,
+        32
+      ],
+      "hit": [
+        335,
+        426,
+        163,
+        32
+      ],
+      "text": [
+        435,
+        433.6,
+        54.99333333333334,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.jump-to-bottom.action.clear": {
+      "visual": [
+        506,
+        426,
+        56,
+        32
+      ],
+      "hit": [
+        506,
+        426,
+        56,
+        32
+      ],
+      "text": [
+        518,
+        433.6,
+        32,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.jump-to-bottom.action.reset": {
+      "visual": [
+        562,
+        426,
+        60,
+        32
+      ],
+      "hit": [
+        562,
+        426,
+        60,
+        32
+      ],
+      "text": [
+        574,
+        433.6,
+        35.76999999999998,
+        16.80000000000001
+      ]
+    },
+    "settings.row.key.jump-to-bottom.toggle": {
+      "visual": [
+        664,
+        433,
+        32,
+        18
+      ],
+      "hit": [
+        660,
+        429,
+        40,
+        26
+      ]
+    },
+    "settings.row.key.prev-message": {
+      "visual": [
+        24,
+        466,
+        672,
+        14
+      ],
+      "text": [
+        24,
+        473.6,
+        149.44333333333336,
+        6.399999999999977
+      ]
+    },
+    "settings.row.key.prev-message.shortcut": {
+      "visual": [
+        335,
+        474,
+        163,
+        6
+      ],
+      "hit": [
+        335,
+        474,
+        163,
+        6
+      ]
+    },
+    "settings.row.key.prev-message.action.clear": {
+      "visual": [
+        506,
+        474,
+        56,
+        6
+      ],
+      "hit": [
+        506,
+        474,
+        56,
+        6
+      ]
+    },
+    "settings.row.key.prev-message.action.reset": {
+      "visual": [
+        562,
+        474,
+        60,
+        6
+      ],
+      "hit": [
+        562,
+        474,
+        60,
+        6
+      ]
+    },
+    "dialog.keyboardConflict": {
+      "visual": [
+        140,
+        146,
+        440,
+        188
+      ]
+    },
+    "dialog.keyboardConflict.title": {
+      "visual": [
+        164,
+        170,
+        168,
+        28
+      ],
+      "text": [
+        164,
+        170,
+        168,
+        28
+      ]
+    },
+    "dialog.keyboardConflict.action.replace": {
+      "visual": [
+        164,
+        278,
+        76,
+        32
+      ],
+      "hit": [
+        164,
+        278,
+        76,
+        32
+      ],
+      "text": [
+        176,
+        285.6,
+        52,
+        16.8
+      ]
+    },
+    "dialog.keyboardConflict.action.cancel": {
+      "visual": [
+        248,
+        278,
+        92,
+        32
+      ],
+      "hit": [
+        248,
+        278,
+        92,
+        32
+      ],
+      "text": [
+        260,
+        285.6,
+        41.67666666666667,
+        16.8
+      ]
+    }
+  },
+  "regions": {
+    "titlebar": [
+      0,
+      0,
+      720,
+      40
+    ],
+    "settings": [
+      0,
+      0,
+      720,
+      480
+    ]
+  }
+}
