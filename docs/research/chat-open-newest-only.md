@@ -1,7 +1,7 @@
 # Newest-only split turn opening review
 
 Product branch `exp/wpf-opening-partial-turn`, based directly on `fa4436a9`. The measured
-product code is `6d52e13e`. Product head `b6b8e1bd` adds a test-only lint correction.
+product code is `6d52e13e`. Product head `8337389c` adds only headless test setup corrections.
 The measurement builds used baseline evidence `e9cf95eb` and candidate evidence `4d2c2e27`.
 Both clients and the isolated fixture advertised build `0.1.0+91087`. The product commits
 contain no measurement hooks.
@@ -77,7 +77,9 @@ transcript's first viewport acknowledgement. The targeted regression
 and new viewport positions of the same item after ten activity rows are prepended.
 
 On Arch, `cargo test --locked -j4 -p yaac-core --lib --test reducers` at `b6b8e1bd`
-passed 278 unit tests and 10 reducer tests.
+passed 278 unit tests and 10 reducer tests. The egui viewport regression passed at
+`8337389c`. All 28 tests in the egui thread and WPF transcript projection groups passed
+in the same compiled test binary.
 
 ## Reproduction
 
