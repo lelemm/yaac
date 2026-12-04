@@ -645,8 +645,7 @@ impl Client {
             self.map_ssh_records();
             if self.state.copies.dirty && !self.state.hub.reconnecting { self.follow_copies(); }
         }
-        self.pump_history_prefetch(std::time::Instant::now());
-        any
+        self.pump_history_prefetch(std::time::Instant::now()) || any
     }
 
     fn request(&mut self, method: &str, params: Value, call: Call) -> RpcId {
@@ -1726,9 +1725,10 @@ impl Client {
         };
         if matches!(read, Call::ReadOlder(_, _, true)) {
             let opening_turn = t.partial_head.as_ref();
-            if opening_turn.is_some_and(|turn| page.items.first().is_none_or(|item| &item.turn_id != turn))
-                || page.continues_turn == Some(true)
-                    && (page.items.is_empty() || page.cursor.is_none() || page.cursor.as_ref().map(|c| c.as_str()) == edge.map(String::as_str))
+            let repeated = page.cursor.as_ref().is_some_and(|cursor| Some(cursor.as_str()) == edge.map(String::as_str));
+            if repeated || opening_turn.is_some_and(|turn| {
+                page.items.is_empty() || page.items.iter().any(|item| &item.turn_id != turn)
+            }) || page.continues_turn == Some(true) && (page.items.is_empty() || page.cursor.is_none())
             {
                 self.on_error(read, &ErrorObject::new(ErrorCode::InvalidParams, "The thread changed while loading history."));
                 return;
@@ -2657,7 +2657,7 @@ impl Client {
             .filter(|opening| opening.queued).map(|opening| opening.resume_at).min()
     }
 
-    fn pump_history_prefetch(&mut self, now: std::time::Instant) {
+    fn pump_history_prefetch(&mut self, now: std::time::Instant) -> bool {
         let ready: Vec<_> = self.state.transcripts.iter_mut().filter_map(|(key, t)| {
             let opening = t.opening_history.as_mut().filter(|o| o.queued && now >= o.resume_at)?;
             let cursor = t.older_cursor.clone()?;
@@ -2665,9 +2665,11 @@ impl Client {
             t.loading_older = true;
             Some((key.clone(), cursor))
         }).collect();
+        let dispatched = !ready.is_empty();
         for (key, cursor) in ready {
             self.read_opening_buffer(&key, cursor);
         }
+        dispatched
     }
 
     /// Move the transcript window toward older messages.
@@ -5095,7 +5097,10 @@ mod history_tests {
         assert_eq!(t.partial_head.as_ref().unwrap().as_str(), "turn");
         assert!(client.pending.is_empty());
 
-        client.pump_history_prefetch(client.history_prefetch_deadline().unwrap());
+        let fallback = client.history_prefetch_deadline().unwrap();
+        assert!(!client.pump_history_prefetch(fallback - std::time::Duration::from_nanos(1)));
+        assert!(client.history_viewport_ready(&key));
+        assert!(client.pump_history_prefetch(client.history_prefetch_deadline().unwrap()));
         let continuation = client.pending.drain().next().unwrap().1;
         client.on_result(continuation, json!({
             "items": [item("start")], "position": position,
