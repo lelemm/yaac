@@ -1191,6 +1191,10 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
                 && let Some(item) = t.items().get(*index)
             {
                 let drawn = r.response.rect;
+                #[cfg(all(feature = "glow", target_os = "linux"))]
+                if item.id.as_str() == crate::chat_open_probe::LAST {
+                    crate::chat_open_probe::paint(ui, drawn, app.client.chat_open_probe);
+                }
                 crate::anchors::record_visible(ui.ctx(), ui.clip_rect(), format!("transcript.row.{}", item.id), crate::anchors::Anchor { visual: drawn, hit: None, text: None });
             }
             // Its time, while it is hovered, in the line kept free under it (D154).

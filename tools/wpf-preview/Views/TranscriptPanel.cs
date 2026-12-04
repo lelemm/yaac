@@ -45,6 +45,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
 
     protected override Size MeasureOverride(Size availableSize)
     {
+        using var timing = ChatOpenNativeTiming.Measure(ChatOpenNativeTiming.Stage.Measure);
         var children = InternalChildren;
         var width = availableSize.Width;
         var viewport = availableSize.Height;
@@ -151,6 +152,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
                     InsertInternalChild(childIndex, child);
                     generator.PrepareItemContainer(child);
                 }
+                ChatOpenRowTiming.Request(rows[i]);
                 child.Measure(new Size(width, double.PositiveInfinity));
                 var measurement = heights.GetOrCreateValue(rows[i]);
                 measurement.Width = width;
@@ -184,6 +186,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
 
     protected override Size ArrangeOverride(Size finalSize)
     {
+        using var timing = ChatOpenNativeTiming.Measure(ChatOpenNativeTiming.Stage.Arrange);
         var children = InternalChildren;
         for (var childIndex = 0; childIndex < children.Count; childIndex++)
         {

@@ -91,6 +91,7 @@ mod theme;
 mod theme_capture;
 mod custom_themes;
 mod thread;
+mod chat_open_probe;
 mod timeline;
 mod titlebar;
 #[cfg(feature = "desktop")]

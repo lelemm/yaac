@@ -422,7 +422,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                     app.browsers.fit_window(&thread, one_view, focused);
                 }
             }
-            let current = view(
+            let mut current = view(
                 &app,
                 selected_settings_target.as_ref(),
                 insert.as_ref().map(|(_, v)| v),
@@ -431,6 +431,13 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                 &mut preview_markdown,
                 (window_shown && !app.ui.settings && agent_rows_visible).then_some(&ctx),
             );
+            if crate::chat_open_probe::path().is_some() && window_shown {
+                let (pages, page_bytes) = app.client.chat_open_probe;
+                current.insert("chatOpenProbe".into(), json!({
+                    "ready": crate::chat_open_probe::ready(&app.client).map(|key| key.address()),
+                    "pages": pages, "pageBytes": page_bytes,
+                }));
+            }
             let mut changes: Map<String, Value> = current
                 .iter()
                 .filter(|(key, value)| previous.get(*key) != Some(*value))

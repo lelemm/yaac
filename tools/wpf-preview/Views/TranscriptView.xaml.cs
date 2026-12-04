@@ -175,6 +175,7 @@ public partial class TranscriptView : UserControl
 
     public void Render(JsonElement view)
     {
+        using var timing = ChatOpenNativeTiming.Measure(ChatOpenNativeTiming.Stage.TranscriptModel);
         var nextId = view.Value("threadId").Text();
         var switched = thread is null || nextId != threadId;
         var pin = pendingPin ?? CapturePin();
@@ -596,6 +597,24 @@ public partial class TranscriptView : UserControl
                 return visible;
         }
         return null;
+    }
+
+    internal string[] FixtureRowProfile() => ChatOpenRowTiming.Finish(RealizedContainers());
+
+    internal int FixtureRealizedRows()
+    {
+        if (panel is null || !double.IsFinite(panel.ViewportWidth) || !double.IsFinite(panel.ViewportHeight)
+            || panel.ViewportWidth <= 0 || panel.ViewportHeight <= 0)
+            throw new InvalidOperationException("The realized fixture transcript has an unbounded viewport.");
+        return RealizedContainers().Count();
+    }
+
+    internal bool FixtureReplyInViewport()
+    {
+        if (!IsVisible || !IsArrangeValid)
+            return false;
+        return RealizedRows().Any(row => row.Row.Id == "chat-open-newest-reply"
+            && row.Bottom > Math.Max(row.Top, 0) && row.Top < panel!.ViewportHeight);
     }
 
     private IEnumerable<(TranscriptRow Row, double Top, double Bottom)> RealizedRows()
