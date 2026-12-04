@@ -1,0 +1,27 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-hubs@add dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@add-settings-hubs-dark.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@add-dark.png
+40 comparable anchors, 0 residual rows
+whole	2.20% changed pixels	RGB mean abs. difference (1.03, 1.04, 1.07)
+region pixels	settings	2.20% changed pixels	RGB mean abs. difference (1.03, 1.04, 1.07)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-hubs@rename dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@rename-settings-hubs-dark.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@rename-dark.png
+39 comparable anchors, 0 residual rows
+whole	2.07% changed pixels	RGB mean abs. difference (1.12, 1.14, 1.16)
+region pixels	settings	2.07% changed pixels	RGB mean abs. difference (1.12, 1.14, 1.16)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-hubs@add light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@add-settings-hubs-light.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@add-light.png
+40 comparable anchors, 0 residual rows
+whole	2.21% changed pixels	RGB mean abs. difference (1.09, 1.06, 1.0)
+region pixels	settings	2.21% changed pixels	RGB mean abs. difference (1.09, 1.06, 1.0)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-hubs@rename light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@rename-settings-hubs-light.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@rename-light.png
+39 comparable anchors, 0 residual rows
+whole	2.09% changed pixels	RGB mean abs. difference (1.18, 1.15, 1.1)
+region pixels	settings	2.09% changed pixels	RGB mean abs. difference (1.18, 1.15, 1.1)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

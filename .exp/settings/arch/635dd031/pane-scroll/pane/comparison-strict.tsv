@@ -1,0 +1,66 @@
+pane: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-narrow-many-tabs@scroll dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll.png | .exp/settings/arch/635dd031/pane-scroll/pane/pane-narrow-many-tabs@scroll-dark.png
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 88.0, 36.84, 4.0]	[843.144597887896, 88, 36.85540211210398, 4]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll-hover dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll-hover.png | .exp/settings/arch/635dd031/pane-scroll/pane/pane-narrow-many-tabs@scroll-hover-dark.png
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 87.0, 36.84, 6.0]	[843.144597887896, 87, 36.85540211210398, 6]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll-hover light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll-hover.png | .exp/settings/arch/635dd031/pane-scroll/pane/pane-narrow-many-tabs@scroll-hover-light.png
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 87.0, 36.84, 6.0]	[843.144597887896, 87, 36.85540211210398, 6]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll.png | .exp/settings/arch/635dd031/pane-scroll/pane/pane-narrow-many-tabs@scroll-light.png
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 88.0, 36.84, 4.0]	[843.144597887896, 88, 36.85540211210398, 4]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]

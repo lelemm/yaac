@@ -1,0 +1,16 @@
+dark-narrow-many-tabs.png unchanged
+dark-narrow-many-tabs@scroll-hover.png unchanged
+dark-narrow-many-tabs@scroll.png unchanged
+dark-panel-open.png unchanged
+dark-wide-files.png unchanged
+light-narrow-many-tabs.png unchanged
+light-narrow-many-tabs@scroll-hover.png unchanged
+light-narrow-many-tabs@scroll.png unchanged
+light-panel-open.png unchanged
+light-wide-files.png unchanged
+settings-hubs-settings-hubs-dark.png unchanged
+settings-hubs-settings-hubs-light.png unchanged
+settings-hubs@add-settings-hubs-dark.png unchanged
+settings-hubs@add-settings-hubs-light.png unchanged
+settings-hubs@rename-settings-hubs-dark.png unchanged
+settings-hubs@rename-settings-hubs-light.png unchanged

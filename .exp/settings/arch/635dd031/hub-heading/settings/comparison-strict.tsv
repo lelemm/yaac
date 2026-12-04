@@ -1,0 +1,50 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+settings-hubs@add dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@add-settings-hubs-dark.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@add-dark.png
+40 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 266.0, 285.59, 48.0]	[276, 266, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 292.0, 285.59, 16.0]	[276, 292, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 280.0, 88.41, 20.0]	[578, 280, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+settings-hubs@rename dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@rename-settings-hubs-dark.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@rename-dark.png
+39 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 476, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 502, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 490, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+settings-hubs@add light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@add-settings-hubs-light.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@add-light.png
+40 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 266.0, 285.59, 48.0]	[276, 266, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 292.0, 285.59, 16.0]	[276, 292, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 280.0, 88.41, 20.0]	[578, 280, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+settings-hubs@rename light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-hubs@rename-settings-hubs-light.png | .exp/settings/arch/635dd031/hub-heading/settings/settings-hubs@rename-light.png
+39 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 476, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 502, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 490, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
