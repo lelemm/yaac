@@ -1,0 +1,99 @@
+Job de90fa74e1334bc282249a5e546ec859
+{
+  "job": "de90fa74e1334bc282249a5e546ec859",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "12",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 98196,
+      "rendererToControllerBytes": 344,
+      "seconds": 10.091
+    },
+    {
+      "theme": "light",
+      "scene": "12",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 98197,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.739
+    },
+    {
+      "theme": "dark",
+      "scene": "36",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 156405,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.279
+    },
+    {
+      "theme": "light",
+      "scene": "36",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 151349,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.209
+    },
+    {
+      "theme": "dark",
+      "scene": "discovery@sessions",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 152371,
+      "rendererToControllerBytes": 341,
+      "seconds": 10.005
+    },
+    {
+      "theme": "light",
+      "scene": "discovery@sessions",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 152372,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.779
+    },
+    {
+      "theme": "dark",
+      "scene": "discovery@older",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 96281,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.754
+    },
+    {
+      "theme": "light",
+      "scene": "discovery@older",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 96282,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.802
+    }
+  ],
+  "type": "capture",
+  "seconds": 40.573
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-sidebar-groups-rows/target/wpf-rows
+Host elapsed: 49.302 s

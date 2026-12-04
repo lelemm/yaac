@@ -1,0 +1,86 @@
+{
+  "focusId": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle",
+  "watchIds": [
+    "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle",
+    "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+    "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+    "menu.surface.sidebar.group-context",
+    "menu.item.section.archiveAll"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+    },
+    {
+      "key": "Shift+F10",
+      "present": [
+        "menu.surface.sidebar.group-context",
+        "menu.item.section.archiveAll"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+      "absent": [
+        "menu.surface.sidebar.group-context"
+      ]
+    },
+    {
+      "key": "Tab",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "menu.surface.sidebar.group-context",
+        "menu.item.section.archiveAll"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+      "absent": [
+        "menu.surface.sidebar.group-context"
+      ]
+    },
+    {
+      "key": "Space",
+      "present": [
+        "menu.surface.sidebar.group-context",
+        "menu.item.section.archiveAll"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+      "absent": [
+        "menu.surface.sidebar.group-context"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+    },
+    {
+      "key": "Enter",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+    },
+    {
+      "key": "Space",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle"
+    },
+    {
+      "key": "Enter",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle"
+    },
+    {
+      "key": "Space",
+      "focused": "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+Job 97ee3d2c843344a6a860874bcc7072e6
+{
+  "job": "97ee3d2c843344a6a860874bcc7072e6",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "discovery",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 156899,
+      "rendererToControllerBytes": 341,
+      "seconds": 11.995
+    },
+    {
+      "theme": "light",
+      "scene": "discovery",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 95816,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.718
+    },
+    {
+      "theme": "dark",
+      "scene": "discovery@more",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 95814,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.668
+    },
+    {
+      "theme": "light",
+      "scene": "discovery@more",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 95815,
+      "rendererToControllerBytes": 341,
+      "seconds": 3.062
+    },
+    {
+      "theme": "dark",
+      "scene": "discovery@focus",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 95814,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.786
+    },
+    {
+      "theme": "light",
+      "scene": "discovery@focus",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 95815,
+      "rendererToControllerBytes": 341,
+      "seconds": 2.718
+    }
+  ],
+  "type": "capture",
+  "seconds": 28.793
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-sidebar-groups-rows/target/wpf-groups
+Host elapsed: 37.815 s

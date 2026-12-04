@@ -1,0 +1,1229 @@
+{
+  "viewport": [
+    1280,
+    800
+  ],
+  "anchors": {
+    "titlebar.close": {
+      "visual": [
+        1240,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        1240,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.maximize": {
+      "visual": [
+        1208,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        1208,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.minimize": {
+      "visual": [
+        1176,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        1176,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.add-pane": {
+      "visual": [
+        1144,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        1144,
+        4,
+        32,
+        32
+      ]
+    },
+    "shell.sidebar": {
+      "visual": [
+        0,
+        0,
+        280,
+        800
+      ]
+    },
+    "shell.divider.sidebar": {
+      "visual": [
+        279,
+        0,
+        1,
+        800
+      ]
+    },
+    "sidebar.bar.wordmark": {
+      "visual": [
+        20,
+        10,
+        43,
+        19
+      ],
+      "text": [
+        20,
+        9.899999999999999,
+        42.973333333333336,
+        19.200000000000003
+      ]
+    },
+    "sidebar.bar.collapse": {
+      "visual": [
+        240,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        240,
+        4,
+        32,
+        32
+      ]
+    },
+    "sidebar.bar.back": {
+      "visual": [
+        71,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        71,
+        4,
+        32,
+        32
+      ]
+    },
+    "sidebar.bar.forward": {
+      "visual": [
+        103,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        103,
+        4,
+        32,
+        32
+      ]
+    },
+    "sidebar.bar.needs": {
+      "visual": [
+        135,
+        4,
+        43,
+        32
+      ],
+      "hit": [
+        135,
+        4,
+        43,
+        32
+      ]
+    },
+    "sidebar.bar.new": {
+      "visual": [
+        187,
+        4,
+        53,
+        32
+      ],
+      "hit": [
+        187,
+        4,
+        53,
+        32
+      ]
+    },
+    "sidebar.search": {
+      "visual": [
+        8,
+        40,
+        264,
+        32
+      ],
+      "hit": [
+        8,
+        40,
+        264,
+        32
+      ],
+      "text": [
+        44,
+        47.6,
+        56.013333333333335,
+        16.8
+      ]
+    },
+    "sidebar.search.order": {
+      "visual": [
+        208,
+        40,
+        32,
+        32
+      ],
+      "hit": [
+        208,
+        40,
+        32,
+        32
+      ],
+      "text": [
+        216,
+        46.4,
+        16,
+        19.200000000000003
+      ]
+    },
+    "sidebar.search.group": {
+      "visual": [
+        240,
+        40,
+        32,
+        32
+      ],
+      "hit": [
+        240,
+        40,
+        32,
+        32
+      ],
+      "text": [
+        249.96833333333333,
+        46.4,
+        12.063333333333334,
+        19.200000000000003
+      ]
+    },
+    "sidebar.footer.settings": {
+      "visual": [
+        8,
+        760,
+        100,
+        32
+      ],
+      "hit": [
+        8,
+        760,
+        100,
+        32
+      ],
+      "text": [
+        44,
+        767.1,
+        51.593333333333334,
+        16.8
+      ]
+    },
+    "sidebar.footer.status": {
+      "visual": [
+        127,
+        760,
+        137,
+        32
+      ],
+      "hit": [
+        127,
+        760,
+        137,
+        32
+      ]
+    },
+    "sidebar.list.viewport": {
+      "visual": [
+        8,
+        80,
+        272,
+        672
+      ]
+    },
+    "sidebar.scroll": {
+      "visual": [
+        272,
+        80,
+        4,
+        358.4
+      ],
+      "hit": [
+        268,
+        80,
+        12,
+        672
+      ]
+    },
+    "sidebar.group.pinned": {
+      "visual": [
+        8,
+        80,
+        264,
+        32
+      ],
+      "hit": [
+        8,
+        80,
+        264,
+        32
+      ],
+      "text": [
+        20,
+        88.8,
+        37.443333333333335,
+        14.400000000000006
+      ]
+    },
+    "sidebar.group.pinned.toggle": {
+      "visual": [
+        8,
+        80,
+        252,
+        32
+      ],
+      "hit": [
+        8,
+        80,
+        252,
+        32
+      ],
+      "text": [
+        20,
+        88.8,
+        37.443333333333335,
+        14.400000000000006
+      ]
+    },
+    "sidebar.row.devbox/portal-external-2.harness": {
+      "visual": [
+        72,
+        142,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-2": {
+      "visual": [
+        8,
+        112,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        112,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        120.1,
+        108,
+        16.80000000000001
+      ]
+    },
+    "sidebar.group.g|p:devbox/portal-api|m:devbox": {
+      "visual": [
+        8,
+        168,
+        264,
+        32
+      ],
+      "hit": [
+        8,
+        168,
+        154,
+        32
+      ],
+      "text": [
+        20,
+        176.8,
+        53.56666666666666,
+        14.400000000000006
+      ]
+    },
+    "sidebar.group.g|p:devbox/portal-api|m:devbox.toggle": {
+      "visual": [
+        8,
+        168,
+        154,
+        32
+      ],
+      "hit": [
+        8,
+        168,
+        154,
+        32
+      ],
+      "text": [
+        20,
+        176.8,
+        53.56666666666666,
+        14.400000000000006
+      ]
+    },
+    "sidebar.group.g|p:devbox/portal-api|m:devbox.discovered": {
+      "visual": [
+        166,
+        172,
+        50,
+        24
+      ],
+      "hit": [
+        166,
+        168,
+        50,
+        32
+      ],
+      "text": [
+        174,
+        173.9,
+        33.53333333333333,
+        19.200000000000017
+      ]
+    },
+    "sidebar.row.devbox/t-fix.branch": {
+      "visual": [
+        107,
+        226,
+        91,
+        22
+      ]
+    },
+    "sidebar.row.devbox/t-fix.harness": {
+      "visual": [
+        72,
+        230,
+        27,
+        14
+      ]
+    },
+    "sidebar.row.devbox/t-fix": {
+      "visual": [
+        8,
+        200,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        200,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        208.1,
+        113.73666666666668,
+        16.80000000000001
+      ]
+    },
+    "sidebar.row.devbox/portal-external-1.harness": {
+      "visual": [
+        72,
+        278,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-1": {
+      "visual": [
+        8,
+        248,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        248,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        256.1,
+        167,
+        16.80000000000001
+      ]
+    },
+    "sidebar.row.devbox/portal-own-0.harness": {
+      "visual": [
+        72,
+        326,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-own-0": {
+      "visual": [
+        8,
+        296,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        296,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        304.1,
+        166.59333333333333,
+        16.80000000000001
+      ]
+    },
+    "sidebar.row.devbox/portal-own-1.harness": {
+      "visual": [
+        72,
+        374,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-own-1": {
+      "visual": [
+        8,
+        344,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        344,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        352.1,
+        115,
+        16.80000000000001
+      ]
+    },
+    "sidebar.group.g|p:devbox/portal-api|m:devbox.discovered.header": {
+      "visual": [
+        8,
+        392,
+        264,
+        24
+      ],
+      "text": [
+        15,
+        397.9,
+        54.876666666666665,
+        13.199999999999989
+      ]
+    },
+    "sidebar.row.devbox/portal-external-0.harness": {
+      "visual": [
+        72,
+        446,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-0": {
+      "visual": [
+        8,
+        416,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        416,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        424.1,
+        139.58,
+        16.80000000000001
+      ]
+    },
+    "sidebar.row.devbox/portal-external-3.harness": {
+      "visual": [
+        72,
+        494,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-3": {
+      "visual": [
+        8,
+        464,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        464,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        472.1,
+        144,
+        16.80000000000001
+      ]
+    },
+    "sidebar.row.devbox/portal-external-4.harness": {
+      "visual": [
+        72,
+        542,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-4": {
+      "visual": [
+        8,
+        512,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        512,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        520.1,
+        120,
+        16.799999999999955
+      ]
+    },
+    "sidebar.row.devbox/portal-external-5.harness": {
+      "visual": [
+        72,
+        590,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-5": {
+      "visual": [
+        8,
+        560,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        560,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        568.1,
+        142.59333333333333,
+        16.799999999999955
+      ]
+    },
+    "sidebar.row.devbox/portal-external-6.harness": {
+      "visual": [
+        72,
+        638,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-6": {
+      "visual": [
+        8,
+        608,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        608,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        616.1,
+        145,
+        16.799999999999955
+      ]
+    },
+    "sidebar.row.devbox/portal-external-7.harness": {
+      "visual": [
+        72,
+        686,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-7": {
+      "visual": [
+        8,
+        656,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        656,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        664.1,
+        124.50333333333333,
+        16.799999999999955
+      ]
+    },
+    "sidebar.row.devbox/portal-external-8.harness": {
+      "visual": [
+        72,
+        734,
+        32,
+        14
+      ]
+    },
+    "sidebar.row.devbox/portal-external-8": {
+      "visual": [
+        8,
+        704,
+        264,
+        48
+      ],
+      "hit": [
+        8,
+        704,
+        264,
+        48
+      ],
+      "text": [
+        44,
+        712.1,
+        111.55000000000001,
+        16.799999999999955
+      ]
+    },
+    "thread.title": {
+      "visual": [
+        380,
+        8,
+        170,
+        24
+      ],
+      "text": [
+        380,
+        8,
+        170,
+        24
+      ]
+    },
+    "thread.subtitle": {
+      "visual": [
+        380,
+        40,
+        321,
+        16
+      ],
+      "text": [
+        380,
+        40,
+        321,
+        16
+      ]
+    },
+    "thread.transcript": {
+      "visual": [
+        280,
+        72,
+        1000,
+        544
+      ],
+      "hit": [
+        1268,
+        72,
+        12,
+        544
+      ]
+    },
+    "transcript.scrollbar": {
+      "visual": [
+        1272,
+        174.78341013824883,
+        4,
+        441.2165898617512
+      ],
+      "hit": [
+        1268,
+        72,
+        12,
+        544
+      ]
+    },
+    "transcript.row.f2": {
+      "visual": [
+        382,
+        40,
+        796,
+        22
+      ],
+      "hit": [
+        382,
+        40,
+        796,
+        22
+      ]
+    },
+    "transcript.row.f3": {
+      "visual": [
+        382,
+        92,
+        796,
+        22
+      ],
+      "hit": [
+        382,
+        92,
+        796,
+        22
+      ]
+    },
+    "transcript.row.f4": {
+      "visual": [
+        380,
+        114,
+        800,
+        180
+      ]
+    },
+    "transcript.card.r-fix": {
+      "visual": [
+        380,
+        303,
+        800,
+        288
+      ]
+    },
+    "transcript.row.f5": {
+      "visual": [
+        380,
+        303,
+        800,
+        288
+      ]
+    },
+    "transcript.card.r-fix.title": {
+      "visual": [
+        420,
+        320.6,
+        103.39999999999998,
+        16.80000000000001
+      ],
+      "text": [
+        420,
+        320.6,
+        103.39999999999998,
+        16.80000000000001
+      ]
+    },
+    "transcript.card.r-fix.command": {
+      "visual": [
+        396,
+        367,
+        768,
+        100
+      ],
+      "text": [
+        1116,
+        379.8,
+        27,
+        14.399999999999977
+      ]
+    },
+    "transcript.card.r-fix.command.copy": {
+      "visual": [
+        1102,
+        375,
+        54,
+        24
+      ],
+      "hit": [
+        1102,
+        375,
+        54,
+        24
+      ],
+      "text": [
+        1116,
+        379.8,
+        27,
+        14.399999999999977
+      ]
+    },
+    "transcript.card.r-fix.command.fold": {
+      "visual": [
+        996,
+        435,
+        98,
+        24
+      ],
+      "hit": [
+        996,
+        435,
+        98,
+        24
+      ],
+      "text": [
+        1004,
+        439.8,
+        81.67666666666673,
+        14.399999999999977
+      ]
+    },
+    "transcript.card.r-fix.metadata": {
+      "visual": [
+        396,
+        515,
+        768,
+        16
+      ]
+    },
+    "transcript.card.r-fix.approval:allow": {
+      "visual": [
+        396,
+        543,
+        117,
+        32
+      ],
+      "hit": [
+        396,
+        543,
+        117,
+        32
+      ],
+      "text": [
+        408,
+        550.6,
+        72.51333333333332,
+        16.799999999999955
+      ]
+    },
+    "transcript.card.r-fix.approval:allow-thread": {
+      "visual": [
+        517,
+        543,
+        153,
+        32
+      ],
+      "hit": [
+        517,
+        543,
+        153,
+        32
+      ],
+      "text": [
+        529,
+        550.6,
+        128.83000000000004,
+        16.799999999999955
+      ]
+    },
+    "transcript.card.r-fix.approval:deny": {
+      "visual": [
+        674,
+        543,
+        82,
+        32
+      ],
+      "hit": [
+        674,
+        543,
+        82,
+        32
+      ],
+      "text": [
+        686,
+        550.6,
+        32,
+        16.799999999999955
+      ]
+    },
+    "composer": {
+      "visual": [
+        380,
+        624,
+        800,
+        130
+      ]
+    },
+    "composer.editor": {
+      "visual": [
+        392,
+        636,
+        776,
+        66
+      ],
+      "hit": [
+        392,
+        636,
+        776,
+        66
+      ]
+    },
+    "composer.editor.viewport": {
+      "visual": [
+        392,
+        636,
+        776,
+        66
+      ]
+    },
+    "composer.action.stop": {
+      "visual": [
+        1115,
+        710,
+        53,
+        32
+      ],
+      "hit": [
+        1115,
+        710,
+        53,
+        32
+      ]
+    },
+    "composer.action.queue": {
+      "visual": [
+        1023,
+        710,
+        88,
+        32
+      ]
+    },
+    "composer.attach.pick": {
+      "visual": [
+        951,
+        710,
+        32,
+        32
+      ],
+      "hit": [
+        951,
+        710,
+        32,
+        32
+      ]
+    },
+    "composer.actions": {
+      "visual": [
+        951,
+        710,
+        217,
+        32
+      ]
+    },
+    "composer.hint": {
+      "visual": [
+        392,
+        719,
+        555,
+        14
+      ],
+      "text": [
+        392,
+        718.8,
+        428.8166666666667,
+        14.4
+      ]
+    },
+    "composer.controls": {
+      "visual": [
+        380,
+        758,
+        800,
+        32
+      ]
+    },
+    "composer.controls.context": {
+      "visual": [
+        822,
+        764,
+        96,
+        14
+      ],
+      "text": [
+        894,
+        763.8,
+        23.62666666666667,
+        14.4
+      ]
+    },
+    "composer.controls.model": {
+      "visual": [
+        384,
+        758,
+        168,
+        32
+      ],
+      "hit": [
+        384,
+        758,
+        168,
+        32
+      ]
+    },
+    "composer.controls.effort": {
+      "visual": [
+        556,
+        760,
+        82,
+        28
+      ],
+      "hit": [
+        556,
+        760,
+        82,
+        28
+      ]
+    },
+    "composer.controls.mode": {
+      "visual": [
+        642,
+        760,
+        75,
+        28
+      ],
+      "hit": [
+        642,
+        760,
+        75,
+        28
+      ]
+    },
+    "composer.controls.agents": {
+      "visual": [
+        721,
+        758,
+        80,
+        32
+      ],
+      "hit": [
+        721,
+        758,
+        80,
+        32
+      ]
+    },
+    "composer.controls.fork": {
+      "visual": [
+        928,
+        758,
+        43,
+        28
+      ],
+      "hit": [
+        928,
+        758,
+        43,
+        28
+      ]
+    }
+  },
+  "regions": {
+    "titlebar": [
+      0,
+      0,
+      1280,
+      40
+    ],
+    "sidebar": [
+      0,
+      0,
+      280,
+      800
+    ],
+    "sidebar-list": [
+      8,
+      80,
+      272,
+      672
+    ],
+    "transcript.viewport": [
+      280,
+      72,
+      988,
+      544
+    ],
+    "chat": [
+      280,
+      40,
+      1000,
+      760
+    ],
+    "chat-surface": [
+      280,
+      40,
+      1000,
+      760
+    ],
+    "composer": [
+      380,
+      624,
+      800,
+      166
+    ]
+  },
+  "composerEditorHitChecks": {
+    "left": {
+      "point": [
+        392.5,
+        669
+      ],
+      "editor": true
+    },
+    "center": {
+      "point": [
+        780,
+        669
+      ],
+      "editor": true
+    },
+    "right": {
+      "point": [
+        1167.5,
+        669
+      ],
+      "editor": true
+    }
+  }
+}
