@@ -1123,6 +1123,13 @@ pub(crate) fn composer_footer_fixture(id: &str) -> bool {
 fn composer_footer(app: &mut YaacApp, id: &str) {
     setup(app, "03");
     app.pump_demo();
+    if let Some(percent) = composer_meter_percent(id) {
+        if let Some(transcript) = app.client.state.transcripts.get_mut(&threads::billing()) {
+            transcript.context = Some(yaac_protocol::ContextUsage { used: Some(u64::from(percent)), window: Some(100) });
+        }
+        app.ui.layout_size = scene_size(id).map(Into::into);
+        return;
+    }
     let key = threads::billing();
     enable_fixture_terminal(app, &key);
     app.ui.panel = PanelMode::Pill;
@@ -1185,15 +1192,6 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
 }
 
 pub(crate) fn setup(app: &mut YaacApp, id: &str) {
-    if let Some(percent) = composer_meter_percent(id) {
-        setup(app, "03");
-        app.pump_demo();
-        if let Some(transcript) = app.client.state.transcripts.get_mut(&threads::billing()) {
-            transcript.context = Some(yaac_protocol::ContextUsage { used: Some(u64::from(percent)), window: Some(100) });
-        }
-        app.ui.layout_size = scene_size(id).map(Into::into);
-        return;
-    }
     if composer_footer_fixture(id) {
         composer_footer(app, id);
         return;
