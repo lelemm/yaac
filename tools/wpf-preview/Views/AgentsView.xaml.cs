@@ -891,6 +891,31 @@ public partial class AgentsView : UserControl
         Command?.Invoke("agents.hover", new { owner = _threadId, inside, id });
     }
 
+    private static bool IsDockTabStop(ButtonBase button) =>
+        button.IsVisible && button.IsEnabled && button.Focusable && button.IsTabStop;
+
+    private void OnDockTab(object sender, KeyEventArgs e)
+    {
+        if (e.Key != Key.Tab || Keyboard.Modifiers is not (ModifierKeys.None or ModifierKeys.Shift))
+            return;
+
+        bool reverse = Keyboard.Modifiers == ModifierKeys.Shift;
+        var headerEnd = new[] { ContinueDock, DockBudgetTrigger, MarkDock, UndockButton }
+            .FirstOrDefault(IsDockTabStop);
+        if (headerEnd is null || (reverse ? !DockRows.IsKeyboardFocusWithin : !headerEnd.IsKeyboardFocused))
+            return;
+
+        // Bridge the non-focusable list boundary through the first visible row action.
+        foreach (object item in VisibleListRows.Read(DockRows))
+        {
+            if (DockRows.ItemContainerGenerator.ContainerFromItem(item) is not ListBoxItem container
+                || FindChild<ButtonBase>(container, IsDockTabStop) is not { } first)
+                continue;
+            e.Handled = reverse ? first.IsKeyboardFocused && headerEnd.Focus() : first.Focus();
+            break;
+        }
+    }
+
     private void OnUndock(object sender, RoutedEventArgs e)
     {
         _focusAfterModeChange = Docked.IsKeyboardFocusWithin ? "pill" : null;

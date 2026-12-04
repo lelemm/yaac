@@ -376,7 +376,8 @@
 
     <Border x:Name="Docked" Background="{DynamicResource YaacPanel}"
             Padding="{DynamicResource Design.row.inset.horizontal}" Visibility="Collapsed"
-            MouseEnter="OnAgentHover" MouseMove="OnAgentHover" MouseLeave="OnDockLeave">
+            MouseEnter="OnAgentHover" MouseMove="OnAgentHover" MouseLeave="OnDockLeave"
+            PreviewKeyDown="OnDockTab">
       <DockPanel>
         <DockPanel DockPanel.Dock="Top" Height="{DynamicResource Design.shell.titlebar}"
                    Margin="{DynamicResource Design.row.padX.left}">
