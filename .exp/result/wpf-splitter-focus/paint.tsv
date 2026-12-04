@@ -1,0 +1,49 @@
+renderer_revision	theme	state	divider	size	anchor	expected_ink	matching_columns	all_token_columns
+wpf-base	dark	idle	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-base	dark	idle	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+wpf-candidate	dark	idle	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-candidate	dark	idle	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+egui-base	dark	idle	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-base	dark	idle	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+egui-candidate	dark	idle	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-candidate	dark	idle	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+wpf-base	dark	sidebar hover	sidebar	(1920, 900)	[279, 0, 1, 900]	accent	2	278:accent 279:accent
+wpf-base	dark	sidebar hover	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+wpf-candidate	dark	sidebar hover	sidebar	(1920, 900)	[279, 0, 1, 900]	focus	2	278:focus 279:focus
+wpf-candidate	dark	sidebar hover	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+egui-base	dark	sidebar hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	focus	2	279:focus 280:focus
+egui-base	dark	sidebar hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+egui-candidate	dark	sidebar hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	focus	2	279:focus 280:focus
+egui-candidate	dark	sidebar hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+wpf-base	dark	agents hover	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-base	dark	agents hover	agents	(1920, 900)	[1618, 0, 3, 900]	accent	2	1618:accent 1619:accent
+wpf-candidate	dark	agents hover	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-candidate	dark	agents hover	agents	(1920, 900)	[1618, 0, 3, 900]	focus	2	1618:focus 1619:focus
+egui-base	dark	agents hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-base	dark	agents hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	focus	2	1619:focus 1620:focus
+egui-candidate	dark	agents hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-candidate	dark	agents hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	focus	2	1619:focus 1620:focus
+wpf-base	light	idle	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-base	light	idle	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+wpf-candidate	light	idle	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-candidate	light	idle	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+egui-base	light	idle	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-base	light	idle	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+egui-candidate	light	idle	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-candidate	light	idle	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+wpf-base	light	sidebar hover	sidebar	(1920, 900)	[279, 0, 1, 900]	accent	2	278:accent 279:accent
+wpf-base	light	sidebar hover	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+wpf-candidate	light	sidebar hover	sidebar	(1920, 900)	[279, 0, 1, 900]	focus	2	278:focus 279:focus
+wpf-candidate	light	sidebar hover	agents	(1920, 900)	[1619, 0, 2, 900]	rule	1	1619:rule
+egui-base	light	sidebar hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	focus	2	279:focus 280:focus
+egui-base	light	sidebar hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+egui-candidate	light	sidebar hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	focus	2	279:focus 280:focus
+egui-candidate	light	sidebar hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	rule	1	1620:rule
+wpf-base	light	agents hover	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-base	light	agents hover	agents	(1920, 900)	[1618, 0, 3, 900]	accent	2	1618:accent 1619:accent
+wpf-candidate	light	agents hover	sidebar	(1920, 900)	[279, 0, 1, 900]	rule	1	279:rule
+wpf-candidate	light	agents hover	agents	(1920, 900)	[1618, 0, 3, 900]	focus	2	1618:focus 1619:focus
+egui-base	light	agents hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-base	light	agents hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	focus	2	1619:focus 1620:focus
+egui-candidate	light	agents hover	sidebar	(1920, 900)	[280.0, 0.0, 1.0, 900.0]	rule	1	280:rule
+egui-candidate	light	agents hover	agents	(1920, 900)	[1620.0, 0.0, 1.0, 900.0]	focus	2	1619:focus 1620:focus

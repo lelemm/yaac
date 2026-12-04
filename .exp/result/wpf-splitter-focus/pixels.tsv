@@ -1,0 +1,13 @@
+renderer	theme	state	base_size	candidate_size	base_to_candidate_pixels	changed_bbox	same_regions	same_all_anchors
+wpf	dark	idle	(1920, 900)	(1920, 900)	0	-	True	True
+egui	dark	idle	(1920, 900)	(1920, 900)	0	-	True	True
+wpf	dark	sidebar hover	(1920, 900)	(1920, 900)	1800	(278, 0, 280, 900)	True	True
+egui	dark	sidebar hover	(1920, 900)	(1920, 900)	0	-	True	True
+wpf	dark	agents hover	(1920, 900)	(1920, 900)	1720	(1618, 40, 1620, 900)	True	True
+egui	dark	agents hover	(1920, 900)	(1920, 900)	0	-	True	True
+wpf	light	idle	(1920, 900)	(1920, 900)	0	-	True	True
+egui	light	idle	(1920, 900)	(1920, 900)	0	-	True	True
+wpf	light	sidebar hover	(1920, 900)	(1920, 900)	1800	(278, 0, 280, 900)	True	True
+egui	light	sidebar hover	(1920, 900)	(1920, 900)	0	-	True	True
+wpf	light	agents hover	(1920, 900)	(1920, 900)	1720	(1618, 40, 1620, 900)	True	True
+egui	light	agents hover	(1920, 900)	(1920, 900)	0	-	True	True

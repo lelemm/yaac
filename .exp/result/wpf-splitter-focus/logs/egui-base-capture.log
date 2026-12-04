@@ -1,0 +1,13 @@
+native pixels per point Some(1.0), screen [[0.0 0.0] - [1920.0 900.0]], monitor None
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock-dock-divider-dark.png (1920x900)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock-dock-divider-dark.anchors.json (93 anchors)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock-dock-divider-light.png (1920x900)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock-dock-divider-light.anchors.json (93 anchors)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@sidebar-hover-sidebar-divider-hover-dark.png (1920x900)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@sidebar-hover-sidebar-divider-hover-dark.anchors.json (93 anchors)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@sidebar-hover-sidebar-divider-hover-light.png (1920x900)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@sidebar-hover-sidebar-divider-hover-light.anchors.json (93 anchors)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@agents-hover-agents-divider-hover-dark.png (1920x900)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@agents-hover-agents-divider-hover-dark.anchors.json (93 anchors)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@agents-hover-agents-divider-hover-light.png (1920x900)
+wrote /home/leandro-menezes/yaac-exp/.wt/wpf-splitter-focus/target/egui-shots-base/feedback-1920-dock@agents-hover-agents-divider-hover-light.anchors.json (93 anchors)
