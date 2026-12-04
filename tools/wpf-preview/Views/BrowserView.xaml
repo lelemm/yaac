@@ -124,7 +124,7 @@
           </Grid>
         </StackPanel>
         <ScrollViewer Grid.Row="4" x:Name="PortScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
-                      Focusable="False" Tag="settings" Template="{StaticResource YaacVerticalViewport}" Margin="{DynamicResource Design.space.xs.top}">
+                      Focusable="False" Tag="reserved-gutter" Template="{StaticResource YaacVerticalViewport}" Margin="{DynamicResource Design.space.xs.top}">
           <StackPanel x:Name="PortList"/>
         </ScrollViewer>
       </Grid>

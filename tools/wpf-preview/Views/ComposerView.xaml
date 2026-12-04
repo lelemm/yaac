@@ -144,7 +144,8 @@
                   AutomationProperties.AutomationId="composer.commands.toggle" Click="ToggleCommandsClicked" />
           <ScrollViewer x:Name="CommandScroller" MaxHeight="{DynamicResource Design.runningCommands.listHeight}"
                         Margin="{DynamicResource Design.space.xs.top}" VerticalScrollBarVisibility="Auto"
-                        HorizontalScrollBarVisibility="Disabled" Focusable="False">
+                        HorizontalScrollBarVisibility="Disabled" Focusable="False"
+                        Tag="reserved-gutter" Template="{StaticResource YaacVerticalViewport}">
             <StackPanel x:Name="CommandRows" />
           </ScrollViewer>
           <StackPanel x:Name="CommandLogArea" Margin="{DynamicResource Design.space.s.top}">

@@ -242,7 +242,7 @@ public partial class SettingsView
         var overflow = desired.Height > maxHeight ? DesignResources.Number("scroll.gutter") : 0;
         var width = layout is null ? preferredWidth ?? desired.Width : measuredWidth;
         menu.Width = Math.Min(maxWidth, Math.Max(minimum, width + overflow));
-        if (preferredWidth.HasValue && overflow > 0) menu.Tag = "settings";
+        if (preferredWidth.HasValue && overflow > 0) menu.Tag = "reserved-gutter";
         menu.MaxHeight = maxHeight;
         var position = FloatingPlate.MenuPosition(available, bounds,
             new Size(menu.Width, Math.Min(desired.Height, maxHeight)), rightAligned: layout?.RightAligned ?? !pageMenu);
