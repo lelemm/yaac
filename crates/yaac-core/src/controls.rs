@@ -60,6 +60,7 @@ pub struct ModelControl {
 }
 
 /// Visible parts of a composer selector in their display order.
+#[derive(Debug)]
 pub struct SelectorFace<'a> {
     /// The secondary key or provider.
     pub key: &'a str,

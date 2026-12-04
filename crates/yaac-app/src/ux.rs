@@ -809,11 +809,7 @@ pub(crate) fn button(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool
 }
 
 /// One line in a wrapping action strip. An abbreviated label keeps its full accessible name.
-pub(crate) fn button_elided(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool) -> Response {
-    button_elided_at(ui, p, b, enabled, None)
-}
-
-pub(crate) fn button_elided_at(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, anchor: Option<&str>) -> Response {
+pub(crate) fn button_elided(ui: &mut Ui, p: &Palette, b: &ButtonText<'_>, enabled: bool, anchor: Option<&str>) -> Response {
     let mut size = button_size(ui, b);
     size.x = size.x.min(ui.max_rect().width());
     let response = measured_button(ui, p, b, enabled, None, (size, None), anchor);
