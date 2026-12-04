@@ -1,0 +1,8 @@
+variant	job	session	passed	fixtures	guest seconds	host seconds
+base	6b41c1787a67448396de0d1cf3227b08	2	8	8	30.603	38.618
+rounding	cc580fe92b3e4bd7bfd5db43bc56ca23	2	8	8	30.658	38.457
+alias	2dbb7d952b144312abf627fb058625ca	2	8	8	30.191	37.777
+ideal-clear	950c8f0c407e4c6782390ccb3e85279f	2	8	8	30.238	38.036
+ideal-gray	57c223481a35473c9d749ab25d710e07	2	8	8	30.374	38.012
+display-clear	7e90a6c8c75b44a6a9848e7d3bbea1ae	2	8	8	31.449	40.357
+display-gray	ee3e275a18704f928b7c6a5c0e7d0623	2	8	8	31.996	40.144

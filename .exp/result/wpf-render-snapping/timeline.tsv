@@ -1,0 +1,26 @@
+2026-12-04T17:40:44Z	base	vm-queued
+2026-12-04T17:47:30Z	rounding	build-start
+2026-12-04T17:47:42Z	rounding	build-pass
+2026-12-04T17:47:45Z	alias	build-start
+2026-12-04T17:47:57Z	alias	build-pass
+2026-12-04T17:47:59Z	ideal-clear	build-start
+2026-12-04T17:48:10Z	base	vm-captured
+2026-12-04T17:48:11Z	ideal-clear	build-pass
+2026-12-04T17:48:13Z	ideal-gray	build-start
+2026-12-04T17:48:20Z	rounding	vm-queued
+2026-12-04T17:48:25Z	ideal-gray	build-pass
+2026-12-04T17:48:28Z	display-clear	build-start
+2026-12-04T17:48:40Z	display-clear	build-pass
+2026-12-04T17:48:42Z	display-gray	build-start
+2026-12-04T17:48:54Z	display-gray	build-pass
+2026-12-04T18:00:42Z	rounding	vm-pass
+2026-12-04T18:02:35Z	alias	vm-queued	22 existing lock entries
+2026-12-04T18:23:24Z	alias	vm-pass
+2026-12-04T18:23:27Z	ideal-clear	vm-queued	11 existing lock entries
+2026-12-04T18:33:46Z	ideal-clear	vm-pass
+2026-12-04T18:33:49Z	ideal-gray	vm-queued	7 existing lock entries
+2026-12-04T18:38:56Z	ideal-gray	vm-pass
+2026-12-04T18:38:59Z	display-clear	vm-queued	1 existing lock entries
+2026-12-04T18:40:24Z	display-clear	vm-pass
+2026-12-04T18:40:26Z	display-gray	vm-queued	2 existing lock entries
+2026-12-04T18:42:54Z	display-gray	vm-pass

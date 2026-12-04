@@ -1,0 +1,99 @@
+Job cc580fe92b3e4bd7bfd5db43bc56ca23
+{
+  "job": "cc580fe92b3e4bd7bfd5db43bc56ca23",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "64@keyboard",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 174352,
+      "rendererToControllerBytes": 340,
+      "seconds": 8.054
+    },
+    {
+      "theme": "light",
+      "scene": "64@keyboard",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 164692,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.055
+    },
+    {
+      "theme": "dark",
+      "scene": "64@hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 164694,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.073
+    },
+    {
+      "theme": "light",
+      "scene": "64@hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 164695,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.052
+    },
+    {
+      "theme": "dark",
+      "scene": "17@target",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 143936,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.526
+    },
+    {
+      "theme": "light",
+      "scene": "17@target",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 143938,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.518
+    },
+    {
+      "theme": "dark",
+      "scene": "03@from",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106934,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.765
+    },
+    {
+      "theme": "light",
+      "scene": "03@from",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106935,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.793
+    }
+  ],
+  "type": "capture",
+  "seconds": 30.658
+}
+Results: .wt/wpf-render-snapping-artifacts/rounding
+Host elapsed: 38.457 s

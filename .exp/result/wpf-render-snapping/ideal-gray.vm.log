@@ -1,0 +1,99 @@
+Job 57c223481a35473c9d749ab25d710e07
+{
+  "job": "57c223481a35473c9d749ab25d710e07",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "64@keyboard",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 169730,
+      "rendererToControllerBytes": 340,
+      "seconds": 8.382
+    },
+    {
+      "theme": "light",
+      "scene": "64@keyboard",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 164692,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.001
+    },
+    {
+      "theme": "dark",
+      "scene": "64@hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 164694,
+      "rendererToControllerBytes": 340,
+      "seconds": 3.002
+    },
+    {
+      "theme": "light",
+      "scene": "64@hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 164695,
+      "rendererToControllerBytes": 340,
+      "seconds": 2.989
+    },
+    {
+      "theme": "dark",
+      "scene": "17@target",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 143936,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.354
+    },
+    {
+      "theme": "light",
+      "scene": "17@target",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 143938,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.352
+    },
+    {
+      "theme": "dark",
+      "scene": "03@from",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106934,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.728
+    },
+    {
+      "theme": "light",
+      "scene": "03@from",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 106935,
+      "rendererToControllerBytes": 344,
+      "seconds": 2.739
+    }
+  ],
+  "type": "capture",
+  "seconds": 30.374
+}
+Results: .wt/wpf-render-snapping-artifacts/ideal-gray
+Host elapsed: 38.012 s

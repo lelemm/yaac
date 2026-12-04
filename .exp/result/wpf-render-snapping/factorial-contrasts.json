@@ -1,0 +1,170 @@
+{
+  "ideal-clear vs ideal-gray": {
+    "dark:64@keyboard": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "dark:64@hover": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "dark:17@target": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "dark:03@from": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:64@keyboard": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:64@hover": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:17@target": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:03@from": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    }
+  },
+  "display-clear vs display-gray": {
+    "dark:64@keyboard": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "dark:64@hover": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "dark:17@target": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "dark:03@from": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:64@keyboard": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:64@hover": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:17@target": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    },
+    "light:03@from": {
+      "changedRgbPixels": 0,
+      "rgbAbsoluteError": 0,
+      "meanAbsoluteChannelError": 0.0
+    }
+  },
+  "ideal-clear vs display-clear": {
+    "dark:64@keyboard": {
+      "changedRgbPixels": 53716,
+      "rgbAbsoluteError": 8773686,
+      "meanAbsoluteChannelError": 2.856017578125
+    },
+    "dark:64@hover": {
+      "changedRgbPixels": 53773,
+      "rgbAbsoluteError": 8788948,
+      "meanAbsoluteChannelError": 2.8609856770833333
+    },
+    "dark:17@target": {
+      "changedRgbPixels": 31968,
+      "rgbAbsoluteError": 7882473,
+      "meanAbsoluteChannelError": 2.5659091796875
+    },
+    "dark:03@from": {
+      "changedRgbPixels": 46164,
+      "rgbAbsoluteError": 9284448,
+      "meanAbsoluteChannelError": 3.02228125
+    },
+    "light:64@keyboard": {
+      "changedRgbPixels": 53826,
+      "rgbAbsoluteError": 11029715,
+      "meanAbsoluteChannelError": 3.5904020182291667
+    },
+    "light:64@hover": {
+      "changedRgbPixels": 53816,
+      "rgbAbsoluteError": 11028108,
+      "meanAbsoluteChannelError": 3.58987890625
+    },
+    "light:17@target": {
+      "changedRgbPixels": 31982,
+      "rgbAbsoluteError": 8660536,
+      "meanAbsoluteChannelError": 2.819184895833333
+    },
+    "light:03@from": {
+      "changedRgbPixels": 46153,
+      "rgbAbsoluteError": 10251585,
+      "meanAbsoluteChannelError": 3.3371044921875
+    }
+  },
+  "ideal-gray vs display-gray": {
+    "dark:64@keyboard": {
+      "changedRgbPixels": 53716,
+      "rgbAbsoluteError": 8773686,
+      "meanAbsoluteChannelError": 2.856017578125
+    },
+    "dark:64@hover": {
+      "changedRgbPixels": 53773,
+      "rgbAbsoluteError": 8788948,
+      "meanAbsoluteChannelError": 2.8609856770833333
+    },
+    "dark:17@target": {
+      "changedRgbPixels": 31968,
+      "rgbAbsoluteError": 7882473,
+      "meanAbsoluteChannelError": 2.5659091796875
+    },
+    "dark:03@from": {
+      "changedRgbPixels": 46164,
+      "rgbAbsoluteError": 9284448,
+      "meanAbsoluteChannelError": 3.02228125
+    },
+    "light:64@keyboard": {
+      "changedRgbPixels": 53826,
+      "rgbAbsoluteError": 11029715,
+      "meanAbsoluteChannelError": 3.5904020182291667
+    },
+    "light:64@hover": {
+      "changedRgbPixels": 53816,
+      "rgbAbsoluteError": 11028108,
+      "meanAbsoluteChannelError": 3.58987890625
+    },
+    "light:17@target": {
+      "changedRgbPixels": 31982,
+      "rgbAbsoluteError": 8660536,
+      "meanAbsoluteChannelError": 2.819184895833333
+    },
+    "light:03@from": {
+      "changedRgbPixels": 46153,
+      "rgbAbsoluteError": 10251585,
+      "meanAbsoluteChannelError": 3.3371044921875
+    }
+  }
+}

@@ -1,0 +1,6 @@
+  Determining projects to restore...
+  Restored /home/leandro-menezes/yaac-exp/.wt/wpf-render-snapping/tools/wpf-preview/Yaac.WpfPreview.csproj (in 253 ms).
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-render-snapping/tools/wpf-preview/bin/Release/net10.0-windows/win-x64/Yaac.WpfPreview.dll
+  Yaac.WpfPreview -> /home/leandro-menezes/yaac-exp/.wt/wpf-render-snapping/dist/wpf-capture/17191cf134d7831ec76c0da234d4adb866e23ccb/wpf/
+Package /home/leandro-menezes/yaac-exp/.wt/wpf-render-snapping/dist/wpf-capture/17191cf134d7831ec76c0da234d4adb866e23ccb
+Controller source 78903c21d024f65c0e198d5b73f0805f668aab88
