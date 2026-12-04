@@ -740,6 +740,32 @@ pub fn fold_label(count: usize, word: &str) -> String {
 
 pub const RELATED_AGENTS: &str = "Related agents";
 
+/// The dock action gets a separate row so the budget retains the entire content width.
+#[derive(serde::Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct DockMarkRead {
+    pub button: crate::design::sheet::Button,
+    pub gap_after: f32,
+    #[serde(skip)]
+    pub targets: Vec<ThreadKey>,
+}
+
+pub fn dock_mark_read(panel: &AgentsPanel) -> Option<DockMarkRead> {
+    let targets: Vec<_> = panel.all().chain(&panel.siblings)
+        .filter(|row| row.display.unseen)
+        .filter_map(|row| row.key.clone())
+        .collect();
+    (!targets.is_empty()).then(|| DockMarkRead {
+        button: crate::design::sheet::Button {
+            variant: crate::design::sheet::ButtonVariant::Primary,
+            label: MARK_READ.to_owned(),
+            hint: None,
+        },
+        gap_after: crate::design::space::S,
+        targets,
+    })
+}
+
 /// The single header button when the related agents pill would take the text gutter.
 #[derive(Clone, Debug, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
 pub struct CompactTrigger {

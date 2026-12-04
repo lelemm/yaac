@@ -148,7 +148,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, ctx: Option<&egui::Context
         },
         "openAtOverflow": app.ui.card_to_hidden,
         "pillPosition": app.ui.pill_position,
-        "canDock": !docked, "canUndock": docked, "canMarkRead": panel.all().chain(&panel.siblings).any(|r| r.display.unseen && r.key.is_some()),
+        "canDock": !docked, "canUndock": docked, "dockMarkRead": agents::dock_mark_read(&panel),
         "groups": groups, "budget": budget,
         "spawnedBy": { "text": spawned_by.text, "link": spawned_by.link, "id": spawned_by.key.as_ref().map(ThreadKey::address), "root": spawned_by.root },
         "labels": { "dock": agents::DOCK, "undock": agents::UNDOCK, "undockTip": agents::UNDOCK_TIP,

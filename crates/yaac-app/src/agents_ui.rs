@@ -823,7 +823,10 @@ fn budget_lines(ui: &mut egui::Ui, p: &Palette, b: &BudgetLine, now: i64, docked
         if reached(RanOut::Turns) {
             crate::ux::status_glyph(ui, yaac_core::design::icon::PAUSED, p.needs, text::CAPTION.line);
         }
-        ui.add(egui::Label::new(egui::RichText::new(b.turns_text()).font(font.clone()).color(p.text2)).truncate().selectable(false));
+        let turns = ui.add(egui::Label::new(egui::RichText::new(b.turns_text()).font(font.clone()).color(p.text2)).truncate().selectable(false));
+        if docked {
+            ux_side::record_visible(ui, "agents.budget.turns", ux_side::passive(Painted::same(turns.rect)));
+        }
     });
     let menu = b.time_menu(now);
     let title = b.time_text(now);
@@ -992,29 +995,27 @@ pub(crate) fn docked(ui: &mut egui::Ui, app: &mut YaacApp, panel: &AgentsPanel, 
         actions.push(Action::Panel(PanelInput::Undock));
     }
     let mut y = head.bottom();
-    // Mark all as read: a small quiet button at the right end of the first budget line (or of
-    // its own line when there is no budget), under Undock.
-    let unread: Vec<yaac_core::ThreadKey> = panel.all().chain(&panel.siblings).filter(|r| r.display.unseen).filter_map(|r| r.key.clone()).collect();
-    let mut budget_right = area.right() - inset - rowm::PAD_X;
-    if !unread.is_empty() {
-        let label = yaac_core::agents::MARK_READ;
-        let size = ux_side::small_size(ui, label);
-        let r = Rect::from_min_size(pos2(area.right() - inset - size.x, y), size);
-        let resp = ui.interact(r, egui::Id::unique("agents-mark-read"), Sense::click());
-        let painted = ux_side::small_button(ui, &p, r, ux_side::state(&resp, "agents.mark-read"), label);
+    if let Some(mark) = yaac_core::agents::dock_mark_read(panel) {
+        let button = ux::ButtonText { variant: mark.button.variant, label: &mark.button.label, hint: None };
+        let edge = area.right() - inset;
+        let (size, wrap) = ux::button_in(ui, &button, (edge - content_x).max(0.0));
+        let rect = Rect::from_min_size(pos2(edge - size.x, y), size);
+        let mark_rsp = ui.interact(rect, egui::Id::unique("agents-mark-read"), Sense::click());
+        mark_rsp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, button.label));
+        let painted = ux::paint_button_wrapped(ui, &p, rect, ux_side::state(&mark_rsp, "agents.mark-read"), &button, wrap);
         crate::anchors::record(ui.ctx(), "agents.mark-read", painted);
-        if resp.clicked() {
-            actions.push(Action::MarkRead(unread));
+        if mark_rsp.clicked() {
+            if mark_rsp.has_focus() {
+                resp.request_focus();
+            }
+            actions.push(Action::MarkRead(mark.targets));
         }
-        budget_right = r.left() - rowm::GAP;
-        if panel.budget.is_none() {
-            y = r.bottom() + space::S;
-        }
+        y = rect.bottom() + mark.gap_after;
     }
     if let Some(b) = &panel.budget {
         // One or two caption lines at the content edge; truncated, so a narrow panel never
         // grows past its edge (D115).
-        let r = Rect::from_min_max(pos2(content_x, y), pos2(budget_right, area.bottom()));
+        let r = Rect::from_min_max(pos2(content_x, y), pos2(area.right() - inset - rowm::PAD_X, area.bottom()));
         let mut open = std::mem::take(&mut app.ui.open_budget_menu);
         let used = ui.scope_builder(egui::UiBuilder::new().max_rect(r), |ui| {
             ui.spacing_mut().item_spacing.y = 0.0;

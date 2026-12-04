@@ -302,6 +302,8 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("42", "delete-confirm"),
     ("43", "archive-confirm"),
     ("44", "unseen"),
+    ("dock-mark-read-wide", "dock-mark-read-wide"),
+    ("dock-mark-read-narrow", "dock-mark-read-narrow"),
     ("45", "ordering-menu"),
     ("46", "pill-relations"),
     ("47", "pill-workers"),
@@ -2590,6 +2592,20 @@ git diff --check
             app.open(&threads::fix(), None);
             app.ui.focus_card = None;
             app.apply(vec![crate::app::Action::OpenArchive(threads::billing())]);
+        }
+        "dock-mark-read-wide" | "dock-mark-read-narrow" => {
+            play(app, Scene::BudgetTimeLimit);
+            app.open(&threads::orchestrator(), None);
+            app.ui.panel = PanelMode::Docked;
+            app.ui.agents_width = if id == "dock-mark-read-narrow" {
+                yaac_core::prefs::AGENTS_MIN_WIDTH
+            } else {
+                yaac_core::prefs::AGENTS_DEFAULT_WIDTH
+            };
+            for key in [threads::notes(), threads::search(), threads::handshake()] {
+                app.client.set_view(&key, yaac_core::state::ViewPatch { unseen: Some(true), ..Default::default() });
+            }
+            app.pump_demo();
         }
         "44" | "46" => {
             // Turns that ended while nobody looked (D114): Release notes and Explain the
