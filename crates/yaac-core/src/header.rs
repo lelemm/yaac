@@ -2,6 +2,8 @@
 
 pub const START_STOPPED_TARGET: &str = "Start it";
 pub const FORKED_FROM: &str = "Forked from";
+pub const FORK_SOURCE_ANCHOR: &str = "thread.fork.source";
+pub const FORK_DETAIL_ANCHOR: &str = "thread.fork.detail";
 pub const DETAILS: &str = "Thread details";
 pub const BUDGET_REACHED: &str = "Agent budget reached";
 pub const BUDGET_CONTINUE: &str = "Continue";

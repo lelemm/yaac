@@ -425,14 +425,17 @@ fn header_links(ui: &mut egui::Ui, p: &Palette, h: &HeaderView, actions: &mut Ve
                 ui.spacing_mut().item_spacing.x = 4.0;
                 ui.label(widgets::secondary(yaac_core::header::FORKED_FROM, p));
                 if let Some(source_key) = &source.key {
-                    let link = crate::ux::quiet_link(ui, p, &source.title, yaac_core::design::text::CAPTION.size);
-                    crate::ux_side::record_visible(ui, "thread.fork.source", crate::ux::Painted::same(link.rect));
+                    let anchor = yaac_core::header::FORK_SOURCE_ANCHOR;
+                    let link = crate::ux::quiet_link_at(ui, p, &source.title, yaac_core::design::text::CAPTION.size, Some(anchor));
+                    crate::ux_side::record_visible(ui, anchor, crate::ux::Painted::same(link.rect));
                     if link.clicked() { actions.push(Action::Open(source_key.clone())); }
                 } else {
                     link_part(ui, p, &source.title, None, actions);
                 }
                 if let Some(detail) = detail {
-                    ui.label(widgets::secondary(detail, p));
+                    let detail = ui.label(widgets::secondary(detail, p));
+                    crate::ux_side::record_visible(ui, yaac_core::header::FORK_DETAIL_ANCHOR,
+                        crate::anchors::Anchor { visual: detail.rect, hit: None, text: Some(detail.rect) });
                 }
             });
         }

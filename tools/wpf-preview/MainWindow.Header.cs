@@ -3,6 +3,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Documents;
+using System.Windows.Input;
 using System.Windows.Media;
 
 namespace Yaac.WpfPreview;
@@ -10,6 +11,8 @@ namespace Yaac.WpfPreview;
 public partial class MainWindow
 {
     private string? headerLinks;
+    private Button? forkSourceLink;
+    private TextBox? forkDetailCaption;
     private string? headerBanners;
     private string? wslNotifications;
     private string headerKey = "";
@@ -73,12 +76,34 @@ public partial class MainWindow
         {
             headerLinks = links.GetRawText();
             HeaderLinks.Children.Clear();
+            forkSourceLink = null;
+            forkDetailCaption = null;
             foreach (var entry in links.EnumerateArray())
             {
                 var id = Text(entry, "id");
                 var label = Text(entry, "label");
                 FrameworkElement part;
-                if (id.Length == 0)
+                if (Flag(entry, "selectable"))
+                {
+                    var caption = new TextBox
+                    {
+                        Text = label,
+                        Template = (ControlTemplate)FindResource("YaacTranscriptText"),
+                        Background = Brushes.Transparent,
+                        BorderThickness = new Thickness(),
+                        Padding = new Thickness(),
+                        VerticalAlignment = VerticalAlignment.Center,
+                        IsReadOnly = true,
+                        IsTabStop = false,
+                        FocusVisualStyle = null,
+                        Cursor = Cursors.IBeam,
+                    };
+                    caption.SetResourceReference(Control.ForegroundProperty, "YaacMuted");
+                    caption.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
+                    forkDetailCaption = caption;
+                    part = caption;
+                }
+                else if (id.Length == 0)
                 {
                     var caption = new TextBlock
                     {
@@ -92,11 +117,20 @@ public partial class MainWindow
                 else
                 {
                     var link = new Button { Content = label, Padding = new Thickness() };
+                    if (Flag(entry, "quiet"))
+                    {
+                        link.Style = (Style)FindResource("ForkBreadcrumbLink");
+                        if (IsPreparingCapture && Flag(entry, "captureUnderline"))
+                            link.Tag = "capture-underline";
+                        forkSourceLink = link;
+                    }
                     link.SetResourceReference(Control.FontSizeProperty, "Design.type.caption.size");
                     link.SetResourceReference(MinHeightProperty, "Design.type.caption.line");
                     link.Click += (_, _) => Send("sidebar.open", new { id });
                     part = link;
                 }
+                if (Text(entry, "anchor") is { Length: > 0 } anchor)
+                    AutomationProperties.SetAutomationId(part, anchor);
                 if (HeaderLinks.Children.Count > 0)
                     part.SetResourceReference(MarginProperty, "Design.space.xs.left");
                 HeaderLinks.Children.Add(part);

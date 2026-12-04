@@ -953,9 +953,14 @@ pub(crate) fn small_button(ui: &mut Ui, p: &Palette, label: &str) -> Response {
 /// A link inside a secondary line (a caption line, an open step's body): the primary ink at
 /// the line's own weight, underlined under the pointer or with keyboard focus.
 pub(crate) fn quiet_link(ui: &mut Ui, p: &Palette, label: &str, size: f32) -> Response {
+    quiet_link_at(ui, p, label, size, None)
+}
+
+pub(crate) fn quiet_link_at(ui: &mut Ui, p: &Palette, label: &str, size: f32, anchor: Option<&str>) -> Response {
     let resp = ui.add(egui::Label::new(egui::RichText::new(label).font(FontId::proportional(size)).color(p.text)).selectable(false).sense(egui::Sense::click()));
     let resp = scroll_control(ui, resp);
-    if resp.hovered() || (resp.has_focus() && fully_visible(&resp)) {
+    let forced = anchor.map_or_else(Interaction::default, crate::ux_side::forced);
+    if resp.hovered() || forced.hovered || ((resp.has_focus() || forced.focused) && fully_visible(&resp)) {
         let r = resp.rect;
         ui.painter().hline(r.x_range(), r.bottom() - line::HAIRLINE, Stroke::new(line::HAIRLINE, p.text));
     }

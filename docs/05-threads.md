@@ -1110,7 +1110,9 @@ gated on `ThreadForkAtTurn` for native forks and always possible for handoff for
 
 The forked thread's breadcrumb links to the source when available. A recorded
 handoff adds the fork kind after a middle-dot separator and includes the
-source turn number when known.
+source turn number when known. The source title underlines on hover and
+keyboard focus. The following caption can be selected as text and stays
+out of the Tab order.
 
 The fork button sits with the other controls under the composer. It opens the same model picker
 as a new thread — all instances on the target, grouped by provider instance — and labels each
