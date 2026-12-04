@@ -1043,7 +1043,8 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
     let page = transcript.map(|t| json!({
         "older": t.older_cursor, "newer": t.newer_cursor,
         "opening": t.opening_viewport_pending(),
-        "loading": t.loading.is_some() || t.loading_older || t.loading_newer,
+        "retryOlder": t.opening_retry_needed(),
+        "loading": t.loading.is_some() || t.loading_older || t.loading_newer || t.opening_page_queued(),
     }));
     let now = app.now();
     let prompts = transcript.and_then(|t| t.prompts.as_ref()).map(|prompts| prompts.iter().map(|p| {

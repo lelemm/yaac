@@ -183,6 +183,10 @@ impl Transcript {
         self.opening_history.as_ref().is_some_and(|opening| !opening.viewport_ready)
     }
 
+    pub fn opening_page_queued(&self) -> bool {
+        self.opening_history.as_ref().is_some_and(|opening| opening.queued)
+    }
+
     /// Whether another read at the cut needs fresh scroll intent.
     pub fn opening_retry_needed(&self) -> bool {
         self.opening_history.as_ref().is_some_and(|opening| opening.retry_needed)

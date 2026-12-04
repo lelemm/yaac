@@ -215,7 +215,11 @@ public partial class TranscriptView : UserControl
         var pageData = view.Value("page");
         var pageChanged = !TranscriptJson.Same(page, pageData);
         if (pageChanged)
+        {
             page = pageData.Snapshot();
+            if (page.Value("retryOlder").Flag())
+                requestedPage = pageDirection = null;
+        }
 
         var indexData = view.Value("prompts");
         var indexChanged = indexData.ValueKind != JsonValueKind.Undefined;
