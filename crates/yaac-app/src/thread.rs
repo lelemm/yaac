@@ -423,7 +423,7 @@ fn header_links(ui: &mut egui::Ui, p: &Palette, h: &HeaderView, actions: &mut Ve
                 ui.set_min_height(yaac_core::design::text::CAPTION.line);
                 ui.set_max_height(yaac_core::design::text::CAPTION.line);
                 ui.spacing_mut().item_spacing.x = 4.0;
-                ui.label(widgets::secondary("Forked from", p));
+                ui.label(widgets::secondary(yaac_core::header::FORKED_FROM, p));
                 if let Some(source_key) = &source.key {
                     let link = crate::ux::quiet_link(ui, p, &source.title, yaac_core::design::text::CAPTION.size);
                     crate::ux_side::record_visible(ui, "thread.fork.source", crate::ux::Painted::same(link.rect));
@@ -431,7 +431,9 @@ fn header_links(ui: &mut egui::Ui, p: &Palette, h: &HeaderView, actions: &mut Ve
                 } else {
                     link_part(ui, p, &source.title, None, actions);
                 }
-                ui.label(widgets::secondary(format!("· {detail}"), p));
+                if let Some(detail) = detail {
+                    ui.label(widgets::secondary(detail, p));
+                }
             });
         }
     }

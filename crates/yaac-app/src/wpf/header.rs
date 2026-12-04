@@ -70,7 +70,9 @@ pub(super) fn fields(app: &YaacApp, map: &AttentionMap) -> Value {
             })
             .collect(),
         LinkLine::ForkedFrom { source, detail } => {
-            vec![label("Forked from"), link(&source), label(&detail)]
+            let mut parts = vec![label(header::FORKED_FROM), link(&source)];
+            parts.extend(detail.as_deref().map(label));
+            parts
         }
     };
     let banners = h.banners.iter().map(|banner| match banner {

@@ -38,6 +38,7 @@ const OPT_IN_SCREENS: &[(&str, &str)] = &[
 pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("narrow-720x1280-chat", "conversation-tall"),
     ("narrow-720x600-chat", "conversation"),
+    ("narrow-720x600-sender", "worker-sender"),
     ("narrow-864x600-files", "files-tab"),
     ("narrow-959x600-browser", "browser-tab"),
     ("narrow-960x600-browser", "browser-split"),
@@ -1103,6 +1104,7 @@ pub(crate) fn setup(app: &mut YaacApp, id: &str) {
         let base = match variant {
             "browser" | "browser-update" => "pane-wide-browser",
             "files" | "chat" => "pane-wide-files",
+            "sender" => "03@from",
             "many-tabs" => "pane-narrow-many-tabs",
             "large-paste" => "39@large-paste",
             "approval" => "01",
