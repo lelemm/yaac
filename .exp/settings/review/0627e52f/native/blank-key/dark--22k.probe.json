@@ -1,0 +1,126 @@
+{
+    "pid":  6536,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x26001ba",
+                       "focusedId":  "settings.flow.signIn.action.connect",
+                       "focusedName":  "Connect",
+                       "elements":  {
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.connect":  {
+                                                                                    "name":  "Connect",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.close":  {
+                                                                                  "name":  "Cancel",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x26001ba",
+                       "focusedId":  "settings.flow.signIn.action.close",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.connect":  {
+                                                                                    "name":  "Connect",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.close":  {
+                                                                                  "name":  "Cancel",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.signIn.action.close"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x26001ba",
+                       "focusedId":  "settings.flow.signIn.action.connect",
+                       "focusedName":  "Connect",
+                       "elements":  {
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.connect":  {
+                                                                                    "name":  "Connect",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.close":  {
+                                                                                  "name":  "Cancel",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.signIn.action.connect"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x26001ba",
+                       "focusedId":  "settings.flow.signIn.action.connect",
+                       "focusedName":  "Connect",
+                       "elements":  {
+                                        "settings.flow.signIn.field.keyPath":  {
+                                                                                   "name":  "Key file",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "settings.flow.signIn.action.connect":  {
+                                                                                    "name":  "Connect",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.flow.signIn.action.close":  {
+                                                                                  "name":  "Cancel",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "settings.flow.signIn.field.keyPath",
+                                                        "settings.flow.signIn.action.connect"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x26001ba",
+                       "focusedId":  "settings.row.ssh:legacy.action.setUp",
+                       "focusedName":  "Set up…",
+                       "elements":  {
+                                        "settings.flow.signIn.field.keyPath":  null,
+                                        "settings.flow.signIn.action.connect":  null,
+                                        "settings.flow.signIn.action.close":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.ssh:legacy.action.setUp",
+                                        "absent":  [
+                                                       "settings.flow.signIn.field.keyPath"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x26001ba",
+    "title":  "YAAC · WPF demo"
+}

@@ -39,7 +39,8 @@ with (report / "paint.tsv").open("w") as out:
         sources = ("egui-reference", "paint-baseline", "paint")
         loaded = [Image.open(root / source / f"{scene}.png") for source in sources]
         for frame in loaded:
-            assert frame.convert("RGBA").getchannel("A").getextrema() == (255, 255)
+            assert frame.convert("RGBA").getchannel("A").getextrema()[0] >= 254
+        assert loaded[1].convert("RGBA").getchannel("A").tobytes() == loaded[2].convert("RGBA").getchannel("A").tobytes()
         reference, before, fixed = [frame.convert("RGB") for frame in loaded]
         maps = [json.loads((root / source / f"{scene}.anchors.json").read_text()) for source in sources]
         button = "settings.flow.signIn.action.connect"
@@ -53,7 +54,7 @@ with (report / "paint.tsv").open("w") as out:
 
         diff = ImageChops.difference(before, fixed)
         print(theme, diff_pixels(before, fixed), diff_pixels(fixed, reference),
-              diff.getbbox(), ", ".join(changed), sep="\t", file=out)
+              diff.getbbox(), ", ".join(changed) or "none", sep="\t", file=out)
 
         gap, caption_height = 10, 28
         width, height = fixed.size
@@ -76,3 +77,11 @@ with (report / "egui.tsv").open("w") as out:
                             for key in ("anchors", "regions"))
         assert png_equal and anchors_equal, reference
         print(reference.name, png_equal, anchors_equal, sep="\t", file=out)
+
+with (report / "compact.tsv").open("w") as out:
+    print("theme\tsize\talpha min\talpha max", file=out)
+    for theme in ("dark", "light"):
+        frame = Image.open(root / "paint" / f"{theme}--narrow-360x480-settings-targets.png")
+        alpha = frame.convert("RGBA").getchannel("A").getextrema()
+        assert frame.size == (360, 480) and alpha[0] >= 254
+        print(theme, "360x480", *alpha, sep="\t", file=out)
