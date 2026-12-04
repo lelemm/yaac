@@ -44,6 +44,8 @@ public partial class TranscriptView
     private bool railViewportQueued;
     private int railStart, railEnd;
     private Button? earlierPage, laterPage;
+    private Button? pointerFocusedPage;
+    private (string Direction, int Start)? keyboardPageRequest;
     private TimelineScrollbar? railTrack;
     private Border? railThumb;
     private bool railBrowsing;
@@ -117,12 +119,18 @@ public partial class TranscriptView
             railBrowsing = false;
             pendingRailReveal = false;
             pendingRailGroup = null;
+            keyboardPageRequest = null;
+            pointerFocusedPage = null;
             if (railGrab.HasValue) Timeline.ReleaseMouseCapture();
         }
         if (railGroupOpen && Window.GetWindow(this) is MainWindow window) window.DismissDialogMenu();
         ClearTimelineHover();
-        var focusedPage = earlierPage?.IsKeyboardFocused == true ? "earlier"
-            : laterPage?.IsKeyboardFocused == true ? "later" : null;
+        var focusedPage = !switched && earlierPage?.IsKeyboardFocused == true && earlierPage != pointerFocusedPage
+            ? "earlier"
+            : !switched && laterPage?.IsKeyboardFocused == true && laterPage != pointerFocusedPage ? "later" : null;
+        var previousStart = railStart;
+        var previousViewport = projectedRailViewport;
+        if (keyboardPageRequest?.Direction != focusedPage) keyboardPageRequest = null;
         Timeline.Children.Clear();
         earlierPage = laterPage = null;
         railTrack = null;
@@ -224,8 +232,12 @@ public partial class TranscriptView
         if (focusedPage is not null)
         {
             var replacement = focusedPage == "earlier" ? earlierPage : laterPage;
+            var reachedKeyboardPage = keyboardPageRequest?.Start == railStart
+                && previousStart != railStart && previousViewport == projectedRailViewport;
+            if (replacement is null || previousStart != railStart || previousViewport != projectedRailViewport)
+                keyboardPageRequest = null;
             if (replacement is not null) replacement.Focus();
-            else if (Timeline.Focus())
+            else if (reachedKeyboardPage && Timeline.Focus())
                 SetTimelineCursor(focusedPage == "earlier" ? railStart : railEnd - 1);
         }
         if (pendingRailReveal && Array.FindIndex(railEntries, marker => marker.Id == railCursor) is var cursor
@@ -245,11 +257,13 @@ public partial class TranscriptView
     {
         if (!railBrowsing) return;
         railBrowsing = false;
+        keyboardPageRequest = null;
         RailInput("follow");
     }
 
-    private void BrowseRail(string action, double? value = null)
+    private void BrowseRail(string action, double? value = null, int? keyboardPageStart = null)
     {
+        keyboardPageRequest = keyboardPageStart is { } start ? (action, start) : null;
         railBrowsing = true;
         RailInput(action, value);
     }
@@ -276,7 +290,24 @@ public partial class TranscriptView
         AutomationProperties.SetAutomationId(button, "timeline." + direction);
         AutomationProperties.SetName(button, label);
         button.MouseEnter += (_, _) => ClearTimelineHover();
+        button.PreviewMouseLeftButtonDown += (_, _) =>
+        {
+            pointerFocusedPage = button;
+            keyboardPageRequest = null;
+        };
+        button.LostKeyboardFocus += (_, _) =>
+        {
+            if (pointerFocusedPage == button) pointerFocusedPage = null;
+        };
         button.Click += (_, _) => BrowseRail(direction);
+        button.PreviewKeyDown += (_, args) =>
+        {
+            if (args.Key is not (Key.Enter or Key.Space) || Keyboard.Modifiers != ModifierKeys.None) return;
+            args.Handled = true;
+            if (args.IsRepeat) return;
+            pointerFocusedPage = null;
+            BrowseRail(direction, keyboardPageStart: RailIndex(data.Value("start")));
+        };
         PositionRailPart(button, RailBounds(data.Value("bounds")));
         Timeline.Children.Add(button);
         return button;
