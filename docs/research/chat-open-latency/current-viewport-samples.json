@@ -1,0 +1,396 @@
+{
+  "productBase": "6ca6cd8641a3a2b0e5cbb03dcea781f2b4d6e8f7",
+  "productCandidate": "2e1a48efe53769b75077677918bfdf51adeacdf1",
+  "controllerSource": "2e68ceff0c848f131e3077bbd66d599c04f8bf88",
+  "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+  "rendererSources": {
+    "A": "805434b07aeb23e570f8710dbfb97267af651f6f",
+    "B": "7758c21919ceb798c27ed0da4d9c4c11f6b176be"
+  },
+  "rendererDllSha256": {
+    "A": "abfb1b813f683ade14983cf67bc77e2870f9defdee12a2ebb259a198d2208791",
+    "B": "18ad2391d258a4840279d2150e2af0297017bc3eb31a98ab25f001151dea69a2"
+  },
+  "samples": [
+    {
+      "job": "a01739c903da439d855bffe931011232",
+      "sample": "A-01",
+      "wpf": {
+        "wallMs": 351.9411,
+        "uiCpuMs": 328.125,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.3797
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.6275
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 192.3751
+        },
+        {
+          "phase": "arrange",
+          "ms": 13.6421
+        },
+        {
+          "phase": "realized rows",
+          "count": 17
+        }
+      ],
+      "egui": {
+        "wallMs": 35.799174,
+        "uiCpuMs": 22.271646,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "7eb2db8ca5ce4938b8cecf69cfc92c47",
+      "sample": "B-01",
+      "wpf": {
+        "wallMs": 284.3132,
+        "uiCpuMs": 250,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 8.7624
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.6652
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 138.8161
+        },
+        {
+          "phase": "arrange",
+          "ms": 12.2303
+        },
+        {
+          "phase": "realized rows",
+          "count": 8
+        }
+      ],
+      "egui": {
+        "wallMs": 35.162971,
+        "uiCpuMs": 22.06929,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "8158950d057846139b6c6ff2368dfca7",
+      "sample": "B-02",
+      "wpf": {
+        "wallMs": 268.3767,
+        "uiCpuMs": 203.125,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.0305
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.506
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 116.3409
+        },
+        {
+          "phase": "arrange",
+          "ms": 7.9501
+        },
+        {
+          "phase": "realized rows",
+          "count": 8
+        }
+      ],
+      "egui": {
+        "wallMs": 33.839096999999995,
+        "uiCpuMs": 20.827041,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "f91f4822ee4345a88f8a886420eaa418",
+      "sample": "A-02",
+      "wpf": {
+        "wallMs": 333.0064,
+        "uiCpuMs": 296.875,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.5399
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.6745
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 182.7022
+        },
+        {
+          "phase": "arrange",
+          "ms": 18.2251
+        },
+        {
+          "phase": "realized rows",
+          "count": 17
+        }
+      ],
+      "egui": {
+        "wallMs": 33.665492,
+        "uiCpuMs": 20.821064,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "27896f19776246e2a9772bcd02d508a4",
+      "sample": "A-03",
+      "wpf": {
+        "wallMs": 329.1475,
+        "uiCpuMs": 281.25,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 8.0034
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.7367
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 182.6164
+        },
+        {
+          "phase": "arrange",
+          "ms": 12.7802
+        },
+        {
+          "phase": "realized rows",
+          "count": 17
+        }
+      ],
+      "egui": {
+        "wallMs": 32.978935,
+        "uiCpuMs": 20.129003,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "d28a5fbf59684f6eab38214c53e3e87f",
+      "sample": "B-03",
+      "wpf": {
+        "wallMs": 255.8335,
+        "uiCpuMs": 234.375,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.1843
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.5532
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 122.6741
+        },
+        {
+          "phase": "arrange",
+          "ms": 8.016
+        },
+        {
+          "phase": "realized rows",
+          "count": 8
+        }
+      ],
+      "egui": {
+        "wallMs": 32.874719,
+        "uiCpuMs": 20.032003,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "97e9bafe66074ea8821b5b69feeef00b",
+      "sample": "B-04",
+      "wpf": {
+        "wallMs": 334.2376,
+        "uiCpuMs": 281.25,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.963
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.7754
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 145.2349
+        },
+        {
+          "phase": "arrange",
+          "ms": 9.98
+        },
+        {
+          "phase": "realized rows",
+          "count": 8
+        }
+      ],
+      "egui": {
+        "wallMs": 34.851847,
+        "uiCpuMs": 21.092447,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "0292451482944ec1bfd059caeed3b77c",
+      "sample": "A-04",
+      "wpf": {
+        "wallMs": 332.479,
+        "uiCpuMs": 312.5,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 11.8594
+        },
+        {
+          "phase": "timeline",
+          "ms": 2.8477
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 169.9558
+        },
+        {
+          "phase": "arrange",
+          "ms": 12.3947
+        },
+        {
+          "phase": "realized rows",
+          "count": 17
+        }
+      ],
+      "egui": {
+        "wallMs": 36.254137,
+        "uiCpuMs": 21.400494,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "305693978e814661b0a941edf5e8f482",
+      "sample": "A-05",
+      "wpf": {
+        "wallMs": 383.6429,
+        "uiCpuMs": 296.875,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.4109
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.6313
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 192.3083
+        },
+        {
+          "phase": "arrange",
+          "ms": 13.5069
+        },
+        {
+          "phase": "realized rows",
+          "count": 17
+        }
+      ],
+      "egui": {
+        "wallMs": 38.06317,
+        "uiCpuMs": 24.491348,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    },
+    {
+      "job": "05d20e82ccb14f119973f8eb4c362406",
+      "sample": "B-05",
+      "wpf": {
+        "wallMs": 313.3736,
+        "uiCpuMs": 281.25,
+        "pages": 1,
+        "pageBytes": 85304
+      },
+      "wpfPhases": [
+        {
+          "phase": "projection apply",
+          "ms": 7.8736
+        },
+        {
+          "phase": "timeline",
+          "ms": 1.648
+        },
+        {
+          "phase": "transcript measure",
+          "ms": 146.393
+        },
+        {
+          "phase": "arrange",
+          "ms": 11.6589
+        },
+        {
+          "phase": "realized rows",
+          "count": 8
+        }
+      ],
+      "egui": {
+        "wallMs": 35.352026,
+        "uiCpuMs": 21.955973,
+        "pages": 2,
+        "pageBytes": 146604
+      }
+    }
+  ]
+}

@@ -1399,5 +1399,96 @@
         "runCount": 17
       }
     ]
+  },
+  {
+    "sample": "current-lazy-activation-01",
+    "job": "8a1dd71c155d4c338970f31ecdd3e69f",
+    "rendererSource": "dc9a1df905bcf1d0e672af3bdceb3bfeaa1f78b4",
+    "controllerSource": "2e68ceff0c848f131e3077bbd66d599c04f8bf88",
+    "fixtureSource": "a8be2e4edec776218990a32089b9ac4f5ca5aa49",
+    "wpf": {
+      "wallMs": 250.4834,
+      "uiCpuMs": 218.75,
+      "pages": 1,
+      "pageBytes": 85304
+    },
+    "egui": {
+      "wallMs": 33.358276,
+      "uiCpuMs": 20.6018,
+      "pages": 2,
+      "pageBytes": 146604
+    },
+    "phases": [
+      {
+        "phase": "projection apply",
+        "ms": 7.0111
+      },
+      {
+        "phase": "timeline",
+        "ms": 1.5743
+      },
+      {
+        "phase": "transcript measure",
+        "ms": 112.3359
+      },
+      {
+        "phase": "arrange",
+        "ms": 7.6009
+      },
+      {
+        "phase": "realized rows",
+        "count": 8
+      }
+    ],
+    "rows": [
+      {
+        "kind": "plain",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.475,
+        "textMeasureMs": 0.2449,
+        "editorSetupMs": 0,
+        "visualCount": 41,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "activity",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 0.4857,
+        "textMeasureMs": 0,
+        "editorSetupMs": 0,
+        "visualCount": 55,
+        "visualDepth": 16,
+        "runCount": 0
+      },
+      {
+        "kind": "markdown",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 7.8975,
+        "textMeasureMs": 7.5284,
+        "editorSetupMs": 0,
+        "visualCount": 38,
+        "visualDepth": 12,
+        "runCount": 0
+      },
+      {
+        "kind": "code",
+        "requests": 1,
+        "overrides": 1,
+        "uniqueRows": 1,
+        "rowMeasureMs": 39.3461,
+        "textMeasureMs": 39.1855,
+        "editorSetupMs": 3.4947,
+        "visualCount": 71,
+        "visualDepth": 29,
+        "runCount": 17
+      }
+    ]
   }
 ]

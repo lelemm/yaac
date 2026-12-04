@@ -187,6 +187,44 @@ and takes the realized count after reading the elapsed and UI CPU clocks.
 | Arch egui | `ae7052f88c588be640bad637844340bdcc4fac904165093e384bae7cbd32dc37` |
 | Fixture hub | `1ad8ba08866525454da80760afba2f23306e06c227b0c6f75c2a0035bac6e7d3` |
 
+### Five matched cold pairs
+
+The matrix ran WPF in the Windows fixture VM and egui on Arch. Each pair used
+one pinned ephemeral fixture endpoint and started a fresh application process
+for each renderer, WPF first. Each application used a disposable profile.
+System and OS caches were left in their normal state. Attempt 01 ran A then B,
+attempt 02 ran B then A, and subsequent attempts alternated in the same manner.
+The paused matrix resumed from B01 and preserved the order of valid runs.
+
+| Renderer metric | Baseline median | Exact bottom median |
+| --- | ---: | ---: |
+| WPF dispatch to first content | 333.01 ms | 284.31 ms |
+| WPF UI-thread CPU | 296.88 ms | 250.00 ms |
+| WPF panel measure scope | 182.70 ms | 138.82 ms |
+| WPF panel arrange scope | 13.51 ms | 9.98 ms |
+| WPF realized rows at first content | 17 | 8 |
+| WPF reflected read pages / compact result bytes | 1 / 85,304 | 1 / 85,304 |
+| Arch egui dispatch to first content | 35.80 ms | 34.85 ms |
+| Arch egui UI-thread CPU | 21.40 ms | 21.09 ms |
+| Arch egui reflected read pages / compact result bytes | 2 / 146,604 | 2 / 146,604 |
+
+The WPF wall median fell by 48.69 ms, or 14.6%. The baseline range was
+329.15–383.64 ms and the candidate range was 255.83–334.24 ms. Every baseline
+sample realized 17 rows and every candidate sample realized eight. The Arch
+egui binary stayed identical across the comparison. The remaining elapsed
+difference includes different renderer, OS and VM costs.
+
+First content is the WPF rendering callback after the newest reply intersects
+the viewport, or the egui Glow draw callback after its visible reply is queued.
+The clocks start immediately before the ordinary sidebar open dispatch. CPU is
+the rendering thread's cumulative CPU difference in that window, excluding
+the WPF Rust controller process. Page counts and byte lengths describe
+accepted results reflected in the snapshot available at the renderer marker.
+The result body is re-serialized to compact JSON for byte counts. Transport
+headers and results still in the WPF controller pipe are outside those counts.
+
+[Raw paired samples and renderer hashes](current-viewport-samples.json)
+
 ### Buffer completion and keyboard behavior
 
 The separate build `43f451dc` starts its wall and UI CPU clocks at first content
@@ -245,6 +283,13 @@ activation, Select All, the native text automation pattern, and desired-size
 agreement at three widths after the timing marker. Its Windows process exited 1
 with no diagnostic payload. This leaves the lazy preview outside the product
 candidate.
+
+The activation-only package `dc9a1df9` passed the keyboard-focus and hover
+activation checks. The existing editor received Select All and returned the
+complete synthetic text and its native TextPattern. The test raised WPF
+events and invoked the routed command in the disposable renderer. An actual
+manual drag or screen-reader session was outside the fixture check. The
+separate wrapping result controls whether the prototype can advance.
 
 ## Existing implementation
 
