@@ -137,6 +137,10 @@ pub mod row {
     pub const ICON_HIT: f32 = 32.0;
     pub const ICON: f32 = 16.0;
     pub const ICON_INSET: f32 = (ICON_HIT - ICON) / 2.0;
+    /// The smaller icon hit within a sidebar group heading.
+    pub const HEADER_MORE_HIT: f32 = ICON_HIT - super::space::S;
+    /// The space the header's trailing button needs next to its disclosure.
+    pub const HEADER_MORE_SLOT: f32 = ICON + GAP;
     /// Indentation of one tree level.
     pub const INDENT: f32 = 16.0;
     /// A row's inset from the edges of the panel or list it sits in.
@@ -457,6 +461,7 @@ pub fn metrics() -> Value {
             "one": row::ONE, "two": row::TWO, "three": row::THREE, "padY": row::PAD_Y, "padX": row::PAD_X,
             "slot": row::SLOT, "gap": row::GAP, "titleOffset": row::TITLE_OFFSET, "searchInset": row::TITLE_OFFSET,
             "iconHit": row::ICON_HIT, "icon": row::ICON, "iconInset": row::ICON_INSET, "indent": row::INDENT,
+            "headerMoreHit": row::HEADER_MORE_HIT, "headerMoreSlot": row::HEADER_MORE_SLOT,
             "inset": row::INSET, "activity": row::ACTIVITY, "unreadDot": row::UNREAD_DOT, "menuInset": menu::PAD,
         },
         "line": { "hairline": line::HAIRLINE, "focus": line::FOCUS, "accent": line::ACCENT, "multi": line::MULTI },

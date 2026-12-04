@@ -163,6 +163,12 @@ public partial class MainWindow
                 if ((!id.StartsWith("sidebar.row.", StringComparison.Ordinal) &&
                      !id.StartsWith("sidebar.group.", StringComparison.Ordinal)) || !IsIncludedInCapture(element, root))
                     continue;
+                if (element.Name == "HeaderMore")
+                {
+                    if (element.Opacity > 0)
+                        Record(id, Rect.Intersect(BoundsIn(element, root), clip), true);
+                    continue;
+                }
                 if (element.Name == "HeaderEye" && element is Button eye
                     && CaptureDescendant<Border>(eye, "EyeFace") is { } face)
                 {
