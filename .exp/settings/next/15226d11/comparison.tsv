@@ -1,0 +1,31 @@
+area	scene	theme	round3_diag	round3_strict	integrated_diag	integrated_strict	solo_diag	solo_strict	round3_whole_pct	integrated_whole_pct	solo_whole_pct	round3_scope_pct	integrated_scope_pct	solo_scope_pct	integrated_vs_solo_scope_pct	egui_changed_pct	egui_anchor_changes	egui_region_changes	round3_batch	solo_capture
+settings	13d@menu	dark	18	19	9	10	9	10	7.07	5.76	5.76	7.07	5.76	5.76	0.00	0.00			batch-3	wsl-menu-54ab79e162675d64c8f7e641483487a36a8ec0ad
+settings	13d@menu	light	18	19	9	10	9	10	7.15	5.82	5.82	7.15	5.82	5.82	0.00	0.00			batch-3	wsl-menu-54ab79e162675d64c8f7e641483487a36a8ec0ad
+settings	22k	dark	65	67	4	6	4	6	9.07	6.34	6.34	9.07	6.34	6.34	0.00	0.00			batch-4	ssh-target-guidance-94e4328d3885b9ba5718bd023499aed3a979f1cf
+settings	22k	light	65	67	4	6	4	6	9.07	6.36	6.36	9.07	6.36	6.36	0.00	0.00			batch-4	ssh-target-guidance-94e4328d3885b9ba5718bd023499aed3a979f1cf
+settings	settings-hubs@rename	dark	27	33	0	9	0	9	6.72	2.07	2.07	6.72	2.07	2.07	0.00	0.00			batch-4	wpf-hub-heading-635dd03107894f9e3eaa2d35627b8ccc93edbae7
+settings	settings-hubs@rename	light	27	33	0	9	0	9	6.73	2.09	2.09	6.73	2.09	2.09	0.00	0.00			batch-4	wpf-hub-heading-635dd03107894f9e3eaa2d35627b8ccc93edbae7
+settings	settings-appearance@limits	dark	46	46	1	17	1	17	18.18	2.63	2.63	18.18	2.63	2.63	0.00	0.00			batch-4	wpf-ssh-status-appearance-c446becf1c044e57f8728d68aa1178117c7ab093
+settings	settings-appearance@limits	light	46	46	1	17	1	17	18.19	2.65	2.65	18.19	2.65	2.65	0.00	0.00			batch-4	wpf-ssh-status-appearance-c446becf1c044e57f8728d68aa1178117c7ab093
+settings	settings-appearance@theme-menu	dark			0	25	0	25		2.51	2.51		2.51	2.51	0.00	0.00				appearance-theme-menu-6b8a5459b4168aadc508af3d4f4f8f76ef41e907
+settings	settings-appearance@theme-menu	light			0	25	0	25		2.57	2.57		2.57	2.57	0.00	0.00				appearance-theme-menu-6b8a5459b4168aadc508af3d4f4f8f76ef41e907
+settings	settings-appearance@custom	dark			0	16	0	16		1.95	1.95		1.95	1.95	0.00	0.00				appearance-custom-e182b6e2123b9a2240ad2b4c45c63f822629e12f
+settings	settings-appearance@custom	light			0	16	0	16		1.96	1.96		1.96	1.96	0.00	0.00				appearance-custom-e182b6e2123b9a2240ad2b4c45c63f822629e12f
+settings	narrow-360x480-settings-targets	dark			6	6	6	6		6.31	6.31		6.31	6.31	0.00	0.00				targets-header-b46ed0f9573ec3b1028582b1ebab805508caa301
+settings	narrow-360x480-settings-targets	light			6	6	6	6		6.36	6.36		6.36	6.36	0.00	0.00				targets-header-b46ed0f9573ec3b1028582b1ebab805508caa301
+settings	68@report	dark			0	4	0	4		3.13	3.13		3.13	3.13	0.00	0.00				about-report-tab-order-1dc435bee5b3536126e2b53ed058cd5212442064
+settings	68@report	light			0	4	0	4		3.15	3.15		3.15	3.15	0.00	0.00				about-report-tab-order-1dc435bee5b3536126e2b53ed058cd5212442064
+settings	17@target	dark	0	10	0	10	0	10	4.30	4.30	4.30	4.30	4.30	4.30	0.00	0.00			batch-2	wpf-menu-and-diff-retake-41ccff5d2a10566bf5ddf68c2d89a2c4f9f94d04
+settings	17@target	light	0	10	0	10	0	10	4.39	4.39	4.39	4.39	4.39	4.39	0.00	0.00			batch-2	wpf-menu-and-diff-retake-41ccff5d2a10566bf5ddf68c2d89a2c4f9f94d04
+pane	pane-narrow-many-tabs@scroll-hover	dark	1	7	0	8	0	8	15.86	15.82	22.79	4.76	4.65	4.65	0.00	0.00			batch-5	wpf-pane-scroll-635dd03107894f9e3eaa2d35627b8ccc93edbae7
+pane	pane-narrow-many-tabs@scroll-hover	light	1	7	0	8	0	8	16.28	16.25	23.14	4.78	4.66	4.66	0.00	0.00			batch-5	wpf-pane-scroll-635dd03107894f9e3eaa2d35627b8ccc93edbae7
+pane	pane-wide-browser	dark			1	1	1	1		13.73	20.97		3.22	3.22	0.00	0.00				browser-tab-order-ad89b1a56ab192b980b80f1d836ebb71092ffb99
+pane	pane-wide-browser	light			1	1	1	1		14.05	21.23		3.27	3.27	0.00	0.00				browser-tab-order-ad89b1a56ab192b980b80f1d836ebb71092ffb99
+pane	pane-wide-servers	dark			0	0	0	0		13.76	20.99		3.27	3.27	0.00	0.00				wpf-pane-matrix-dc70f4196f73fd4b3444b643b0ae7c17edd58b96
+pane	pane-wide-servers	light			0	0	0	0		14.06	21.24		3.28	3.28	0.00	0.00				wpf-pane-matrix-dc70f4196f73fd4b3444b643b0ae7c17edd58b96
+pane	pane-wide-files	dark			0	0	0	0		13.65	20.88		3.03	3.03	0.00	0.00				wpf-files-proof-98fc647ab0b4cbb7c3990d01a0d4dd821714469f
+pane	pane-wide-files	light			0	0	0	0		13.97	21.16		3.10	3.10	0.00	0.00				wpf-files-proof-98fc647ab0b4cbb7c3990d01a0d4dd821714469f
+pane	term-panel-open@search	dark			1	4	1	4		11.64	21.51		10.52	10.52	0.00	0.00				terminal-search-8eb2938fd2b946cfc660cc9f6cde84db068ddccb
+pane	term-panel-open@search	light			1	4	1	4		12.44	22.30		10.48	10.48	0.00	0.00				terminal-search-8eb2938fd2b946cfc660cc9f6cde84db068ddccb
+pane	term-panel-open	dark	0	0	0	0	0	0	10.67	10.67	20.55	5.63	5.63	5.63	0.00	0.00			batch-5	terminal-search-8eb2938fd2b946cfc660cc9f6cde84db068ddccb
+pane	term-panel-open	light	0	0	0	0	0	0	11.33	11.33	21.19	5.67	5.67	5.67	0.00	0.00			batch-5	terminal-search-8eb2938fd2b946cfc660cc9f6cde84db068ddccb

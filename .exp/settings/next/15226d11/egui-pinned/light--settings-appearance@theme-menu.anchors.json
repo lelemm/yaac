@@ -1,0 +1,887 @@
+{
+  "anchors": {
+    "menu.item.settings.themeMode.custom": {
+      "hit": [
+        886.0,
+        284.0,
+        161.78,
+        32.0
+      ],
+      "text": [
+        922.0,
+        291.5,
+        48.44,
+        17.0
+      ],
+      "visual": [
+        886.0,
+        284.0,
+        161.78,
+        32.0
+      ]
+    },
+    "menu.item.settings.themeMode.dark": {
+      "hit": [
+        886.0,
+        252.0,
+        161.78,
+        32.0
+      ],
+      "text": [
+        922.0,
+        259.5,
+        29.47,
+        17.0
+      ],
+      "visual": [
+        886.0,
+        252.0,
+        161.78,
+        32.0
+      ]
+    },
+    "menu.item.settings.themeMode.light": {
+      "hit": [
+        886.0,
+        220.0,
+        161.78,
+        32.0
+      ],
+      "text": [
+        922.0,
+        227.5,
+        32.06,
+        17.0
+      ],
+      "visual": [
+        886.0,
+        220.0,
+        161.78,
+        32.0
+      ]
+    },
+    "menu.item.settings.themeMode.system": {
+      "hit": [
+        886.0,
+        188.0,
+        161.78,
+        32.0
+      ],
+      "text": [
+        922.0,
+        195.5,
+        113.78,
+        17.0
+      ],
+      "visual": [
+        886.0,
+        188.0,
+        161.78,
+        32.0
+      ]
+    },
+    "menu.surface.settings.themeMode": {
+      "visual": [
+        882.0,
+        184.0,
+        169.78,
+        136.0
+      ]
+    },
+    "settings.action.importTheme": {
+      "hit": [
+        936.0,
+        204.0,
+        120.0,
+        32.0
+      ],
+      "text": [
+        948.0,
+        211.5,
+        95.09,
+        17.0
+      ],
+      "visual": [
+        936.0,
+        204.0,
+        120.0,
+        32.0
+      ]
+    },
+    "settings.back": {
+      "hit": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        11.5,
+        97.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.about": {
+      "hit": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        439.5,
+        38.97,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.advanced": {
+      "hit": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        407.5,
+        61.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.android": {
+      "hit": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        247.5,
+        50.38,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.appearance": {
+      "hit": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        183.5,
+        75.13,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.approvals": {
+      "hit": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        151.5,
+        62.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.hubs": {
+      "hit": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        375.5,
+        32.03,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.keyboard": {
+      "hit": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        279.5,
+        60.06,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.notifications": {
+      "hit": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        343.5,
+        80.69,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.providers": {
+      "hit": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        87.5,
+        59.41,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.skills": {
+      "hit": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        119.5,
+        31.22,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.targets": {
+      "hit": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        55.5,
+        47.66,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.terminal": {
+      "hit": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        311.5,
+        55.16,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.window": {
+      "hit": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        215.5,
+        51.56,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.row.codeFont": {
+      "text": [
+        244.0,
+        563.5,
+        62.91,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        556.0,
+        800.0,
+        32.0
+      ]
+    },
+    "settings.row.codeFont.action.import": {
+      "hit": [
+        832.28,
+        556.0,
+        112.0,
+        32.0
+      ],
+      "text": [
+        844.28,
+        563.5,
+        87.03,
+        17.0
+      ],
+      "visual": [
+        832.28,
+        556.0,
+        112.0,
+        32.0
+      ]
+    },
+    "settings.row.codeFont.choice": {
+      "hit": [
+        952.28,
+        556.0,
+        99.72,
+        32.0
+      ],
+      "text": [
+        960.28,
+        563.5,
+        83.72,
+        17.0
+      ],
+      "visual": [
+        952.28,
+        556.0,
+        99.72,
+        32.0
+      ]
+    },
+    "settings.row.codeFont.sample": {
+      "text": [
+        256.0,
+        602.5,
+        190.44,
+        15.0
+      ],
+      "visual": [
+        244.0,
+        588.0,
+        320.0,
+        64.0
+      ]
+    },
+    "settings.row.fontSize": {
+      "text": [
+        244.0,
+        355.5,
+        55.91,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        348.0,
+        800.0,
+        48.0
+      ]
+    },
+    "settings.row.fontSize.action.larger": {
+      "hit": [
+        1012.0,
+        356.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1024.0,
+        363.5,
+        7.91,
+        17.0
+      ],
+      "visual": [
+        1012.0,
+        356.0,
+        32.0,
+        32.0
+      ]
+    },
+    "settings.row.fontSize.action.reset": {
+      "hit": [
+        871.97,
+        356.0,
+        60.0,
+        32.0
+      ],
+      "text": [
+        883.97,
+        363.5,
+        35.78,
+        17.0
+      ],
+      "visual": [
+        871.97,
+        356.0,
+        60.0,
+        32.0
+      ]
+    },
+    "settings.row.fontSize.action.smaller": {
+      "hit": [
+        935.97,
+        356.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        947.97,
+        363.5,
+        7.91,
+        17.0
+      ],
+      "visual": [
+        935.97,
+        356.0,
+        32.0,
+        32.0
+      ]
+    },
+    "settings.row.fontSize.caption": {
+      "text": [
+        244.0,
+        375.0,
+        137.78,
+        14.0
+      ],
+      "visual": [
+        244.0,
+        374.0,
+        611.97,
+        16.0
+      ]
+    },
+    "settings.row.fontSize.value": {
+      "text": [
+        968.0,
+        363.5,
+        44.0,
+        17.0
+      ],
+      "visual": [
+        967.97,
+        356.0,
+        44.03,
+        32.0
+      ]
+    },
+    "settings.row.normalFont": {
+      "text": [
+        244.0,
+        459.5,
+        76.66,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        452.0,
+        800.0,
+        32.0
+      ]
+    },
+    "settings.row.normalFont.action.import": {
+      "hit": [
+        832.28,
+        452.0,
+        112.0,
+        32.0
+      ],
+      "text": [
+        844.28,
+        459.5,
+        87.03,
+        17.0
+      ],
+      "visual": [
+        832.28,
+        452.0,
+        112.0,
+        32.0
+      ]
+    },
+    "settings.row.normalFont.choice": {
+      "hit": [
+        952.28,
+        452.0,
+        99.72,
+        32.0
+      ],
+      "text": [
+        960.28,
+        459.5,
+        83.72,
+        17.0
+      ],
+      "visual": [
+        952.28,
+        452.0,
+        99.72,
+        32.0
+      ]
+    },
+    "settings.row.normalFont.sample": {
+      "text": [
+        256.0,
+        497.5,
+        139.41,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        484.0,
+        320.0,
+        64.0
+      ]
+    },
+    "settings.row.theme.Harbour Blue": {
+      "hit": [
+        244.0,
+        244.0,
+        800.0,
+        48.0
+      ],
+      "text": [
+        268.0,
+        251.5,
+        87.34,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        244.0,
+        800.0,
+        48.0
+      ]
+    },
+    "settings.row.theme.Harbour Blue.status": {
+      "visual": [
+        984.0,
+        262.0,
+        60.0,
+        12.0
+      ]
+    },
+    "settings.row.themeMode": {
+      "text": [
+        244.0,
+        155.5,
+        43.31,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        148.0,
+        800.0,
+        32.0
+      ]
+    },
+    "settings.row.themeMode.choice": {
+      "hit": [
+        1003.94,
+        148.0,
+        48.06,
+        32.0
+      ],
+      "text": [
+        1012.0,
+        155.5,
+        32.0,
+        17.0
+      ],
+      "visual": [
+        1003.94,
+        148.0,
+        48.06,
+        32.0
+      ]
+    },
+    "settings.section.customThemes": {
+      "text": [
+        244.0,
+        210.5,
+        117.25,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        204.0,
+        676.0,
+        32.0
+      ]
+    },
+    "settings.section.fontSize": {
+      "text": [
+        244.0,
+        318.5,
+        30.59,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        316.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.section.fonts": {
+      "text": [
+        244.0,
+        422.5,
+        42.41,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        420.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.section.theme": {
+      "text": [
+        244.0,
+        118.5,
+        40.88,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        116.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.title": {
+      "text": [
+        244.0,
+        66.0,
+        112.53,
+        24.0
+      ],
+      "visual": [
+        244.0,
+        64.0,
+        800.0,
+        28.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1251.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1218.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1186.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "settings.action.importTheme": "settings",
+    "settings.back": "settings",
+    "settings.nav.about": "settings",
+    "settings.nav.advanced": "settings",
+    "settings.nav.android": "settings",
+    "settings.nav.appearance": "settings",
+    "settings.nav.approvals": "settings",
+    "settings.nav.hubs": "settings",
+    "settings.nav.keyboard": "settings",
+    "settings.nav.notifications": "settings",
+    "settings.nav.providers": "settings",
+    "settings.nav.skills": "settings",
+    "settings.nav.targets": "settings",
+    "settings.nav.terminal": "settings",
+    "settings.nav.window": "settings",
+    "settings.row.codeFont": "settings",
+    "settings.row.codeFont.action.import": "settings",
+    "settings.row.codeFont.choice": "settings",
+    "settings.row.codeFont.sample": "settings",
+    "settings.row.fontSize": "settings",
+    "settings.row.fontSize.action.larger": "settings",
+    "settings.row.fontSize.action.reset": "settings",
+    "settings.row.fontSize.action.smaller": "settings",
+    "settings.row.fontSize.caption": "settings",
+    "settings.row.fontSize.value": "settings",
+    "settings.row.normalFont": "settings",
+    "settings.row.normalFont.action.import": "settings",
+    "settings.row.normalFont.choice": "settings",
+    "settings.row.normalFont.sample": "settings",
+    "settings.row.theme.Harbour Blue": "settings",
+    "settings.row.theme.Harbour Blue.status": "settings",
+    "settings.row.themeMode": "settings",
+    "settings.row.themeMode.choice": "settings",
+    "settings.section.customThemes": "settings",
+    "settings.section.fontSize": "settings",
+    "settings.section.fonts": "settings",
+    "settings.section.theme": "settings",
+    "settings.title": "settings",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar"
+  },
+  "regions": {
+    "settings": [
+      0.0,
+      0.0,
+      1280.0,
+      800.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      1280.0,
+      40.0
+    ]
+  },
+  "scene": "settings-appearance@theme-menu",
+  "theme": "light",
+  "unregisteredForeground": [],
+  "viewport": [
+    1280.0,
+    800.0
+  ]
+}

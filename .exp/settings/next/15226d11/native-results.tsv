@@ -1,0 +1,9 @@
+name	theme	job	passed	foreground	focus
+wsl	dark	5d2ad41ce7744966be712780b773b849	True	0xc202e8	settings.flow.addDistro.field.distro → menu.item.settings.wsl.Ubuntu → menu.item.settings.wsl.Debian → settings.flow.addDistro.field.distro → settings.flow.addDistro.field.user → settings.flow.addDistro.field.distro
+wsl	light	5d2ad41ce7744966be712780b773b849	True	0x1c801ba	settings.flow.addDistro.field.distro → menu.item.settings.wsl.Ubuntu → menu.item.settings.wsl.Debian → settings.flow.addDistro.field.distro → settings.flow.addDistro.field.user → settings.flow.addDistro.field.distro
+ssh	dark	62f6e62ccca644e29c4c3a935437761b	True	0x19200c6	settings.flow.signIn.field.keyPath → settings.flow.signIn.action.browse → settings.flow.signIn.field.passphrase → settings.flow.signIn.action.browse → window
+ssh	light	62f6e62ccca644e29c4c3a935437761b	True	0x95025a	settings.flow.signIn.field.keyPath → settings.flow.signIn.action.browse → settings.flow.signIn.field.passphrase → settings.flow.signIn.action.browse → window
+browser	dark	42be72412f004c4a9413834a7c5b7e80	True	0x17c028e	pane.browser.address.input → pane.browser.external → pane.browser.inspect → pane.browser.external → pane.browser.address.input
+browser	light	42be72412f004c4a9413834a7c5b7e80	True	0x10201ce	pane.browser.address.input → pane.browser.external → pane.browser.inspect → pane.browser.external → pane.browser.address.input
+terminal	dark	8cf9809e8c8e449984028311d5c84a3e	True	0x167029e	terminal.search.query → terminal.search.query → terminal.grid
+terminal	light	8cf9809e8c8e449984028311d5c84a3e	True	0x8b00a6	terminal.search.query → terminal.search.query → terminal.grid

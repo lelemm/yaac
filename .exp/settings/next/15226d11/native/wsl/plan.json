@@ -1,0 +1,11 @@
+{
+  "focusId": "settings.flow.addDistro.field.distro",
+  "watchIds": ["settings.flow.addDistro.field.distro", "settings.flow.addDistro.field.user", "menu.item.settings.wsl.Ubuntu", "menu.item.settings.wsl.Debian"],
+  "steps": [
+    {"key":"Enter","focused":"menu.item.settings.wsl.Ubuntu","present":["menu.item.settings.wsl.Debian"]},
+    {"key":"Down","focused":"menu.item.settings.wsl.Debian"},
+    {"key":"Escape","focused":"settings.flow.addDistro.field.distro","absent":["menu.item.settings.wsl.Ubuntu","menu.item.settings.wsl.Debian"]},
+    {"key":"Tab","focused":"settings.flow.addDistro.field.user"},
+    {"key":"Shift+Tab","focused":"settings.flow.addDistro.field.distro"}
+  ]
+}

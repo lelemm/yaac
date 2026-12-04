@@ -1,0 +1,820 @@
+{
+  "anchors": {
+    "settings.back": {
+      "hit": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        11.5,
+        97.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.flow.renameHub": {
+      "visual": [
+        244.0,
+        282.0,
+        800.0,
+        178.0
+      ]
+    },
+    "settings.flow.renameHub.action.cancel": {
+      "hit": [
+        322.0,
+        412.0,
+        66.0,
+        32.0
+      ],
+      "text": [
+        334.0,
+        419.5,
+        41.69,
+        17.0
+      ],
+      "visual": [
+        322.0,
+        412.0,
+        66.0,
+        32.0
+      ]
+    },
+    "settings.flow.renameHub.action.submit": {
+      "hit": [
+        260.0,
+        412.0,
+        56.0,
+        32.0
+      ],
+      "text": [
+        272.0,
+        419.5,
+        31.09,
+        17.0
+      ],
+      "visual": [
+        260.0,
+        412.0,
+        56.0,
+        32.0
+      ]
+    },
+    "settings.flow.renameHub.field.label": {
+      "hit": [
+        260.0,
+        356.0,
+        768.0,
+        32.0
+      ],
+      "visual": [
+        260.0,
+        356.0,
+        768.0,
+        32.0
+      ]
+    },
+    "settings.flow.renameHub.title": {
+      "text": [
+        260.0,
+        300.5,
+        158.25,
+        19.0
+      ],
+      "visual": [
+        260.0,
+        298.0,
+        768.0,
+        24.0
+      ]
+    },
+    "settings.nav.about": {
+      "hit": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        439.5,
+        38.97,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.advanced": {
+      "hit": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        407.5,
+        61.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.android": {
+      "hit": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        247.5,
+        50.38,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.appearance": {
+      "hit": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        183.5,
+        75.13,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.approvals": {
+      "hit": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        151.5,
+        62.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.hubs": {
+      "hit": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        375.5,
+        32.03,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.keyboard": {
+      "hit": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        279.5,
+        60.06,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.notifications": {
+      "hit": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        343.5,
+        80.69,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.providers": {
+      "hit": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        87.5,
+        59.41,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.skills": {
+      "hit": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        119.5,
+        31.22,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.targets": {
+      "hit": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        55.5,
+        47.66,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.terminal": {
+      "hit": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        311.5,
+        55.16,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.window": {
+      "hit": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        215.5,
+        51.56,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.lab.example.test:9876": {
+      "text": [
+        276.0,
+        483.5,
+        23.69,
+        17.0
+      ],
+      "visual": [
+        276.0,
+        476.0,
+        285.59,
+        48.0
+      ]
+    },
+    "settings.row.hub.lab.example.test:9876.action.remove": {
+      "hit": [
+        968.0,
+        484.0,
+        76.0,
+        32.0
+      ],
+      "text": [
+        980.0,
+        491.5,
+        51.28,
+        17.0
+      ],
+      "visual": [
+        968.0,
+        484.0,
+        76.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.lab.example.test:9876.action.rename": {
+      "hit": [
+        878.0,
+        484.0,
+        90.0,
+        32.0
+      ],
+      "text": [
+        890.0,
+        491.5,
+        65.41,
+        17.0
+      ],
+      "visual": [
+        878.0,
+        484.0,
+        90.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.lab.example.test:9876.action.switch": {
+      "hit": [
+        682.0,
+        484.0,
+        137.0,
+        32.0
+      ],
+      "text": [
+        694.0,
+        491.5,
+        112.06,
+        17.0
+      ],
+      "visual": [
+        682.0,
+        484.0,
+        137.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.lab.example.test:9876.caption": {
+      "text": [
+        276.0,
+        503.0,
+        119.53,
+        14.0
+      ],
+      "visual": [
+        276.0,
+        502.0,
+        285.59,
+        16.0
+      ]
+    },
+    "settings.row.hub.lab.example.test:9876.status": {
+      "text": [
+        583.28,
+        491.5,
+        82.72,
+        17.0
+      ],
+      "visual": [
+        577.59,
+        490.0,
+        88.41,
+        20.0
+      ]
+    },
+    "settings.row.hub.local": {
+      "text": [
+        276.0,
+        177.5,
+        48.19,
+        17.0
+      ],
+      "visual": [
+        276.0,
+        170.0,
+        285.59,
+        48.0
+      ]
+    },
+    "settings.row.hub.local.action.remove": {
+      "hit": [
+        968.0,
+        178.0,
+        76.0,
+        32.0
+      ],
+      "text": [
+        980.0,
+        185.5,
+        51.28,
+        17.0
+      ],
+      "visual": [
+        968.0,
+        178.0,
+        76.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.local.action.rename": {
+      "hit": [
+        878.0,
+        178.0,
+        90.0,
+        32.0
+      ],
+      "text": [
+        890.0,
+        185.5,
+        65.41,
+        17.0
+      ],
+      "visual": [
+        878.0,
+        178.0,
+        90.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.local.caption": {
+      "text": [
+        276.0,
+        197.0,
+        108.69,
+        14.0
+      ],
+      "visual": [
+        276.0,
+        196.0,
+        285.59,
+        16.0
+      ]
+    },
+    "settings.row.hub.local.status": {
+      "text": [
+        597.59,
+        185.5,
+        68.41,
+        17.0
+      ],
+      "visual": [
+        577.59,
+        184.0,
+        88.41,
+        20.0
+      ]
+    },
+    "settings.row.hub.workstation.example.test:9876": {
+      "text": [
+        276.0,
+        225.5,
+        81.97,
+        17.0
+      ],
+      "visual": [
+        276.0,
+        218.0,
+        285.59,
+        48.0
+      ]
+    },
+    "settings.row.hub.workstation.example.test:9876.action.remove": {
+      "hit": [
+        968.0,
+        226.0,
+        76.0,
+        32.0
+      ],
+      "text": [
+        980.0,
+        233.5,
+        51.28,
+        17.0
+      ],
+      "visual": [
+        968.0,
+        226.0,
+        76.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.workstation.example.test:9876.action.rename": {
+      "hit": [
+        878.0,
+        226.0,
+        90.0,
+        32.0
+      ],
+      "text": [
+        890.0,
+        233.5,
+        65.41,
+        17.0
+      ],
+      "visual": [
+        878.0,
+        226.0,
+        90.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.workstation.example.test:9876.action.switch": {
+      "hit": [
+        682.0,
+        226.0,
+        137.0,
+        32.0
+      ],
+      "text": [
+        694.0,
+        233.5,
+        112.06,
+        17.0
+      ],
+      "visual": [
+        682.0,
+        226.0,
+        137.0,
+        32.0
+      ]
+    },
+    "settings.row.hub.workstation.example.test:9876.caption": {
+      "text": [
+        276.0,
+        245.0,
+        167.72,
+        14.0
+      ],
+      "visual": [
+        276.0,
+        244.0,
+        285.59,
+        16.0
+      ]
+    },
+    "settings.row.hub.workstation.example.test:9876.status": {
+      "text": [
+        583.28,
+        233.5,
+        82.72,
+        17.0
+      ],
+      "visual": [
+        577.59,
+        232.0,
+        88.41,
+        20.0
+      ]
+    },
+    "settings.section.savedHubs": {
+      "text": [
+        244.0,
+        122.5,
+        84.78,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        116.0,
+        708.0,
+        32.0
+      ]
+    },
+    "settings.section.savedHubs.action.add": {
+      "hit": [
+        968.0,
+        116.0,
+        88.0,
+        32.0
+      ],
+      "text": [
+        980.0,
+        123.5,
+        63.28,
+        17.0
+      ],
+      "visual": [
+        968.0,
+        116.0,
+        88.0,
+        32.0
+      ]
+    },
+    "settings.title": {
+      "text": [
+        244.0,
+        66.0,
+        47.63,
+        24.0
+      ],
+      "visual": [
+        244.0,
+        64.0,
+        800.0,
+        28.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1251.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1218.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1186.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "settings.back": "settings",
+    "settings.flow.renameHub": "settings",
+    "settings.flow.renameHub.action.cancel": "settings",
+    "settings.flow.renameHub.action.submit": "settings",
+    "settings.flow.renameHub.field.label": "settings",
+    "settings.flow.renameHub.title": "settings",
+    "settings.nav.about": "settings",
+    "settings.nav.advanced": "settings",
+    "settings.nav.android": "settings",
+    "settings.nav.appearance": "settings",
+    "settings.nav.approvals": "settings",
+    "settings.nav.hubs": "settings",
+    "settings.nav.keyboard": "settings",
+    "settings.nav.notifications": "settings",
+    "settings.nav.providers": "settings",
+    "settings.nav.skills": "settings",
+    "settings.nav.targets": "settings",
+    "settings.nav.terminal": "settings",
+    "settings.nav.window": "settings",
+    "settings.row.hub.lab.example.test:9876": "settings",
+    "settings.row.hub.lab.example.test:9876.action.remove": "settings",
+    "settings.row.hub.lab.example.test:9876.action.rename": "settings",
+    "settings.row.hub.lab.example.test:9876.action.switch": "settings",
+    "settings.row.hub.lab.example.test:9876.caption": "settings",
+    "settings.row.hub.lab.example.test:9876.status": "settings",
+    "settings.row.hub.local": "settings",
+    "settings.row.hub.local.action.remove": "settings",
+    "settings.row.hub.local.action.rename": "settings",
+    "settings.row.hub.local.caption": "settings",
+    "settings.row.hub.local.status": "settings",
+    "settings.row.hub.workstation.example.test:9876": "settings",
+    "settings.row.hub.workstation.example.test:9876.action.remove": "settings",
+    "settings.row.hub.workstation.example.test:9876.action.rename": "settings",
+    "settings.row.hub.workstation.example.test:9876.action.switch": "settings",
+    "settings.row.hub.workstation.example.test:9876.caption": "settings",
+    "settings.row.hub.workstation.example.test:9876.status": "settings",
+    "settings.section.savedHubs": "settings",
+    "settings.section.savedHubs.action.add": "settings",
+    "settings.title": "settings",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar"
+  },
+  "regions": {
+    "settings": [
+      0.0,
+      0.0,
+      1280.0,
+      800.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      1280.0,
+      40.0
+    ]
+  },
+  "scene": "settings-hubs@rename",
+  "theme": "light",
+  "unregisteredForeground": [],
+  "viewport": [
+    1280.0,
+    800.0
+  ]
+}

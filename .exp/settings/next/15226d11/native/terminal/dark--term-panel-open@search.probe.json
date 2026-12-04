@@ -1,0 +1,89 @@
+{
+    "pid":  4632,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x167029e",
+                       "focusedId":  "terminal.search.query",
+                       "focusedName":  "Search",
+                       "elements":  {
+                                        "terminal.search.query":  {
+                                                                      "name":  "Search",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "terminal.search.results":  {
+                                                                        "name":  "1 here",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "terminal.search.close":  {
+                                                                      "name":  "Close search (Esc)",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x167029e",
+                       "focusedId":  "terminal.search.query",
+                       "focusedName":  "Search",
+                       "elements":  {
+                                        "terminal.search.query":  {
+                                                                      "name":  "Search",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "terminal.search.results":  {
+                                                                        "name":  "1 here",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "terminal.search.close":  {
+                                                                      "name":  "Close search (Esc)",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "terminal.search.query",
+                                        "present":  [
+                                                        "terminal.search.results"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x167029e",
+                       "focusedId":  "terminal.grid",
+                       "focusedName":  "Terminal grid",
+                       "elements":  {
+                                        "terminal.search.query":  null,
+                                        "terminal.search.results":  null,
+                                        "terminal.search.close":  null,
+                                        "terminal.grid":  {
+                                                              "name":  "Terminal grid",
+                                                              "itemStatus":  ""
+                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "terminal.grid",
+                                        "absent":  [
+                                                       "terminal.search.query",
+                                                       "terminal.search.close"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x167029e",
+    "title":  "YAAC · WPF demo"
+}

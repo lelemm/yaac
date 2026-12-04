@@ -1,0 +1,1880 @@
+
+dark--13d@menu round3
+62 comparable anchors, 18 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+strict
+62 comparable anchors, 19 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+dark--13d@menu integrated
+62 comparable anchors, 9 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+strict
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+dark--13d@menu solo
+62 comparable anchors, 9 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+strict
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+light--13d@menu round3
+62 comparable anchors, 18 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+strict
+62 comparable anchors, 19 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+light--13d@menu integrated
+62 comparable anchors, 9 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+strict
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+light--13d@menu solo
+62 comparable anchors, 9 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+strict
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+dark--22k round3
+48 comparable anchors, 65 residual rows
+settings.flow.signIn	visual	[244.0, 322.0, 800.0, 454.0]	[244, 307, 800, 469]	[0.0, -15.0, 0.0, 15.0]
+settings.flow.signIn.title	visual	[260.0, 338.0, 768.0, 24.0]	[260, 323, 768, 24]	[0.0, -15.0, 0.0, 0.0]
+settings.flow.signIn.title	text	[260.0, 340.5, 49.91, 19.0]	[260, 325.4, 49.916666666666686, 19.19999999999999]	[0.0, -15.1, 0.01, 0.2]
+settings.row.ssh:devbox	visual	[244.0, 92.0, 800.0, 48.0]	[244, 75, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox	text	[244.0, 99.5, 48.31, 17.0]	[244, 82.6, 48.31333333333333, 16.799999999999997]	[0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:devbox.action.remove	visual	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	hit	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	text	[932.0, 107.5, 51.28, 17.0]	[932, 91.1, 51, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.action.revoke	visual	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	hit	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	text	[861.0, 107.5, 46.28, 17.0]	[861, 91.1, 46, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:devbox.status	visual	[701.0, 106.0, 66.0, 20.0]	[701, 89, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.status	text	[728.41, 107.5, 38.59, 17.0]	[728.4033333333333, 90.6, 38.59666666666669, 16.799999999999997]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:devbox.toggle	visual	[1012.0, 107.0, 32.0, 18.0]	[1012, 90, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.toggle	hit	[1008.0, 103.0, 40.0, 26.0]	[1008, 86, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	visual	[244.0, 140.0, 800.0, 48.0]	[244, 123, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	text	[244.0, 147.5, 53.78, 17.0]	[244, 130.6, 53.78666666666669, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.action.remove	visual	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	hit	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	text	[932.0, 155.5, 51.28, 17.0]	[932, 139.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.action.revoke	visual	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	hit	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	text	[861.0, 155.5, 46.28, 17.0]	[861, 139.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:gpu-box.status	visual	[701.0, 154.0, 66.0, 20.0]	[701, 137, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.status	text	[728.41, 155.5, 38.59, 17.0]	[728.4033333333333, 138.6, 38.59666666666669, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.toggle	visual	[1012.0, 155.0, 32.0, 18.0]	[1012, 138, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.toggle	hit	[1008.0, 151.0, 40.0, 26.0]	[1008, 134, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	visual	[244.0, 236.0, 800.0, 48.0]	[244, 219, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	text	[244.0, 243.5, 42.44, 17.0]	[244, 226.6, 42.44666666666666, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:legacy.action.remove	visual	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	hit	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	text	[932.0, 251.5, 51.28, 17.0]	[932, 235.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:legacy.action.setUp	visual	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	hit	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	text	[854.0, 251.5, 53.91, 17.0]	[854, 235.1, 53.89999999999998, 16.80000000000001]	[0.0, -16.4, -0.01, -0.2]
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:legacy.status	visual	[701.0, 250.0, 66.0, 20.0]	[701, 233, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.status	text	[701.41, 251.5, 65.59, 17.0]	[701.4066666666666, 234.6, 65.59333333333336, 16.80000000000001]	[-0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:staging	visual	[244.0, 188.0, 800.0, 48.0]	[244, 171, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging	text	[244.0, 195.5, 48.81, 17.0]	[244, 178.6, 48.81999999999999, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.action.remove	visual	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	hit	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	text	[932.0, 203.5, 51.28, 17.0]	[932, 187.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.action.retry	visual	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	hit	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	text	[795.0, 203.5, 34.03, 17.0]	[795, 187.1, 34, 16.80000000000001]	[0.0, -16.4, -0.03, -0.2]
+settings.row.ssh:staging.action.revoke	visual	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	hit	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	text	[861.0, 203.5, 46.28, 17.0]	[861, 187.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.caption	WPF only
+settings.row.ssh:staging.status	visual	[701.0, 202.0, 66.0, 20.0]	[701, 185, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.status	text	[722.69, 203.5, 44.31, 17.0]	[722.6766666666666, 186.6, 44.32333333333338, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.toggle	visual	[1012.0, 203.0, 32.0, 18.0]	[1012, 186, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.toggle	hit	[1008.0, 199.0, 40.0, 26.0]	[1008, 182, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.scroll	visual	[1272.0, 177.59, 4.0, 622.41]	[1272, 188.78306878306876, 4, 611.2169312169312]	[0.0, 11.19, 0.0, -11.19]
+settings.section.ssh	visual	[244.0, 52.0, 800.0, 32.0]	[244, 40, 800, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh	text	[244.0, 58.5, 29.78, 19.0]	[244, 41.4, 29.773333333333312, 19.200000000000003]	[0.0, -17.1, -0.01, 0.2]
+settings.section.ssh.action.addSsh	visual	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	hit	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	text	[756.0, 59.5, 95.31, 17.0]	[756, 43.1, 95, 16.800000000000004]	[0.0, -16.4, -0.31, -0.2]
+settings.section.ssh.action.import	visual	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	hit	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	text	[884.0, 59.5, 147.28, 17.0]	[884, 43.1, 147, 16.800000000000004]	[0.0, -16.4, -0.28, -0.2]
+strict
+48 comparable anchors, 67 residual rows
+settings.flow.signIn	visual	[244.0, 322.0, 800.0, 454.0]	[244, 307, 800, 469]	[0.0, -15.0, 0.0, 15.0]
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.title	visual	[260.0, 338.0, 768.0, 24.0]	[260, 323, 768, 24]	[0.0, -15.0, 0.0, 0.0]
+settings.flow.signIn.title	text	[260.0, 340.5, 49.91, 19.0]	[260, 325.4, 49.916666666666686, 19.19999999999999]	[0.0, -15.1, 0.01, 0.2]
+settings.row.ssh:devbox	visual	[244.0, 92.0, 800.0, 48.0]	[244, 75, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox	text	[244.0, 99.5, 48.31, 17.0]	[244, 82.6, 48.31333333333333, 16.799999999999997]	[0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:devbox.action.remove	visual	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	hit	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	text	[932.0, 107.5, 51.28, 17.0]	[932, 91.1, 51, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.action.revoke	visual	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	hit	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	text	[861.0, 107.5, 46.28, 17.0]	[861, 91.1, 46, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:devbox.status	visual	[701.0, 106.0, 66.0, 20.0]	[701, 89, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.status	text	[728.41, 107.5, 38.59, 17.0]	[728.4033333333333, 90.6, 38.59666666666669, 16.799999999999997]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:devbox.toggle	visual	[1012.0, 107.0, 32.0, 18.0]	[1012, 90, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.toggle	hit	[1008.0, 103.0, 40.0, 26.0]	[1008, 86, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	visual	[244.0, 140.0, 800.0, 48.0]	[244, 123, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	text	[244.0, 147.5, 53.78, 17.0]	[244, 130.6, 53.78666666666669, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.action.remove	visual	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	hit	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	text	[932.0, 155.5, 51.28, 17.0]	[932, 139.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.action.revoke	visual	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	hit	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	text	[861.0, 155.5, 46.28, 17.0]	[861, 139.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:gpu-box.status	visual	[701.0, 154.0, 66.0, 20.0]	[701, 137, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.status	text	[728.41, 155.5, 38.59, 17.0]	[728.4033333333333, 138.6, 38.59666666666669, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.toggle	visual	[1012.0, 155.0, 32.0, 18.0]	[1012, 138, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.toggle	hit	[1008.0, 151.0, 40.0, 26.0]	[1008, 134, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	visual	[244.0, 236.0, 800.0, 48.0]	[244, 219, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	text	[244.0, 243.5, 42.44, 17.0]	[244, 226.6, 42.44666666666666, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:legacy.action.remove	visual	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	hit	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	text	[932.0, 251.5, 51.28, 17.0]	[932, 235.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:legacy.action.setUp	visual	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	hit	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	text	[854.0, 251.5, 53.91, 17.0]	[854, 235.1, 53.89999999999998, 16.80000000000001]	[0.0, -16.4, -0.01, -0.2]
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:legacy.status	visual	[701.0, 250.0, 66.0, 20.0]	[701, 233, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.status	text	[701.41, 251.5, 65.59, 17.0]	[701.4066666666666, 234.6, 65.59333333333336, 16.80000000000001]	[-0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:staging	visual	[244.0, 188.0, 800.0, 48.0]	[244, 171, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging	text	[244.0, 195.5, 48.81, 17.0]	[244, 178.6, 48.81999999999999, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.action.remove	visual	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	hit	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	text	[932.0, 203.5, 51.28, 17.0]	[932, 187.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.action.retry	visual	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	hit	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	text	[795.0, 203.5, 34.03, 17.0]	[795, 187.1, 34, 16.80000000000001]	[0.0, -16.4, -0.03, -0.2]
+settings.row.ssh:staging.action.revoke	visual	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	hit	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	text	[861.0, 203.5, 46.28, 17.0]	[861, 187.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.caption	WPF only
+settings.row.ssh:staging.status	visual	[701.0, 202.0, 66.0, 20.0]	[701, 185, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.status	text	[722.69, 203.5, 44.31, 17.0]	[722.6766666666666, 186.6, 44.32333333333338, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.toggle	visual	[1012.0, 203.0, 32.0, 18.0]	[1012, 186, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.toggle	hit	[1008.0, 199.0, 40.0, 26.0]	[1008, 182, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.scroll	visual	[1272.0, 177.59, 4.0, 622.41]	[1272, 188.78306878306876, 4, 611.2169312169312]	[0.0, 11.19, 0.0, -11.19]
+settings.section.ssh	visual	[244.0, 52.0, 800.0, 32.0]	[244, 40, 800, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh	text	[244.0, 58.5, 29.78, 19.0]	[244, 41.4, 29.773333333333312, 19.200000000000003]	[0.0, -17.1, -0.01, 0.2]
+settings.section.ssh.action.addSsh	visual	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	hit	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	text	[756.0, 59.5, 95.31, 17.0]	[756, 43.1, 95, 16.800000000000004]	[0.0, -16.4, -0.31, -0.2]
+settings.section.ssh.action.import	visual	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	hit	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	text	[884.0, 59.5, 147.28, 17.0]	[884, 43.1, 147, 16.800000000000004]	[0.0, -16.4, -0.28, -0.2]
+
+dark--22k integrated
+48 comparable anchors, 4 residual rows
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+strict
+48 comparable anchors, 6 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+dark--22k solo
+48 comparable anchors, 4 residual rows
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+strict
+48 comparable anchors, 6 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+light--22k round3
+48 comparable anchors, 65 residual rows
+settings.flow.signIn	visual	[244.0, 322.0, 800.0, 454.0]	[244, 307, 800, 469]	[0.0, -15.0, 0.0, 15.0]
+settings.flow.signIn.title	visual	[260.0, 338.0, 768.0, 24.0]	[260, 323, 768, 24]	[0.0, -15.0, 0.0, 0.0]
+settings.flow.signIn.title	text	[260.0, 340.5, 49.91, 19.0]	[260, 325.4, 49.916666666666686, 19.19999999999999]	[0.0, -15.1, 0.01, 0.2]
+settings.row.ssh:devbox	visual	[244.0, 92.0, 800.0, 48.0]	[244, 75, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox	text	[244.0, 99.5, 48.31, 17.0]	[244, 82.6, 48.31333333333333, 16.799999999999997]	[0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:devbox.action.remove	visual	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	hit	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	text	[932.0, 107.5, 51.28, 17.0]	[932, 91.1, 51, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.action.revoke	visual	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	hit	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	text	[861.0, 107.5, 46.28, 17.0]	[861, 91.1, 46, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:devbox.status	visual	[701.0, 106.0, 66.0, 20.0]	[701, 89, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.status	text	[728.41, 107.5, 38.59, 17.0]	[728.4033333333333, 90.6, 38.59666666666669, 16.799999999999997]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:devbox.toggle	visual	[1012.0, 107.0, 32.0, 18.0]	[1012, 90, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.toggle	hit	[1008.0, 103.0, 40.0, 26.0]	[1008, 86, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	visual	[244.0, 140.0, 800.0, 48.0]	[244, 123, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	text	[244.0, 147.5, 53.78, 17.0]	[244, 130.6, 53.78666666666669, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.action.remove	visual	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	hit	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	text	[932.0, 155.5, 51.28, 17.0]	[932, 139.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.action.revoke	visual	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	hit	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	text	[861.0, 155.5, 46.28, 17.0]	[861, 139.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:gpu-box.status	visual	[701.0, 154.0, 66.0, 20.0]	[701, 137, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.status	text	[728.41, 155.5, 38.59, 17.0]	[728.4033333333333, 138.6, 38.59666666666669, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.toggle	visual	[1012.0, 155.0, 32.0, 18.0]	[1012, 138, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.toggle	hit	[1008.0, 151.0, 40.0, 26.0]	[1008, 134, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	visual	[244.0, 236.0, 800.0, 48.0]	[244, 219, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	text	[244.0, 243.5, 42.44, 17.0]	[244, 226.6, 42.44666666666666, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:legacy.action.remove	visual	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	hit	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	text	[932.0, 251.5, 51.28, 17.0]	[932, 235.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:legacy.action.setUp	visual	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	hit	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	text	[854.0, 251.5, 53.91, 17.0]	[854, 235.1, 53.89999999999998, 16.80000000000001]	[0.0, -16.4, -0.01, -0.2]
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:legacy.status	visual	[701.0, 250.0, 66.0, 20.0]	[701, 233, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.status	text	[701.41, 251.5, 65.59, 17.0]	[701.4066666666666, 234.6, 65.59333333333336, 16.80000000000001]	[-0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:staging	visual	[244.0, 188.0, 800.0, 48.0]	[244, 171, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging	text	[244.0, 195.5, 48.81, 17.0]	[244, 178.6, 48.81999999999999, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.action.remove	visual	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	hit	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	text	[932.0, 203.5, 51.28, 17.0]	[932, 187.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.action.retry	visual	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	hit	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	text	[795.0, 203.5, 34.03, 17.0]	[795, 187.1, 34, 16.80000000000001]	[0.0, -16.4, -0.03, -0.2]
+settings.row.ssh:staging.action.revoke	visual	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	hit	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	text	[861.0, 203.5, 46.28, 17.0]	[861, 187.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.caption	WPF only
+settings.row.ssh:staging.status	visual	[701.0, 202.0, 66.0, 20.0]	[701, 185, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.status	text	[722.69, 203.5, 44.31, 17.0]	[722.6766666666666, 186.6, 44.32333333333338, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.toggle	visual	[1012.0, 203.0, 32.0, 18.0]	[1012, 186, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.toggle	hit	[1008.0, 199.0, 40.0, 26.0]	[1008, 182, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.scroll	visual	[1272.0, 177.59, 4.0, 622.41]	[1272, 188.78306878306876, 4, 611.2169312169312]	[0.0, 11.19, 0.0, -11.19]
+settings.section.ssh	visual	[244.0, 52.0, 800.0, 32.0]	[244, 40, 800, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh	text	[244.0, 58.5, 29.78, 19.0]	[244, 41.4, 29.773333333333312, 19.200000000000003]	[0.0, -17.1, -0.01, 0.2]
+settings.section.ssh.action.addSsh	visual	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	hit	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	text	[756.0, 59.5, 95.31, 17.0]	[756, 43.1, 95, 16.800000000000004]	[0.0, -16.4, -0.31, -0.2]
+settings.section.ssh.action.import	visual	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	hit	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	text	[884.0, 59.5, 147.28, 17.0]	[884, 43.1, 147, 16.800000000000004]	[0.0, -16.4, -0.28, -0.2]
+strict
+48 comparable anchors, 67 residual rows
+settings.flow.signIn	visual	[244.0, 322.0, 800.0, 454.0]	[244, 307, 800, 469]	[0.0, -15.0, 0.0, 15.0]
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.title	visual	[260.0, 338.0, 768.0, 24.0]	[260, 323, 768, 24]	[0.0, -15.0, 0.0, 0.0]
+settings.flow.signIn.title	text	[260.0, 340.5, 49.91, 19.0]	[260, 325.4, 49.916666666666686, 19.19999999999999]	[0.0, -15.1, 0.01, 0.2]
+settings.row.ssh:devbox	visual	[244.0, 92.0, 800.0, 48.0]	[244, 75, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox	text	[244.0, 99.5, 48.31, 17.0]	[244, 82.6, 48.31333333333333, 16.799999999999997]	[0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:devbox.action.remove	visual	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	hit	[920.0, 100.0, 76.0, 32.0]	[920, 83, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.remove	text	[932.0, 107.5, 51.28, 17.0]	[932, 91.1, 51, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.action.revoke	visual	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	hit	[849.0, 100.0, 71.0, 32.0]	[849, 83, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.action.revoke	text	[861.0, 107.5, 46.28, 17.0]	[861, 91.1, 46, 16.799999999999997]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:devbox.status	visual	[701.0, 106.0, 66.0, 20.0]	[701, 89, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.status	text	[728.41, 107.5, 38.59, 17.0]	[728.4033333333333, 90.6, 38.59666666666669, 16.799999999999997]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:devbox.toggle	visual	[1012.0, 107.0, 32.0, 18.0]	[1012, 90, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:devbox.toggle	hit	[1008.0, 103.0, 40.0, 26.0]	[1008, 86, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	visual	[244.0, 140.0, 800.0, 48.0]	[244, 123, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box	text	[244.0, 147.5, 53.78, 17.0]	[244, 130.6, 53.78666666666669, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.action.remove	visual	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	hit	[920.0, 148.0, 76.0, 32.0]	[920, 131, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.remove	text	[932.0, 155.5, 51.28, 17.0]	[932, 139.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.action.revoke	visual	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	hit	[849.0, 148.0, 71.0, 32.0]	[849, 131, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.action.revoke	text	[861.0, 155.5, 46.28, 17.0]	[861, 139.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:gpu-box.status	visual	[701.0, 154.0, 66.0, 20.0]	[701, 137, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.status	text	[728.41, 155.5, 38.59, 17.0]	[728.4033333333333, 138.6, 38.59666666666669, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:gpu-box.toggle	visual	[1012.0, 155.0, 32.0, 18.0]	[1012, 138, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:gpu-box.toggle	hit	[1008.0, 151.0, 40.0, 26.0]	[1008, 134, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	visual	[244.0, 236.0, 800.0, 48.0]	[244, 219, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy	text	[244.0, 243.5, 42.44, 17.0]	[244, 226.6, 42.44666666666666, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:legacy.action.remove	visual	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	hit	[920.0, 244.0, 76.0, 32.0]	[920, 227, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.remove	text	[932.0, 251.5, 51.28, 17.0]	[932, 235.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:legacy.action.setUp	visual	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	hit	[842.0, 244.0, 78.0, 32.0]	[842, 227, 78, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.action.setUp	text	[854.0, 251.5, 53.91, 17.0]	[854, 235.1, 53.89999999999998, 16.80000000000001]	[0.0, -16.4, -0.01, -0.2]
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:legacy.status	visual	[701.0, 250.0, 66.0, 20.0]	[701, 233, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:legacy.status	text	[701.41, 251.5, 65.59, 17.0]	[701.4066666666666, 234.6, 65.59333333333336, 16.80000000000001]	[-0.0, -16.9, 0.0, -0.2]
+settings.row.ssh:staging	visual	[244.0, 188.0, 800.0, 48.0]	[244, 171, 800, 48]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging	text	[244.0, 195.5, 48.81, 17.0]	[244, 178.6, 48.81999999999999, 16.80000000000001]	[0.0, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.action.remove	visual	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	hit	[920.0, 196.0, 76.0, 32.0]	[920, 179, 76, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.remove	text	[932.0, 203.5, 51.28, 17.0]	[932, 187.1, 51, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.action.retry	visual	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	hit	[783.0, 196.0, 59.0, 32.0]	[783, 179, 59, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.retry	text	[795.0, 203.5, 34.03, 17.0]	[795, 187.1, 34, 16.80000000000001]	[0.0, -16.4, -0.03, -0.2]
+settings.row.ssh:staging.action.revoke	visual	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	hit	[849.0, 196.0, 71.0, 32.0]	[849, 179, 71, 32]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.action.revoke	text	[861.0, 203.5, 46.28, 17.0]	[861, 187.1, 46, 16.80000000000001]	[0.0, -16.4, -0.28, -0.2]
+settings.row.ssh:staging.caption	WPF only
+settings.row.ssh:staging.status	visual	[701.0, 202.0, 66.0, 20.0]	[701, 185, 66, 20]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.status	text	[722.69, 203.5, 44.31, 17.0]	[722.6766666666666, 186.6, 44.32333333333338, 16.80000000000001]	[-0.01, -16.9, 0.01, -0.2]
+settings.row.ssh:staging.toggle	visual	[1012.0, 203.0, 32.0, 18.0]	[1012, 186, 32, 18]	[0.0, -17.0, 0.0, 0.0]
+settings.row.ssh:staging.toggle	hit	[1008.0, 199.0, 40.0, 26.0]	[1008, 182, 40, 26]	[0.0, -17.0, 0.0, 0.0]
+settings.scroll	visual	[1272.0, 177.59, 4.0, 622.41]	[1272, 188.78306878306876, 4, 611.2169312169312]	[0.0, 11.19, 0.0, -11.19]
+settings.section.ssh	visual	[244.0, 52.0, 800.0, 32.0]	[244, 40, 800, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh	text	[244.0, 58.5, 29.78, 19.0]	[244, 41.4, 29.773333333333312, 19.200000000000003]	[0.0, -17.1, -0.01, 0.2]
+settings.section.ssh.action.addSsh	visual	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	hit	[744.0, 52.0, 120.0, 32.0]	[744, 40, 120, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.addSsh	text	[756.0, 59.5, 95.31, 17.0]	[756, 43.1, 95, 16.800000000000004]	[0.0, -16.4, -0.31, -0.2]
+settings.section.ssh.action.import	visual	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	hit	[872.0, 52.0, 172.0, 32.0]	[872, 40, 172, 27]	[0.0, -12.0, 0.0, -5.0]
+settings.section.ssh.action.import	text	[884.0, 59.5, 147.28, 17.0]	[884, 43.1, 147, 16.800000000000004]	[0.0, -16.4, -0.28, -0.2]
+
+light--22k integrated
+48 comparable anchors, 4 residual rows
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+strict
+48 comparable anchors, 6 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+light--22k solo
+48 comparable anchors, 4 residual rows
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+strict
+48 comparable anchors, 6 residual rows
+settings.flow.signIn.action.reveal	visual	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.flow.signIn.action.reveal	hit	[648.0, 624.0, 59.0, 32.0]	[648, 624, 58, 32]	[0.0, 0.0, -1.0, 0.0]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+
+dark--settings-hubs@rename round3
+38 comparable anchors, 27 residual rows
+settings.flow.renameHub	visual	[244.0, 282.0, 800.0, 178.0]	[244, 282, 800, 155]	[0.0, 0.0, 0.0, -23.0]
+settings.flow.renameHub.action.cancel	visual	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	hit	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	text	[334.0, 419.5, 41.69, 17.0]	[327, 391.1, 41.67666666666668, 16.80000000000001]	[-7.0, -28.4, -0.01, -0.2]
+settings.flow.renameHub.action.save	WPF only
+settings.flow.renameHub.action.submit	egui only
+settings.flow.renameHub.field.label	visual	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.flow.renameHub.field.label	hit	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 437, 286, 48]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876	text	[276.0, 483.5, 23.69, 17.0]	[276, 444.6, 23.676666666666677, 16.80000000000001]	[0.0, -38.9, -0.01, -0.2]
+settings.row.hub.lab.example.test:9876.action.remove	visual	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	hit	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	text	[980.0, 491.5, 51.28, 17.0]	[980, 453.1, 51, 16.80000000000001]	[0.0, -38.4, -0.28, -0.2]
+settings.row.hub.lab.example.test:9876.action.rename	visual	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	hit	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	text	[890.0, 491.5, 65.41, 17.0]	[890, 453.1, 65, 16.80000000000001]	[0.0, -38.4, -0.41, -0.2]
+settings.row.hub.lab.example.test:9876.action.switch	visual	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	hit	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	text	[694.0, 491.5, 112.06, 17.0]	[694, 453.1, 112, 16.80000000000001]	[0.0, -38.4, -0.06, -0.2]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 463, 286, 16]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	text	[276.0, 503.0, 119.53, 14.0]	[276, 463.8, 119.51333333333332, 14.399999999999977]	[0.0, -39.2, -0.02, 0.4]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 451, 88, 20]	[0.41, -39.0, -0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	text	[583.28, 491.5, 82.72, 17.0]	[583.2833333333333, 452.6, 82.7166666666667, 16.80000000000001]	[0.0, -38.9, -0.0, -0.2]
+settings.section.savedHubs	visual	[244.0, 116.0, 708.0, 32.0]	[244, 116, 800, 32]	[0.0, 0.0, 92.0, 0.0]
+settings.section.savedHubs.action.add	visual	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	hit	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	text	[980.0, 123.5, 63.28, 17.0]	[968, 124.1, 63, 16.80000000000001]	[-12.0, 0.6, -0.28, -0.2]
+strict
+38 comparable anchors, 33 residual rows
+settings.flow.renameHub	visual	[244.0, 282.0, 800.0, 178.0]	[244, 282, 800, 155]	[0.0, 0.0, 0.0, -23.0]
+settings.flow.renameHub.action.cancel	visual	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	hit	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	text	[334.0, 419.5, 41.69, 17.0]	[327, 391.1, 41.67666666666668, 16.80000000000001]	[-7.0, -28.4, -0.01, -0.2]
+settings.flow.renameHub.action.save	WPF only
+settings.flow.renameHub.action.submit	egui only
+settings.flow.renameHub.field.label	visual	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.flow.renameHub.field.label	hit	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 437, 286, 48]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876	text	[276.0, 483.5, 23.69, 17.0]	[276, 444.6, 23.676666666666677, 16.80000000000001]	[0.0, -38.9, -0.01, -0.2]
+settings.row.hub.lab.example.test:9876.action.remove	visual	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	hit	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	text	[980.0, 491.5, 51.28, 17.0]	[980, 453.1, 51, 16.80000000000001]	[0.0, -38.4, -0.28, -0.2]
+settings.row.hub.lab.example.test:9876.action.rename	visual	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	hit	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	text	[890.0, 491.5, 65.41, 17.0]	[890, 453.1, 65, 16.80000000000001]	[0.0, -38.4, -0.41, -0.2]
+settings.row.hub.lab.example.test:9876.action.switch	visual	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	hit	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	text	[694.0, 491.5, 112.06, 17.0]	[694, 453.1, 112, 16.80000000000001]	[0.0, -38.4, -0.06, -0.2]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 463, 286, 16]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	text	[276.0, 503.0, 119.53, 14.0]	[276, 463.8, 119.51333333333332, 14.399999999999977]	[0.0, -39.2, -0.02, 0.4]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 451, 88, 20]	[0.41, -39.0, -0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	text	[583.28, 491.5, 82.72, 17.0]	[583.2833333333333, 452.6, 82.7166666666667, 16.80000000000001]	[0.0, -38.9, -0.0, -0.2]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.section.savedHubs	visual	[244.0, 116.0, 708.0, 32.0]	[244, 116, 800, 32]	[0.0, 0.0, 92.0, 0.0]
+settings.section.savedHubs.action.add	visual	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	hit	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	text	[980.0, 123.5, 63.28, 17.0]	[968, 124.1, 63, 16.80000000000001]	[-12.0, 0.6, -0.28, -0.2]
+
+dark--settings-hubs@rename integrated
+39 comparable anchors, 0 residual rows
+strict
+39 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 476, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 502, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 490, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+dark--settings-hubs@rename solo
+39 comparable anchors, 0 residual rows
+strict
+39 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 476, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 502, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 490, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+light--settings-hubs@rename round3
+38 comparable anchors, 27 residual rows
+settings.flow.renameHub	visual	[244.0, 282.0, 800.0, 178.0]	[244, 282, 800, 155]	[0.0, 0.0, 0.0, -23.0]
+settings.flow.renameHub.action.cancel	visual	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	hit	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	text	[334.0, 419.5, 41.69, 17.0]	[327, 391.1, 41.67666666666668, 16.80000000000001]	[-7.0, -28.4, -0.01, -0.2]
+settings.flow.renameHub.action.save	WPF only
+settings.flow.renameHub.action.submit	egui only
+settings.flow.renameHub.field.label	visual	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.flow.renameHub.field.label	hit	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 437, 286, 48]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876	text	[276.0, 483.5, 23.69, 17.0]	[276, 444.6, 23.676666666666677, 16.80000000000001]	[0.0, -38.9, -0.01, -0.2]
+settings.row.hub.lab.example.test:9876.action.remove	visual	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	hit	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	text	[980.0, 491.5, 51.28, 17.0]	[980, 453.1, 51, 16.80000000000001]	[0.0, -38.4, -0.28, -0.2]
+settings.row.hub.lab.example.test:9876.action.rename	visual	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	hit	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	text	[890.0, 491.5, 65.41, 17.0]	[890, 453.1, 65, 16.80000000000001]	[0.0, -38.4, -0.41, -0.2]
+settings.row.hub.lab.example.test:9876.action.switch	visual	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	hit	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	text	[694.0, 491.5, 112.06, 17.0]	[694, 453.1, 112, 16.80000000000001]	[0.0, -38.4, -0.06, -0.2]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 463, 286, 16]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	text	[276.0, 503.0, 119.53, 14.0]	[276, 463.8, 119.51333333333332, 14.399999999999977]	[0.0, -39.2, -0.02, 0.4]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 451, 88, 20]	[0.41, -39.0, -0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	text	[583.28, 491.5, 82.72, 17.0]	[583.2833333333333, 452.6, 82.7166666666667, 16.80000000000001]	[0.0, -38.9, -0.0, -0.2]
+settings.section.savedHubs	visual	[244.0, 116.0, 708.0, 32.0]	[244, 116, 800, 32]	[0.0, 0.0, 92.0, 0.0]
+settings.section.savedHubs.action.add	visual	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	hit	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	text	[980.0, 123.5, 63.28, 17.0]	[968, 124.1, 63, 16.80000000000001]	[-12.0, 0.6, -0.28, -0.2]
+strict
+38 comparable anchors, 33 residual rows
+settings.flow.renameHub	visual	[244.0, 282.0, 800.0, 178.0]	[244, 282, 800, 155]	[0.0, 0.0, 0.0, -23.0]
+settings.flow.renameHub.action.cancel	visual	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	hit	[322.0, 412.0, 66.0, 32.0]	[315, 383, 66, 32]	[-7.0, -29.0, 0.0, 0.0]
+settings.flow.renameHub.action.cancel	text	[334.0, 419.5, 41.69, 17.0]	[327, 391.1, 41.67666666666668, 16.80000000000001]	[-7.0, -28.4, -0.01, -0.2]
+settings.flow.renameHub.action.save	WPF only
+settings.flow.renameHub.action.submit	egui only
+settings.flow.renameHub.field.label	visual	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.flow.renameHub.field.label	hit	[260.0, 356.0, 768.0, 32.0]	[260, 349, 180, 29]	[0.0, -7.0, -588.0, -3.0]
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 437, 286, 48]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876	text	[276.0, 483.5, 23.69, 17.0]	[276, 444.6, 23.676666666666677, 16.80000000000001]	[0.0, -38.9, -0.01, -0.2]
+settings.row.hub.lab.example.test:9876.action.remove	visual	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	hit	[968.0, 484.0, 76.0, 32.0]	[968, 445, 76, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.remove	text	[980.0, 491.5, 51.28, 17.0]	[980, 453.1, 51, 16.80000000000001]	[0.0, -38.4, -0.28, -0.2]
+settings.row.hub.lab.example.test:9876.action.rename	visual	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	hit	[878.0, 484.0, 90.0, 32.0]	[878, 445, 90, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.rename	text	[890.0, 491.5, 65.41, 17.0]	[890, 453.1, 65, 16.80000000000001]	[0.0, -38.4, -0.41, -0.2]
+settings.row.hub.lab.example.test:9876.action.switch	visual	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	hit	[682.0, 484.0, 137.0, 32.0]	[682, 445, 137, 32]	[0.0, -39.0, 0.0, 0.0]
+settings.row.hub.lab.example.test:9876.action.switch	text	[694.0, 491.5, 112.06, 17.0]	[694, 453.1, 112, 16.80000000000001]	[0.0, -38.4, -0.06, -0.2]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 463, 286, 16]	[0.0, -39.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	text	[276.0, 503.0, 119.53, 14.0]	[276, 463.8, 119.51333333333332, 14.399999999999977]	[0.0, -39.2, -0.02, 0.4]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 451, 88, 20]	[0.41, -39.0, -0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	text	[583.28, 491.5, 82.72, 17.0]	[583.2833333333333, 452.6, 82.7166666666667, 16.80000000000001]	[0.0, -38.9, -0.0, -0.2]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.section.savedHubs	visual	[244.0, 116.0, 708.0, 32.0]	[244, 116, 800, 32]	[0.0, 0.0, 92.0, 0.0]
+settings.section.savedHubs.action.add	visual	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	hit	[968.0, 116.0, 88.0, 32.0]	[956, 116, 88, 32]	[-12.0, 0.0, 0.0, 0.0]
+settings.section.savedHubs.action.add	text	[980.0, 123.5, 63.28, 17.0]	[968, 124.1, 63, 16.80000000000001]	[-12.0, 0.6, -0.28, -0.2]
+
+light--settings-hubs@rename integrated
+39 comparable anchors, 0 residual rows
+strict
+39 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 476, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 502, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 490, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+light--settings-hubs@rename solo
+39 comparable anchors, 0 residual rows
+strict
+39 comparable anchors, 9 residual rows
+settings.row.hub.lab.example.test:9876	visual	[276.0, 476.0, 285.59, 48.0]	[276, 476, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.caption	visual	[276.0, 502.0, 285.59, 16.0]	[276, 502, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.lab.example.test:9876.status	visual	[577.59, 490.0, 88.41, 20.0]	[578, 490, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.local	visual	[276.0, 170.0, 285.59, 48.0]	[276, 170, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.caption	visual	[276.0, 196.0, 285.59, 16.0]	[276, 196, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.local.status	visual	[577.59, 184.0, 88.41, 20.0]	[578, 184, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+settings.row.hub.workstation.example.test:9876	visual	[276.0, 218.0, 285.59, 48.0]	[276, 218, 286, 48]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.caption	visual	[276.0, 244.0, 285.59, 16.0]	[276, 244, 286, 16]	[0.0, 0.0, 0.41, 0.0]
+settings.row.hub.workstation.example.test:9876.status	visual	[577.59, 232.0, 88.41, 20.0]	[578, 232, 88, 20]	[0.41, 0.0, -0.41, 0.0]
+
+dark--settings-appearance@limits round3
+38 comparable anchors, 46 residual rows
+settings.action.importTheme	visual	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	hit	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	text	[948.0, 211.5, 95.09, 17.0]	[840, 212.1, 95, 16.80000000000001]	[-108.0, 0.6, -0.09, -0.2]
+settings.row.codeFont	visual	[244.0, 556.0, 800.0, 32.0]	[244, 556, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	text	[844.28, 563.5, 87.03, 17.0]	[736, 564.1, 87, 16.799999999999955]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	text	[960.28, 563.5, 83.72, 17.0]	[852, 563.6, 83.7066666666667, 16.799999999999955]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.codeFont.sample	visual	[244.0, 588.0, 320.0, 64.0]	[244, 588, 320, 12]	[0.0, 0.0, 0.0, -52.0]
+settings.row.codeFont.sample	text recorded only by egui
+settings.row.fontSize	visual	[244.0, 348.0, 800.0, 48.0]	[244, 348, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.fontSize.action.larger	visual	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	hit	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	text	[1024.0, 363.5, 7.91, 17.0]	[916, 364.1, 7.896666666666647, 16.80000000000001]	[-108.0, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	text	[883.97, 363.5, 35.78, 17.0]	[776, 364.1, 35.76999999999998, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	text	[947.97, 363.5, 7.91, 17.0]	[840, 364.1, 7.896666666666647, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 504, 16]	[0.0, 0.0, -107.97, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[860, 356, 44, 32]	[-107.97, 0.0, -0.03, 0.0]
+settings.row.fontSize.value	text	[968.0, 363.5, 44.0, 17.0]	[860, 363.6, 44, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.row.normalFont	visual	[244.0, 452.0, 800.0, 32.0]	[244, 452, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	text	[844.28, 459.5, 87.03, 17.0]	[736, 460.1, 87, 16.80000000000001]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	text	[960.28, 459.5, 83.72, 17.0]	[852, 459.6, 83.7066666666667, 16.80000000000001]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.theme.Harbour Blue	visual	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue	hit	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue.status	visual	[984.0, 262.0, 60.0, 12.0]	[876, 262, 60, 12]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.themeMode	visual	[244.0, 148.0, 800.0, 32.0]	[244, 148, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[899, 148, 45, 32]	[-107.53, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[899, 148, 45, 32]	[-107.53, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	text	[1015.0, 155.5, 29.0, 17.0]	[907, 155.6, 29, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.scroll	WPF only
+settings.section.customThemes	visual	[244.0, 204.0, 676.0, 32.0]	[244, 204, 568, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fontSize	visual	[244.0, 316.0, 800.0, 24.0]	[244, 316, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fonts	visual	[244.0, 420.0, 800.0, 24.0]	[244, 420, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.theme	visual	[244.0, 116.0, 800.0, 24.0]	[244, 116, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.title	visual	[244.0, 64.0, 800.0, 28.0]	[244, 64, 692, 28]	[0.0, 0.0, -108.0, 0.0]
+strict
+38 comparable anchors, 46 residual rows
+settings.action.importTheme	visual	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	hit	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	text	[948.0, 211.5, 95.09, 17.0]	[840, 212.1, 95, 16.80000000000001]	[-108.0, 0.6, -0.09, -0.2]
+settings.row.codeFont	visual	[244.0, 556.0, 800.0, 32.0]	[244, 556, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	text	[844.28, 563.5, 87.03, 17.0]	[736, 564.1, 87, 16.799999999999955]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	text	[960.28, 563.5, 83.72, 17.0]	[852, 563.6, 83.7066666666667, 16.799999999999955]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.codeFont.sample	visual	[244.0, 588.0, 320.0, 64.0]	[244, 588, 320, 12]	[0.0, 0.0, 0.0, -52.0]
+settings.row.codeFont.sample	text recorded only by egui
+settings.row.fontSize	visual	[244.0, 348.0, 800.0, 48.0]	[244, 348, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.fontSize.action.larger	visual	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	hit	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	text	[1024.0, 363.5, 7.91, 17.0]	[916, 364.1, 7.896666666666647, 16.80000000000001]	[-108.0, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	text	[883.97, 363.5, 35.78, 17.0]	[776, 364.1, 35.76999999999998, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	text	[947.97, 363.5, 7.91, 17.0]	[840, 364.1, 7.896666666666647, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 504, 16]	[0.0, 0.0, -107.97, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[860, 356, 44, 32]	[-107.97, 0.0, -0.03, 0.0]
+settings.row.fontSize.value	text	[968.0, 363.5, 44.0, 17.0]	[860, 363.6, 44, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.row.normalFont	visual	[244.0, 452.0, 800.0, 32.0]	[244, 452, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	text	[844.28, 459.5, 87.03, 17.0]	[736, 460.1, 87, 16.80000000000001]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	text	[960.28, 459.5, 83.72, 17.0]	[852, 459.6, 83.7066666666667, 16.80000000000001]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.theme.Harbour Blue	visual	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue	hit	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue.status	visual	[984.0, 262.0, 60.0, 12.0]	[876, 262, 60, 12]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.themeMode	visual	[244.0, 148.0, 800.0, 32.0]	[244, 148, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[899, 148, 45, 32]	[-107.53, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[899, 148, 45, 32]	[-107.53, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	text	[1015.0, 155.5, 29.0, 17.0]	[907, 155.6, 29, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.scroll	WPF only
+settings.section.customThemes	visual	[244.0, 204.0, 676.0, 32.0]	[244, 204, 568, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fontSize	visual	[244.0, 316.0, 800.0, 24.0]	[244, 316, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fonts	visual	[244.0, 420.0, 800.0, 24.0]	[244, 420, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.theme	visual	[244.0, 116.0, 800.0, 24.0]	[244, 116, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.title	visual	[244.0, 64.0, 800.0, 28.0]	[244, 64, 692, 28]	[0.0, 0.0, -108.0, 0.0]
+
+dark--settings-appearance@limits integrated
+38 comparable anchors, 1 residual rows
+settings.row.fontSize.action.larger.reason	egui only
+strict
+38 comparable anchors, 17 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+dark--settings-appearance@limits solo
+38 comparable anchors, 1 residual rows
+settings.row.fontSize.action.larger.reason	egui only
+strict
+38 comparable anchors, 17 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+light--settings-appearance@limits round3
+38 comparable anchors, 46 residual rows
+settings.action.importTheme	visual	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	hit	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	text	[948.0, 211.5, 95.09, 17.0]	[840, 212.1, 95, 16.80000000000001]	[-108.0, 0.6, -0.09, -0.2]
+settings.row.codeFont	visual	[244.0, 556.0, 800.0, 32.0]	[244, 556, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	text	[844.28, 563.5, 87.03, 17.0]	[736, 564.1, 87, 16.799999999999955]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	text	[960.28, 563.5, 83.72, 17.0]	[852, 563.6, 83.7066666666667, 16.799999999999955]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.codeFont.sample	visual	[244.0, 588.0, 320.0, 64.0]	[244, 588, 320, 12]	[0.0, 0.0, 0.0, -52.0]
+settings.row.codeFont.sample	text recorded only by egui
+settings.row.fontSize	visual	[244.0, 348.0, 800.0, 48.0]	[244, 348, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.fontSize.action.larger	visual	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	hit	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	text	[1024.0, 363.5, 7.91, 17.0]	[916, 364.1, 7.896666666666647, 16.80000000000001]	[-108.0, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	text	[883.97, 363.5, 35.78, 17.0]	[776, 364.1, 35.76999999999998, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	text	[947.97, 363.5, 7.91, 17.0]	[840, 364.1, 7.896666666666647, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 504, 16]	[0.0, 0.0, -107.97, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[860, 356, 44, 32]	[-107.97, 0.0, -0.03, 0.0]
+settings.row.fontSize.value	text	[968.0, 363.5, 44.0, 17.0]	[860, 363.6, 44, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.row.normalFont	visual	[244.0, 452.0, 800.0, 32.0]	[244, 452, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	text	[844.28, 459.5, 87.03, 17.0]	[736, 460.1, 87, 16.80000000000001]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	text	[960.28, 459.5, 83.72, 17.0]	[852, 459.6, 83.7066666666667, 16.80000000000001]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.theme.Harbour Blue	visual	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue	hit	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue.status	visual	[984.0, 262.0, 60.0, 12.0]	[876, 262, 60, 12]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.themeMode	visual	[244.0, 148.0, 800.0, 32.0]	[244, 148, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[896, 148, 48, 32]	[-107.94, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[896, 148, 48, 32]	[-107.94, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	text	[1012.0, 155.5, 32.0, 17.0]	[904, 155.6, 32, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.scroll	WPF only
+settings.section.customThemes	visual	[244.0, 204.0, 676.0, 32.0]	[244, 204, 568, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fontSize	visual	[244.0, 316.0, 800.0, 24.0]	[244, 316, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fonts	visual	[244.0, 420.0, 800.0, 24.0]	[244, 420, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.theme	visual	[244.0, 116.0, 800.0, 24.0]	[244, 116, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.title	visual	[244.0, 64.0, 800.0, 28.0]	[244, 64, 692, 28]	[0.0, 0.0, -108.0, 0.0]
+strict
+38 comparable anchors, 46 residual rows
+settings.action.importTheme	visual	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	hit	[936.0, 204.0, 120.0, 32.0]	[828, 204, 120, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.action.importTheme	text	[948.0, 211.5, 95.09, 17.0]	[840, 212.1, 95, 16.80000000000001]	[-108.0, 0.6, -0.09, -0.2]
+settings.row.codeFont	visual	[244.0, 556.0, 800.0, 32.0]	[244, 556, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[724, 556, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	text	[844.28, 563.5, 87.03, 17.0]	[736, 564.1, 87, 16.799999999999955]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[844, 556, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	text	[960.28, 563.5, 83.72, 17.0]	[852, 563.6, 83.7066666666667, 16.799999999999955]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.codeFont.sample	visual	[244.0, 588.0, 320.0, 64.0]	[244, 588, 320, 12]	[0.0, 0.0, 0.0, -52.0]
+settings.row.codeFont.sample	text recorded only by egui
+settings.row.fontSize	visual	[244.0, 348.0, 800.0, 48.0]	[244, 348, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.fontSize.action.larger	visual	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	hit	[1012.0, 356.0, 32.0, 32.0]	[904, 356, 32, 32]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.larger	text	[1024.0, 363.5, 7.91, 17.0]	[916, 364.1, 7.896666666666647, 16.80000000000001]	[-108.0, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[764, 356, 60, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	text	[883.97, 363.5, 35.78, 17.0]	[776, 364.1, 35.76999999999998, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[828, 356, 32, 32]	[-107.97, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	text	[947.97, 363.5, 7.91, 17.0]	[840, 364.1, 7.896666666666647, 16.80000000000001]	[-107.97, 0.6, -0.01, -0.2]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 504, 16]	[0.0, 0.0, -107.97, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[860, 356, 44, 32]	[-107.97, 0.0, -0.03, 0.0]
+settings.row.fontSize.value	text	[968.0, 363.5, 44.0, 17.0]	[860, 363.6, 44, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.row.normalFont	visual	[244.0, 452.0, 800.0, 32.0]	[244, 452, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[724, 452, 112, 32]	[-108.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	text	[844.28, 459.5, 87.03, 17.0]	[736, 460.1, 87, 16.80000000000001]	[-108.28, 0.6, -0.03, -0.2]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[844, 452, 100, 32]	[-108.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	text	[960.28, 459.5, 83.72, 17.0]	[852, 459.6, 83.7066666666667, 16.80000000000001]	[-108.28, 0.1, -0.01, -0.2]
+settings.row.theme.Harbour Blue	visual	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue	hit	[244.0, 244.0, 800.0, 48.0]	[244, 244, 692, 48]	[0.0, 0.0, -108.0, 0.0]
+settings.row.theme.Harbour Blue.status	visual	[984.0, 262.0, 60.0, 12.0]	[876, 262, 60, 12]	[-108.0, 0.0, 0.0, 0.0]
+settings.row.themeMode	visual	[244.0, 148.0, 800.0, 32.0]	[244, 148, 692, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[896, 148, 48, 32]	[-107.94, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[896, 148, 48, 32]	[-107.94, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	text	[1012.0, 155.5, 32.0, 17.0]	[904, 155.6, 32, 16.80000000000001]	[-108.0, 0.1, 0.0, -0.2]
+settings.scroll	WPF only
+settings.section.customThemes	visual	[244.0, 204.0, 676.0, 32.0]	[244, 204, 568, 32]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fontSize	visual	[244.0, 316.0, 800.0, 24.0]	[244, 316, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.fonts	visual	[244.0, 420.0, 800.0, 24.0]	[244, 420, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.section.theme	visual	[244.0, 116.0, 800.0, 24.0]	[244, 116, 692, 24]	[0.0, 0.0, -108.0, 0.0]
+settings.title	visual	[244.0, 64.0, 800.0, 28.0]	[244, 64, 692, 28]	[0.0, 0.0, -108.0, 0.0]
+
+light--settings-appearance@limits integrated
+38 comparable anchors, 1 residual rows
+settings.row.fontSize.action.larger.reason	egui only
+strict
+38 comparable anchors, 17 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+light--settings-appearance@limits solo
+38 comparable anchors, 1 residual rows
+settings.row.fontSize.action.larger.reason	egui only
+strict
+38 comparable anchors, 17 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.larger.reason	egui only
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+dark--settings-appearance@theme-menu integrated
+43 comparable anchors, 0 residual rows
+strict
+43 comparable anchors, 25 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[882, 184, 170, 136]	[0.0, 0.0, 0.22, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+dark--settings-appearance@theme-menu solo
+43 comparable anchors, 0 residual rows
+strict
+43 comparable anchors, 25 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[882, 184, 170, 136]	[0.0, 0.0, 0.22, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+light--settings-appearance@theme-menu integrated
+43 comparable anchors, 0 residual rows
+strict
+43 comparable anchors, 25 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[882, 184, 170, 136]	[0.0, 0.0, 0.22, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+light--settings-appearance@theme-menu solo
+43 comparable anchors, 0 residual rows
+strict
+43 comparable anchors, 25 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[882, 184, 170, 136]	[0.0, 0.0, 0.22, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+
+dark--settings-appearance@custom integrated
+40 comparable anchors, 0 residual rows
+strict
+40 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+
+dark--settings-appearance@custom solo
+40 comparable anchors, 0 residual rows
+strict
+40 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+
+light--settings-appearance@custom integrated
+40 comparable anchors, 0 residual rows
+strict
+40 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+
+light--settings-appearance@custom solo
+40 comparable anchors, 0 residual rows
+strict
+40 comparable anchors, 16 residual rows
+settings.row.codeFont.action.import	visual	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 604.0, 112.0, 32.0]	[832, 604, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 604.0, 99.72, 32.0]	[952, 604, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 404.0, 60.0, 32.0]	[872, 404, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 404.0, 32.0, 32.0]	[936, 404, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 422.0, 611.97, 16.0]	[244, 422, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 404.0, 44.03, 32.0]	[968, 404, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 500.0, 112.0, 32.0]	[832, 500, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 500.0, 99.72, 32.0]	[952, 500, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+settings.row.themeMode.choice	hit	[987.56, 148.0, 64.44, 32.0]	[988, 148, 64, 32]	[0.44, 0.0, -0.44, 0.0]
+
+dark--narrow-360x480-settings-targets integrated
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+strict
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+
+dark--narrow-360x480-settings-targets solo
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+strict
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+
+light--narrow-360x480-settings-targets integrated
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+strict
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+
+light--narrow-360x480-settings-targets solo
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+strict
+19 comparable anchors, 6 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+settings.row.local.caption	WPF only
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+
+dark--68@report integrated
+33 comparable anchors, 0 residual rows
+strict
+33 comparable anchors, 4 residual rows
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+
+dark--68@report solo
+33 comparable anchors, 0 residual rows
+strict
+33 comparable anchors, 4 residual rows
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+
+light--68@report integrated
+33 comparable anchors, 0 residual rows
+strict
+33 comparable anchors, 4 residual rows
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+
+light--68@report solo
+33 comparable anchors, 0 residual rows
+strict
+33 comparable anchors, 4 residual rows
+settings.row.component.3	visual	[244.0, 40.0, 131.22, 6.0]	[244, 40, 131, 6]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.4	visual	[244.0, 73.0, 131.22, 20.0]	[244, 73, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.5	visual	[244.0, 120.0, 131.22, 20.0]	[244, 120, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+settings.row.component.6	visual	[244.0, 167.0, 131.22, 20.0]	[244, 167, 131, 20]	[0.0, 0.0, -0.22, 0.0]
+
+dark--17@target round3
+68 comparable anchors, 0 residual rows
+strict
+68 comparable anchors, 10 residual rows
+settings.row.provider.devbox.claude	visual	[244.0, 780.0, 439.06, 20.0]	[244, 780, 439, 20]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.claude.status	visual	[699.06, 794.0, 82.94, 6.0]	[699, 794, 83, 6]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex	visual	[244.0, 300.0, 439.06, 48.0]	[244, 300, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work	visual	[244.0, 540.0, 439.06, 48.0]	[244, 540, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.caption	visual	[244.0, 566.0, 439.06, 16.0]	[244, 566, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.status	visual	[699.06, 554.0, 82.94, 20.0]	[699, 554, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 326.0, 439.06, 16.0]	[244, 326, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 314.0, 82.94, 20.0]	[699, 314, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+dark--17@target integrated
+68 comparable anchors, 0 residual rows
+strict
+68 comparable anchors, 10 residual rows
+settings.row.provider.devbox.claude	visual	[244.0, 780.0, 439.06, 20.0]	[244, 780, 439, 20]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.claude.status	visual	[699.06, 794.0, 82.94, 6.0]	[699, 794, 83, 6]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex	visual	[244.0, 300.0, 439.06, 48.0]	[244, 300, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work	visual	[244.0, 540.0, 439.06, 48.0]	[244, 540, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.caption	visual	[244.0, 566.0, 439.06, 16.0]	[244, 566, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.status	visual	[699.06, 554.0, 82.94, 20.0]	[699, 554, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 326.0, 439.06, 16.0]	[244, 326, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 314.0, 82.94, 20.0]	[699, 314, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+dark--17@target solo
+68 comparable anchors, 0 residual rows
+strict
+68 comparable anchors, 10 residual rows
+settings.row.provider.devbox.claude	visual	[244.0, 780.0, 439.06, 20.0]	[244, 780, 439, 20]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.claude.status	visual	[699.06, 794.0, 82.94, 6.0]	[699, 794, 83, 6]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex	visual	[244.0, 300.0, 439.06, 48.0]	[244, 300, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work	visual	[244.0, 540.0, 439.06, 48.0]	[244, 540, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.caption	visual	[244.0, 566.0, 439.06, 16.0]	[244, 566, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.status	visual	[699.06, 554.0, 82.94, 20.0]	[699, 554, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 326.0, 439.06, 16.0]	[244, 326, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 314.0, 82.94, 20.0]	[699, 314, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+light--17@target round3
+68 comparable anchors, 0 residual rows
+strict
+68 comparable anchors, 10 residual rows
+settings.row.provider.devbox.claude	visual	[244.0, 780.0, 439.06, 20.0]	[244, 780, 439, 20]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.claude.status	visual	[699.06, 794.0, 82.94, 6.0]	[699, 794, 83, 6]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex	visual	[244.0, 300.0, 439.06, 48.0]	[244, 300, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work	visual	[244.0, 540.0, 439.06, 48.0]	[244, 540, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.caption	visual	[244.0, 566.0, 439.06, 16.0]	[244, 566, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.status	visual	[699.06, 554.0, 82.94, 20.0]	[699, 554, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 326.0, 439.06, 16.0]	[244, 326, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 314.0, 82.94, 20.0]	[699, 314, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+light--17@target integrated
+68 comparable anchors, 0 residual rows
+strict
+68 comparable anchors, 10 residual rows
+settings.row.provider.devbox.claude	visual	[244.0, 780.0, 439.06, 20.0]	[244, 780, 439, 20]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.claude.status	visual	[699.06, 794.0, 82.94, 6.0]	[699, 794, 83, 6]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex	visual	[244.0, 300.0, 439.06, 48.0]	[244, 300, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work	visual	[244.0, 540.0, 439.06, 48.0]	[244, 540, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.caption	visual	[244.0, 566.0, 439.06, 16.0]	[244, 566, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.status	visual	[699.06, 554.0, 82.94, 20.0]	[699, 554, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 326.0, 439.06, 16.0]	[244, 326, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 314.0, 82.94, 20.0]	[699, 314, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+light--17@target solo
+68 comparable anchors, 0 residual rows
+strict
+68 comparable anchors, 10 residual rows
+settings.row.provider.devbox.claude	visual	[244.0, 780.0, 439.06, 20.0]	[244, 780, 439, 20]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.claude.status	visual	[699.06, 794.0, 82.94, 6.0]	[699, 794, 83, 6]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex	visual	[244.0, 300.0, 439.06, 48.0]	[244, 300, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work	visual	[244.0, 540.0, 439.06, 48.0]	[244, 540, 439, 48]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.caption	visual	[244.0, 566.0, 439.06, 16.0]	[244, 566, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex-work.status	visual	[699.06, 554.0, 82.94, 20.0]	[699, 554, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.provider.devbox.codex.caption	visual	[244.0, 326.0, 439.06, 16.0]	[244, 326, 439, 16]	[0.0, 0.0, -0.06, 0.0]
+settings.row.provider.devbox.codex.status	visual	[699.06, 314.0, 82.94, 20.0]	[699, 314, 83, 20]	[-0.06, 0.0, 0.06, 0.0]
+settings.row.providerTarget.choice	visual	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+settings.row.providerTarget.choice	hit	[989.81, 156.0, 62.19, 32.0]	[990, 156, 62, 32]	[0.19, 0.0, -0.19, 0.0]
+
+dark--pane-narrow-many-tabs@scroll-hover round3
+11 comparable anchors, 1 residual rows
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+11 comparable anchors, 7 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-narrow-many-tabs@scroll-hover integrated
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 87.0, 36.84, 6.0]	[843.144597887896, 87, 36.85540211210398, 6]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-narrow-many-tabs@scroll-hover solo
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 87.0, 36.84, 6.0]	[843.144597887896, 87, 36.85540211210398, 6]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-narrow-many-tabs@scroll-hover round3
+11 comparable anchors, 1 residual rows
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+11 comparable anchors, 7 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-narrow-many-tabs@scroll-hover integrated
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 87.0, 36.84, 6.0]	[843.144597887896, 87, 36.85540211210398, 6]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 483, 150]	[0.0, 8.0, -0.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-narrow-many-tabs@scroll-hover solo
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+12 comparable anchors, 8 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	visual	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.10	hit	[667.04, 60.0, 81.96, 32.0]	[667, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tabs.scroll	visual	[843.16, 87.0, 36.84, 6.0]	[843.144597887896, 87, 36.85540211210398, 6]	[-0.02, 0.0, 0.02, 0.0]
+pane.tabs.scroll	hit	[667.04, 88.0, 212.96, 8.0]	[667, 88, 213, 8]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-wide-browser integrated
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-wide-browser solo
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-wide-browser integrated
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-wide-browser solo
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-wide-servers integrated
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-wide-servers solo
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-wide-servers integrated
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-wide-servers solo
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-wide-files integrated
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--pane-wide-files solo
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-wide-files integrated
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[112, 395, 320, 182]	[0.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--pane-wide-files solo
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--term-panel-open@search integrated
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--term-panel-open@search solo
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--term-panel-open@search integrated
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--term-panel-open@search solo
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[604, 469.6, 35.25333333333334, 16.8]	[0.0, -2.9, 0.0, -0.2]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--term-panel-open round3
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--term-panel-open integrated
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+dark--term-panel-open solo
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--term-panel-open round3
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--term-panel-open integrated
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+light--term-panel-open solo
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+strict
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
