@@ -1,6 +1,8 @@
 using System.Collections.ObjectModel;
 using System.Text.Json;
 using System.Windows;
+using System.Windows.Automation;
+using System.Windows.Automation.Peers;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Input;
@@ -376,6 +378,13 @@ public partial class AgentsView : UserControl
             time.Foreground = Ink("time");
             time.ToolTip = timeTip;
         }
+        DockBudgetTrigger.ToolTip = _timeMenu.StringField("title");
+        AutomationProperties.SetName(DockBudgetTrigger, DockBudgetTime.Text);
+        // The normal budget keeps its two caption baselines with a full-height time target.
+        double overlap = hasBudget && !exhausted
+            ? (DesignResources.Number("row.one") - DesignResources.Number("agentsPill.budget")) / 2
+            : 0;
+        DockBudgetTrigger.Margin = new Thickness(0, -overlap, 0, -overlap);
         CardBudgetReachedText.Text = DockBudgetReachedText.Text = reached.Length > 0 ? $"{reached} ·" : "";
         CardBudget.Visibility = DockBudget.Visibility = Show(hasBudget);
         CardBudgetReached.Visibility = DockBudgetReached.Visibility = Show(exhausted);
@@ -899,6 +908,8 @@ public partial class AgentsView : UserControl
             OpenBudgetTimeMenu(anchor);
     }
 
+    private void OnBudgetTimeClick(object sender, RoutedEventArgs e) => OpenBudgetTimeMenu(DockBudgetTrigger);
+
     private void OpenBudgetTimeMenu(FrameworkElement anchor)
     {
         if (_budgetId.Length == 0 || _timeMenu.ValueKind != JsonValueKind.Object)
@@ -906,6 +917,7 @@ public partial class AgentsView : UserControl
         if (_menu is not null)
             _menu.IsOpen = false;
         var menu = new ContextMenu { PlacementTarget = anchor, Placement = PlacementMode.Bottom };
+        AutomationProperties.SetAutomationId(menu, "agents.budget.menu");
         menu.Items.Add(new MenuItem { Header = _timeMenu.StringField("title"), IsEnabled = false, FontWeight = FontWeights.SemiBold });
         string unavailable = _timeMenu.StringField("unavailable");
         if (unavailable.Length > 0)
@@ -968,6 +980,8 @@ public partial class AgentsView : UserControl
         {
             if (_menu == menu)
                 _menu = null;
+            if (ReferenceEquals(anchor, DockBudgetTrigger) && anchor.IsVisible)
+                anchor.Focus();
             _closeTimer.Start();
         };
         _menu = menu;
@@ -1129,4 +1143,15 @@ public partial class AgentsView : UserControl
 
     private static AgentsEntry? EntryOf(object sender) => (sender as FrameworkElement)?.DataContext as AgentsEntry;
     private static Visibility Show(bool show) => show ? Visibility.Visible : Visibility.Collapsed;
+}
+
+// Keep the native button's focus and Invoke behavior for an in-app thread destination.
+public sealed class AgentThreadLink : Button
+{
+    protected override AutomationPeer OnCreateAutomationPeer() => new LinkPeer(this);
+
+    private sealed class LinkPeer(AgentThreadLink owner) : ButtonAutomationPeer(owner)
+    {
+        protected override AutomationControlType GetAutomationControlTypeCore() => AutomationControlType.Hyperlink;
+    }
 }
