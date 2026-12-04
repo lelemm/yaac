@@ -22,7 +22,6 @@ public partial class MainWindow
         object? composerEditorHitChecks = null;
         object? forkBreadcrumbHitChecks = null;
         object? composerVoiceFinishing = null;
-        object? composerEditorScroll = null;
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -338,6 +337,7 @@ public partial class MainWindow
                 !id.EndsWith(".raw-trigger", StringComparison.Ordinal))
                 Surface(id, element, !id.EndsWith(".raw", StringComparison.Ordinal));
         }
+        object? composerEditorScroll = null;
         Surface("composer", ComposerPane.EditorPlate);
         var commandScroller = ComposerPane.CommandScroller;
         if (IsIncludedInCapture(commandScroller, root) &&
@@ -819,8 +819,8 @@ public partial class MainWindow
             composerEditorHitChecks,
             forkBreadcrumbHitChecks,
             composerVoiceFinishing,
-            composerEditorScroll,
             inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
+            composerEditorScroll,
         }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
     }
 
