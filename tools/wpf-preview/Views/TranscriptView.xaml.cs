@@ -581,6 +581,8 @@ public partial class TranscriptView : UserControl
 
     internal bool FixtureHistorySettled() => !page.Value("loading").Flag();
 
+    internal int FixtureRealizedRows() => RealizedContainers().Count();
+
     internal bool FixtureReplyInViewport()
     {
         if (!IsVisible || !IsArrangeValid)

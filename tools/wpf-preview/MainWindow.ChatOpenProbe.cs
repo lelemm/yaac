@@ -88,6 +88,7 @@ public partial class MainWindow
         var elapsed = Stopwatch.GetElapsedTime(chatOpenStart).TotalMilliseconds;
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
         ChatOpenNativeTiming.Stop();
+        var realizedRows = TranscriptPane.FixtureRealizedRows();
         var pages = chatOpenPages - warmPagesAtOpen;
         var pageBytes = chatOpenBytes - warmBytesAtOpen;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
@@ -108,7 +109,7 @@ public partial class MainWindow
                 phases.Select(entry => JsonSerializer.Serialize(new
                 {
                     phase = entry.Item1, ms = ChatOpenNativeTiming.Milliseconds(entry.Item2),
-                })));
+                })).Append(JsonSerializer.Serialize(new { phase = "realized rows", count = realizedRows })));
             QuitWindow();
         }));
     }
