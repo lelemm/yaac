@@ -123,6 +123,7 @@
         <Grid.ColumnDefinitions>
           <ColumnDefinition Width="*" />
           <ColumnDefinition Width="Auto" />
+          <ColumnDefinition Width="Auto" />
         </Grid.ColumnDefinitions>
         <DockPanel x:Name="StaticHeading" LastChildFill="True" Margin="{DynamicResource Design.row.padX.left}">
           <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
@@ -135,6 +136,7 @@
                 Style="{StaticResource SidebarSmallButton}" Click="OnHeaderToggle"
                 IsEnabled="{Binding State.Toggle.Enabled}" ToolTip="{Binding State.Toggle.ToolTip}"
                 AutomationProperties.Name="{Binding State.Toggle.Label}"
+                AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.toggle}"
                 Visibility="Collapsed">
           <DockPanel Margin="{DynamicResource Design.row.padX.left}">
             <TextBlock DockPanel.Dock="Left" Text="{Binding State.HeaderGlyph}"
@@ -146,7 +148,8 @@
           </DockPanel>
         </Button>
         <StackPanel Grid.Column="1" Orientation="Horizontal" Margin="{DynamicResource Design.row.padX.right}">
-          <Button x:Name="HeaderEye" Height="{DynamicResource Design.row.one}" Margin="0,0,6,0"
+          <Button x:Name="HeaderEye" Height="{DynamicResource Design.row.one}" Margin="{DynamicResource Design.space.s.right}"
+                  FocusVisualStyle="{x:Null}"
                   AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.discovered}"
                   AutomationProperties.Name="{Binding State.SessionLabel}" ToolTip="{Binding State.SessionLabel}"
                   Click="OnHeaderSessions" Visibility="{Binding State.HasSessions, Converter={StaticResource SidebarBooleanVisibility}}">
@@ -163,30 +166,89 @@
                                  Foreground="{DynamicResource YaacMuted}" VerticalAlignment="Center" />
                     </StackPanel>
                   </Border>
+                  <Border x:Name="EyeFocus" IsHitTestVisible="False"
+                          BorderThickness="{DynamicResource Design.line.focus.thickness}"
+                          CornerRadius="{DynamicResource Design.radius.control.corners}" />
                 </Grid>
                 <ControlTemplate.Triggers>
                   <DataTrigger Binding="{Binding State.SessionsRevealed}" Value="True">
                     <Setter TargetName="EyeFace" Property="Background" Value="{DynamicResource YaacHover}" />
+                    <Setter TargetName="EyeGlyph" Property="Foreground" Value="{DynamicResource YaacText}" />
+                    <Setter TargetName="EyeNumber" Property="Foreground" Value="{DynamicResource YaacText}" />
                   </DataTrigger>
                   <Trigger Property="IsMouseOver" Value="True">
                     <Setter TargetName="EyeFace" Property="Background" Value="{DynamicResource YaacHover}" />
+                    <Setter TargetName="EyeGlyph" Property="Foreground" Value="{DynamicResource YaacText}" />
+                    <Setter TargetName="EyeNumber" Property="Foreground" Value="{DynamicResource YaacText}" />
                   </Trigger>
+                  <Trigger Property="IsKeyboardFocused" Value="True">
+                    <Setter TargetName="EyeFocus" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+                    <Setter TargetName="EyeGlyph" Property="Foreground" Value="{DynamicResource YaacText}" />
+                    <Setter TargetName="EyeNumber" Property="Foreground" Value="{DynamicResource YaacText}" />
+                  </Trigger>
+                  <DataTrigger Binding="{Binding State.CaptureEyeFocus}" Value="True">
+                    <Setter TargetName="EyeFocus" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+                    <Setter TargetName="EyeGlyph" Property="Foreground" Value="{DynamicResource YaacText}" />
+                    <Setter TargetName="EyeNumber" Property="Foreground" Value="{DynamicResource YaacText}" />
+                  </DataTrigger>
+                  <DataTrigger Binding="{Binding State.CaptureEyeHover}" Value="True">
+                    <Setter TargetName="EyeFace" Property="Background" Value="{DynamicResource YaacHover}" />
+                    <Setter TargetName="EyeGlyph" Property="Foreground" Value="{DynamicResource YaacText}" />
+                    <Setter TargetName="EyeNumber" Property="Foreground" Value="{DynamicResource YaacText}" />
+                  </DataTrigger>
                   <Trigger Property="IsPressed" Value="True">
                     <Setter TargetName="EyeFace" Property="Background" Value="{DynamicResource YaacPressed}" />
                   </Trigger>
+                  <DataTrigger Binding="{Binding State.CaptureEyePressed}" Value="True">
+                    <Setter TargetName="EyeFace" Property="Background" Value="{DynamicResource YaacPressed}" />
+                    <Setter TargetName="EyeGlyph" Property="Foreground" Value="{DynamicResource YaacText}" />
+                    <Setter TargetName="EyeNumber" Property="Foreground" Value="{DynamicResource YaacText}" />
+                  </DataTrigger>
                 </ControlTemplate.Triggers>
               </ControlTemplate>
             </Button.Template>
           </Button>
-          <TextBlock Text="⚠" Style="{StaticResource SidebarQuietLabel}" Margin="0,0,5,0"
-                     Visibility="{Binding State.OlderDaemon, Converter={StaticResource SidebarBooleanVisibility}}"
-                     ToolTip="The daemon on this machine is older" />
-          <TextBlock Text="{Binding State.TargetLabel}" MaxWidth="108" ToolTip="{Binding State.Connection}"
-                     Style="{StaticResource SidebarOptionalLabel}" />
-          <Button x:Name="HeaderAction" Style="{StaticResource SidebarSmallButton}"
-                  Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
-                  ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
+          <Grid x:Name="HeaderContextSlot">
+            <StackPanel x:Name="HeaderContext" Orientation="Horizontal">
+              <TextBlock Text="{DynamicResource Design.icons.warning}" Style="{StaticResource SidebarQuietLabel}"
+                         FontFamily="{DynamicResource YaacIconFont}" Margin="{DynamicResource Design.row.gap.right}"
+                         Visibility="{Binding State.OlderDaemon, Converter={StaticResource SidebarBooleanVisibility}}"
+                         Foreground="{DynamicResource YaacWarning}" ToolTip="{Binding State.Connection}" />
+              <TextBlock Text="{Binding State.TargetLabel}" MaxWidth="108" ToolTip="{Binding State.Connection}"
+                         Style="{StaticResource SidebarQuietLabel}" />
+            </StackPanel>
+          </Grid>
         </StackPanel>
+        <!-- A transparent face remains in the tab order. Hover and focus reveal its glyph. -->
+        <Button x:Name="HeaderMore" Grid.ColumnSpan="2" HorizontalAlignment="Right" VerticalAlignment="Center"
+                Width="{DynamicResource Design.row.headerMoreHit}" Height="{DynamicResource Design.row.headerMoreHit}"
+                Margin="{DynamicResource Design.row.padX.right}" Opacity="0"
+                Visibility="{Binding State.HasHeaderMore, Converter={StaticResource SidebarBooleanVisibility}}"
+                FocusVisualStyle="{x:Null}" Foreground="{DynamicResource YaacMuted}"
+                AutomationProperties.Name="{Binding State.MoreLabel}" ToolTip="{Binding State.MoreLabel}"
+                AutomationProperties.AutomationId="{Binding AutomationId, StringFormat={}{0}.more}"
+                Click="OnHeaderMore">
+          <Button.Template>
+            <ControlTemplate TargetType="Button">
+              <Border x:Name="MoreFocus" Background="Transparent"
+                      BorderThickness="{DynamicResource Design.line.focus.thickness}"
+                      CornerRadius="{DynamicResource Design.radius.control.corners}">
+                <TextBlock Text="{DynamicResource Design.icons.more}" FontFamily="{DynamicResource YaacIconFont}"
+                           FontSize="{DynamicResource Design.row.icon}" Foreground="{TemplateBinding Foreground}"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+              </Border>
+              <ControlTemplate.Triggers>
+                <Trigger Property="IsKeyboardFocused" Value="True">
+                  <Setter TargetName="MoreFocus" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
+                </Trigger>
+              </ControlTemplate.Triggers>
+            </ControlTemplate>
+          </Button.Template>
+        </Button>
+        <Button x:Name="HeaderAction" Grid.Column="2" Style="{StaticResource SidebarSmallButton}"
+                Margin="{DynamicResource Design.row.padX.right}"
+                Content="{Binding State.Primary.Label}" IsEnabled="{Binding State.Primary.Enabled}"
+                ToolTip="{Binding State.Primary.ToolTip}" Click="OnHeaderAction" />
       </Grid>
       <DataTemplate.Triggers>
         <DataTrigger Binding="{Binding State.Temporary}" Value="True">
@@ -203,9 +265,50 @@
           <Setter TargetName="Toggle" Property="Margin" Value="{DynamicResource Design.space.xs.right}" />
           <Setter TargetName="Toggle" Property="Height" Value="{DynamicResource Design.row.one}" />
         </DataTrigger>
-        <DataTrigger Binding="{Binding IsMenuOpen}" Value="True">
-          <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacRaised}" />
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasHeaderMore}" Value="True" />
+            <Condition Binding="{Binding State.HasSessions}" Value="True" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderContextSlot" Property="MinWidth" Value="{DynamicResource Design.row.headerMoreSlot}" />
+        </MultiDataTrigger>
+        <Trigger SourceName="Header" Property="IsMouseOver" Value="True">
+          <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
+        </Trigger>
+        <Trigger SourceName="Header" Property="IsKeyboardFocusWithin" Value="True">
+          <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
+        </Trigger>
+        <DataTrigger Binding="{Binding State.CaptureHeadingHover}" Value="True">
+          <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
+          <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacHover}" />
         </DataTrigger>
+        <DataTrigger Binding="{Binding State.CaptureHeadingFocus}" Value="True">
+          <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
+        </DataTrigger>
+        <DataTrigger Binding="{Binding State.CaptureEyeFocus}" Value="True">
+          <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
+        </DataTrigger>
+        <DataTrigger Binding="{Binding IsMenuOpen}" Value="True">
+          <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacHover}" />
+          <Setter TargetName="HeaderMore" Property="Opacity" Value="1" />
+          <Setter TargetName="HeaderMore" Property="Foreground" Value="{DynamicResource YaacText}" />
+        </DataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasHeaderMore}" Value="True" />
+            <Condition Binding="{Binding Opacity, ElementName=HeaderMore}" Value="1" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderContext" Property="Visibility" Value="Hidden" />
+          <Setter TargetName="HeaderContextSlot" Property="MinWidth" Value="{DynamicResource Design.row.headerMoreSlot}" />
+        </MultiDataTrigger>
+        <MultiDataTrigger>
+          <MultiDataTrigger.Conditions>
+            <Condition Binding="{Binding State.HasHeaderMore}" Value="True" />
+            <Condition Binding="{Binding State.HasSessions}" Value="False" />
+            <Condition Binding="{Binding Opacity, ElementName=HeaderMore}" Value="1" />
+          </MultiDataTrigger.Conditions>
+          <Setter TargetName="HeaderContext" Property="Visibility" Value="Collapsed" />
+        </MultiDataTrigger>
         <DataTrigger Binding="{Binding IsDropTarget}" Value="True">
           <Setter TargetName="Header" Property="Background" Value="{DynamicResource YaacSelected}" />
         </DataTrigger>
@@ -396,17 +499,8 @@
           <ControlTemplate TargetType="ListBoxItem">
             <Grid Background="Transparent">
               <ContentPresenter x:Name="Content" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" />
-              <Border x:Name="FocusPlate" IsHitTestVisible="False" BorderThickness="{DynamicResource Design.line.focus.thickness}"
-                      CornerRadius="{DynamicResource Design.radius.control.corners}" />
             </Grid>
             <ControlTemplate.Triggers>
-              <MultiDataTrigger>
-                <MultiDataTrigger.Conditions>
-                  <Condition Binding="{Binding Kind}" Value="Header" />
-                  <Condition Binding="{Binding IsKeyboardFocused, RelativeSource={RelativeSource TemplatedParent}}" Value="True" />
-                </MultiDataTrigger.Conditions>
-                <Setter TargetName="FocusPlate" Property="BorderBrush" Value="{DynamicResource YaacFocus}" />
-              </MultiDataTrigger>
               <DataTrigger Binding="{Binding GappedHeader}" Value="True">
                 <Setter TargetName="Content" Property="Margin" Value="{DynamicResource Design.space.s.top}" />
               </DataTrigger>
@@ -417,7 +511,7 @@
       <Style.Triggers>
         <DataTrigger Binding="{Binding Kind}" Value="Header">
           <Setter Property="ContentTemplate" Value="{StaticResource SidebarHeaderTemplate}" />
-          <Setter Property="Focusable" Value="{Binding State.HasHeaderKeyboardMenu}" />
+          <Setter Property="Focusable" Value="False" />
         </DataTrigger>
         <DataTrigger Binding="{Binding Kind}" Value="More">
           <Setter Property="ContentTemplate" Value="{StaticResource SidebarMoreTemplate}" />

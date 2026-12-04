@@ -636,7 +636,7 @@ pub(crate) fn group_more_hit(ui: &Ui, rect: Rect, h: &GroupHead<'_>) -> Option<R
         let right = group_retry_hit(ui, rect, h)
             .map_or(a.right, |hit| hit.left() + control::PAD_X_SMALL - row::GAP);
         let center = pos2(right - row::ICON / 2.0, a.line_top + text::UI.line / 2.0);
-        Rect::from_center_size(center, Vec2::splat(row::ICON_HIT - space::S)).intersect(rect)
+        Rect::from_center_size(center, Vec2::splat(row::HEADER_MORE_HIT)).intersect(rect)
     })
 }
 
@@ -646,7 +646,7 @@ pub(crate) fn discovery_eye_hit(ui: &Ui, rect: Rect, h: &GroupHead<'_>, count: u
     let retry = if h.retry { small_size(ui, "Retry").x - control::PAD_X_SMALL * 2.0 + row::GAP } else { 0.0 };
     let old = if h.older { META_GLYPH + row::GAP } else { 0.0 };
     let context = (width_of_target(ui, &group_target(h)) + old)
-        .max(if h.menu { row::ICON + row::GAP } else { 0.0 });
+        .max(if h.menu { row::HEADER_MORE_SLOT } else { 0.0 });
     let cap = (a.right - a.text_x - retry - width - row::ICON_HIT - 2.0 * space::S).max(row::ICON);
     let right = a.right - retry - context.min(cap) - space::S;
     Rect::from_min_size(pos2(right - width, rect.top()), vec2(width, row::ONE))
@@ -687,7 +687,7 @@ pub(crate) fn group_head_with_eye(ui: &Ui, p: &Palette, rect: Rect, st: Interact
         .then(|| group_more_hit(ui, rect, h)).flatten();
     if let Some(hit) = more {
         ux::glyph(painter, hit.center(), row::ICON, icon::MORE, if st.open { p.text } else { p.text2 });
-        right -= row::ICON + row::GAP;
+        right -= row::HEADER_MORE_SLOT;
     } else {
         let target = group_target(h);
         if !target.is_empty() {

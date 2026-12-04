@@ -779,7 +779,8 @@ public partial class SidebarView : UserControl
         {
             if (row is null || Ancestor<PullRequestBadge>(source) is not null)
                 return;
-            var target = (FrameworkElement?)ContainerAt(source) ?? StickyHeader;
+            var target = source is Button { Name: "HeaderMore" } more ? more
+                : (FrameworkElement?)ContainerAt(source) ?? StickyHeader;
             OpenItemMenu(row, target, PlacementMode.Bottom, keyboard: true);
         }
         else
@@ -1088,6 +1089,12 @@ public partial class SidebarView : UserControl
     {
         if (sender is FrameworkElement { DataContext: SidebarItem item })
             InvokeAction(item.State.Toggle, [], item.SectionId);
+    }
+
+    private void OnHeaderMore(object sender, RoutedEventArgs e)
+    {
+        if (sender is Button { DataContext: SidebarItem item } button)
+            OpenItemMenu(item, button, PlacementMode.Bottom, keyboard: button.IsKeyboardFocused);
     }
 
     private void OnHeaderAction(object sender, RoutedEventArgs e)

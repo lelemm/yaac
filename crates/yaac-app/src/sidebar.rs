@@ -1262,11 +1262,8 @@ fn header(ui: &mut egui::Ui, app: &mut YaacApp, s: &Section, rect: Rect, actions
     let has_rows = s.count > 0 || !s.visible_rows().is_empty();
     let can_toggle = can_toggle_section(app, s) && has_rows;
     let menu = Menu::Header(s.id.clone());
-    let discovery = app.client.state.header_discovery(h);
-    let has_disclosure = s.discovery.as_ref().is_some_and(|d| d.count > 0);
-    let has_menu = h.temporary || h.project.is_some() || discovery.is_some() || orphan_section_actions(app, s)
-        || (matches!(s.kind, SectionKind::Group | SectionKind::Pinned)
-            && (has_rows || has_disclosure || !s.action_keys().is_empty()));
+    let more_label = yaac_core::row_view::header_more_label(&app.client.state, s);
+    let has_menu = more_label.is_some();
     let anchor = format!("sidebar.group.{}", s.id);
     let Some(view) = yaac_core::row_view::header(s, can_toggle) else { return };
     let name = view.name.as_str();
@@ -1338,11 +1335,12 @@ fn header(ui: &mut egui::Ui, app: &mut YaacApp, s: &Section, rect: Rect, actions
             ui.ctx().accesskit_node_builder(id, |node| node.set_expanded(!s.collapsed));
         }
     }
-    let more = more_hit.map(|hit| {
-        ux::interact(ui, hit, more_id, Sense::click()).on_hover_text("More actions")
+    let more = more_hit.zip(more_label).map(|(hit, label)| {
+        let response = ux::interact(ui, hit, more_id, Sense::click()).on_hover_text(label);
+        response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, label));
+        response
     });
     if let Some(response) = &more {
-        response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, true, "More actions"));
         if let Some(hit) = painted.more {
             ux_side::record_visible(ui, format!("{anchor}.more"), Painted { visual: hit, hit, text: None });
         }

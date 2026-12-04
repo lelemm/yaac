@@ -169,6 +169,12 @@ internal sealed class SidebarItemState
             Toggle = SidebarAction.Read(value.Get("toggle"));
             Primary = SidebarAction.Read(value.Get("primary"));
             TargetLabel = value.Text("targetLabel");
+            MoreLabel = value.Text("moreLabel");
+            CaptureHeadingHover = value.Flag("captureHeadingHover");
+            CaptureHeadingFocus = value.Flag("captureHeadingFocus");
+            CaptureEyeHover = value.Flag("captureEyeHover");
+            CaptureEyeFocus = value.Flag("captureEyeFocus");
+            CaptureEyePressed = value.Flag("captureEyePressed");
             var sessions = value.Get("sessionToggle");
             SessionAction = SidebarAction.Read(sessions.Get("action"));
             SessionCount = sessions.Get("count").ValueKind == JsonValueKind.Number ? sessions.Get("count").GetInt32().ToString() : "";
@@ -258,7 +264,13 @@ internal sealed class SidebarItemState
     public string HeaderGlyph { get; } = "";
     public string TemporaryGlyph { get; } = "";
     public bool HasToggle => Toggle is not null;
-    public bool HasHeaderKeyboardMenu => !HasToggle && Actions.Any(action => action.Enabled && !action.IsSeparator);
+    public string MoreLabel { get; } = "";
+    public bool HasHeaderMore => MoreLabel.Length > 0 && Actions.Any(action => !action.IsSeparator);
+    public bool CaptureHeadingHover { get; }
+    public bool CaptureHeadingFocus { get; }
+    public bool CaptureEyeHover { get; }
+    public bool CaptureEyeFocus { get; }
+    public bool CaptureEyePressed { get; }
     public SidebarAction? Toggle { get; }
     public SidebarAction? Primary { get; }
     public SidebarAction? Secondary { get; }
