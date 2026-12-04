@@ -81,26 +81,10 @@ fn seed(paths: &HubPaths) {
         messages(&mut items, &format!("old-{n}"), &format!("reply-{n}"), 0);
     }
     messages(&mut items, "large", "large-reply", 72);
-    for n in 0..7 {
+    for n in 0..8 {
         messages(&mut items, &format!("recent-{n}"), &format!("recent-reply-{n}"), 0);
     }
-    append(&mut items, "profile-code-prompt".into(), "profile-code", json!({
-        "kind":"userMessage", "parts":[{"type":"text", "text":"Check a small synthetic example."}],
-    }));
-    append(&mut items, "profile-tool".into(), "profile-code", json!({
-        "kind":"toolCall", "tool":"command", "title":"Checked synthetic output", "output":"done",
-    }));
-    let fence = "`".repeat(3);
-    append(&mut items, "profile-code-reply".into(), "profile-code", json!({
-        "kind":"agentMessage",
-        "text":format!("The fixture produced the following output.\n\n{fence}rust\nlet fixture = 1;\nprintln!(\"{{fixture}}\");\n{fence}"),
-    }));
-    append(&mut items, "newest-prompt".into(), "newest", json!({
-        "kind":"userMessage", "parts":[{"type":"text", "text":"The synthetic report is ready. All fixture steps passed."}],
-    }));
-    append(&mut items, "chat-open-newest-reply".into(), "newest", json!({
-        "kind":"agentMessage", "text":"The synthetic report is ready. All fixture steps passed.",
-    }));
+    messages(&mut items, "newest", "chat-open-newest-reply", 0);
     let target = TargetId::new(TARGET);
     let mut cache = Cache::open(&paths.cache_file()).unwrap();
     cache.apply_index(&target, &[summary], &[], &"fixture-index".into(), true).unwrap();
