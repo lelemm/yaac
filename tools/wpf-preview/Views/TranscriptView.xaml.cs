@@ -167,6 +167,7 @@ public partial class TranscriptView : UserControl
 
     public void Render(JsonElement view)
     {
+        using var timing = ChatOpenNativeTiming.Measure(ChatOpenNativeTiming.Stage.TranscriptModel);
         var nextId = view.Value("threadId").Text();
         var switched = thread is null || nextId != threadId;
         var pin = pendingPin ?? CapturePin();

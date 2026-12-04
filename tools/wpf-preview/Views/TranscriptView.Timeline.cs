@@ -69,6 +69,7 @@ public partial class TranscriptView
 
     private void RenderTimeline(JsonElement view, bool switched)
     {
+        using var timing = ChatOpenNativeTiming.Measure(ChatOpenNativeTiming.Stage.Timeline);
         if (switched)
         {
             measuredRailViewport = null;

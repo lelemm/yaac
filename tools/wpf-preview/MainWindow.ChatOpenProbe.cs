@@ -40,6 +40,7 @@ public partial class MainWindow
             return;
         chatOpenStart = Stopwatch.GetTimestamp();
         chatOpenCpu = UiCpu();
+        ChatOpenNativeTiming.Start();
         CompositionTarget.Rendering += CaptureFirstFixtureReply;
         Send("sidebar.open", new { id = probe.GetProperty("ready").GetString() });
     }
@@ -50,6 +51,11 @@ public partial class MainWindow
             return;
         var elapsed = Stopwatch.GetElapsedTime(chatOpenStart).TotalMilliseconds;
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
+        var dispatchMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Dispatch);
+        var transcriptModelMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.TranscriptModel);
+        var timelineMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Timeline);
+        var measureMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Measure);
+        var arrangeMs = ChatOpenNativeTiming.Stop(ChatOpenNativeTiming.Stage.Arrange);
         var pages = chatOpenPages;
         var pageBytes = chatOpenBytes;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
@@ -57,7 +63,8 @@ public partial class MainWindow
         {
             File.WriteAllText(chatOpenMetrics!, JsonSerializer.Serialize(new
             {
-                wallMs = elapsed, uiCpuMs = cpuMs, pages, pageBytes
+                wallMs = elapsed, uiCpuMs = cpuMs, pages, pageBytes,
+                dispatchMs, transcriptModelMs, timelineMs, measureMs, arrangeMs
             }) + "\n");
             QuitWindow();
         }));
