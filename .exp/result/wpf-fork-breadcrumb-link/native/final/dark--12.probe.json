@@ -1,0 +1,114 @@
+{
+    "pid":  856,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x37501ee",
+                       "focusedId":  "thread.fork.source",
+                       "focusedName":  "Fix frame decoder",
+                       "elements":  {
+                                        "thread.fork.source":  {
+                                                                   "name":  "Fix frame decoder",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "thread.fork.detail":  {
+                                                                   "name":  "",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "transcript.card.r-fix.approval:allow":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x37501ee",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "thread.fork.source":  {
+                                                                   "name":  "Fix frame decoder",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "thread.fork.detail":  {
+                                                                   "name":  "",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "transcript.card.r-fix.approval:allow":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "present":  [
+                                                        "thread.fork.source",
+                                                        "thread.fork.detail"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x37501ee",
+                       "focusedId":  "thread.fork.source",
+                       "focusedName":  "Fix frame decoder",
+                       "elements":  {
+                                        "thread.fork.source":  {
+                                                                   "name":  "Fix frame decoder",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "thread.fork.detail":  {
+                                                                   "name":  "",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "transcript.card.r-fix.approval:allow":  null,
+                                        "composer.editor":  {
+                                                                "name":  "Message Claude…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "thread.fork.source"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x37501ee",
+                       "focusedId":  "transcript.card.r-fix.approval:allow",
+                       "focusedName":  "Allow once",
+                       "elements":  {
+                                        "thread.fork.source":  null,
+                                        "thread.fork.detail":  null,
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "composer.editor":  {
+                                                                "name":  "Message Codex…",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "transcript.card.r-fix.approval:allow"
+                                                    ],
+                                        "absent":  [
+                                                       "thread.fork.source"
+                                                   ],
+                                        "focused":  "transcript.card.r-fix.approval:allow"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x37501ee",
+    "title":  "YAAC · WPF demo"
+}

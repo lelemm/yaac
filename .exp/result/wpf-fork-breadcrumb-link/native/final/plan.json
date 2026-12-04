@@ -1,0 +1,32 @@
+{
+  "focusId": "thread.fork.source",
+  "watchIds": [
+    "thread.fork.source",
+    "thread.fork.detail",
+    "transcript.card.r-fix.approval:allow",
+    "composer.editor"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "present": [
+        "thread.fork.source",
+        "thread.fork.detail"
+      ]
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "thread.fork.source"
+    },
+    {
+      "key": "Enter",
+      "present": [
+        "transcript.card.r-fix.approval:allow"
+      ],
+      "absent": [
+        "thread.fork.source"
+      ],
+      "focused": "transcript.card.r-fix.approval:allow"
+    }
+  ]
+}

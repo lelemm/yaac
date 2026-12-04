@@ -1,0 +1,9 @@
+{
+  "focusId": "thread.fork.source",
+  "watchIds": ["thread.fork.source", "thread.fork.detail", "transcript.card.f5", "composer.editor"],
+  "steps": [
+    {"key": "Tab", "present": ["thread.fork.source", "thread.fork.detail"]},
+    {"key": "Shift+Tab", "focused": "thread.fork.source"},
+    {"key": "Enter", "present": ["transcript.card.f5"], "absent": ["thread.fork.source"]}
+  ]
+}
