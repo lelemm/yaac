@@ -428,8 +428,10 @@ public partial class MainWindow : Window
             RenderSidebarFooter(sidebar.Get("footer"));
             SetRailData(sidebar);
         }
+        var hasChatOpenProbe = views.TryGetProperty("chatOpenProbe", out var probe);
+        if (hasChatOpenProbe) BeginOlderFrame(probe);
         if (views.TryGetProperty("transcript", out var transcript)) TranscriptPane.Render(transcript);
-        if (views.TryGetProperty("chatOpenProbe", out var probe)) ObserveChatOpen(probe);
+        if (hasChatOpenProbe) ObserveChatOpen(probe);
         if (views.TryGetProperty("transcriptPreview", out var preview))
         {
             if (preview.ValueKind != JsonValueKind.Object)

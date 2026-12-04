@@ -9,7 +9,11 @@ internal static class ChatOpenNativeTiming
     private static readonly long[] ticks = new long[4];
     private static bool active;
 
-    internal static void Start() => active = true;
+    internal static void Start()
+    {
+        Array.Clear(ticks);
+        active = true;
+    }
 
     internal static Timing Measure(Stage stage) => active
         ? new Timing(stage, Stopwatch.GetTimestamp())
