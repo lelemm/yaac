@@ -1355,7 +1355,7 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
     if std::env::var_os("YAAC_DEBUG_LAYOUT").is_some() {
         eprintln!("transcript offset {} view {} content {}", out.state.clamped_offset().y, out.inner_rect.height(), out.content_size.y);
     }
-    let messages = t.items().iter().filter(|i| matches!(i.body, ItemBody::UserMessage(_) | ItemBody::AgentMessage(_))).count();
+    let messages = t.message_arrivals;
     if at_end {
         app.ui.away_from_end = None;
     } else if !app.ui.away_from_end.as_ref().is_some_and(|(k, _)| k == key) {

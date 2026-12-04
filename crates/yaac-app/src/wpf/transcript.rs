@@ -1045,6 +1045,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
         "page": page, "prompts": prompts, "timeline": timeline, "historyAway": transcript.is_some_and(|t| t.history_away),
         "latestShortcut": app.ui.bindings.label(yaac_core::commands::Cmd::JumpToBottom),
         "latestCopy": { "latest": JUMP_LATEST, "bottom": JUMP_BOTTOM, "one": JUMP_ONE, "suffix": JUMP_NEW_SUFFIX },
+        "messageArrivals": transcript.map_or(0, |t| t.message_arrivals),
         "emptyText": "No messages yet", "focusId": focus, "focusToken": focus,
         "anchor": anchor, "anchorToken": anchor_token, "scrollTarget": scroll_target })
 }
