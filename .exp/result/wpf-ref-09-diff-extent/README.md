@@ -67,3 +67,32 @@ It initializes each caret on its longest synthetic row and exposes whether
 the native offset is positive. The right End checks passed in both themes.
 The right Home checks and the left End checks failed again. The original
 foreground traces retain these outcomes.
+
+## Paired native scroll command comparison
+
+The same temporary capture instrumentation ran on exact base
+`1e5dcf7dc900ebd88a6c6c99f7fc070834810888` (DLL SHA-256
+`0516e41a8652f2337b1408fdb5148dff1088a902f58e134f29efac19eb667cdb`)
+and the production source `6af851a788171324ab4a64e276f27436b8ae28ec`
+(DLL SHA-256 `5b380d3b7089079da2fad235b5d365f0ce63eae39cf8741bf120ecbe813a1ac2`).
+Each package uses the exact 78903c21 controller. The diagnostic calls the
+AvalonEdit caret commands on the longest visible row, then maps full thumb
+travel through WPF Track and executes the native horizontal offset command.
+The base and candidate each passed dark and light capture jobs. See
+[base receipt](scroll-base/receipt.json),
+[candidate receipt](scroll-candidate/receipt.json) and
+[measurements](scroll-comparison.tsv).
+
+In both themes and both builds, End reaches 413.100 DIP on the left and
+408.717 DIP on the right. One Home moves to column 5 and leaves a 0.467 DIP
+offset in each pane. That measured Home remainder is present at the base.
+Full thumb travel independently reaches the same native ranges as End.
+The before/after anchors show the thumbs reaching their respective far
+track edges. Track hit rectangles, diff row anchors and the panned document
+pixels are identical across base and candidate. The [comparison script](verify-scroll.py)
+checks each result from the original traces and anchor captures.
+
+The routed End command behavior is unchanged at the fixed capture size.
+The guarded physical left End trace at the probe window size remains
+unresolved. The routed-command capture does not establish whether that
+foreground input result also occurs in an exact-base probe window.
