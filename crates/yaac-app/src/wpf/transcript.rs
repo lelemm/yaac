@@ -1020,7 +1020,7 @@ fn project_timeline(app: &YaacApp, transcript: &yaac_core::transcript::Transcrip
             "detail": tl::card_detail(stamp(dash.first).as_deref(), dash.last - dash.first) }))
     });
     let rect = |r: tl::Rect| [r.x, r.y, r.width, r.height];
-    let page = |page: &tl::Page| json!({ "bounds": rect(page.bounds), "label": page.label });
+    let page = |page: &tl::Page| json!({ "bounds": rect(page.bounds), "label": page.label, "start": page.start });
     let scrollbar = rail.scrollbar.map(|bar| json!({ "label": tl::SCROLL_LABEL, "track": rect(bar.track),
         "thumb": rect(bar.thumb), "activeThumb": rect(bar.active_thumb) }));
     let projected = json!({ "label": tl::LABEL, "more": tl::MORE, "bounds": bounds,
