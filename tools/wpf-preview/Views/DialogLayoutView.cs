@@ -168,7 +168,7 @@ internal sealed partial class DialogLayoutView : StackPanel
             case "column":
             {
                 var gap = Gap(node, hosted ? DesignResources.Number("depth.dialogGroupGap") : 6);
-                var column = new StackPanel();
+                var column = new StackPanel { Name = hosted ? "InboxColumn" : "" };
                 foreach (var child in node.Value("children").Elements())
                 {
                     if (hosted)
@@ -191,7 +191,7 @@ internal sealed partial class DialogLayoutView : StackPanel
             case "row":
             {
                 var gap = Gap(node, hosted ? Metric("space.s") : 8);
-                var row = new WrapPanel();
+                var row = new WrapPanel { Name = hosted ? "InboxRow" : "" };
                 foreach (var child in node.Value("children").Elements())
                 {
                     var holder = new StackPanel
@@ -207,12 +207,16 @@ internal sealed partial class DialogLayoutView : StackPanel
             }
             case "group":
             {
-                var inner = new StackPanel();
+                var inner = new StackPanel { Name = hosted ? "InboxGroup" : "" };
                 if (node.Value("label").OptionalText() is { } label)
-                    inner.Children.Add(hosted ? HostedLabel(label, "rowTitle") : Label(label, semiBold: true));
+                {
+                    var heading = hosted ? HostedLabel(label, "rowTitle") : Label(label, semiBold: true);
+                    if (hosted) heading.Name = "InboxGroupHeading";
+                    inner.Children.Add(heading);
+                }
                 if (hosted)
                 {
-                    var group = new StackPanel();
+                    var group = new StackPanel { Name = "InboxGroupBody" };
                     RegionGap(group, Metric("space.labelGap"), inner.Children.Count > 0);
                     foreach (var child in node.Value("children").Elements())
                     {
@@ -246,6 +250,7 @@ internal sealed partial class DialogLayoutView : StackPanel
                 {
                     var role = style switch { "heading" => "section", "caption" => "caption", "code" => "mono", _ => "ui" };
                     var line = HostedLabel(text, role, style == "caption" || tone == "muted" ? "YaacMuted" : "YaacText");
+                    line.Name = "InboxLayoutText";
                     if (style == "code")
                     {
                         line.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.CodeResource);

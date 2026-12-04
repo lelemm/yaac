@@ -5,6 +5,7 @@ using System.Windows;
 using System.Windows.Automation;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
+using System.Windows.Documents;
 using System.Windows.Media;
 
 namespace Yaac.WpfPreview;
@@ -17,6 +18,7 @@ public partial class MainWindow
     {
         var anchors = new Dictionary<string, object>();
         var regions = new Dictionary<string, double[]>();
+        var inboxEditorHitChecks = new Dictionary<string, object>();
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -528,6 +530,16 @@ public partial class MainWindow
                 Record(id + ".title", BoundsIn(title, root), text: title.TextWrapping != TextWrapping.NoWrap
                     && title.ActualHeight > TextBounds(title, root).Height
                     ? BoundsIn(title, root) : TextBounds(title, root));
+            if (ReferenceEquals(dialog, inboxSurface) && inboxLayout is { } layout)
+            {
+                Region(id + ".layout", layout);
+                var index = 0;
+                foreach (var part in CaptureControls(layout))
+                {
+                    if (part.Name is "InboxColumn" or "InboxGroup" or "InboxGroupBody" or "InboxGroupHeading" or "InboxRow" or "InboxLayoutText" or "InboxTable")
+                        Region($"{id}.layout.{index++}.{part.Name}", part);
+                }
+            }
             foreach (var control in CaptureControls(dialog))
             {
                 var anchor = AutomationProperties.GetAutomationId(control);
@@ -549,7 +561,8 @@ public partial class MainWindow
                     var hit = bounds;
                     var label = control as TextBlock ?? CaptureDescendant<TextBlock>(control, "ActionLabel")
                         ?? CaptureDescendant<TextBlock>(control, "InboxLabel");
-                    Rect? ink = label is null ? null : TextBounds(label, root);
+                    Rect? ink = label is null ? null :
+                        label.Name == "ActionLabel" ? WrappedActionTextBounds(label, root) : TextBounds(label, root);
                     if (control is ScrollViewer actions && anchor == "dialog.inbox.actions.scroll")
                     {
                         if (actions.Template.FindName("PART_VerticalScrollBar", actions) is ScrollBar { Visibility: Visibility.Visible } scrollbar &&
@@ -557,10 +570,37 @@ public partial class MainWindow
                             Record(anchor, BoundsIn(grip, root), true, hitBounds: BoundsIn(scrollbar, root));
                         continue;
                     }
-                    if (control is TextBox or PasswordBox && CaptureDescendant<ScrollViewer>(control, "PART_ContentHost") is { } editor)
+                    if ((control is TextBox or PasswordBox) &&
+                        Views.TranscriptView.FindAncestor<ContentControl>(control) is { Name: "InboxFieldFrame" } frame &&
+                        VisualTreeHelper.GetParent(frame) is Grid plate)
                     {
-                        var content = editor.Template.FindName("PART_ScrollContentPresenter", editor) as FrameworkElement;
-                        hit = BoundsIn(content ?? editor, root);
+                        bounds = BoundsIn(frame, root);
+                        if (!hit.IsEmpty && control.IsEnabled)
+                        {
+                            // The capture tree is arranged offscreen, so it has no presentation source.
+                            // Test its actual visual geometry with the input visibility filter.
+                            var midY = hit.Top + hit.Height / 2;
+                            var inside = new Point(hit.Left + hit.Width / 2, midY);
+                            var gutter = new Point((bounds.Left + hit.Left) / 2, midY);
+                            bool HitsEditor(Point point)
+                            {
+                                Visual? target = null;
+                                VisualTreeHelper.HitTest(root,
+                                    visual => visual is UIElement { Visibility: not Visibility.Visible } or UIElement { IsHitTestVisible: false }
+                                        ? HitTestFilterBehavior.ContinueSkipSelfAndChildren : HitTestFilterBehavior.Continue,
+                                    result =>
+                                    {
+                                        target = result.VisualHit as Visual;
+                                        return HitTestResultBehavior.Stop;
+                                    }, new PointHitTestParameters(point));
+                                return target is not null && (ReferenceEquals(control, target) || control.IsAncestorOf(target));
+                            }
+                            inboxEditorHitChecks[anchor] = new
+                            {
+                                inside = new { point = new[] { inside.X, inside.Y }, editor = HitsEditor(inside) },
+                                gutter = new { point = new[] { gutter.X, gutter.Y }, editor = HitsEditor(gutter) },
+                            };
+                        }
                         if (control is TextBox { Text.Length: > 0, AcceptsReturn: false } box)
                         {
                             var start = box.GetRectFromCharacterIndex(0);
@@ -568,8 +608,7 @@ public partial class MainWindow
                             ink = MeasureCaptureText(box, box.Text,
                                 new Rect(origin, hit.Top, Math.Max(0, hit.Right - origin), hit.Height));
                         }
-                        else if (VisualTreeHelper.GetParent(control) is Grid plate &&
-                            CaptureDescendant<TextBlock>(plate, "InboxHint") is { IsVisible: true, Text.Length: > 0 } hint)
+                        else if (CaptureDescendant<TextBlock>(plate, "InboxHint") is { IsVisible: true, Text.Length: > 0 } hint)
                             ink = TextBounds(hint, root);
                     }
                     else if (control is Slider && VisualTreeHelper.GetParent(control) is Panel sliderRow
@@ -653,7 +692,8 @@ public partial class MainWindow
         File.WriteAllText(Path.ChangeExtension(file, ".anchors.json"), JsonSerializer.Serialize(new
         {
             viewport = new[] { size.Width, size.Height }, anchors, regions,
-        }, new JsonSerializerOptions { WriteIndented = true }));
+            inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
+        }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
     }
 
     private static Rect BoundsIn(FrameworkElement control, Visual root) =>
@@ -670,6 +710,21 @@ public partial class MainWindow
 
     private static Rect TextBounds(TextBlock text, Visual root) =>
         MeasureCaptureText(text, text.Text, BoundsIn(text, root));
+
+    private static Rect WrappedActionTextBounds(TextBlock text, Visual root)
+    {
+        var start = text.ContentStart;
+        if (start.GetLineStartPosition(1) is null) return TextBounds(text, root);
+
+        // Use positions in WPF's arranged lines, including their actual breaks and baselines.
+        var bounds = Rect.Empty;
+        for (TextPointer? position = start; position is not null; position = position.GetNextInsertionPosition(LogicalDirection.Forward))
+        {
+            bounds.Union(position.GetCharacterRect(LogicalDirection.Forward));
+            bounds.Union(position.GetCharacterRect(LogicalDirection.Backward));
+        }
+        return bounds.IsEmpty ? TextBounds(text, root) : text.TransformToAncestor(root).TransformBounds(bounds);
+    }
 
     private static Rect? FactTextBounds(TextBox fact, Visual root)
     {

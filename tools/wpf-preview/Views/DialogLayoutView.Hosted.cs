@@ -93,25 +93,41 @@ internal sealed partial class DialogLayoutView
         editor.IsEnabled = On(node);
         hostedEditors.Add((editor, id));
         editor.MinHeight = 0;
+        editor.Padding = new Thickness(0);
         editor.Template = (ControlTemplate)FindResource("InboxEditor");
         editor.FocusVisualStyle = null;
-        editor.VerticalContentAlignment = VerticalAlignment.Stretch;
-        editor.ApplyTemplate();
-        // WPF places its own caret allowance on the content element's margin.
-        // The shared field inset includes that allowance.
-        var host = editor.Template.FindName("PART_ContentHost", editor) as ScrollViewer;
-        var nativeMargin = (host?.Content as FrameworkElement)?.Margin ?? default;
-        editor.Padding = new Thickness(Math.Max(0, padX - nativeMargin.Left), padY,
-            Math.Max(0, padX - nativeMargin.Right), lines > 1 ? padY : 0);
+        editor.Margin = new Thickness(padX, padY, padX, lines > 1 ? padY : 0);
         editor.SetResourceReference(Control.FontSizeProperty, "Design.type.ui.size");
         editor.SetResourceReference(Control.ForegroundProperty, editor.IsEnabled ? "YaacText" : "YaacUnavailable");
         FieldName(editor, node, id);
+        editor.ApplyTemplate();
+        // The field inset already reserves the native text view's caret allowance.
+        if (editor.Template.FindName("PART_ContentHost", editor) is ScrollViewer { Content: FrameworkElement textView })
+            textView.Margin = new Thickness(0);
         var height = field.Value("height");
-        var plate = new Grid { Height = height.ValueKind == JsonValueKind.Number ? height.GetDouble() : Metric("control.height"), ClipToBounds = true };
-        plate.ColumnDefinitions.Add(new ColumnDefinition { MaxWidth = Metric("inbox.fieldMax") });
-        plate.Children.Add(editor);
+        var fieldSlot = new Grid();
+        fieldSlot.ColumnDefinitions.Add(new ColumnDefinition { MaxWidth = Metric("inbox.fieldMax") });
+        var plate = new Grid
+        {
+            Height = height.ValueKind == JsonValueKind.Number ? height.GetDouble() : Metric("control.height"),
+            MaxWidth = Metric("inbox.fieldMax"),
+            ClipToBounds = true,
+        };
+        // The hosted editor occupies its inset and the label gap separates its field from
+        // the following content, in addition to any gap between sibling blocks.
+        plate.SetResourceReference(MarginProperty, "Design.space.labelGap.bottom");
+        var frame = new ContentControl
+        {
+            Name = "InboxFieldFrame",
+            Content = editor,
+            Focusable = false,
+            Template = (ControlTemplate)FindResource("InboxFieldPlate"),
+        };
+        frame.SetBinding(TagProperty, new System.Windows.Data.Binding(nameof(Tag)) { Source = editor });
+        plate.Children.Add(frame);
         plate.Children.Add(hint);
-        into.Add(plate);
+        fieldSlot.Children.Add(plate);
+        into.Add(fieldSlot);
     }
 
     private void FieldName(Control control, JsonElement node, string id)
@@ -372,6 +388,7 @@ internal sealed partial class DialogLayoutView
 
         internal HostedTable(JsonElement node)
         {
+            Name = "InboxTable";
             var headings = node.Value("columns").Elements().Select(c => HostedLabel(c.Text(), "rowTitle")).ToArray();
             header = headings.Length > 0;
             var projected = node.Value("nativeRows").Elements().ToArray();
