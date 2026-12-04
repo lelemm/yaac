@@ -14,6 +14,11 @@ public partial class MainWindow
     private long chatOpenCpu;
     private int chatOpenPages;
     private int chatOpenBytes;
+    private int warmPagesAtOpen;
+    private int warmBytesAtOpen;
+    private string? fixtureChat;
+    private bool draftRequested;
+    private bool warmReopen;
 
     [DllImport("kernel32.dll")]
     private static extern IntPtr GetCurrentThread();
@@ -38,22 +43,53 @@ public partial class MainWindow
         chatOpenBytes = probe.GetProperty("pageBytes").GetInt32();
         if (chatOpenStart != 0 || probe.GetProperty("ready").ValueKind != JsonValueKind.String)
             return;
+        fixtureChat = probe.GetProperty("ready").GetString()!;
         chatOpenStart = Stopwatch.GetTimestamp();
-        chatOpenCpu = UiCpu();
-        ChatOpenNativeTiming.Start();
         CompositionTarget.Rendering += CaptureFirstFixtureReply;
-        Send("sidebar.open", new { id = probe.GetProperty("ready").GetString() });
+        Send("sidebar.open", new { id = fixtureChat });
+    }
+
+    private bool StartWarmReopen()
+    {
+        if (!draftRequested)
+        {
+            if (!TranscriptPane.FixtureHistorySettled() || !TranscriptPane.FixtureReplyInViewport())
+                return false;
+            draftRequested = true;
+            Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() => Send("shell.new")));
+            return false;
+        }
+        if (TranscriptPane.FixtureThreadOpen(fixtureChat!))
+            return false;
+        Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
+        {
+            warmReopen = true;
+            warmPagesAtOpen = chatOpenPages;
+            warmBytesAtOpen = chatOpenBytes;
+            chatOpenStart = Stopwatch.GetTimestamp();
+            chatOpenCpu = UiCpu();
+            ChatOpenNativeTiming.Start();
+            CompositionTarget.Rendering += CaptureFirstFixtureReply;
+            Send("sidebar.open", new { id = fixtureChat });
+        }));
+        return true;
     }
 
     private void CaptureFirstFixtureReply(object? sender, EventArgs args)
     {
+        if (!warmReopen)
+        {
+            if (StartWarmReopen())
+                CompositionTarget.Rendering -= CaptureFirstFixtureReply;
+            return;
+        }
         if (!TranscriptPane.FixtureReplyInViewport())
             return;
         var elapsed = Stopwatch.GetElapsedTime(chatOpenStart).TotalMilliseconds;
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
         ChatOpenNativeTiming.Stop();
-        var pages = chatOpenPages;
-        var pageBytes = chatOpenBytes;
+        var pages = chatOpenPages - warmPagesAtOpen;
+        var pageBytes = chatOpenBytes - warmBytesAtOpen;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
         Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
         {

@@ -577,6 +577,10 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
+    internal bool FixtureThreadOpen(string id) => threadId == id;
+
+    internal bool FixtureHistorySettled() => !page.Value("loading").Flag();
+
     internal bool FixtureReplyInViewport()
     {
         if (!IsVisible || !IsArrangeValid)
