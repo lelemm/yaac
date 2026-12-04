@@ -4,6 +4,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Controls.Primitives;
 using System.Windows.Media;
+using System.Windows.Threading;
 
 namespace Yaac.WpfPreview.Views;
 
@@ -11,6 +12,8 @@ namespace Yaac.WpfPreview.Views;
 public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
 {
     private const double EstimatedHeight = 44;
+    private const int BufferChunkRows = 3;
+
     private sealed class Measurement
     {
         public double Width { get; set; }
@@ -26,9 +29,22 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
     private double requestedTop;
     private double? requestedOffset;
     private bool stickToEnd;
+    private int? openingBufferRows;
+    private bool awaitingBufferFrame;
+    private DispatcherOperation? bufferOperation;
+
+    public TranscriptPanel()
+    {
+        Unloaded += (_, _) => StopOpeningBuffer();
+        IsVisibleChanged += (_, _) => { if (!IsVisible) StopOpeningBuffer(); };
+    }
 
     internal void Pin(TranscriptRow? row, double top, double offset, bool bottom)
     {
+        if (!bottom)
+            StopOpeningBuffer();
+        else
+            CancelBufferWork();
         requestedRow = row;
         requestedTop = top;
         requestedOffset = row is null && !bottom ? offset : null;
@@ -38,6 +54,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
 
     internal void CancelPin()
     {
+        StopOpeningBuffer();
         requestedRow = null;
         requestedOffset = null;
         stickToEnd = false;
@@ -49,7 +66,16 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         var children = InternalChildren;
         var width = availableSize.Width;
         var viewport = availableSize.Height;
-        rows = ItemsControl.GetItemsOwner(this).Items.Cast<TranscriptRow>().ToArray();
+        var nextRows = ItemsControl.GetItemsOwner(this).Items.Cast<TranscriptRow>().ToArray();
+        if (nextRows.Length == 0)
+            StopOpeningBuffer();
+        else if (stickToEnd && (rows.Length == 0 || rows[0].ThreadId != nextRows[0].ThreadId
+            || openingBufferRows.HasValue && (width != ViewportWidth || viewport != ViewportHeight)))
+        {
+            CancelBufferWork();
+            openingBufferRows = 0;
+        }
+        rows = nextRows;
         tops = new double[rows.Length + 1];
         var anchor = requestedRow ?? (requestedOffset is null ? firstVisible : null);
         var anchorIndex = anchor is null ? -1 : Array.IndexOf(rows, anchor);
@@ -82,7 +108,12 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
             anchorTop = tops[anchorIndex] - offset;
         }
 
-        if (rows.Length > 0)
+        if (openingBufferRows is { } bufferRows && stickToEnd && viewport > 0)
+        {
+            MeasureOpeningTail(children, width, viewport, bufferRows);
+            RefreshTops();
+        }
+        else if (rows.Length > 0)
         {
             var cache = viewport * 0.5;
             var first = IndexAt(Math.Max(0, offset - cache));
@@ -126,6 +157,68 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
         if (changed)
             ScrollOwner?.InvalidateScrollInfo();
         return new Size(ViewportWidth, ViewportHeight);
+    }
+
+    private void MeasureOpeningTail(UIElementCollection children, double width, double viewport, int bufferRows)
+    {
+        // Fill the actual bottom viewport from the live edge before spending time on the buffer.
+        var first = rows.Length;
+        var measuredHeight = 0.0;
+        var bufferedRows = 0;
+        var bufferedHeight = viewport * 1.5;
+        while (first > 0 && measuredHeight < bufferedHeight)
+        {
+            if (measuredHeight >= viewport)
+            {
+                if (bufferedRows == bufferRows)
+                    break;
+                bufferedRows++;
+            }
+            first--;
+            MeasureRange(first, first, width);
+            measuredHeight += Estimate(rows[first], width);
+        }
+        RecycleOutside(children, first, rows.Length - 1);
+        if (first == 0 || measuredHeight >= bufferedHeight)
+            StopOpeningBuffer();
+        else if (!awaitingBufferFrame && bufferOperation is null)
+        {
+            awaitingBufferFrame = true;
+            CompositionTarget.Rendering += QueueBufferChunk;
+        }
+    }
+
+    private void QueueBufferChunk(object? sender, EventArgs args)
+    {
+        CompositionTarget.Rendering -= QueueBufferChunk;
+        awaitingBufferFrame = false;
+        bufferOperation = Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
+        {
+            bufferOperation = null;
+            if (openingBufferRows is { } budget && IsLoaded && IsVisible)
+            {
+                // Resume normal layout with a slightly larger buffer using the current rows and pin.
+                openingBufferRows = budget + BufferChunkRows;
+                InvalidateMeasure();
+            }
+        }));
+    }
+
+    private void CancelBufferWork()
+    {
+        if (awaitingBufferFrame)
+        {
+            CompositionTarget.Rendering -= QueueBufferChunk;
+            awaitingBufferFrame = false;
+        }
+        bufferOperation?.Abort();
+        bufferOperation = null;
+    }
+
+    private void StopOpeningBuffer()
+    {
+        openingBufferRows = null;
+        CancelBufferWork();
     }
 
     private double Estimate(TranscriptRow row, double width) =>
@@ -176,6 +269,7 @@ public sealed class TranscriptPanel : VirtualizingPanel, IScrollInfo
 
     protected override void OnItemsChanged(object sender, ItemsChangedEventArgs args)
     {
+        CancelBufferWork();
         base.OnItemsChanged(sender, args);
         if (args.ItemUICount == 0 || args.Action is not (NotifyCollectionChangedAction.Remove or NotifyCollectionChangedAction.Move))
             return;
