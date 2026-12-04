@@ -1,6 +1,7 @@
 # Newest-only split turn opening review
 
-Product branch `exp/wpf-opening-partial-turn` at `6d52e13e`, based directly on `fa4436a9`.
+Product branch `exp/wpf-opening-partial-turn`, based directly on `fa4436a9`. The measured
+product code is `6d52e13e`. Product head `b6b8e1bd` adds a test-only lint correction.
 The measurement builds used baseline evidence `e9cf95eb` and candidate evidence `4d2c2e27`.
 Both clients and the isolated fixture advertised build `0.1.0+91087`. The product commits
 contain no measurement hooks.
@@ -74,6 +75,22 @@ Review these seams in `client.rs::on_history_page`, `transcript.rs::prepend_open
 transcript's first viewport acknowledgement. The targeted regression
 `prepending_to_an_expanded_run_keeps_the_visible_row_at_its_pixel_offset` checks the old
 and new viewport positions of the same item after ten activity rows are prepended.
+
+On Arch, `cargo test --locked -j4 -p yaac-core --lib --test reducers` at `b6b8e1bd`
+passed 278 unit tests and 10 reducer tests.
+
+## Reproduction
+
+Build `4d2c2e27` and `e9cf95eb` with `YAAC_BUILD_ID=91087` using the shared Arch build
+lock. Build the single-turn fixture from `4d2c2e27` with
+`cargo build --release --locked -j4 -p yaac-hub --example yaac-chat-open-fixture`.
+For each client build, point the approved adapter at its WPF package and Arch executable,
+using that same fixture binary and the private Xvfb build.
+
+```sh
+control.py performance --package WINDOWS_PACKAGE --arch-yaac ARCH_EXECUTABLE \
+  --fixture-server SINGLE_TURN_FIXTURE --xvfb PRIVATE_XVFB --output NEW_RECEIPT_DIRECTORY
+```
 
 ## Input hashes
 
