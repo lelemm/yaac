@@ -1,0 +1,3 @@
+Scope 02-inbox-fields
+Code base 6e85abcbe52b569607428abad5a6cda0b9dbb1ce
+Reference f60551cd

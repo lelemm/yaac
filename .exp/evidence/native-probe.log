@@ -1,0 +1,33 @@
+d-inbox-inputs dark exit 1
+Native d-inbox-inputs dialog rendered
+Native window lost foreground before key {F4}
+At C:\Users\leand\AppData\Local\Temp\yaac-wpf-ref-02\tools\wpf-preview\bin\Release\net10.0-windows\native-inbox-probe.p
+s1:32 char:84
++ ... dowHandle) { throw "Native window lost foreground before key $Keys" }
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Native window l...before key {F4}:String) [], RuntimeException
+    + FullyQualifiedErrorId : Native window lost foreground before key {F4}
+ 
+
+d-inbox-image light exit 1
+Native d-inbox-image dialog rendered
+Native window lost foreground before key  
+At C:\Users\leand\AppData\Local\Temp\yaac-wpf-ref-02\tools\wpf-preview\bin\Release\net10.0-windows\native-inbox-probe.p
+s1:32 char:84
++ ... dowHandle) { throw "Native window lost foreground before key $Keys" }
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Native window l...nd before key  :String) [], RuntimeException
+    + FullyQualifiedErrorId : Native window lost foreground before key  
+ 
+
+d-inbox-nested dark exit 1
+Native d-inbox-nested dialog rendered
+Native window lost foreground before key ^a
+At C:\Users\leand\AppData\Local\Temp\yaac-wpf-ref-02\tools\wpf-preview\bin\Release\net10.0-windows\native-inbox-probe.p
+s1:32 char:84
++ ... dowHandle) { throw "Native window lost foreground before key $Keys" }
++                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Native window l...d before key ^a:String) [], RuntimeException
+    + FullyQualifiedErrorId : Native window lost foreground before key ^a
+ 
+

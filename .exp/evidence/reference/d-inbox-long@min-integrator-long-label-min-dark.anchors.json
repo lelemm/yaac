@@ -1,0 +1,881 @@
+{
+  "anchors": {
+    "composer": {
+      "visual": [
+        104.0,
+        424.0,
+        800.0,
+        130.0
+      ]
+    },
+    "composer.action.queue": {
+      "visual": [
+        746.0,
+        510.0,
+        88.0,
+        32.0
+      ]
+    },
+    "composer.action.stop": {
+      "hit": [
+        838.0,
+        510.0,
+        54.0,
+        32.0
+      ],
+      "visual": [
+        838.0,
+        510.0,
+        54.0,
+        32.0
+      ]
+    },
+    "composer.actions": {
+      "visual": [
+        674.0,
+        510.0,
+        218.0,
+        32.0
+      ]
+    },
+    "composer.attach.pick": {
+      "hit": [
+        674.0,
+        510.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        674.0,
+        510.0,
+        32.0,
+        32.0
+      ]
+    },
+    "composer.controls": {
+      "visual": [
+        104.0,
+        558.0,
+        628.59,
+        32.0
+      ]
+    },
+    "composer.controls.agents": {
+      "hit": [
+        463.31,
+        558.0,
+        82.88,
+        32.0
+      ],
+      "text": [
+        471.31,
+        565.5,
+        66.53,
+        17.0
+      ],
+      "visual": [
+        463.31,
+        558.0,
+        82.88,
+        32.0
+      ]
+    },
+    "composer.controls.context": {
+      "text": [
+        634.19,
+        567.0,
+        23.63,
+        14.0
+      ],
+      "visual": [
+        562.19,
+        567.0,
+        95.63,
+        14.0
+      ]
+    },
+    "composer.controls.effort": {
+      "hit": [
+        284.03,
+        558.0,
+        84.84,
+        32.0
+      ],
+      "text": [
+        292.03,
+        565.5,
+        68.44,
+        17.0
+      ],
+      "visual": [
+        284.03,
+        558.0,
+        84.84,
+        32.0
+      ]
+    },
+    "composer.controls.fork": {
+      "hit": [
+        680.59,
+        558.0,
+        52.0,
+        32.0
+      ],
+      "visual": [
+        680.59,
+        558.0,
+        52.0,
+        32.0
+      ]
+    },
+    "composer.controls.mode": {
+      "hit": [
+        376.88,
+        558.0,
+        78.44,
+        32.0
+      ],
+      "text": [
+        384.88,
+        565.5,
+        62.0,
+        17.0
+      ],
+      "visual": [
+        376.88,
+        558.0,
+        78.44,
+        32.0
+      ]
+    },
+    "composer.controls.model": {
+      "hit": [
+        108.0,
+        558.0,
+        168.03,
+        32.0
+      ],
+      "text": [
+        116.0,
+        565.5,
+        152.03,
+        17.0
+      ],
+      "visual": [
+        108.0,
+        558.0,
+        168.03,
+        32.0
+      ]
+    },
+    "composer.editor": {
+      "hit": [
+        116.0,
+        436.0,
+        776.0,
+        66.0
+      ],
+      "visual": [
+        116.0,
+        436.0,
+        776.0,
+        66.0
+      ]
+    },
+    "dialog.inbox": {
+      "visual": [
+        200.0,
+        168.0,
+        560.0,
+        264.0
+      ]
+    },
+    "dialog.inbox.action.b:hold": {
+      "hit": [
+        224.0,
+        376.0,
+        54.0,
+        32.0
+      ],
+      "text": [
+        236.0,
+        383.5,
+        29.81,
+        17.0
+      ],
+      "visual": [
+        224.0,
+        376.0,
+        54.0,
+        32.0
+      ]
+    },
+    "dialog.inbox.action.b:ship": {
+      "hit": [
+        224.0,
+        316.0,
+        507.0,
+        52.0
+      ],
+      "text": [
+        236.0,
+        322.0,
+        462.31,
+        40.0
+      ],
+      "visual": [
+        224.0,
+        316.0,
+        507.0,
+        52.0
+      ]
+    },
+    "dialog.inbox.action.dismiss": {
+      "hit": [
+        286.0,
+        376.0,
+        71.0,
+        32.0
+      ],
+      "text": [
+        298.0,
+        383.5,
+        47.0,
+        17.0
+      ],
+      "visual": [
+        286.0,
+        376.0,
+        71.0,
+        32.0
+      ]
+    },
+    "dialog.inbox.action.later": {
+      "hit": [
+        365.0,
+        376.0,
+        57.0,
+        32.0
+      ],
+      "text": [
+        377.0,
+        383.5,
+        32.84,
+        17.0
+      ],
+      "visual": [
+        365.0,
+        376.0,
+        57.0,
+        32.0
+      ]
+    },
+    "dialog.inbox.title": {
+      "text": [
+        224.0,
+        192.0,
+        117.53,
+        28.0
+      ],
+      "visual": [
+        224.0,
+        192.0,
+        117.53,
+        28.0
+      ]
+    },
+    "shell.divider.sidebar": {
+      "visual": [
+        48.0,
+        0.0,
+        1.0,
+        600.0
+      ]
+    },
+    "shell.sidebar": {
+      "visual": [
+        0.0,
+        0.0,
+        48.0,
+        600.0
+      ]
+    },
+    "sidebar.bar.back": {
+      "hit": [
+        8.0,
+        136.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        16.0,
+        142.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        136.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.expand": {
+      "hit": [
+        8.0,
+        40.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.02,
+        46.5,
+        13.97,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        40.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.forward": {
+      "hit": [
+        8.0,
+        168.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        16.0,
+        174.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        168.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.needs": {
+      "hit": [
+        4.0,
+        448.0,
+        40.0,
+        32.0
+      ],
+      "text": [
+        18.84,
+        454.5,
+        19.94,
+        19.0
+      ],
+      "visual": [
+        4.0,
+        448.0,
+        40.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.new": {
+      "hit": [
+        8.0,
+        104.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.48,
+        110.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        104.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.search": {
+      "hit": [
+        8.0,
+        72.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.52,
+        78.5,
+        12.97,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        72.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.wordmark": {
+      "text": [
+        18.88,
+        10.5,
+        10.25,
+        19.0
+      ],
+      "visual": [
+        18.88,
+        10.5,
+        10.25,
+        19.0
+      ]
+    },
+    "sidebar.footer.settings": {
+      "hit": [
+        8.0,
+        560.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        17.3,
+        566.5,
+        13.41,
+        19.0
+      ],
+      "visual": [
+        8.0,
+        560.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.footer.status": {
+      "hit": [
+        4.0,
+        480.0,
+        40.0,
+        80.0
+      ],
+      "visual": [
+        4.0,
+        480.0,
+        40.0,
+        80.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p1|m:devbox": {
+      "hit": [
+        8.0,
+        345.0,
+        32.0,
+        40.0
+      ],
+      "visual": [
+        8.0,
+        345.0,
+        32.0,
+        40.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p2|m:devbox": {
+      "hit": [
+        8.0,
+        272.0,
+        32.0,
+        33.0
+      ],
+      "visual": [
+        8.0,
+        272.0,
+        32.0,
+        33.0
+      ]
+    },
+    "sidebar.group.g|p:staging/p1|m:staging": {
+      "hit": [
+        8.0,
+        425.0,
+        32.0,
+        23.0
+      ],
+      "visual": [
+        8.0,
+        425.0,
+        32.0,
+        23.0
+      ]
+    },
+    "sidebar.group.pinned": {
+      "hit": [
+        8.0,
+        200.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        200.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.row.devbox/t-ci": {
+      "hit": [
+        8.0,
+        305.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        305.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.row.devbox/t-fix": {
+      "hit": [
+        8.0,
+        385.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        385.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.row.local/t-orch": {
+      "hit": [
+        8.0,
+        232.0,
+        32.0,
+        32.0
+      ],
+      "visual": [
+        8.0,
+        232.0,
+        32.0,
+        32.0
+      ]
+    },
+    "thread.subtitle": {
+      "text": [
+        104.0,
+        40.0,
+        291.06,
+        16.0
+      ],
+      "visual": [
+        104.0,
+        40.0,
+        291.06,
+        16.0
+      ]
+    },
+    "thread.title": {
+      "text": [
+        104.0,
+        8.0,
+        170.25,
+        24.0
+      ],
+      "visual": [
+        104.0,
+        8.0,
+        170.25,
+        24.0
+      ]
+    },
+    "thread.transcript": {
+      "hit": [
+        948.0,
+        72.0,
+        12.0,
+        344.0
+      ],
+      "visual": [
+        48.0,
+        72.0,
+        912.0,
+        344.0
+      ]
+    },
+    "titlebar.add-pane": {
+      "hit": [
+        824.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        833.48,
+        10.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        824.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        920.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        931.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        920.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        888.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        898.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        888.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        856.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        866.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        856.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "transcript.card.f5.command.fold": {
+      "hit": [
+        695.0,
+        236.0,
+        120.0,
+        24.0
+      ],
+      "visual": [
+        695.0,
+        236.0,
+        120.0,
+        24.0
+      ]
+    },
+    "transcript.card.r-fix": {
+      "visual": [
+        104.0,
+        104.0,
+        800.0,
+        288.0
+      ]
+    },
+    "transcript.card.r-fix.approval:allow": {
+      "hit": [
+        120.0,
+        344.0,
+        117.0,
+        32.0
+      ],
+      "visual": [
+        120.0,
+        344.0,
+        117.0,
+        32.0
+      ]
+    },
+    "transcript.card.r-fix.approval:allow-thread": {
+      "hit": [
+        241.0,
+        344.0,
+        153.0,
+        32.0
+      ],
+      "visual": [
+        241.0,
+        344.0,
+        153.0,
+        32.0
+      ]
+    },
+    "transcript.card.r-fix.approval:deny": {
+      "hit": [
+        398.0,
+        344.0,
+        82.0,
+        32.0
+      ],
+      "visual": [
+        398.0,
+        344.0,
+        82.0,
+        32.0
+      ]
+    },
+    "transcript.card.r-fix.title": {
+      "text": [
+        144.0,
+        121.61,
+        103.41,
+        16.78
+      ],
+      "visual": [
+        144.0,
+        121.61,
+        103.41,
+        16.78
+      ]
+    },
+    "transcript.row.f4": {
+      "visual": [
+        104.0,
+        72.0,
+        800.0,
+        16.0
+      ]
+    }
+  },
+  "overlaySurfaces": {
+    "dialog.inbox.scrim": {
+      "hit": [
+        0.0,
+        0.0,
+        960.0,
+        600.0
+      ],
+      "owner": "dialog",
+      "policy": "transient",
+      "visual": [
+        0.0,
+        0.0,
+        960.0,
+        600.0
+      ]
+    }
+  },
+  "regionOwners": {
+    "composer": "composer",
+    "composer.action.queue": "composer",
+    "composer.action.stop": "composer",
+    "composer.actions": "composer",
+    "composer.attach.pick": "composer",
+    "composer.controls": "composer",
+    "composer.controls.agents": "composer",
+    "composer.controls.context": "composer",
+    "composer.controls.effort": "composer",
+    "composer.controls.fork": "composer",
+    "composer.controls.mode": "composer",
+    "composer.controls.model": "composer",
+    "composer.editor": "composer",
+    "shell.sidebar": "sidebar",
+    "sidebar.bar.back": "sidebar",
+    "sidebar.bar.expand": "sidebar",
+    "sidebar.bar.forward": "sidebar",
+    "sidebar.bar.needs": "sidebar",
+    "sidebar.bar.new": "sidebar",
+    "sidebar.bar.search": "sidebar",
+    "sidebar.bar.wordmark": "sidebar",
+    "sidebar.footer.settings": "sidebar",
+    "sidebar.footer.status": "sidebar",
+    "sidebar.group.g|p:devbox/p1|m:devbox": "sidebar",
+    "sidebar.group.g|p:devbox/p2|m:devbox": "sidebar",
+    "sidebar.group.g|p:staging/p1|m:staging": "sidebar",
+    "sidebar.group.pinned": "sidebar",
+    "sidebar.row.devbox/t-ci": "sidebar",
+    "sidebar.row.devbox/t-fix": "sidebar",
+    "sidebar.row.local/t-orch": "sidebar",
+    "thread.subtitle": "chat",
+    "thread.title": "titlebar",
+    "thread.transcript": "chat",
+    "titlebar.add-pane": "titlebar",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar",
+    "transcript.card.f5.command.fold": "chat",
+    "transcript.card.r-fix": "chat",
+    "transcript.card.r-fix.approval:allow": "chat",
+    "transcript.card.r-fix.approval:allow-thread": "chat",
+    "transcript.card.r-fix.approval:deny": "chat",
+    "transcript.card.r-fix.title": "chat",
+    "transcript.row.f4": "chat"
+  },
+  "regions": {
+    "chat": [
+      48.0,
+      40.0,
+      912.0,
+      560.0
+    ],
+    "chat-surface": [
+      48.0,
+      40.0,
+      912.0,
+      560.0
+    ],
+    "composer": [
+      104.0,
+      424.0,
+      800.0,
+      166.0
+    ],
+    "sidebar": [
+      0.0,
+      0.0,
+      48.0,
+      600.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      960.0,
+      40.0
+    ]
+  },
+  "scene": "d-inbox-long@min",
+  "theme": "dark",
+  "unregisteredForeground": [],
+  "viewport": [
+    960.0,
+    600.0
+  ]
+}

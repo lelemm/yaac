@@ -1,0 +1,4 @@
+Owner-confirmed rule for WPF parity work (2026-12-04):
+1. No metric, copy or layout rule is written directly in WPF C# (or in WPF-only Rust). Everything WPF shows comes from the shared `yaac-core` descriptors egui uses, with only unit conversion in WPF.
+2. If WPF needs something the core doesn't provide yet (own split sizing, own caps, own glyph maps, own column reservations, …), move it into `yaac-core` once — Rust build + confirm the egui captures are unchanged — then C# only consumes it.
+3. Build policy: a batch with no `.rs` changes reuses the prebuilt `yaac.exe` and rebuilds only the .NET side; a batch touching `crates/yaac-app/src/wpf/` does an incremental Rust build; a batch touching `yaac-core` also re-renders the affected egui fixtures and must show them unchanged.
