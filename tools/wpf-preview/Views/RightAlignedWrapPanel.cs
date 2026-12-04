@@ -19,24 +19,31 @@ public sealed class RightAlignedWrapPanel : Panel
     protected override Size MeasureOverride(Size availableSize)
     {
         foreach (UIElement child in InternalChildren)
-            child.Measure(availableSize);
-        return LayoutRows(availableSize.Width, arrange: false);
+            if (child is not TextBlock)
+                child.Measure(availableSize);
+        return LayoutRows(availableSize.Width, availableSize.Height, arrange: false);
     }
 
     protected override Size ArrangeOverride(Size finalSize)
     {
-        LayoutRows(finalSize.Width, arrange: true);
+        LayoutRows(finalSize.Width, finalSize.Height, arrange: true);
         return finalSize;
     }
 
-    private Size LayoutRows(double width, bool arrange)
+    private Size LayoutRows(double width, double height, bool arrange)
     {
         double widest = 0, top = 0, rowWidth = 0, rowHeight = 0;
         var row = new List<(UIElement Child, double Right)>();
+        TextBlock? hint = null;
         foreach (UIElement child in InternalChildren)
         {
             if (child.Visibility == Visibility.Collapsed)
                 continue;
+            if (child is TextBlock label)
+            {
+                hint = label;
+                continue;
+            }
             var size = child.DesiredSize;
             double offset = row.Count == 0 ? 0 : rowWidth + Gap;
             if (row.Count != 0 && offset + size.Width > width)
@@ -47,6 +54,19 @@ public sealed class RightAlignedWrapPanel : Panel
             rowWidth = offset + size.Width;
             rowHeight = Math.Max(rowHeight, size.Height);
             row.Add((child, rowWidth));
+        }
+        // The inline hint uses the space to the left of the last row's actions.
+        if (hint is not null)
+        {
+            double gap = row.Count == 0 ? 0 : Gap;
+            double room = Math.Max(0, width - rowWidth - gap);
+            if (!arrange)
+                hint.Measure(new Size(room, height));
+            var hintSize = hint.DesiredSize;
+            rowHeight = Math.Max(rowHeight, hintSize.Height);
+            if (arrange)
+                hint.Arrange(new Rect(0, top + (rowHeight - hintSize.Height) / 2, room, hintSize.Height));
+            widest = Math.Max(widest, rowWidth + gap + hintSize.Width);
         }
         FinishRow();
         return new Size(widest, top);

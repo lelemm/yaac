@@ -271,13 +271,16 @@ public partial class MainWindow
         }
         Surface("composer", ComposerPane.EditorPlate);
         Surface("composer.editor", ComposerPane.Editor, true);
-        Surface("composer.actions", ComposerPane.EditorActions);
-        foreach (var button in ComposerPane.EditorActions.Children.OfType<Button>())
+        var actionBounds = Rect.Empty;
+        foreach (var button in ComposerPane.EditorActions.Children.OfType<Button>().Where(button => IsIncludedInCapture(button, root)))
         {
+            actionBounds.Union(BoundsIn(button, root));
             var id = AutomationProperties.GetAutomationId(button);
             if (id.Length > 0)
                 Surface(id, button, button.IsEnabled);
         }
+        Record("composer.actions", Rect.Intersect(actionBounds, new Rect(size)));
+        Surface("composer.hint", ComposerPane.Hint, label: ComposerPane.Hint);
         Surface("composer.controls", ComposerPane.ControlActions);
         Surface("composer.controls.context", ComposerPane.ContextMeter, label: ComposerPane.ContextLabel);
         foreach (var button in CaptureControls(ComposerPane.ControlActions).OfType<Button>())

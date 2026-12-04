@@ -427,6 +427,21 @@ pub enum ComposerView {
     },
 }
 
+/// What Queue does while a turn runs.
+pub const QUEUE_DELIVERY_HINT: &str = "Delivered when the running turn ends";
+
+/// Inline hint for a thread's normal message composer.
+pub fn message_composer_hint<'a>(
+    request: Option<&'a str>,
+    blocked: Option<&'a str>,
+    has_chips: bool,
+    running: bool,
+) -> Option<&'a str> {
+    request
+        .or(blocked.filter(|_| has_chips))
+        .or(running.then_some(QUEUE_DELIVERY_HINT))
+}
+
 /// The composer in `!` mode (P346): what the prompt row, the hint and the button say.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct ShellMode {
