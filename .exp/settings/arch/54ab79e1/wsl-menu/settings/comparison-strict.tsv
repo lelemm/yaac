@@ -1,0 +1,52 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+13d dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13d-settings-wsl-add-dark.png | .exp/settings/arch/54ab79e1/wsl-menu/settings/13d-dark.png
+59 comparable anchors, 9 residual rows
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+13d@menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-dark.png | .exp/settings/arch/54ab79e1/wsl-menu/settings/13d@menu-dark.png
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+13d light: .exp/settings/egui/wpf-parity/f60551cd/settings/13d-settings-wsl-add-light.png | .exp/settings/arch/54ab79e1/wsl-menu/settings/13d-light.png
+59 comparable anchors, 9 residual rows
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+13d@menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-light.png | .exp/settings/arch/54ab79e1/wsl-menu/settings/13d@menu-light.png
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only

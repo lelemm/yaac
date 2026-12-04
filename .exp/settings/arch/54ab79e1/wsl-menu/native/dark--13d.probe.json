@@ -1,0 +1,161 @@
+{
+    "pid":  10724,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x17e008c",
+                       "focusedId":  "settings.flow.addDistro.field.distro",
+                       "focusedName":  "Distro",
+                       "elements":  {
+                                        "settings.flow.addDistro.field.distro":  {
+                                                                                     "name":  "Distro",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addDistro.field.user":  {
+                                                                                   "name":  "User (optional)",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.wsl.Ubuntu":  null,
+                                        "menu.item.settings.wsl.Debian":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x17e008c",
+                       "focusedId":  "menu.item.settings.wsl.Ubuntu",
+                       "focusedName":  "Ubuntu · default",
+                       "elements":  {
+                                        "settings.flow.addDistro.field.distro":  {
+                                                                                     "name":  "Distro",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addDistro.field.user":  {
+                                                                                   "name":  "User (optional)",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.wsl.Ubuntu":  {
+                                                                              "name":  "Ubuntu · default",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.wsl.Debian":  {
+                                                                              "name":  "Debian",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "menu.item.settings.wsl.Ubuntu",
+                                        "present":  [
+                                                        "menu.item.settings.wsl.Debian"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x17e008c",
+                       "focusedId":  "menu.item.settings.wsl.Debian",
+                       "focusedName":  "Debian",
+                       "elements":  {
+                                        "settings.flow.addDistro.field.distro":  {
+                                                                                     "name":  "Distro",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addDistro.field.user":  {
+                                                                                   "name":  "User (optional)",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.wsl.Ubuntu":  {
+                                                                              "name":  "Ubuntu · default",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.wsl.Debian":  {
+                                                                              "name":  "Debian",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.settings.wsl.Debian"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x17e008c",
+                       "focusedId":  "settings.flow.addDistro.field.distro",
+                       "focusedName":  "Distro",
+                       "elements":  {
+                                        "settings.flow.addDistro.field.distro":  {
+                                                                                     "name":  "Distro",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addDistro.field.user":  {
+                                                                                   "name":  "User (optional)",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.wsl.Ubuntu":  null,
+                                        "menu.item.settings.wsl.Debian":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.flow.addDistro.field.distro",
+                                        "absent":  [
+                                                       "menu.item.settings.wsl.Ubuntu",
+                                                       "menu.item.settings.wsl.Debian"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x17e008c",
+                       "focusedId":  "settings.flow.addDistro.field.user",
+                       "focusedName":  "User (optional)",
+                       "elements":  {
+                                        "settings.flow.addDistro.field.distro":  {
+                                                                                     "name":  "Distro",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addDistro.field.user":  {
+                                                                                   "name":  "User (optional)",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.wsl.Ubuntu":  null,
+                                        "menu.item.settings.wsl.Debian":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.flow.addDistro.field.user"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x17e008c",
+                       "focusedId":  "settings.flow.addDistro.field.distro",
+                       "focusedName":  "Distro",
+                       "elements":  {
+                                        "settings.flow.addDistro.field.distro":  {
+                                                                                     "name":  "Distro",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "settings.flow.addDistro.field.user":  {
+                                                                                   "name":  "User (optional)",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.wsl.Ubuntu":  null,
+                                        "menu.item.settings.wsl.Debian":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.flow.addDistro.field.distro"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x17e008c",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,97 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-narrow-browser dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-narrow-browser.png | .exp/settings/arch/1dc435be/pane-browser-search/pane/pane-narrow-browser-dark.png
+12 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	45.98% changed pixels	RGB mean abs. difference (64.01, 63.46, 62.61)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.32, 15.06, 14.95)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.32, 15.06, 14.95)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	86.40% changed pixels	RGB mean abs. difference (190.96, 189.68, 186.79)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	35.97% changed pixels	RGB mean abs. difference (3.34, 3.67, 4.02)
+
+pane-wide-browser dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-wide-browser.png | .exp/settings/arch/1dc435be/pane-browser-search/pane/pane-wide-browser-dark.png
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	57.31% changed pixels	RGB mean abs. difference (92.71, 91.9, 90.44)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	86.36% changed pixels	RGB mean abs. difference (192.41, 191.04, 188.02)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.93% changed pixels	RGB mean abs. difference (13.87, 14.37, 14.84)
+
+term-panel-open@search dark: .exp/settings/egui/wpf-parity/f60551cd/pane/dark-panel-open@search.png | .exp/settings/arch/1dc435be/pane-browser-search/pane/term-panel-open@search-dark.png
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[605, 469.9, 33.99333333333333, 16.2]	[1.0, -2.6, -1.26, -0.8]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.59% changed pixels	RGB mean abs. difference (8.76, 8.64, 8.51)
+region pixels	chat	24.15% changed pixels	RGB mean abs. difference (9.15, 9.07, 8.91)
+region pixels	chat-surface	24.15% changed pixels	RGB mean abs. difference (9.15, 9.07, 8.91)
+region pixels	composer	15.65% changed pixels	RGB mean abs. difference (6.15, 6.3, 6.48)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.86, 1.89, 1.94)
+
+pane-narrow-browser light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-narrow-browser.png | .exp/settings/arch/1dc435be/pane-browser-search/pane/pane-narrow-browser-light.png
+12 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	46.31% changed pixels	RGB mean abs. difference (11.81, 11.75, 11.13)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	86.43% changed pixels	RGB mean abs. difference (7.25, 6.86, 5.53)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.01, 4.64, 3.94)
+
+pane-wide-browser light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-wide-browser.png | .exp/settings/arch/1dc435be/pane-browser-search/pane/pane-wide-browser-light.png
+13 comparable anchors, 1 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	57.56% changed pixels	RGB mean abs. difference (11.33, 11.28, 10.63)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	86.38% changed pixels	RGB mean abs. difference (6.23, 5.91, 4.7)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.99% changed pixels	RGB mean abs. difference (17.36, 16.69, 15.36)
+
+term-panel-open@search light: .exp/settings/egui/wpf-parity/f60551cd/pane/light-panel-open@search.png | .exp/settings/arch/1dc435be/pane-browser-search/pane/term-panel-open@search-light.png
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[605, 469.9, 33.99333333333333, 16.2]	[1.0, -2.6, -1.26, -0.8]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 278, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.35% changed pixels	RGB mean abs. difference (8.52, 8.54, 8.4)
+region pixels	chat	25.01% changed pixels	RGB mean abs. difference (8.92, 8.89, 8.76)
+region pixels	chat-surface	25.01% changed pixels	RGB mean abs. difference (8.92, 8.89, 8.76)
+region pixels	composer	18.61% changed pixels	RGB mean abs. difference (6.51, 6.3, 5.92)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.38% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.83)
