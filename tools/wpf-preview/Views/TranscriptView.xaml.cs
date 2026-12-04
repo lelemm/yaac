@@ -576,6 +576,14 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
+    internal bool FixtureReplyInViewport()
+    {
+        if (!IsVisible || !IsArrangeValid)
+            return false;
+        return RealizedRows().Any(row => row.Row.Id == "chat-open-newest-reply"
+            && row.Bottom > Math.Max(row.Top, 0) && row.Top < panel!.ViewportHeight);
+    }
+
     private IEnumerable<(TranscriptRow Row, double Top, double Bottom)> RealizedRows()
     {
         foreach (var (row, item) in RealizedContainers())
