@@ -58,6 +58,16 @@ public partial class PullRequestBadge : UserControl
         nameof(ThreadId), typeof(string), typeof(PullRequestBadge),
         new PropertyMetadata("", (d, _) => ((PullRequestBadge)d).CloseFlyouts()));
 
+    public static readonly DependencyProperty InlineLabelProperty = DependencyProperty.Register(
+        nameof(InlineLabel), typeof(string), typeof(PullRequestBadge),
+        new PropertyMetadata("", (owner, _) => ((PullRequestBadge)owner).ApplyPresentation()));
+
+    public string InlineLabel
+    {
+        get => (string)GetValue(InlineLabelProperty);
+        set => SetValue(InlineLabelProperty, value);
+    }
+
     private static readonly DoubleCollection Dashes = new([3, 2]);
     private static readonly DoubleCollection Dots = new([1, 1.5]);
     private static readonly Geometry MergeMark = Geometry.Parse("M2,1 V7 M6,1 V2 Q6,4 2,5 M2,1 L1,2 M2,1 L3,2");
@@ -140,7 +150,6 @@ public partial class PullRequestBadge : UserControl
             return;
 
         bool muted = badge.Hint is "merged" or "closed";
-        Number.Text = badge.Number.ToString(System.Globalization.CultureInfo.InvariantCulture);
         Number.SetResourceReference(TextBlock.ForegroundProperty, muted ? "YaacMuted" : "YaacText");
         Number.TextDecorations = badge.Hint == "closed" ? TextDecorations.Strikethrough : null;
         Outline.StrokeDashArray = badge.Hint == "draft" ? Dashes : null;
@@ -156,12 +165,33 @@ public partial class PullRequestBadge : UserControl
         Mark.Visibility = Mark.Data is null ? Visibility.Collapsed : Visibility.Visible;
         Primary.ToolTip = badge.Detail.Tip();
         Primary.IsEnabled = badge.Enabled;
-        AutomationProperties.SetName(Primary, $"Open pull request #{Number.Text}");
+        AutomationProperties.SetName(Primary, $"Open pull request #{badge.Number}");
         AutomationProperties.SetHelpText(Primary, badge.Detail);
 
-        More.Visibility = MoreRule.Visibility = badge.More == "" ? Visibility.Collapsed : Visibility.Visible;
         More.Content = badge.More;
         AutomationProperties.SetName(More, $"Other pull requests from this branch ({badge.Others.Count})");
+        ApplyPresentation();
+    }
+
+    private void ApplyPresentation()
+    {
+        if (Badge is not { } badge)
+            return;
+        bool inline = !string.IsNullOrEmpty(InlineLabel);
+        string number = badge.Number.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        Number.Text = inline ? InlineLabel : number;
+        Number.Margin = inline ? new Thickness() : new Thickness(4, 0, 0, 0);
+        Number.FontWeight = inline ? FontWeights.Bold : FontWeights.Normal;
+        Outline.Opacity = inline ? 0 : 1;
+        Prefix.Visibility = inline ? Visibility.Collapsed : Visibility.Visible;
+        More.Visibility = badge.More == "" ? Visibility.Collapsed : Visibility.Visible;
+        MoreRule.Visibility = inline ? Visibility.Collapsed : More.Visibility;
+        var style = (Style)FindResource(inline ? "InlineBadgeButton" : "BadgeButton");
+        Primary.Style = More.Style = style;
+        if (inline)
+            More.SetResourceReference(MarginProperty, "Design.space.xs.left");
+        else
+            More.ClearValue(MarginProperty);
     }
 
     protected override void OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)

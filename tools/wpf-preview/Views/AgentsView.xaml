@@ -220,7 +220,7 @@
           <Grid VerticalAlignment="Bottom" Margin="{DynamicResource Design.row.padY.bottom}">
             <DockPanel Margin="{DynamicResource Design.row.titleOffset.left}"
                        Height="{DynamicResource Design.type.caption.line}">
-              <local:PullRequestBadge DockPanel.Dock="Right" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}"
+              <local:PullRequestBadge x:Name="RowPr" DockPanel.Dock="Right" Badge="{Binding Data.Badge}" ThreadId="{Binding CommandId}"
                                       Invoked="OnPrAction" FlyoutChanged="OnPrFlyoutChanged"
                                       Margin="{DynamicResource Design.row.padX.right}" />
               <TextBlock x:Name="CardBehind" DockPanel.Dock="Right" Text="{Binding Data.Behind}" Foreground="{DynamicResource YaacMuted}"
@@ -263,6 +263,7 @@
           <Setter TargetName="CardProvider" Property="Visibility" Value="Collapsed" />
           <Setter TargetName="CardFooter" Property="Visibility" Value="Collapsed" />
           <Setter TargetName="DockFooter" Property="Visibility" Value="Visible" />
+          <Setter TargetName="RowPr" Property="InlineLabel" Value="{Binding Data.DockPrLabel}" />
         </DataTrigger>
         <MultiDataTrigger>
           <MultiDataTrigger.Conditions>
