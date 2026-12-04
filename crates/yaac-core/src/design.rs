@@ -281,6 +281,8 @@ pub mod control {
     /// The composer's static context meter: its bar.
     pub const METER_W: f32 = 64.0;
     pub const METER_H: f32 = 4.0;
+    /// Rounded ends for both the meter's track and fill.
+    pub const METER_RADIUS: f32 = METER_H / 2.0;
 }
 
 /// The recording microphone's failure-colored halo and pulse.
@@ -590,6 +592,7 @@ pub fn metrics() -> Value {
     metrics["row"]["olderFetchInset"] = json!(row::OLDER_FETCH_INSET);
     metrics["row"]["headerMoreHit"] = json!(row::HEADER_MORE_HIT);
     metrics["row"]["headerMoreSlot"] = json!(row::HEADER_MORE_SLOT);
+    metrics["control"]["meterRadius"] = json!(control::METER_RADIUS);
     metrics["dictation"] = json!({
         "pulseHalfMs": dictation::PULSE_HALF_MS,
         "minScale": 2.0 * dictation::PULSE_RADIUS * dictation::PULSE_MIN,

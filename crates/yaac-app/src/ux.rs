@@ -1572,9 +1572,9 @@ pub(crate) fn paint_selector_plate(painter: &Painter, p: &Palette, rect: Rect, s
 pub(crate) fn paint_meter(ui: &Ui, p: &Palette, left: f32, center_y: f32, percent: u8) -> Painted {
     let painter = ui.painter();
     let bar = Rect::from_min_size(pos2(left, center_y - control::METER_H / 2.0), vec2(control::METER_W, control::METER_H));
-    painter.rect_filled(bar, control::METER_H / 2.0, p.pressed);
+    painter.rect_filled(bar, control::METER_RADIUS, p.pressed);
     let filled = Rect::from_min_size(bar.min, vec2(control::METER_W * f32::from(percent.min(100)) / 100.0, control::METER_H));
-    painter.rect_filled(filled, control::METER_H / 2.0, p.text2);
+    painter.rect_filled(filled, control::METER_RADIUS, p.text2);
     let tr = put(painter, galley(ui, &format!("{percent}%"), font(text::CAPTION), p.text2), bar.right() + space::S, center_y - text::UI.line / 2.0, text::UI.line, p.text2);
     let whole = bar.union(tr);
     Painted { visual: whole, hit: whole, text: Some(tr) }
