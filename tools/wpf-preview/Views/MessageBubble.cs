@@ -32,6 +32,8 @@ internal sealed class MessageBubble : Border
     public MessageBubble()
     {
         Focusable = false;
+        // TranscriptView routes Tab separately from the ListBox's own keyboard scope.
+        KeyboardNavigation.SetIsTabStop(this, false);
         confirmClick = new DispatcherTimer(DispatcherPriority.Background, Dispatcher);
         confirmClick.Tick += (_, _) =>
         {

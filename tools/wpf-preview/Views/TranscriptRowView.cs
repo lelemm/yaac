@@ -23,6 +23,7 @@ public sealed partial class TranscriptRowView : UserControl
     private readonly WrapPanel taskHeader = new() { Margin = new Thickness(0, 0, 0, 5) };
     private readonly TextBlock handoffDivider = Label(color: TranscriptColors.Muted);
     internal TextBlock CompactionCaptionForCapture => handoffDivider;
+    internal MessageBubble? SourceBubble => plate.HasSource ? plate : null;
     internal (FrameworkElement Bubble, TextBlock Stamp)? SourceForCapture =>
         plate.HasSource ? (plate, stamp) : null;
     private readonly Grid handoffRule = new() { Margin = new Thickness(0, 10, 0, 3) };
