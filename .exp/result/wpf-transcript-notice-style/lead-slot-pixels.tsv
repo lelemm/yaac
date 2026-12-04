@@ -1,0 +1,19 @@
+Theme	Scene	Row	Source	Non-background pixels in leading slot	Slot background
+dark	23	o7	baseline	55	#16181D
+dark	23	o7	candidate	0	#16181D
+dark	23	o7	egui	0	#16181D
+dark	76	um4	baseline	55	#16181D
+dark	76	um4	candidate	0	#16181D
+dark	76	um4	egui	0	#16181D
+dark	76	um5	baseline	55	#16181D
+dark	76	um5	candidate	0	#16181D
+dark	76	um5	egui	0	#16181D
+light	23	o7	baseline	55	#FFFFFF
+light	23	o7	candidate	0	#FFFFFF
+light	23	o7	egui	0	#FFFFFF
+light	76	um4	baseline	55	#FFFFFF
+light	76	um4	candidate	0	#FFFFFF
+light	76	um4	egui	0	#FFFFFF
+light	76	um5	baseline	55	#FFFFFF
+light	76	um5	candidate	0	#FFFFFF
+light	76	um5	egui	0	#FFFFFF
