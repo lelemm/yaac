@@ -1,0 +1,622 @@
+{
+  "anchors": {
+    "settings.back": {
+      "hit": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        11.5,
+        97.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.about": {
+      "hit": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        439.5,
+        38.97,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.advanced": {
+      "hit": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        407.5,
+        61.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.android": {
+      "hit": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        247.5,
+        50.38,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.appearance": {
+      "hit": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        183.5,
+        75.13,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.approvals": {
+      "hit": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        151.5,
+        62.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.hubs": {
+      "hit": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        375.5,
+        32.03,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.keyboard": {
+      "hit": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        279.5,
+        60.06,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.notifications": {
+      "hit": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        343.5,
+        80.69,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.providers": {
+      "hit": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        87.5,
+        59.41,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.skills": {
+      "hit": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        119.5,
+        31.22,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.targets": {
+      "hit": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        55.5,
+        47.66,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.terminal": {
+      "hit": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        311.5,
+        55.16,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.window": {
+      "hit": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        215.5,
+        51.56,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.row.renderer": {
+      "text": [
+        244.0,
+        363.5,
+        58.72,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        356.0,
+        800.0,
+        48.0
+      ]
+    },
+    "settings.row.renderer.caption": {
+      "text": [
+        244.0,
+        383.0,
+        260.22,
+        14.0
+      ],
+      "visual": [
+        244.0,
+        382.0,
+        694.47,
+        16.0
+      ]
+    },
+    "settings.row.renderer.choice": {
+      "hit": [
+        946.47,
+        364.0,
+        105.53,
+        32.0
+      ],
+      "text": [
+        954.47,
+        371.5,
+        89.53,
+        17.0
+      ],
+      "visual": [
+        946.47,
+        364.0,
+        105.53,
+        32.0
+      ]
+    },
+    "settings.row.rendererInUse": {
+      "text": [
+        244.0,
+        411.5,
+        98.31,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        404.0,
+        800.0,
+        32.0
+      ]
+    },
+    "settings.row.rendererInUse.status": {
+      "text": [
+        978.53,
+        411.5,
+        65.47,
+        17.0
+      ],
+      "visual": [
+        954.47,
+        410.0,
+        89.53,
+        20.0
+      ]
+    },
+    "settings.row.tray": {
+      "text": [
+        244.0,
+        155.5,
+        232.47,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        148.0,
+        800.0,
+        48.0
+      ]
+    },
+    "settings.row.tray.caption": {
+      "text": [
+        244.0,
+        175.0,
+        266.06,
+        14.0
+      ],
+      "visual": [
+        244.0,
+        174.0,
+        752.0,
+        16.0
+      ]
+    },
+    "settings.row.tray.toggle": {
+      "hit": [
+        1008.0,
+        159.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        163.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.row.voiceLanguage": {
+      "text": [
+        244.0,
+        259.5,
+        120.06,
+        17.0
+      ],
+      "visual": [
+        244.0,
+        252.0,
+        800.0,
+        48.0
+      ]
+    },
+    "settings.row.voiceLanguage.caption": {
+      "text": [
+        244.0,
+        279.0,
+        388.41,
+        14.0
+      ],
+      "visual": [
+        244.0,
+        278.0,
+        768.09,
+        16.0
+      ]
+    },
+    "settings.row.voiceLanguage.choice": {
+      "hit": [
+        1020.09,
+        260.0,
+        31.91,
+        32.0
+      ],
+      "text": [
+        1028.09,
+        267.5,
+        15.91,
+        17.0
+      ],
+      "visual": [
+        1020.09,
+        260.0,
+        31.91,
+        32.0
+      ]
+    },
+    "settings.section.closing": {
+      "text": [
+        244.0,
+        118.5,
+        146.53,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        116.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.section.display": {
+      "text": [
+        244.0,
+        326.5,
+        55.25,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        324.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.section.voice": {
+      "text": [
+        244.0,
+        222.5,
+        42.34,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        220.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.title": {
+      "text": [
+        244.0,
+        66.0,
+        75.75,
+        24.0
+      ],
+      "visual": [
+        244.0,
+        64.0,
+        800.0,
+        28.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1251.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1218.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1186.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "settings.back": "settings",
+    "settings.nav.about": "settings",
+    "settings.nav.advanced": "settings",
+    "settings.nav.android": "settings",
+    "settings.nav.appearance": "settings",
+    "settings.nav.approvals": "settings",
+    "settings.nav.hubs": "settings",
+    "settings.nav.keyboard": "settings",
+    "settings.nav.notifications": "settings",
+    "settings.nav.providers": "settings",
+    "settings.nav.skills": "settings",
+    "settings.nav.targets": "settings",
+    "settings.nav.terminal": "settings",
+    "settings.nav.window": "settings",
+    "settings.row.renderer": "settings",
+    "settings.row.renderer.caption": "settings",
+    "settings.row.renderer.choice": "settings",
+    "settings.row.rendererInUse": "settings",
+    "settings.row.rendererInUse.status": "settings",
+    "settings.row.tray": "settings",
+    "settings.row.tray.caption": "settings",
+    "settings.row.tray.toggle": "settings",
+    "settings.row.voiceLanguage": "settings",
+    "settings.row.voiceLanguage.caption": "settings",
+    "settings.row.voiceLanguage.choice": "settings",
+    "settings.section.closing": "settings",
+    "settings.section.display": "settings",
+    "settings.section.voice": "settings",
+    "settings.title": "settings",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar"
+  },
+  "regions": {
+    "settings": [
+      0.0,
+      0.0,
+      1280.0,
+      800.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      1280.0,
+      40.0
+    ]
+  },
+  "scene": "49@stale",
+  "theme": "light",
+  "unregisteredForeground": [],
+  "viewport": [
+    1280.0,
+    800.0
+  ]
+}

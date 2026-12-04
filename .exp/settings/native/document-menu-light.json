@@ -1,0 +1,14 @@
+[
+  {
+    "state": null
+  },
+  {
+    "result": "pass",
+    "scope": [
+      "Document menu opens from Shift+F10",
+      "Copy and Add to composer require selection",
+      "Arrow Down reaches Add to composer",
+      "Esc restores the editor"
+    ]
+  }
+]

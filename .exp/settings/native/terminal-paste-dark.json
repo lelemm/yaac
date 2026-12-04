@@ -1,0 +1,77 @@
+[
+  {
+    "state": null
+  },
+  {
+    "command": "terminal.refresh",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": null,
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.resize",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "cellWidth": 8,
+        "cellHeight": 16,
+        "dark": true,
+        "cols": 207,
+        "rows": 16
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": true
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": false
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 1
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 2
+    }
+  },
+  {
+    "result": "failed",
+    "error": "Paste confirmation did not focus Cancel: \nAt line:45 char:49\n+ ... n.cancel') {throw \"Paste confirmation did not focus Cancel: $(FocusId ...\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : OperationStopped: (Paste confirmat... focus Cancel: :String) [], RuntimeException\n    + FullyQualifiedErrorId : Paste confirmation did not focus Cancel:"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "result": "pass",
+  "renameCancelled": true,
+  "tabToLabel": true,
+  "addInitialFocus": true,
+  "addCancelled": true,
+  "addRestoredFocus": true,
+  "renameRestoredFocus": true,
+  "reverseTabToAddress": true,
+  "renameInitialFocus": true,
+  "commands": [
+    "hubs.openAdd",
+    "hubs.closeAdd",
+    "hubs.rename",
+    "hubs.cancelRename"
+  ]
+}

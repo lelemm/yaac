@@ -1,0 +1,20 @@
+[
+  {
+    "state": null
+  },
+  {
+    "command": "settings.action",
+    "payload": {
+      "id": "wsl.close"
+    }
+  },
+  {
+    "result": "pass",
+    "scope": [
+      "Enter opens distro picker",
+      "Escape restores selector focus",
+      "Tab reaches user, Shift+Tab returns",
+      "Escape closes only the form"
+    ]
+  }
+]

@@ -1,0 +1,774 @@
+{
+  "anchors": {
+    "shell.divider.sidebar": {
+      "visual": [
+        280.0,
+        0.0,
+        1.0,
+        800.0
+      ]
+    },
+    "shell.sidebar": {
+      "visual": [
+        0.0,
+        0.0,
+        280.0,
+        800.0
+      ]
+    },
+    "sidebar.bar.back": {
+      "hit": [
+        70.97,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        78.97,
+        10.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        70.97,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.collapse": {
+      "hit": [
+        240.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        249.02,
+        10.5,
+        13.97,
+        19.0
+      ],
+      "visual": [
+        240.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.forward": {
+      "hit": [
+        102.97,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        110.97,
+        10.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        102.97,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.needs": {
+      "hit": [
+        134.97,
+        4.0,
+        43.0,
+        32.0
+      ],
+      "text": [
+        149.81,
+        10.5,
+        19.94,
+        19.0
+      ],
+      "visual": [
+        134.97,
+        4.0,
+        43.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.new": {
+      "hit": [
+        187.0,
+        4.0,
+        53.0,
+        32.0
+      ],
+      "text": [
+        199.0,
+        11.5,
+        28.59,
+        17.0
+      ],
+      "visual": [
+        187.0,
+        4.0,
+        53.0,
+        32.0
+      ]
+    },
+    "sidebar.bar.wordmark": {
+      "text": [
+        20.0,
+        10.5,
+        42.97,
+        19.0
+      ],
+      "visual": [
+        20.0,
+        10.5,
+        42.97,
+        19.0
+      ]
+    },
+    "sidebar.footer.settings": {
+      "hit": [
+        8.0,
+        760.0,
+        100.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        767.5,
+        51.59,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        760.0,
+        100.0,
+        32.0
+      ]
+    },
+    "sidebar.footer.status": {
+      "hit": [
+        127.0,
+        760.0,
+        137.0,
+        32.0
+      ],
+      "visual": [
+        127.0,
+        760.0,
+        137.0,
+        32.0
+      ]
+    },
+    "sidebar.group.archived": {
+      "hit": [
+        8.0,
+        632.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        641.0,
+        62.41,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        632.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.discovered-projects": {
+      "hit": [
+        8.0,
+        552.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        561.0,
+        121.47,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        552.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p1|m:devbox": {
+      "hit": [
+        8.0,
+        256.0,
+        137.41,
+        32.0
+      ],
+      "text": [
+        20.0,
+        265.0,
+        23.69,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        256.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p1|m:devbox.discovered": {
+      "hit": [
+        149.41,
+        256.0,
+        43.0,
+        32.0
+      ],
+      "text": [
+        159.42,
+        262.5,
+        24.77,
+        19.0
+      ],
+      "visual": [
+        149.41,
+        260.0,
+        43.0,
+        24.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p1|m:devbox.older.fetch": {
+      "hit": [
+        36.0,
+        336.0,
+        77.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        345.0,
+        60.56,
+        14.0
+      ],
+      "visual": [
+        36.0,
+        336.0,
+        77.0,
+        32.0
+      ]
+    },
+    "sidebar.group.g|p:devbox/p2|m:devbox": {
+      "hit": [
+        8.0,
+        168.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        177.0,
+        16.09,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        168.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.g|p:staging/p1|m:staging": {
+      "hit": [
+        8.0,
+        376.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        385.0,
+        24.81,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        376.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.g|p:staging/p1|m:staging.retry": {
+      "hit": [
+        222.0,
+        380.0,
+        46.0,
+        24.0
+      ],
+      "visual": [
+        222.0,
+        380.0,
+        46.0,
+        24.0
+      ]
+    },
+    "sidebar.group.g|t:wsl-ubuntu:/home/dev/docs|m:wsl-ubuntu": {
+      "hit": [
+        8.0,
+        464.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        473.0,
+        74.94,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        464.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.muted": {
+      "hit": [
+        8.0,
+        592.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        601.0,
+        50.84,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        592.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.group.pinned": {
+      "hit": [
+        8.0,
+        80.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        89.0,
+        37.44,
+        14.0
+      ],
+      "visual": [
+        8.0,
+        80.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.row.devbox/t-ci": {
+      "hit": [
+        8.0,
+        200.0,
+        264.0,
+        48.0
+      ],
+      "text": [
+        44.0,
+        207.5,
+        85.63,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        200.0,
+        264.0,
+        48.0
+      ]
+    },
+    "sidebar.row.devbox/t-fix": {
+      "hit": [
+        8.0,
+        288.0,
+        264.0,
+        48.0
+      ],
+      "text": [
+        44.0,
+        295.5,
+        113.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        288.0,
+        264.0,
+        48.0
+      ]
+    },
+    "sidebar.row.local/t-orch": {
+      "hit": [
+        8.0,
+        112.0,
+        264.0,
+        48.0
+      ],
+      "text": [
+        44.0,
+        119.5,
+        168.94,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        112.0,
+        264.0,
+        48.0
+      ]
+    },
+    "sidebar.row.staging/t-notes": {
+      "hit": [
+        8.0,
+        408.0,
+        264.0,
+        48.0
+      ],
+      "text": [
+        44.0,
+        415.5,
+        87.56,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        408.0,
+        264.0,
+        48.0
+      ]
+    },
+    "sidebar.row.wsl-ubuntu/t-wsl-build": {
+      "hit": [
+        8.0,
+        496.0,
+        264.0,
+        48.0
+      ],
+      "text": [
+        44.0,
+        503.5,
+        124.66,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        496.0,
+        264.0,
+        48.0
+      ]
+    },
+    "sidebar.search": {
+      "hit": [
+        8.0,
+        40.0,
+        264.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        47.5,
+        56.0,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        40.0,
+        264.0,
+        32.0
+      ]
+    },
+    "sidebar.search.group": {
+      "hit": [
+        240.0,
+        40.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        249.97,
+        46.5,
+        12.06,
+        19.0
+      ],
+      "visual": [
+        240.0,
+        40.0,
+        32.0,
+        32.0
+      ]
+    },
+    "sidebar.search.order": {
+      "hit": [
+        208.0,
+        40.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        216.0,
+        46.5,
+        16.0,
+        19.0
+      ],
+      "visual": [
+        208.0,
+        40.0,
+        32.0,
+        32.0
+      ]
+    },
+    "thread.connection.start": {
+      "hit": [
+        552.19,
+        746.0,
+        67.0,
+        32.0
+      ],
+      "visual": [
+        552.19,
+        746.0,
+        67.0,
+        32.0
+      ]
+    },
+    "thread.subtitle": {
+      "text": [
+        380.0,
+        40.0,
+        131.88,
+        16.0
+      ],
+      "visual": [
+        380.0,
+        40.0,
+        131.88,
+        16.0
+      ]
+    },
+    "thread.title": {
+      "text": [
+        380.0,
+        8.0,
+        188.47,
+        24.0
+      ],
+      "visual": [
+        380.0,
+        8.0,
+        188.47,
+        24.0
+      ]
+    },
+    "thread.transcript": {
+      "hit": [
+        1268.0,
+        72.0,
+        12.0,
+        658.0
+      ],
+      "visual": [
+        280.0,
+        72.0,
+        1000.0,
+        658.0
+      ]
+    },
+    "titlebar.add-pane": {
+      "hit": [
+        1144.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1153.48,
+        10.5,
+        13.03,
+        19.0
+      ],
+      "visual": [
+        1144.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1251.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        1240.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1218.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        1208.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1186.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        1176.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "transcript.row.n0": {
+      "visual": [
+        380.0,
+        72.0,
+        800.0,
+        38.0
+      ]
+    },
+    "transcript.row.n0b": {
+      "visual": [
+        380.0,
+        134.0,
+        800.0,
+        22.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "shell.sidebar": "sidebar",
+    "sidebar.bar.back": "sidebar",
+    "sidebar.bar.collapse": "sidebar",
+    "sidebar.bar.forward": "sidebar",
+    "sidebar.bar.needs": "sidebar",
+    "sidebar.bar.new": "sidebar",
+    "sidebar.bar.wordmark": "sidebar",
+    "sidebar.footer.settings": "sidebar",
+    "sidebar.footer.status": "sidebar",
+    "sidebar.group.archived": "sidebar",
+    "sidebar.group.discovered-projects": "sidebar",
+    "sidebar.group.g|p:devbox/p1|m:devbox": "sidebar",
+    "sidebar.group.g|p:devbox/p1|m:devbox.discovered": "sidebar",
+    "sidebar.group.g|p:devbox/p1|m:devbox.older.fetch": "sidebar",
+    "sidebar.group.g|p:devbox/p2|m:devbox": "sidebar",
+    "sidebar.group.g|p:staging/p1|m:staging": "sidebar",
+    "sidebar.group.g|p:staging/p1|m:staging.retry": "sidebar",
+    "sidebar.group.g|t:wsl-ubuntu:/home/dev/docs|m:wsl-ubuntu": "sidebar",
+    "sidebar.group.muted": "sidebar",
+    "sidebar.group.pinned": "sidebar",
+    "sidebar.row.devbox/t-ci": "sidebar",
+    "sidebar.row.devbox/t-fix": "sidebar",
+    "sidebar.row.local/t-orch": "sidebar",
+    "sidebar.row.staging/t-notes": "sidebar",
+    "sidebar.row.wsl-ubuntu/t-wsl-build": "sidebar",
+    "sidebar.search": "sidebar",
+    "sidebar.search.group": "sidebar",
+    "sidebar.search.order": "sidebar",
+    "thread.connection.start": "chat",
+    "thread.subtitle": "chat",
+    "thread.title": "titlebar",
+    "thread.transcript": "chat",
+    "titlebar.add-pane": "titlebar",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar",
+    "transcript.row.n0": "chat",
+    "transcript.row.n0b": "chat"
+  },
+  "regions": {
+    "chat": [
+      280.0,
+      40.0,
+      1000.0,
+      760.0
+    ],
+    "chat-surface": [
+      280.0,
+      40.0,
+      1000.0,
+      760.0
+    ],
+    "composer": [
+      380.0,
+      738.0,
+      800.0,
+      52.0
+    ],
+    "sidebar": [
+      0.0,
+      0.0,
+      280.0,
+      800.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      1280.0,
+      40.0
+    ]
+  },
+  "scene": "34",
+  "theme": "dark",
+  "unregisteredForeground": [],
+  "viewport": [
+    1280.0,
+    800.0
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "initial": {
+    "result": "failed",
+    "error": "Cancel present. Focus: 'Input Capture Window' 'IHWindowClass' '' enabled True focusable True\nAt line:48 char:3\n+   throw \"Cancel present. Focus: '$($focused.Name)' '$($focused.ClassN ...\n+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : OperationStopped: (Cancel present.... focusable True:String) [], RuntimeException\n    + FullyQualifiedErrorId : Cancel present. Focus: 'Input Capture Window' 'IHWindowClass' '' enabled True focusable  \n   True"
+  },
+  "delayed_prompt": {
+    "result": "failed",
+    "error": "Dedicated test lost foreground\nAt line:38 char:29\n+   if ($process -ne $p.Id) { throw 'Dedicated test lost foreground' }\n+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : OperationStopped: (Dedicated test lost foreground:String) [], RuntimeException\n    + FullyQualifiedErrorId : Dedicated test lost foreground"
+  }
+}

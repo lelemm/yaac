@@ -1,0 +1,101 @@
+[
+  {
+    "state": null
+  },
+  {
+    "command": "terminal.refresh",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": null,
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.resize",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "cellWidth": 8,
+        "cellHeight": 16,
+        "dark": false,
+        "cols": 207,
+        "rows": 16
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": true
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 1
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 2
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": false
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 3
+    }
+  },
+  {
+    "command": "terminal.rename",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "name": "parity-bash"
+      }
+    }
+  },
+  {
+    "result": "pass",
+    "scope": [
+      "F2 focuses the terminal tab name",
+      "Escape restores the original tab name and focus",
+      "Enter commits the new terminal tab name"
+    ]
+  }
+]

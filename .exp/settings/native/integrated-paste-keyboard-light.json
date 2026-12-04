@@ -1,0 +1,157 @@
+[
+  {
+    "state": null
+  },
+  {
+    "prompt": {
+      "lines": 3,
+      "panel": true,
+      "presentation": {
+        "actions": [
+          {
+            "explicit": true,
+            "keyless": true,
+            "kind": "primary",
+            "label": "Paste",
+            "name": "paste"
+          },
+          {
+            "kind": "cancel",
+            "label": "Cancel",
+            "name": "cancel",
+            "pinned": true
+          }
+        ],
+        "body": [
+          {
+            "kind": "status",
+            "text": "Without bracketed paste each line runs in the terminal as it arrives.",
+            "tone": "warning"
+          },
+          {
+            "checked": false,
+            "kind": "check",
+            "label": "Don't ask again",
+            "name": "dont_ask",
+            "tip": "Settings → Terminal can turn the question back on."
+          }
+        ],
+        "id": "paste",
+        "title": "Paste 3 lines?",
+        "width": "confirm"
+      },
+      "tab": 1,
+      "thread": "local/t-orch",
+      "token": 1
+    }
+  },
+  {
+    "command": "terminal.refresh",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": null,
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.resize",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "cellWidth": 8,
+        "cellHeight": 16,
+        "dark": false,
+        "cols": 207,
+        "rows": 16
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": true
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": false
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 1
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 2
+    }
+  },
+  {
+    "command": "terminal.focus",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "focused": true
+      },
+      "caret": null
+    }
+  },
+  {
+    "command": "terminal.pasteDecision",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "data": {
+        "token": 1,
+        "allow": false,
+        "remember": false
+      }
+    }
+  },
+  {
+    "command": "terminal.ack",
+    "payload": {
+      "thread": "local/t-orch",
+      "tab": 1,
+      "panel": true,
+      "frame": 3
+    }
+  },
+  {
+    "result": "pass",
+    "scope": [
+      "Paste confirmation opens on Cancel",
+      "Escape dismisses with no paste"
+    ]
+  }
+]

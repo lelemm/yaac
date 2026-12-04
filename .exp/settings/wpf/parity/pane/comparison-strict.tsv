@@ -1,0 +1,1675 @@
+pane: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+WPF checkpoint 21b80c8b.
+
+pane-docked-full-chat dark: egui/wpf-parity/f60551cd/pane/dark-docked-full-chat.png | wpf/parity/pane/pane-docked-full-chat-dark.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[1058.0, 67.5, 125.94, 17.0]	[1058, 68.1, 130, 16.799999999999997]	[0.0, 0.6, 4.06, -0.2]
+region bounds	chat	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	chat-surface	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	composer	[312.0, 624.0, 644.0, 166.0]	[312, 624, 644, 166]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-docked-split dark: egui/wpf-parity/f60551cd/pane/dark-docked-split.png | wpf/parity/pane/pane-docked-split-dark.png
+9 comparable anchors, 3 residual rows
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.4	egui only
+region bounds	chat	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	chat-surface	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	composer	[312.0, 588.0, 364.0, 202.0]	[312, 596, 359, 194]	[0.0, 8.0, -5.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-browser dark: egui/wpf-parity/f60551cd/pane/dark-narrow-browser.png | wpf/parity/pane/pane-narrow-browser-dark.png
+9 comparable anchors, 14 residual rows
+pane.browser.address	visual	[775.04, 100.0, 104.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[775.04, 100.0, 104.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.back	visual	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.back	hit	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.forward	visual	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.forward	hit	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.reload	visual	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.reload	hit	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-browser@overflow dark: egui/wpf-parity/f60551cd/pane/dark-narrow-browser@overflow.png | wpf/parity/pane/pane-narrow-browser@overflow-dark.png
+7 comparable anchors, 21 residual rows
+menu.item.pane.browser.external	egui only
+menu.item.pane.browser.inspect	egui only
+menu.surface.pane.browser	egui only
+pane.browser.address	visual	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	hit	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	text	[811.03, 110.5, 92.96, 17.0]	[811, 110.1, 57, 16.8]	[-0.03, -0.4, -35.96, -0.2]
+pane.browser.back	visual	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.back	hit	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.external	WPF only
+pane.browser.forward	visual	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.forward	hit	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.inspect	WPF only
+pane.browser.more	egui only
+pane.browser.reload	visual	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.reload	hit	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-diff dark: egui/wpf-parity/f60551cd/pane/dark-narrow-diff.png | wpf/parity/pane/pane-narrow-diff-dark.png
+11 comparable anchors, 31 residual rows
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	visual	[667.04, 60.0, 95.96, 32.0]	[667, 60, 96, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	hit	[667.04, 60.0, 95.96, 32.0]	[667, 60, 96, 32]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-empty dark: egui/wpf-parity/f60551cd/pane/dark-narrow-empty.png | wpf/parity/pane/pane-narrow-empty-dark.png
+10 comparable anchors, 12 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers.empty	visual	[659.04, 184.0, 300.96, 20.0]	[659, 184, 301, 20]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers.start	visual	[659.04, 204.0, 300.96, 20.0]	[659, 204, 301, 20]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	visual	[667.04, 60.0, 131.0, 32.0]	[667, 60, 131, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 99.0, 32.0]	[667, 60, 99, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	visual	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	hit	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.2	visual	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	hit	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-files dark: egui/wpf-parity/f60551cd/pane/dark-narrow-files.png | wpf/parity/pane/pane-narrow-files-dark.png
+22 comparable anchors, 16 residual rows
+pane.files.collapse.all	visual	[739.03, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.collapse.all	hit	[739.03, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.ignored	visual	[667.03, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.ignored	hit	[667.03, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.refresh	visual	[703.03, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.refresh	hit	[703.03, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	visual	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	text	[696.0, 67.5, 52.69, 17.0]	[703, 68.1, 52.683333333333394, 16.799999999999997]	[7.0, 0.6, -0.01, -0.2]
+pane.tab.2	visual	[770.0, 60.0, 110.0, 32.0]	[777, 60, 103, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2	hit	[770.0, 60.0, 78.0, 32.0]	[777, 60, 78, 32]	[7.0, 0.0, 0.0, 0.0]
+pane.tab.2	text	[806.0, 67.5, 30.66, 17.0]	[813, 68.1, 30.656666666666638, 16.799999999999997]	[7.0, 0.6, -0.0, -0.2]
+pane.tab.2.close	visual	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	hit	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	text	[859.52, 66.5, 8.97, 19.0]	[867, 65.9, 8.960000000000036, 19.200000000000003]	[7.48, -0.6, -0.01, 0.2]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-full-browser dark: egui/wpf-parity/f60551cd/pane/dark-narrow-full-browser.png | wpf/parity/pane/pane-narrow-full-browser-dark.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-full-chat dark: egui/wpf-parity/f60551cd/pane/dark-narrow-full-chat.png | wpf/parity/pane/pane-narrow-full-chat-dark.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs dark: egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs.png | wpf/parity/pane/pane-narrow-many-tabs-dark.png
+8 comparable anchors, 9 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll dark: egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-dark.png
+8 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll-hover dark: egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll-hover.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-hover-dark.png
+8 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-servers dark: egui/wpf-parity/f60551cd/pane/dark-narrow-servers.png | wpf/parity/pane/pane-narrow-servers-dark.png
+11 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	visual	[667.04, 60.0, 131.0, 32.0]	[667, 60, 131, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 99.0, 32.0]	[667, 60, 99, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	visual	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	hit	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.2	visual	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	hit	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-browser dark: egui/wpf-parity/f60551cd/pane/dark-wide-browser.png | wpf/parity/pane/pane-wide-browser-dark.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-browser@hover dark: egui/wpf-parity/f60551cd/pane/dark-wide-browser@hover.png | wpf/parity/pane/pane-wide-browser@hover-dark.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-browser@keyboard dark: egui/wpf-parity/f60551cd/pane/dark-wide-browser@keyboard.png | wpf/parity/pane/pane-wide-browser@keyboard-dark.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff.png | wpf/parity/pane/pane-wide-diff-dark.png
+13 comparable anchors, 27 residual rows
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@expanded dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@expanded.png | wpf/parity/pane/pane-wide-diff@expanded-dark.png
+13 comparable anchors, 72 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.10.10.number.new	egui only
+pane.diff.unified.10.10.number.old	egui only
+pane.diff.unified.10.10.sign	egui only
+pane.diff.unified.11.11.number.new	egui only
+pane.diff.unified.11.11.number.old	egui only
+pane.diff.unified.11.11.sign	egui only
+pane.diff.unified.12.12.number.new	egui only
+pane.diff.unified.12.12.number.old	egui only
+pane.diff.unified.12.12.sign	egui only
+pane.diff.unified.13.13.number.new	egui only
+pane.diff.unified.13.13.number.old	egui only
+pane.diff.unified.13.13.sign	egui only
+pane.diff.unified.14.14.number.new	egui only
+pane.diff.unified.14.14.number.old	egui only
+pane.diff.unified.14.14.sign	egui only
+pane.diff.unified.15.15.number.new	egui only
+pane.diff.unified.15.15.number.old	egui only
+pane.diff.unified.15.15.sign	egui only
+pane.diff.unified.16.16.number.new	egui only
+pane.diff.unified.16.16.number.old	egui only
+pane.diff.unified.16.16.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified.7.7.number.new	egui only
+pane.diff.unified.7.7.number.old	egui only
+pane.diff.unified.7.7.sign	egui only
+pane.diff.unified.8.8.number.new	egui only
+pane.diff.unified.8.8.number.old	egui only
+pane.diff.unified.8.8.sign	egui only
+pane.diff.unified.9.9.number.new	egui only
+pane.diff.unified.9.9.number.old	egui only
+pane.diff.unified.9.9.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@fold dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@fold.png | wpf/parity/pane/pane-wide-diff@fold-dark.png
+13 comparable anchors, 35 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@menu-empty dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@menu-empty.png | wpf/parity/pane/pane-wide-diff@menu-empty-dark.png
+16 comparable anchors, 32 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit recorded only by egui
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit recorded only by egui
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@menu-selection dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@menu-selection.png | wpf/parity/pane/pane-wide-diff@menu-selection-dark.png
+16 comparable anchors, 32 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@side dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@side.png | wpf/parity/pane/pane-wide-diff@side-dark.png
+13 comparable anchors, 37 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.new.1.1.number.new	egui only
+pane.diff.new.1.1.sign	egui only
+pane.diff.new.17.17.number.new	egui only
+pane.diff.new.17.17.sign	egui only
+pane.diff.new.18.18.number.new	egui only
+pane.diff.new.18.18.sign	egui only
+pane.diff.new.19.19.number.new	egui only
+pane.diff.new.19.19.sign	egui only
+pane.diff.new.2.2.number.new	egui only
+pane.diff.new.2.2.sign	egui only
+pane.diff.new.3.3.number.new	egui only
+pane.diff.new.3.3.sign	egui only
+pane.diff.new.4.4.number.new	egui only
+pane.diff.new.4.4.sign	egui only
+pane.diff.old.1.1.number.old	egui only
+pane.diff.old.1.1.sign	egui only
+pane.diff.old.17.17.number.old	egui only
+pane.diff.old.17.17.sign	egui only
+pane.diff.old.18.18.number.old	egui only
+pane.diff.old.18.18.sign	egui only
+pane.diff.old.19.19.number.old	egui only
+pane.diff.old.19.19.sign	egui only
+pane.diff.old.2.2.number.old	egui only
+pane.diff.old.2.2.sign	egui only
+pane.diff.old.3.3.number.old	egui only
+pane.diff.old.3.3.sign	egui only
+pane.diff.old.4.4.number.old	egui only
+pane.diff.old.4.4.sign	egui only
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-empty dark: egui/wpf-parity/f60551cd/pane/dark-wide-empty.png | wpf/parity/pane/pane-wide-empty-dark.png
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files dark: egui/wpf-parity/f60551cd/pane/dark-wide-files.png | wpf/parity/pane/pane-wide-files-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files@git-hover dark: egui/wpf-parity/f60551cd/pane/dark-wide-files@git-hover.png | wpf/parity/pane/pane-wide-files@git-hover-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files@keyboard dark: egui/wpf-parity/f60551cd/pane/dark-wide-files@keyboard.png | wpf/parity/pane/pane-wide-files@keyboard-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files@selected dark: egui/wpf-parity/f60551cd/pane/dark-wide-files@selected.png | wpf/parity/pane/pane-wide-files@selected-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-full-browser dark: egui/wpf-parity/f60551cd/pane/dark-wide-full-browser.png | wpf/parity/pane/pane-wide-full-browser-dark.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-full-chat dark: egui/wpf-parity/f60551cd/pane/dark-wide-full-chat.png | wpf/parity/pane/pane-wide-full-chat-dark.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-many-tabs dark: egui/wpf-parity/f60551cd/pane/dark-wide-many-tabs.png | wpf/parity/pane/pane-wide-many-tabs-dark.png
+8 comparable anchors, 9 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tab.3	WPF only
+pane.tab.4	WPF only
+pane.tab.8	egui only
+pane.tab.9	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers dark: egui/wpf-parity/f60551cd/pane/dark-wide-servers.png | wpf/parity/pane/pane-wide-servers-dark.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers@add dark: egui/wpf-parity/f60551cd/pane/dark-wide-servers@add.png | wpf/parity/pane/pane-wide-servers@add-dark.png
+16 comparable anchors, 10 residual rows
+menu.item.pane.tab.browser	visual	[707.0, 101.0, 240.0, 32.0]	[796, 101, 152, 32]	[89.0, 0.0, -88.0, 0.0]
+menu.item.pane.tab.browser	hit recorded only by egui
+menu.item.pane.tab.browser	text	[719.0, 108.5, 52.38, 17.0]	[807, 108.6, 52.36000000000001, 16.8]	[88.0, 0.1, -0.02, -0.2]
+menu.item.pane.tab.files	visual	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	hit	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	text	[719.0, 140.5, 28.25, 17.0]	[807, 142.6, 28.236666666666668, 16.8]	[88.0, 2.1, -0.01, -0.2]
+menu.item.pane.tab.terminal	visual	[707.0, 165.0, 240.0, 32.0]	[796, 169, 152, 32]	[89.0, 4.0, -88.0, 0.0]
+menu.item.pane.tab.terminal	hit recorded only by egui
+menu.item.pane.tab.terminal	text	[719.0, 172.5, 55.16, 17.0]	[807, 176.6, 55.160000000000004, 16.8]	[88.0, 4.1, 0.0, -0.2]
+menu.surface.pane.add	WPF only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers@hover dark: egui/wpf-parity/f60551cd/pane/dark-wide-servers@hover.png | wpf/parity/pane/pane-wide-servers@hover-dark.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-bash-prompt dark: egui/wpf-parity/f60551cd/pane/dark-bash-prompt.png | wpf/parity/pane/term-bash-prompt-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-exited dark: egui/wpf-parity/f60551cd/pane/dark-exited.png | wpf/parity/pane/term-exited-dark.png
+11 comparable anchors, 2 residual rows
+terminal.status.restart	visual	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+terminal.status.restart	hit	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-htop dark: egui/wpf-parity/f60551cd/pane/dark-htop.png | wpf/parity/pane/term-htop-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-htop-full dark: egui/wpf-parity/f60551cd/pane/dark-htop-full.png | wpf/parity/pane/term-htop-full-dark.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-fullchat dark: egui/wpf-parity/f60551cd/pane/dark-panel-fullchat.png | wpf/parity/pane/term-panel-fullchat-dark.png
+11 comparable anchors, 11 residual rows
+terminal.panel.add	visual	[170.0, 427.34, 32.0, 32.0]	[170, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.add	hit	[170.0, 427.34, 32.0, 32.0]	[170, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.hide	visual	[920.0, 427.34, 32.0, 32.0]	[920, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.hide	hit	[920.0, 427.34, 32.0, 32.0]	[920, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.maximise	visual	[884.0, 427.34, 32.0, 32.0]	[884, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.maximise	hit	[884.0, 427.34, 32.0, 32.0]	[884, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.strip	visual	[48.0, 423.34, 912.0, 40.0]	[48, 423, 912, 40]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1	visual	[56.0, 427.34, 110.0, 32.0]	[56, 427, 110, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1	hit	[56.0, 427.34, 78.0, 32.0]	[56, 427, 78, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1.close	visual	[134.0, 427.34, 32.0, 32.0]	[134, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1.close	hit	[134.0, 427.34, 32.0, 32.0]	[134, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 322]	[0.0, 56.0, 0.0, -225.0]
+region bounds	composer	[112.0, 291.34, 784.0, 122.0]	[112, 286, 784, 122]	[0.0, -5.34, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-maximised dark: egui/wpf-parity/f60551cd/pane/dark-panel-maximised.png | wpf/parity/pane/term-panel-maximised-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open dark: egui/wpf-parity/f60551cd/pane/dark-panel-open.png | wpf/parity/pane/term-panel-open-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@hover dark: egui/wpf-parity/f60551cd/pane/dark-panel-open@hover.png | wpf/parity/pane/term-panel-open@hover-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@paste dark: egui/wpf-parity/f60551cd/pane/dark-panel-open@paste.png | wpf/parity/pane/term-panel-open@paste-dark.png
+11 comparable anchors, 4 residual rows
+dialog.paste.action.cancel	text recorded only by egui
+dialog.paste.action.paste	text recorded only by egui
+dialog.paste.field.dont_ask	visual	[284.0, 308.0, 16.0, 16.0]	[285, 308, 16, 16]	[1.0, 0.0, 0.0, 0.0]
+dialog.paste.field.dont_ask	hit	[280.0, 304.0, 127.53, 24.0]	[280, 304, 128, 24]	[0.0, 0.0, 0.47, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@search dark: egui/wpf-parity/f60551cd/pane/dark-panel-open@search.png | wpf/parity/pane/term-panel-open@search-dark.png
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[605, 469.9, 33.99333333333333, 16.2]	[1.0, -2.6, -1.26, -0.8]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-rename dark: egui/wpf-parity/f60551cd/pane/dark-panel-rename.png | wpf/parity/pane/term-panel-rename-dark.png
+7 comparable anchors, 2 residual rows
+terminal.panel.tab.1	text	[292.0, 424.5, 34.0, 17.0]	[292, 422.1, 30.78666666666669, 16.80000000000001]	[0.0, -2.4, -3.21, -0.2]
+terminal.panel.tab.1.rename	egui only
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-powershell-prompt dark: egui/wpf-parity/f60551cd/pane/dark-powershell-prompt.png | wpf/parity/pane/term-powershell-prompt-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-search dark: egui/wpf-parity/f60551cd/pane/dark-search.png | wpf/parity/pane/term-search-dark.png
+13 comparable anchors, 4 residual rows
+terminal.search.query	visual	[504.0, 140.0, 297.84, 32.0]	[504, 140, 298, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[504.0, 140.0, 297.84, 32.0]	[504, 140, 298, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[516.0, 150.5, 43.22, 17.0]	[517, 147.9, 41.690000000000005, 16.2]	[1.0, -2.6, -1.53, -0.8]
+terminal.search.results	visual	[809.84, 149.0, 34.16, 14.0]	[810, 149, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-selection dark: egui/wpf-parity/f60551cd/pane/dark-selection.png | wpf/parity/pane/term-selection-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-vim dark: egui/wpf-parity/f60551cd/pane/dark-vim.png | wpf/parity/pane/term-vim-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-vim-full dark: egui/wpf-parity/f60551cd/pane/dark-vim-full.png | wpf/parity/pane/term-vim-full-dark.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-docked-full-chat light: egui/wpf-parity/f60551cd/pane/light-docked-full-chat.png | wpf/parity/pane/pane-docked-full-chat-light.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[1058.0, 67.5, 125.94, 17.0]	[1058, 68.1, 130, 16.799999999999997]	[0.0, 0.6, 4.06, -0.2]
+region bounds	chat	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	chat-surface	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	composer	[312.0, 624.0, 644.0, 166.0]	[312, 624, 644, 166]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-docked-split light: egui/wpf-parity/f60551cd/pane/light-docked-split.png | wpf/parity/pane/pane-docked-split-light.png
+9 comparable anchors, 3 residual rows
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.4	egui only
+region bounds	chat	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	chat-surface	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	composer	[312.0, 588.0, 364.0, 202.0]	[312, 596, 359, 194]	[0.0, 8.0, -5.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-browser light: egui/wpf-parity/f60551cd/pane/light-narrow-browser.png | wpf/parity/pane/pane-narrow-browser-light.png
+9 comparable anchors, 14 residual rows
+pane.browser.address	visual	[775.04, 100.0, 104.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[775.04, 100.0, 104.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.back	visual	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.back	hit	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.forward	visual	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.forward	hit	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.reload	visual	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.reload	hit	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-browser@overflow light: egui/wpf-parity/f60551cd/pane/light-narrow-browser@overflow.png | wpf/parity/pane/pane-narrow-browser@overflow-light.png
+7 comparable anchors, 21 residual rows
+menu.item.pane.browser.external	egui only
+menu.item.pane.browser.inspect	egui only
+menu.surface.pane.browser	egui only
+pane.browser.address	visual	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	hit	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	text	[811.03, 110.5, 92.96, 17.0]	[811, 110.1, 57, 16.8]	[-0.03, -0.4, -35.96, -0.2]
+pane.browser.back	visual	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.back	hit	[667.04, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.external	WPF only
+pane.browser.forward	visual	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.forward	hit	[703.04, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.inspect	WPF only
+pane.browser.more	egui only
+pane.browser.reload	visual	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.browser.reload	hit	[739.04, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-diff light: egui/wpf-parity/f60551cd/pane/light-narrow-diff.png | wpf/parity/pane/pane-narrow-diff-light.png
+11 comparable anchors, 31 residual rows
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	visual	[667.04, 60.0, 95.96, 32.0]	[667, 60, 96, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	hit	[667.04, 60.0, 95.96, 32.0]	[667, 60, 96, 32]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-empty light: egui/wpf-parity/f60551cd/pane/light-narrow-empty.png | wpf/parity/pane/pane-narrow-empty-light.png
+10 comparable anchors, 12 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers.empty	visual	[659.04, 184.0, 300.96, 20.0]	[659, 184, 301, 20]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers.start	visual	[659.04, 204.0, 300.96, 20.0]	[659, 204, 301, 20]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	visual	[667.04, 60.0, 131.0, 32.0]	[667, 60, 131, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 99.0, 32.0]	[667, 60, 99, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	visual	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	hit	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.2	visual	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	hit	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-files light: egui/wpf-parity/f60551cd/pane/light-narrow-files.png | wpf/parity/pane/pane-narrow-files-light.png
+22 comparable anchors, 16 residual rows
+pane.files.collapse.all	visual	[739.03, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.collapse.all	hit	[739.03, 100.0, 32.0, 32.0]	[739, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.ignored	visual	[667.03, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.ignored	hit	[667.03, 100.0, 32.0, 32.0]	[667, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.refresh	visual	[703.03, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.files.refresh	hit	[703.03, 100.0, 32.0, 32.0]	[703, 100, 32, 32]	[-0.03, 0.0, 0.0, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	visual	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	text	[696.0, 67.5, 52.69, 17.0]	[703, 68.1, 52.683333333333394, 16.799999999999997]	[7.0, 0.6, -0.01, -0.2]
+pane.tab.2	visual	[770.0, 60.0, 110.0, 32.0]	[777, 60, 103, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2	hit	[770.0, 60.0, 78.0, 32.0]	[777, 60, 78, 32]	[7.0, 0.0, 0.0, 0.0]
+pane.tab.2	text	[806.0, 67.5, 30.66, 17.0]	[813, 68.1, 30.656666666666638, 16.799999999999997]	[7.0, 0.6, -0.0, -0.2]
+pane.tab.2.close	visual	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	hit	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	text	[859.52, 66.5, 8.97, 19.0]	[867, 65.9, 8.960000000000036, 19.200000000000003]	[7.48, -0.6, -0.01, 0.2]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-full-browser light: egui/wpf-parity/f60551cd/pane/light-narrow-full-browser.png | wpf/parity/pane/pane-narrow-full-browser-light.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-full-chat light: egui/wpf-parity/f60551cd/pane/light-narrow-full-chat.png | wpf/parity/pane/pane-narrow-full-chat-light.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs light: egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs.png | wpf/parity/pane/pane-narrow-many-tabs-light.png
+8 comparable anchors, 9 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll-hover light: egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll-hover.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-hover-light.png
+8 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-many-tabs@scroll light: egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-light.png
+8 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-narrow-servers light: egui/wpf-parity/f60551cd/pane/light-narrow-servers.png | wpf/parity/pane/pane-narrow-servers-light.png
+11 comparable anchors, 10 residual rows
+pane.browser.address	visual	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.address	hit	[675.04, 112.0, 268.96, 32.0]	[675, 112, 269, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.browser.servers	visual	[659.04, 156.0, 300.96, 24.0]	[659, 156, 301, 24]	[-0.04, 0.0, 0.04, 0.0]
+pane.strip	visual	[659.04, 56.0, 300.96, 40.0]	[659, 56, 301, 40]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.1	visual	[667.04, 60.0, 131.0, 32.0]	[667, 60, 131, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 99.0, 32.0]	[667, 60, 99, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	visual	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.1.close	hit	[766.04, 60.0, 32.0, 32.0]	[766, 60, 32, 32]	[-0.04, 0.0, 0.0, 0.0]
+pane.tab.2	visual	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+pane.tab.2	hit	[798.04, 60.0, 81.96, 32.0]	[798, 60, 82, 32]	[-0.04, 0.0, 0.04, 0.0]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-browser light: egui/wpf-parity/f60551cd/pane/light-wide-browser.png | wpf/parity/pane/pane-wide-browser-light.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-browser@hover light: egui/wpf-parity/f60551cd/pane/light-wide-browser@hover.png | wpf/parity/pane/pane-wide-browser@hover-light.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-browser@keyboard light: egui/wpf-parity/f60551cd/pane/light-wide-browser@keyboard.png | wpf/parity/pane/pane-wide-browser@keyboard-light.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff light: egui/wpf-parity/f60551cd/pane/light-wide-diff.png | wpf/parity/pane/pane-wide-diff-light.png
+13 comparable anchors, 27 residual rows
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@expanded light: egui/wpf-parity/f60551cd/pane/light-wide-diff@expanded.png | wpf/parity/pane/pane-wide-diff@expanded-light.png
+13 comparable anchors, 72 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.10.10.number.new	egui only
+pane.diff.unified.10.10.number.old	egui only
+pane.diff.unified.10.10.sign	egui only
+pane.diff.unified.11.11.number.new	egui only
+pane.diff.unified.11.11.number.old	egui only
+pane.diff.unified.11.11.sign	egui only
+pane.diff.unified.12.12.number.new	egui only
+pane.diff.unified.12.12.number.old	egui only
+pane.diff.unified.12.12.sign	egui only
+pane.diff.unified.13.13.number.new	egui only
+pane.diff.unified.13.13.number.old	egui only
+pane.diff.unified.13.13.sign	egui only
+pane.diff.unified.14.14.number.new	egui only
+pane.diff.unified.14.14.number.old	egui only
+pane.diff.unified.14.14.sign	egui only
+pane.diff.unified.15.15.number.new	egui only
+pane.diff.unified.15.15.number.old	egui only
+pane.diff.unified.15.15.sign	egui only
+pane.diff.unified.16.16.number.new	egui only
+pane.diff.unified.16.16.number.old	egui only
+pane.diff.unified.16.16.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified.7.7.number.new	egui only
+pane.diff.unified.7.7.number.old	egui only
+pane.diff.unified.7.7.sign	egui only
+pane.diff.unified.8.8.number.new	egui only
+pane.diff.unified.8.8.number.old	egui only
+pane.diff.unified.8.8.sign	egui only
+pane.diff.unified.9.9.number.new	egui only
+pane.diff.unified.9.9.number.old	egui only
+pane.diff.unified.9.9.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@fold light: egui/wpf-parity/f60551cd/pane/light-wide-diff@fold.png | wpf/parity/pane/pane-wide-diff@fold-light.png
+13 comparable anchors, 35 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@menu-empty light: egui/wpf-parity/f60551cd/pane/light-wide-diff@menu-empty.png | wpf/parity/pane/pane-wide-diff@menu-empty-light.png
+16 comparable anchors, 32 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit recorded only by egui
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit recorded only by egui
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@menu-selection light: egui/wpf-parity/f60551cd/pane/light-wide-diff@menu-selection.png | wpf/parity/pane/pane-wide-diff@menu-selection-light.png
+16 comparable anchors, 32 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-diff@side light: egui/wpf-parity/f60551cd/pane/light-wide-diff@side.png | wpf/parity/pane/pane-wide-diff@side-light.png
+13 comparable anchors, 37 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.layout.side-by-side	visual	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.side-by-side	hit	[730.47, 100.0, 78.91, 32.0]	[730, 100, 79, 32]	[-0.47, 0.0, 0.09, 0.0]
+pane.diff.layout.unified	visual	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.layout.unified	hit	[671.38, 100.0, 55.09, 32.0]	[671, 100, 55, 32]	[-0.38, 0.0, -0.09, 0.0]
+pane.diff.new.1.1.number.new	egui only
+pane.diff.new.1.1.sign	egui only
+pane.diff.new.17.17.number.new	egui only
+pane.diff.new.17.17.sign	egui only
+pane.diff.new.18.18.number.new	egui only
+pane.diff.new.18.18.sign	egui only
+pane.diff.new.19.19.number.new	egui only
+pane.diff.new.19.19.sign	egui only
+pane.diff.new.2.2.number.new	egui only
+pane.diff.new.2.2.sign	egui only
+pane.diff.new.3.3.number.new	egui only
+pane.diff.new.3.3.sign	egui only
+pane.diff.new.4.4.number.new	egui only
+pane.diff.new.4.4.sign	egui only
+pane.diff.old.1.1.number.old	egui only
+pane.diff.old.1.1.sign	egui only
+pane.diff.old.17.17.number.old	egui only
+pane.diff.old.17.17.sign	egui only
+pane.diff.old.18.18.number.old	egui only
+pane.diff.old.18.18.sign	egui only
+pane.diff.old.19.19.number.old	egui only
+pane.diff.old.19.19.sign	egui only
+pane.diff.old.2.2.number.old	egui only
+pane.diff.old.2.2.sign	egui only
+pane.diff.old.3.3.number.old	egui only
+pane.diff.old.3.3.sign	egui only
+pane.diff.old.4.4.number.old	egui only
+pane.diff.old.4.4.sign	egui only
+pane.diff.previous	visual	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.diff.previous	hit	[813.38, 100.0, 32.0, 32.0]	[813, 100, 32, 32]	[-0.38, 0.0, 0.0, 0.0]
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-empty light: egui/wpf-parity/f60551cd/pane/light-wide-empty.png | wpf/parity/pane/pane-wide-empty-light.png
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files light: egui/wpf-parity/f60551cd/pane/light-wide-files.png | wpf/parity/pane/pane-wide-files-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files@git-hover light: egui/wpf-parity/f60551cd/pane/light-wide-files@git-hover.png | wpf/parity/pane/pane-wide-files@git-hover-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files@keyboard light: egui/wpf-parity/f60551cd/pane/light-wide-files@keyboard.png | wpf/parity/pane/pane-wide-files@keyboard-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-files@selected light: egui/wpf-parity/f60551cd/pane/light-wide-files@selected.png | wpf/parity/pane/pane-wide-files@selected-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-full-browser light: egui/wpf-parity/f60551cd/pane/light-wide-full-browser.png | wpf/parity/pane/pane-wide-full-browser-light.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-full-chat light: egui/wpf-parity/f60551cd/pane/light-wide-full-chat.png | wpf/parity/pane/pane-wide-full-chat-light.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-many-tabs light: egui/wpf-parity/f60551cd/pane/light-wide-many-tabs.png | wpf/parity/pane/pane-wide-many-tabs-light.png
+8 comparable anchors, 9 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tab.3	WPF only
+pane.tab.4	WPF only
+pane.tab.8	egui only
+pane.tab.9	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers light: egui/wpf-parity/f60551cd/pane/light-wide-servers.png | wpf/parity/pane/pane-wide-servers-light.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers@add light: egui/wpf-parity/f60551cd/pane/light-wide-servers@add.png | wpf/parity/pane/pane-wide-servers@add-light.png
+16 comparable anchors, 10 residual rows
+menu.item.pane.tab.browser	visual	[707.0, 101.0, 240.0, 32.0]	[796, 101, 152, 32]	[89.0, 0.0, -88.0, 0.0]
+menu.item.pane.tab.browser	hit recorded only by egui
+menu.item.pane.tab.browser	text	[719.0, 108.5, 52.38, 17.0]	[807, 108.6, 52.36000000000001, 16.8]	[88.0, 0.1, -0.02, -0.2]
+menu.item.pane.tab.files	visual	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	hit	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	text	[719.0, 140.5, 28.25, 17.0]	[807, 142.6, 28.236666666666668, 16.8]	[88.0, 2.1, -0.01, -0.2]
+menu.item.pane.tab.terminal	visual	[707.0, 165.0, 240.0, 32.0]	[796, 169, 152, 32]	[89.0, 4.0, -88.0, 0.0]
+menu.item.pane.tab.terminal	hit recorded only by egui
+menu.item.pane.tab.terminal	text	[719.0, 172.5, 55.16, 17.0]	[807, 176.6, 55.160000000000004, 16.8]	[88.0, 4.1, 0.0, -0.2]
+menu.surface.pane.add	WPF only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+pane-wide-servers@hover light: egui/wpf-parity/f60551cd/pane/light-wide-servers@hover.png | wpf/parity/pane/pane-wide-servers@hover-light.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-bash-prompt light: egui/wpf-parity/f60551cd/pane/light-bash-prompt.png | wpf/parity/pane/term-bash-prompt-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-exited light: egui/wpf-parity/f60551cd/pane/light-exited.png | wpf/parity/pane/term-exited-light.png
+11 comparable anchors, 2 residual rows
+terminal.status.restart	visual	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+terminal.status.restart	hit	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-htop-full light: egui/wpf-parity/f60551cd/pane/light-htop-full.png | wpf/parity/pane/term-htop-full-light.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-htop light: egui/wpf-parity/f60551cd/pane/light-htop.png | wpf/parity/pane/term-htop-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-fullchat light: egui/wpf-parity/f60551cd/pane/light-panel-fullchat.png | wpf/parity/pane/term-panel-fullchat-light.png
+11 comparable anchors, 11 residual rows
+terminal.panel.add	visual	[170.0, 427.34, 32.0, 32.0]	[170, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.add	hit	[170.0, 427.34, 32.0, 32.0]	[170, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.hide	visual	[920.0, 427.34, 32.0, 32.0]	[920, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.hide	hit	[920.0, 427.34, 32.0, 32.0]	[920, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.maximise	visual	[884.0, 427.34, 32.0, 32.0]	[884, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.maximise	hit	[884.0, 427.34, 32.0, 32.0]	[884, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.strip	visual	[48.0, 423.34, 912.0, 40.0]	[48, 423, 912, 40]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1	visual	[56.0, 427.34, 110.0, 32.0]	[56, 427, 110, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1	hit	[56.0, 427.34, 78.0, 32.0]	[56, 427, 78, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1.close	visual	[134.0, 427.34, 32.0, 32.0]	[134, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+terminal.panel.tab.1.close	hit	[134.0, 427.34, 32.0, 32.0]	[134, 427, 32, 32]	[0.0, -0.34, 0.0, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 322]	[0.0, 56.0, 0.0, -225.0]
+region bounds	composer	[112.0, 291.34, 784.0, 122.0]	[112, 286, 784, 122]	[0.0, -5.34, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-maximised light: egui/wpf-parity/f60551cd/pane/light-panel-maximised.png | wpf/parity/pane/term-panel-maximised-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open light: egui/wpf-parity/f60551cd/pane/light-panel-open.png | wpf/parity/pane/term-panel-open-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@hover light: egui/wpf-parity/f60551cd/pane/light-panel-open@hover.png | wpf/parity/pane/term-panel-open@hover-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@paste light: egui/wpf-parity/f60551cd/pane/light-panel-open@paste.png | wpf/parity/pane/term-panel-open@paste-light.png
+11 comparable anchors, 4 residual rows
+dialog.paste.action.cancel	text recorded only by egui
+dialog.paste.action.paste	text recorded only by egui
+dialog.paste.field.dont_ask	visual	[284.0, 308.0, 16.0, 16.0]	[285, 308, 16, 16]	[1.0, 0.0, 0.0, 0.0]
+dialog.paste.field.dont_ask	hit	[280.0, 304.0, 127.53, 24.0]	[280, 304, 128, 24]	[0.0, 0.0, 0.47, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-open@search light: egui/wpf-parity/f60551cd/pane/light-panel-open@search.png | wpf/parity/pane/term-panel-open@search-light.png
+11 comparable anchors, 4 residual rows
+terminal.search.query	visual	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[592.0, 462.0, 201.84, 32.0]	[592, 462, 202, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[605, 469.9, 33.99333333333333, 16.2]	[1.0, -2.6, -1.26, -0.8]
+terminal.search.results	visual	[801.84, 471.0, 34.16, 14.0]	[802, 471, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-panel-rename light: egui/wpf-parity/f60551cd/pane/light-panel-rename.png | wpf/parity/pane/term-panel-rename-light.png
+7 comparable anchors, 2 residual rows
+terminal.panel.tab.1	text	[292.0, 424.5, 34.0, 17.0]	[292, 422.1, 30.78666666666669, 16.80000000000001]	[0.0, -2.4, -3.21, -0.2]
+terminal.panel.tab.1.rename	egui only
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-powershell-prompt light: egui/wpf-parity/f60551cd/pane/light-powershell-prompt.png | wpf/parity/pane/term-powershell-prompt-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-search light: egui/wpf-parity/f60551cd/pane/light-search.png | wpf/parity/pane/term-search-light.png
+13 comparable anchors, 4 residual rows
+terminal.search.query	visual	[504.0, 140.0, 297.84, 32.0]	[504, 140, 298, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	hit	[504.0, 140.0, 297.84, 32.0]	[504, 140, 298, 32]	[0.0, 0.0, 0.16, 0.0]
+terminal.search.query	text	[516.0, 150.5, 43.22, 17.0]	[517, 147.9, 41.690000000000005, 16.2]	[1.0, -2.6, -1.53, -0.8]
+terminal.search.results	visual	[809.84, 149.0, 34.16, 14.0]	[810, 149, 34, 14]	[0.16, 0.0, -0.16, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-selection light: egui/wpf-parity/f60551cd/pane/light-selection.png | wpf/parity/pane/term-selection-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-vim-full light: egui/wpf-parity/f60551cd/pane/light-vim-full.png | wpf/parity/pane/term-vim-full-light.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+
+term-vim light: egui/wpf-parity/f60551cd/pane/light-vim.png | wpf/parity/pane/term-vim-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]

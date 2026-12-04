@@ -1,0 +1,2094 @@
+pane: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+WPF checkpoint 21b80c8b.
+egui reference commit f60551cd at 1 px/DIP.
+
+pane-docked-full-chat dark: egui/wpf-parity/f60551cd/pane/dark-docked-full-chat.png | wpf/parity/pane/pane-docked-full-chat-dark.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[1058.0, 67.5, 125.94, 17.0]	[1058, 68.1, 130, 16.799999999999997]	[0.0, 0.6, 4.06, -0.2]
+region bounds	chat	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	chat-surface	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	composer	[312.0, 624.0, 644.0, 166.0]	[312, 624, 644, 166]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	16.87% changed pixels	RGB mean abs. difference (10.31, 10.19, 10.17)
+region pixels	chat	20.08% changed pixels	RGB mean abs. difference (12.94, 12.85, 12.7)
+region pixels	chat-surface	20.08% changed pixels	RGB mean abs. difference (12.94, 12.85, 12.7)
+region pixels	composer	6.15% changed pixels	RGB mean abs. difference (5.09, 5.19, 5.31)
+region pixels	pane	9.70% changed pixels	RGB mean abs. difference (4.34, 4.32, 4.32)
+region pixels	sidebar	6.76% changed pixels	RGB mean abs. difference (3.93, 3.6, 3.67)
+region pixels	titlebar	28.06% changed pixels	RGB mean abs. difference (3.42, 3.5, 3.78)
+
+pane-docked-split dark: egui/wpf-parity/f60551cd/pane/dark-docked-split.png | wpf/parity/pane/pane-docked-split-dark.png
+9 comparable anchors, 3 residual rows
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.4	egui only
+region bounds	chat	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	chat-surface	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	composer	[312.0, 588.0, 364.0, 202.0]	[312, 596, 359, 194]	[0.0, 8.0, -5.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	35.72% changed pixels	RGB mean abs. difference (50.99, 50.62, 50.04)
+region pixels	chat	29.78% changed pixels	RGB mean abs. difference (18.83, 18.75, 18.71)
+region pixels	chat-surface	29.78% changed pixels	RGB mean abs. difference (18.83, 18.75, 18.71)
+region pixels	composer	19.44% changed pixels	RGB mean abs. difference (9.3, 9.57, 9.98)
+region pixels	pane	92.85% changed pixels	RGB mean abs. difference (202.44, 200.99, 197.82)
+region pixels	sidebar	6.76% changed pixels	RGB mean abs. difference (3.93, 3.6, 3.67)
+region pixels	titlebar	50.01% changed pixels	RGB mean abs. difference (4.55, 4.85, 5.36)
+
+pane-narrow-browser dark: egui/wpf-parity/f60551cd/pane/dark-narrow-browser.png | wpf/parity/pane/pane-narrow-browser-dark.png
+9 comparable anchors, 5 residual rows
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	46.97% changed pixels	RGB mean abs. difference (64.26, 63.72, 62.88)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.32, 15.06, 14.95)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.32, 15.06, 14.95)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	89.89% changed pixels	RGB mean abs. difference (191.85, 190.61, 187.76)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	35.97% changed pixels	RGB mean abs. difference (3.34, 3.67, 4.02)
+
+pane-narrow-browser@overflow dark: egui/wpf-parity/f60551cd/pane/dark-narrow-browser@overflow.png | wpf/parity/pane/pane-narrow-browser@overflow-dark.png
+7 comparable anchors, 14 residual rows
+menu.item.pane.browser.external	egui only
+menu.item.pane.browser.inspect	egui only
+menu.surface.pane.browser	egui only
+pane.browser.address	visual	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	hit	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	text	[811.03, 110.5, 92.96, 17.0]	[811, 110.1, 57, 16.8]	[-0.03, -0.4, -35.96, -0.2]
+pane.browser.external	WPF only
+pane.browser.inspect	WPF only
+pane.browser.more	egui only
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	47.36% changed pixels	RGB mean abs. difference (58.05, 57.61, 56.97)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	91.30% changed pixels	RGB mean abs. difference (169.96, 169.04, 166.91)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	35.98% changed pixels	RGB mean abs. difference (3.37, 3.7, 4.05)
+
+pane-narrow-diff dark: egui/wpf-parity/f60551cd/pane/dark-narrow-diff.png | wpf/parity/pane/pane-narrow-diff-dark.png
+11 comparable anchors, 22 residual rows
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	33.45% changed pixels	RGB mean abs. difference (14.0, 13.77, 13.66)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	42.24% changed pixels	RGB mean abs. difference (14.68, 14.51, 14.23)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.01)
+region pixels	titlebar	35.96% changed pixels	RGB mean abs. difference (3.29, 3.62, 3.97)
+
+pane-narrow-empty dark: egui/wpf-parity/f60551cd/pane/dark-narrow-empty.png | wpf/parity/pane/pane-narrow-empty-dark.png
+10 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.40% changed pixels	RGB mean abs. difference (10.15, 9.98, 9.97)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	3.29% changed pixels	RGB mean abs. difference (1.1, 1.14, 1.21)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	35.95% changed pixels	RGB mean abs. difference (3.28, 3.61, 3.96)
+
+pane-narrow-files dark: egui/wpf-parity/f60551cd/pane/dark-narrow-files.png | wpf/parity/pane/pane-narrow-files-dark.png
+22 comparable anchors, 9 residual rows
+pane.tab.1	visual	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	text	[696.0, 67.5, 52.69, 17.0]	[703, 68.1, 52.683333333333394, 16.799999999999997]	[7.0, 0.6, -0.01, -0.2]
+pane.tab.2	visual	[770.0, 60.0, 110.0, 32.0]	[777, 60, 103, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2	hit	[770.0, 60.0, 78.0, 32.0]	[777, 60, 78, 32]	[7.0, 0.0, 0.0, 0.0]
+pane.tab.2	text	[806.0, 67.5, 30.66, 17.0]	[813, 68.1, 30.656666666666638, 16.799999999999997]	[7.0, 0.6, -0.0, -0.2]
+pane.tab.2.close	visual	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	hit	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	text	[859.52, 66.5, 8.97, 19.0]	[867, 65.9, 8.960000000000036, 19.200000000000003]	[7.48, -0.6, -0.01, 0.2]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.81% changed pixels	RGB mean abs. difference (10.75, 10.58, 10.56)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	4.72% changed pixels	RGB mean abs. difference (3.21, 3.25, 3.3)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	35.97% changed pixels	RGB mean abs. difference (3.37, 3.7, 4.05)
+
+pane-narrow-full-browser dark: egui/wpf-parity/f60551cd/pane/dark-narrow-full-browser.png | wpf/parity/pane/pane-narrow-full-browser-dark.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	75.57% changed pixels	RGB mean abs. difference (167.82, 166.55, 163.92)
+region pixels	chat	83.61% changed pixels	RGB mean abs. difference (187.89, 186.52, 183.53)
+region pixels	pane	86.02% changed pixels	RGB mean abs. difference (193.44, 192.02, 188.93)
+region pixels	sidebar	17.06% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	10.48% changed pixels	RGB mean abs. difference (14.02, 14.05, 14.03)
+
+pane-narrow-full-chat dark: egui/wpf-parity/f60551cd/pane/dark-narrow-full-chat.png | wpf/parity/pane/pane-narrow-full-chat-dark.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	19.99% changed pixels	RGB mean abs. difference (9.65, 9.37, 9.15)
+region pixels	chat	21.22% changed pixels	RGB mean abs. difference (10.16, 9.91, 9.63)
+region pixels	chat-surface	21.22% changed pixels	RGB mean abs. difference (10.16, 9.91, 9.63)
+region pixels	composer	13.93% changed pixels	RGB mean abs. difference (5.72, 5.84, 5.97)
+region pixels	pane	10.32% changed pixels	RGB mean abs. difference (3.73, 3.67, 3.6)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.86, 1.89, 1.94)
+
+pane-narrow-many-tabs dark: egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs.png | wpf/parity/pane/pane-narrow-many-tabs-dark.png
+8 comparable anchors, 5 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.44% changed pixels	RGB mean abs. difference (10.77, 10.61, 10.6)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.26, 3.34, 3.43)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	35.97% changed pixels	RGB mean abs. difference (3.38, 3.71, 4.06)
+
+pane-narrow-many-tabs@scroll dark: egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-dark.png
+8 comparable anchors, 6 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.45% changed pixels	RGB mean abs. difference (10.78, 10.62, 10.62)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.32, 3.4, 3.49)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	35.97% changed pixels	RGB mean abs. difference (3.35, 3.68, 4.03)
+
+pane-narrow-many-tabs@scroll-hover dark: egui/wpf-parity/f60551cd/pane/dark-narrow-many-tabs@scroll-hover.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-hover-dark.png
+8 comparable anchors, 6 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.45% changed pixels	RGB mean abs. difference (10.82, 10.66, 10.66)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.94)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	7.00% changed pixels	RGB mean abs. difference (3.43, 3.51, 3.61)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	35.98% changed pixels	RGB mean abs. difference (3.38, 3.71, 4.06)
+
+pane-narrow-servers dark: egui/wpf-parity/f60551cd/pane/dark-narrow-servers.png | wpf/parity/pane/pane-narrow-servers-dark.png
+11 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.77% changed pixels	RGB mean abs. difference (10.58, 10.42, 10.42)
+region pixels	chat	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.95)
+region pixels	chat-surface	30.65% changed pixels	RGB mean abs. difference (15.31, 15.06, 14.95)
+region pixels	composer	26.81% changed pixels	RGB mean abs. difference (10.0, 10.32, 10.79)
+region pixels	pane	4.60% changed pixels	RGB mean abs. difference (2.6, 2.67, 2.77)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	35.98% changed pixels	RGB mean abs. difference (3.37, 3.7, 4.05)
+
+pane-wide-browser dark: egui/wpf-parity/f60551cd/pane/dark-wide-browser.png | wpf/parity/pane/pane-wide-browser-dark.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	58.22% changed pixels	RGB mean abs. difference (93.04, 92.24, 90.8)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	88.44% changed pixels	RGB mean abs. difference (193.17, 191.82, 188.84)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.93% changed pixels	RGB mean abs. difference (13.87, 14.37, 14.84)
+
+pane-wide-browser@hover dark: egui/wpf-parity/f60551cd/pane/dark-wide-browser@hover.png | wpf/parity/pane/pane-wide-browser@hover-dark.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	58.53% changed pixels	RGB mean abs. difference (93.07, 92.27, 90.83)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	89.12% changed pixels	RGB mean abs. difference (193.22, 191.88, 188.91)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.86, 14.36, 14.83)
+
+pane-wide-browser@keyboard dark: egui/wpf-parity/f60551cd/pane/dark-wide-browser@keyboard.png | wpf/parity/pane/pane-wide-browser@keyboard-dark.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	58.28% changed pixels	RGB mean abs. difference (93.14, 92.34, 90.9)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	88.57% changed pixels	RGB mean abs. difference (193.38, 192.05, 189.07)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.94% changed pixels	RGB mean abs. difference (13.91, 14.41, 14.88)
+
+pane-wide-diff dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff.png | wpf/parity/pane/pane-wide-diff-dark.png
+13 comparable anchors, 21 residual rows
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	32.90% changed pixels	RGB mean abs. difference (11.72, 11.43, 11.18)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	30.50% changed pixels	RGB mean abs. difference (7.15, 7.0, 6.75)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.68, 10.02)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.86, 14.36, 14.83)
+
+pane-wide-diff@expanded dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@expanded.png | wpf/parity/pane/pane-wide-diff@expanded-dark.png
+13 comparable anchors, 66 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.10.10.number.new	egui only
+pane.diff.unified.10.10.number.old	egui only
+pane.diff.unified.10.10.sign	egui only
+pane.diff.unified.11.11.number.new	egui only
+pane.diff.unified.11.11.number.old	egui only
+pane.diff.unified.11.11.sign	egui only
+pane.diff.unified.12.12.number.new	egui only
+pane.diff.unified.12.12.number.old	egui only
+pane.diff.unified.12.12.sign	egui only
+pane.diff.unified.13.13.number.new	egui only
+pane.diff.unified.13.13.number.old	egui only
+pane.diff.unified.13.13.sign	egui only
+pane.diff.unified.14.14.number.new	egui only
+pane.diff.unified.14.14.number.old	egui only
+pane.diff.unified.14.14.sign	egui only
+pane.diff.unified.15.15.number.new	egui only
+pane.diff.unified.15.15.number.old	egui only
+pane.diff.unified.15.15.sign	egui only
+pane.diff.unified.16.16.number.new	egui only
+pane.diff.unified.16.16.number.old	egui only
+pane.diff.unified.16.16.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified.7.7.number.new	egui only
+pane.diff.unified.7.7.number.old	egui only
+pane.diff.unified.7.7.sign	egui only
+pane.diff.unified.8.8.number.new	egui only
+pane.diff.unified.8.8.number.old	egui only
+pane.diff.unified.8.8.sign	egui only
+pane.diff.unified.9.9.number.new	egui only
+pane.diff.unified.9.9.number.old	egui only
+pane.diff.unified.9.9.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	39.61% changed pixels	RGB mean abs. difference (19.36, 19.06, 18.09)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	45.87% changed pixels	RGB mean abs. difference (24.65, 24.44, 22.56)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-wide-diff@fold dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@fold.png | wpf/parity/pane/pane-wide-diff@fold-dark.png
+13 comparable anchors, 29 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	37.89% changed pixels	RGB mean abs. difference (16.68, 16.56, 15.67)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	41.92% changed pixels	RGB mean abs. difference (18.49, 18.71, 17.01)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.94, 14.44, 14.91)
+
+pane-wide-diff@menu-empty dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@menu-empty.png | wpf/parity/pane/pane-wide-diff@menu-empty-dark.png
+16 comparable anchors, 26 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit recorded only by egui
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit recorded only by egui
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	31.19% changed pixels	RGB mean abs. difference (10.92, 10.71, 10.53)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	26.60% changed pixels	RGB mean abs. difference (5.35, 5.34, 5.25)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-wide-diff@menu-selection dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@menu-selection.png | wpf/parity/pane/pane-wide-diff@menu-selection-dark.png
+16 comparable anchors, 26 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	32.61% changed pixels	RGB mean abs. difference (11.17, 10.98, 10.83)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	29.83% changed pixels	RGB mean abs. difference (5.9, 5.95, 5.94)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.93% changed pixels	RGB mean abs. difference (13.87, 14.38, 14.85)
+
+pane-wide-diff@side dark: egui/wpf-parity/f60551cd/pane/dark-wide-diff@side.png | wpf/parity/pane/pane-wide-diff@side-dark.png
+13 comparable anchors, 31 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.new.1.1.number.new	egui only
+pane.diff.new.1.1.sign	egui only
+pane.diff.new.17.17.number.new	egui only
+pane.diff.new.17.17.sign	egui only
+pane.diff.new.18.18.number.new	egui only
+pane.diff.new.18.18.sign	egui only
+pane.diff.new.19.19.number.new	egui only
+pane.diff.new.19.19.sign	egui only
+pane.diff.new.2.2.number.new	egui only
+pane.diff.new.2.2.sign	egui only
+pane.diff.new.3.3.number.new	egui only
+pane.diff.new.3.3.sign	egui only
+pane.diff.new.4.4.number.new	egui only
+pane.diff.new.4.4.sign	egui only
+pane.diff.old.1.1.number.old	egui only
+pane.diff.old.1.1.sign	egui only
+pane.diff.old.17.17.number.old	egui only
+pane.diff.old.17.17.sign	egui only
+pane.diff.old.18.18.number.old	egui only
+pane.diff.old.18.18.sign	egui only
+pane.diff.old.19.19.number.old	egui only
+pane.diff.old.19.19.sign	egui only
+pane.diff.old.2.2.number.old	egui only
+pane.diff.old.2.2.sign	egui only
+pane.diff.old.3.3.number.old	egui only
+pane.diff.old.3.3.sign	egui only
+pane.diff.old.4.4.number.old	egui only
+pane.diff.old.4.4.sign	egui only
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	37.96% changed pixels	RGB mean abs. difference (20.78, 20.55, 20.27)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	42.08% changed pixels	RGB mean abs. difference (27.89, 27.83, 27.53)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.93, 14.43, 14.9)
+
+pane-wide-empty dark: egui/wpf-parity/f60551cd/pane/dark-wide-empty.png | wpf/parity/pane/pane-wide-empty-dark.png
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.62% changed pixels	RGB mean abs. difference (8.97, 8.76, 8.62)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	2.42% changed pixels	RGB mean abs. difference (0.87, 0.87, 0.89)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.01)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-wide-files dark: egui/wpf-parity/f60551cd/pane/dark-wide-files.png | wpf/parity/pane/pane-wide-files-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.88% changed pixels	RGB mean abs. difference (9.44, 9.22, 9.08)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.03% changed pixels	RGB mean abs. difference (1.94, 1.94, 1.93)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.87, 14.37, 14.84)
+
+pane-wide-files@git-hover dark: egui/wpf-parity/f60551cd/pane/dark-wide-files@git-hover.png | wpf/parity/pane/pane-wide-files@git-hover-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.05% changed pixels	RGB mean abs. difference (9.48, 9.27, 9.14)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.41% changed pixels	RGB mean abs. difference (2.04, 2.05, 2.07)
+region pixels	sidebar	17.08% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.93% changed pixels	RGB mean abs. difference (13.89, 14.39, 14.86)
+
+pane-wide-files@keyboard dark: egui/wpf-parity/f60551cd/pane/dark-wide-files@keyboard.png | wpf/parity/pane/pane-wide-files@keyboard-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.22% changed pixels	RGB mean abs. difference (10.02, 9.82, 9.68)
+region pixels	chat	34.14% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	chat-surface	34.14% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.48)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.78% changed pixels	RGB mean abs. difference (3.28, 3.29, 3.31)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.84, 9.66, 10.0)
+region pixels	titlebar	56.94% changed pixels	RGB mean abs. difference (13.86, 14.36, 14.83)
+
+pane-wide-files@selected dark: egui/wpf-parity/f60551cd/pane/dark-wide-files@selected.png | wpf/parity/pane/pane-wide-files@selected-dark.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.28% changed pixels	RGB mean abs. difference (9.91, 9.75, 9.7)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	8.51% changed pixels	RGB mean abs. difference (3.04, 3.14, 3.36)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.99)
+region pixels	titlebar	56.91% changed pixels	RGB mean abs. difference (13.85, 14.36, 14.83)
+
+pane-wide-full-browser dark: egui/wpf-parity/f60551cd/pane/dark-wide-full-browser.png | wpf/parity/pane/pane-wide-full-browser-dark.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	75.57% changed pixels	RGB mean abs. difference (167.82, 166.55, 163.92)
+region pixels	chat	83.61% changed pixels	RGB mean abs. difference (187.89, 186.52, 183.53)
+region pixels	pane	86.02% changed pixels	RGB mean abs. difference (193.44, 192.02, 188.93)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	10.49% changed pixels	RGB mean abs. difference (14.02, 14.05, 14.03)
+
+pane-wide-full-chat dark: egui/wpf-parity/f60551cd/pane/dark-wide-full-chat.png | wpf/parity/pane/pane-wide-full-chat-dark.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	19.99% changed pixels	RGB mean abs. difference (9.65, 9.37, 9.15)
+region pixels	chat	21.22% changed pixels	RGB mean abs. difference (10.16, 9.91, 9.63)
+region pixels	chat-surface	21.22% changed pixels	RGB mean abs. difference (10.16, 9.91, 9.63)
+region pixels	composer	13.93% changed pixels	RGB mean abs. difference (5.72, 5.84, 5.97)
+region pixels	pane	10.32% changed pixels	RGB mean abs. difference (3.73, 3.67, 3.6)
+region pixels	sidebar	17.06% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.87, 1.89, 1.94)
+
+pane-wide-many-tabs dark: egui/wpf-parity/f60551cd/pane/dark-wide-many-tabs.png | wpf/parity/pane/pane-wide-many-tabs-dark.png
+8 comparable anchors, 9 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tab.3	WPF only
+pane.tab.4	WPF only
+pane.tab.8	egui only
+pane.tab.9	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.72% changed pixels	RGB mean abs. difference (9.67, 9.48, 9.36)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	4.95% changed pixels	RGB mean abs. difference (2.48, 2.53, 2.59)
+region pixels	sidebar	17.08% changed pixels	RGB mean abs. difference (10.84, 9.66, 10.0)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-wide-servers dark: egui/wpf-parity/f60551cd/pane/dark-wide-servers.png | wpf/parity/pane/pane-wide-servers-dark.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.99% changed pixels	RGB mean abs. difference (9.39, 9.19, 9.06)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.35, 15.92, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	3.27% changed pixels	RGB mean abs. difference (1.84, 1.87, 1.9)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.68, 10.02)
+region pixels	titlebar	56.91% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-wide-servers@add dark: egui/wpf-parity/f60551cd/pane/dark-wide-servers@add.png | wpf/parity/pane/pane-wide-servers@add-dark.png
+16 comparable anchors, 10 residual rows
+menu.item.pane.tab.browser	visual	[707.0, 101.0, 240.0, 32.0]	[796, 101, 152, 32]	[89.0, 0.0, -88.0, 0.0]
+menu.item.pane.tab.browser	hit recorded only by egui
+menu.item.pane.tab.browser	text	[719.0, 108.5, 52.38, 17.0]	[807, 108.6, 52.36000000000001, 16.8]	[88.0, 0.1, -0.02, -0.2]
+menu.item.pane.tab.files	visual	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	hit	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	text	[719.0, 140.5, 28.25, 17.0]	[807, 142.6, 28.236666666666668, 16.8]	[88.0, 2.1, -0.01, -0.2]
+menu.item.pane.tab.terminal	visual	[707.0, 165.0, 240.0, 32.0]	[796, 169, 152, 32]	[89.0, 4.0, -88.0, 0.0]
+menu.item.pane.tab.terminal	hit recorded only by egui
+menu.item.pane.tab.terminal	text	[719.0, 172.5, 55.16, 17.0]	[807, 176.6, 55.160000000000004, 16.8]	[88.0, 4.1, 0.0, -0.2]
+menu.surface.pane.add	WPF only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.51% changed pixels	RGB mean abs. difference (9.89, 9.74, 9.69)
+region pixels	chat	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.13% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	11.33% changed pixels	RGB mean abs. difference (2.98, 3.12, 3.33)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+pane-wide-servers@hover dark: egui/wpf-parity/f60551cd/pane/dark-wide-servers@hover.png | wpf/parity/pane/pane-wide-servers@hover-dark.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.58% changed pixels	RGB mean abs. difference (9.9, 9.77, 9.75)
+region pixels	chat	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	chat-surface	34.12% changed pixels	RGB mean abs. difference (16.34, 15.91, 15.47)
+region pixels	composer	29.91% changed pixels	RGB mean abs. difference (12.79, 13.21, 13.84)
+region pixels	pane	11.49% changed pixels	RGB mean abs. difference (2.99, 3.18, 3.45)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.94, 14.44, 14.91)
+
+term-bash-prompt dark: egui/wpf-parity/f60551cd/pane/dark-bash-prompt.png | wpf/parity/pane/term-bash-prompt-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.84% changed pixels	RGB mean abs. difference (11.2, 11.34, 11.24)
+region pixels	chat	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	chat-surface	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	9.72% changed pixels	RGB mean abs. difference (5.92, 6.72, 6.82)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.94% changed pixels	RGB mean abs. difference (13.87, 14.38, 14.85)
+
+term-exited dark: egui/wpf-parity/f60551cd/pane/dark-exited.png | wpf/parity/pane/term-exited-dark.png
+11 comparable anchors, 2 residual rows
+terminal.status.restart	visual	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+terminal.status.restart	hit	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.59% changed pixels	RGB mean abs. difference (10.54, 10.51, 10.43)
+region pixels	chat	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	chat-surface	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	6.85% changed pixels	RGB mean abs. difference (4.4, 4.82, 4.96)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.94% changed pixels	RGB mean abs. difference (13.94, 14.44, 14.91)
+
+term-htop dark: egui/wpf-parity/f60551cd/pane/dark-htop.png | wpf/parity/pane/term-htop-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.14% changed pixels	RGB mean abs. difference (10.75, 11.47, 11.28)
+region pixels	chat	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	chat-surface	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	10.40% changed pixels	RGB mean abs. difference (4.88, 7.01, 6.9)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.94% changed pixels	RGB mean abs. difference (13.91, 14.41, 14.88)
+
+term-htop-full dark: egui/wpf-parity/f60551cd/pane/dark-htop-full.png | wpf/parity/pane/term-htop-full-dark.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	6.73% changed pixels	RGB mean abs. difference (3.92, 4.84, 4.82)
+region pixels	chat	5.85% changed pixels	RGB mean abs. difference (2.75, 3.85, 3.81)
+region pixels	pane	5.91% changed pixels	RGB mean abs. difference (2.71, 3.84, 3.8)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	10.50% changed pixels	RGB mean abs. difference (14.06, 14.09, 14.08)
+
+term-panel-fullchat dark: egui/wpf-parity/f60551cd/pane/dark-panel-fullchat.png | wpf/parity/pane/term-panel-fullchat-dark.png
+11 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 322]	[0.0, 56.0, 0.0, -225.0]
+region bounds	composer	[112.0, 291.34, 784.0, 122.0]	[112, 286, 784, 122]	[0.0, -5.34, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.56% changed pixels	RGB mean abs. difference (9.59, 9.86, 10.17)
+region pixels	chat	26.38% changed pixels	RGB mean abs. difference (10.09, 10.45, 10.78)
+region pixels	chat-surface	26.38% changed pixels	RGB mean abs. difference (10.09, 10.45, 10.78)
+region pixels	composer	22.13% changed pixels	RGB mean abs. difference (7.93, 8.17, 8.5)
+region pixels	pane	8.05% changed pixels	RGB mean abs. difference (2.55, 2.62, 2.76)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.84, 9.66, 10.0)
+region pixels	titlebar	5.46% changed pixels	RGB mean abs. difference (1.86, 1.88, 1.93)
+
+term-panel-maximised dark: egui/wpf-parity/f60551cd/pane/dark-panel-maximised.png | wpf/parity/pane/term-panel-maximised-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	6.29% changed pixels	RGB mean abs. difference (4.22, 4.44, 4.48)
+region pixels	chat	5.44% changed pixels	RGB mean abs. difference (3.3, 3.62, 3.64)
+region pixels	chat-surface	5.44% changed pixels	RGB mean abs. difference (3.3, 3.62, 3.64)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	9.34% changed pixels	RGB mean abs. difference (11.18, 11.21, 11.2)
+
+term-panel-open dark: egui/wpf-parity/f60551cd/pane/dark-panel-open.png | wpf/parity/pane/term-panel-open-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.21% changed pixels	RGB mean abs. difference (10.54, 10.73, 10.75)
+region pixels	chat	25.98% changed pixels	RGB mean abs. difference (11.16, 11.44, 11.45)
+region pixels	chat-surface	25.98% changed pixels	RGB mean abs. difference (11.16, 11.44, 11.45)
+region pixels	composer	21.51% changed pixels	RGB mean abs. difference (7.93, 8.17, 8.5)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	5.44% changed pixels	RGB mean abs. difference (1.83, 1.85, 1.9)
+
+term-panel-open@hover dark: egui/wpf-parity/f60551cd/pane/dark-panel-open@hover.png | wpf/parity/pane/term-panel-open@hover-dark.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.37% changed pixels	RGB mean abs. difference (10.56, 10.74, 10.78)
+region pixels	chat	26.16% changed pixels	RGB mean abs. difference (11.18, 11.46, 11.47)
+region pixels	chat-surface	26.16% changed pixels	RGB mean abs. difference (11.18, 11.46, 11.47)
+region pixels	composer	21.51% changed pixels	RGB mean abs. difference (7.93, 8.17, 8.5)
+region pixels	sidebar	17.07% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.86, 1.89, 1.93)
+
+term-panel-open@paste dark: egui/wpf-parity/f60551cd/pane/dark-panel-open@paste.png | wpf/parity/pane/term-panel-open@paste-dark.png
+11 comparable anchors, 2 residual rows
+dialog.paste.action.cancel	text recorded only by egui
+dialog.paste.action.paste	text recorded only by egui
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.73% changed pixels	RGB mean abs. difference (5.79, 5.92, 5.83)
+card	7.62% changed pixels	RGB mean abs. difference (6.24, 6.19, 6.1)
+outside card	24.79% changed pixels	RGB mean abs. difference (5.69, 5.86, 5.78)
+region pixels	chat	23.19% changed pixels	RGB mean abs. difference (6.14, 6.32, 6.21)
+region pixels	chat-surface	23.19% changed pixels	RGB mean abs. difference (6.14, 6.32, 6.21)
+region pixels	composer	12.17% changed pixels	RGB mean abs. difference (4.21, 4.29, 4.35)
+region pixels	sidebar	16.98% changed pixels	RGB mean abs. difference (5.8, 5.26, 5.47)
+region pixels	titlebar	5.42% changed pixels	RGB mean abs. difference (1.0, 1.03, 1.05)
+
+term-panel-open@search dark: egui/wpf-parity/f60551cd/pane/dark-panel-open@search.png | wpf/parity/pane/term-panel-open@search-dark.png
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[605, 469.9, 33.99333333333333, 16.2]	[1.0, -2.6, -1.26, -0.8]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	26.38% changed pixels	RGB mean abs. difference (10.97, 11.15, 11.12)
+region pixels	chat	28.44% changed pixels	RGB mean abs. difference (11.65, 11.91, 11.85)
+region pixels	chat-surface	28.44% changed pixels	RGB mean abs. difference (11.65, 11.91, 11.85)
+region pixels	composer	21.51% changed pixels	RGB mean abs. difference (7.93, 8.17, 8.5)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.86, 1.89, 1.94)
+
+term-panel-rename dark: egui/wpf-parity/f60551cd/pane/dark-panel-rename.png | wpf/parity/pane/term-panel-rename-dark.png
+7 comparable anchors, 2 residual rows
+terminal.panel.tab.1	text	[292.0, 424.5, 34.0, 17.0]	[292, 422.1, 30.78666666666669, 16.80000000000001]	[0.0, -2.4, -3.21, -0.2]
+terminal.panel.tab.1.rename	egui only
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.49% changed pixels	RGB mean abs. difference (10.64, 10.82, 10.85)
+region pixels	chat	26.30% changed pixels	RGB mean abs. difference (11.27, 11.55, 11.56)
+region pixels	chat-surface	26.30% changed pixels	RGB mean abs. difference (11.27, 11.55, 11.56)
+region pixels	composer	21.51% changed pixels	RGB mean abs. difference (7.93, 8.17, 8.5)
+region pixels	sidebar	17.08% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	5.45% changed pixels	RGB mean abs. difference (1.85, 1.88, 1.93)
+
+term-powershell-prompt dark: egui/wpf-parity/f60551cd/pane/dark-powershell-prompt.png | wpf/parity/pane/term-powershell-prompt-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.50% changed pixels	RGB mean abs. difference (9.95, 9.77, 9.54)
+region pixels	chat	34.20% changed pixels	RGB mean abs. difference (16.41, 15.98, 15.54)
+region pixels	chat-surface	34.20% changed pixels	RGB mean abs. difference (16.41, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	4.37% changed pixels	RGB mean abs. difference (3.06, 3.14, 2.92)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.68, 10.02)
+region pixels	titlebar	56.91% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+term-search dark: egui/wpf-parity/f60551cd/pane/dark-search.png | wpf/parity/pane/term-search-dark.png
+13 comparable anchors, 1 residual rows
+terminal.search.query	text	[516.0, 150.5, 43.22, 17.0]	[517, 147.9, 41.690000000000005, 16.2]	[1.0, -2.6, -1.53, -0.8]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	27.30% changed pixels	RGB mean abs. difference (13.74, 13.59, 13.41)
+region pixels	chat	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	chat-surface	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	17.64% changed pixels	RGB mean abs. difference (11.72, 11.86, 11.78)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.84, 9.67, 10.01)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.85, 14.35, 14.82)
+
+term-selection dark: egui/wpf-parity/f60551cd/pane/dark-selection.png | wpf/parity/pane/term-selection-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.99% changed pixels	RGB mean abs. difference (11.13, 11.26, 11.15)
+region pixels	chat	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	chat-surface	34.20% changed pixels	RGB mean abs. difference (16.4, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	10.06% changed pixels	RGB mean abs. difference (5.75, 6.52, 6.59)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.82, 9.64, 9.98)
+region pixels	titlebar	56.95% changed pixels	RGB mean abs. difference (13.94, 14.44, 14.91)
+
+term-vim dark: egui/wpf-parity/f60551cd/pane/dark-vim.png | wpf/parity/pane/term-vim-dark.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	25.32% changed pixels	RGB mean abs. difference (12.51, 12.85, 12.44)
+region pixels	chat	34.21% changed pixels	RGB mean abs. difference (16.41, 15.98, 15.54)
+region pixels	chat-surface	34.21% changed pixels	RGB mean abs. difference (16.41, 15.98, 15.54)
+region pixels	composer	30.20% changed pixels	RGB mean abs. difference (13.02, 13.45, 14.1)
+region pixels	pane	13.11% changed pixels	RGB mean abs. difference (8.9, 10.17, 9.56)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.02)
+region pixels	titlebar	56.92% changed pixels	RGB mean abs. difference (13.86, 14.36, 14.83)
+
+term-vim-full dark: egui/wpf-parity/f60551cd/pane/dark-vim-full.png | wpf/parity/pane/term-vim-full-dark.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	7.78% changed pixels	RGB mean abs. difference (5.61, 6.11, 5.87)
+region pixels	chat	7.03% changed pixels	RGB mean abs. difference (4.65, 5.29, 4.99)
+region pixels	pane	7.13% changed pixels	RGB mean abs. difference (4.67, 5.32, 5.02)
+region pixels	sidebar	17.09% changed pixels	RGB mean abs. difference (10.85, 9.67, 10.01)
+region pixels	titlebar	10.48% changed pixels	RGB mean abs. difference (14.02, 14.05, 14.03)
+
+pane-docked-full-chat light: egui/wpf-parity/f60551cd/pane/light-docked-full-chat.png | wpf/parity/pane/pane-docked-full-chat-light.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[1058.0, 67.5, 125.94, 17.0]	[1058, 68.1, 130, 16.799999999999997]	[0.0, 0.6, 4.06, -0.2]
+region bounds	chat	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	chat-surface	[280.0, 40.0, 700.0, 760.0]	[280, 96, 1000, 704]	[0.0, 56.0, 300.0, -56.0]
+region bounds	composer	[312.0, 624.0, 644.0, 166.0]	[312, 624, 644, 166]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	16.89% changed pixels	RGB mean abs. difference (10.37, 10.32, 10.0)
+region pixels	chat	20.09% changed pixels	RGB mean abs. difference (13.04, 12.93, 12.64)
+region pixels	chat-surface	20.09% changed pixels	RGB mean abs. difference (13.04, 12.93, 12.64)
+region pixels	composer	6.14% changed pixels	RGB mean abs. difference (5.34, 5.16, 4.9)
+region pixels	pane	9.84% changed pixels	RGB mean abs. difference (4.72, 4.66, 4.58)
+region pixels	sidebar	6.79% changed pixels	RGB mean abs. difference (3.52, 3.79, 3.61)
+region pixels	titlebar	28.27% changed pixels	RGB mean abs. difference (4.43, 4.32, 3.76)
+
+pane-docked-split light: egui/wpf-parity/f60551cd/pane/light-docked-split.png | wpf/parity/pane/pane-docked-split-light.png
+9 comparable anchors, 3 residual rows
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.4	egui only
+region bounds	chat	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	chat-surface	[280.0, 40.0, 420.0, 760.0]	[280, 40, 715, 760]	[0.0, 0.0, 295.0, 0.0]
+region bounds	composer	[312.0, 588.0, 364.0, 202.0]	[312, 596, 359, 194]	[0.0, 8.0, -5.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 280.0, 800.0]	[0, 0, 280, 800]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 1280.0, 40.0]	[0, 0, 1280, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	35.73% changed pixels	RGB mean abs. difference (11.44, 11.3, 10.67)
+region pixels	chat	29.77% changed pixels	RGB mean abs. difference (19.32, 19.1, 18.57)
+region pixels	chat-surface	29.77% changed pixels	RGB mean abs. difference (19.32, 19.1, 18.57)
+region pixels	composer	19.43% changed pixels	RGB mean abs. difference (10.07, 9.67, 8.96)
+region pixels	pane	92.85% changed pixels	RGB mean abs. difference (7.03, 6.7, 5.39)
+region pixels	sidebar	6.79% changed pixels	RGB mean abs. difference (3.52, 3.79, 3.61)
+region pixels	titlebar	50.24% changed pixels	RGB mean abs. difference (6.73, 6.39, 5.38)
+
+pane-narrow-browser light: egui/wpf-parity/f60551cd/pane/light-narrow-browser.png | wpf/parity/pane/pane-narrow-browser-light.png
+9 comparable anchors, 5 residual rows
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	47.29% changed pixels	RGB mean abs. difference (12.11, 12.03, 11.39)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	89.89% changed pixels	RGB mean abs. difference (8.29, 7.85, 6.43)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.01, 4.64, 3.94)
+
+pane-narrow-browser@overflow light: egui/wpf-parity/f60551cd/pane/light-narrow-browser@overflow.png | wpf/parity/pane/pane-narrow-browser@overflow-light.png
+7 comparable anchors, 14 residual rows
+menu.item.pane.browser.external	egui only
+menu.item.pane.browser.inspect	egui only
+menu.surface.pane.browser	egui only
+pane.browser.address	visual	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	hit	[775.04, 100.0, 140.96, 32.0]	[775, 100, 105, 32]	[-0.04, 0.0, -35.96, 0.0]
+pane.browser.address	text	[811.03, 110.5, 92.96, 17.0]	[811, 110.1, 57, 16.8]	[-0.03, -0.4, -35.96, -0.2]
+pane.browser.external	WPF only
+pane.browser.inspect	WPF only
+pane.browser.more	egui only
+pane.tab.1	WPF only
+pane.tab.2	WPF only
+pane.tab.3	egui only
+pane.tab.4	egui only
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	47.74% changed pixels	RGB mean abs. difference (12.45, 12.37, 11.71)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	91.45% changed pixels	RGB mean abs. difference (9.49, 9.03, 7.56)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.0, 4.63, 3.93)
+
+pane-narrow-diff light: egui/wpf-parity/f60551cd/pane/light-narrow-diff.png | wpf/parity/pane/pane-narrow-diff-light.png
+11 comparable anchors, 22 residual rows
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	33.79% changed pixels	RGB mean abs. difference (12.73, 12.66, 12.23)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	42.27% changed pixels	RGB mean abs. difference (10.46, 10.07, 9.4)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	35.92% changed pixels	RGB mean abs. difference (5.04, 4.68, 3.97)
+
+pane-narrow-empty light: egui/wpf-parity/f60551cd/pane/light-narrow-empty.png | wpf/parity/pane/pane-narrow-empty-light.png
+10 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.74% changed pixels	RGB mean abs. difference (10.11, 10.14, 9.87)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	3.34% changed pixels	RGB mean abs. difference (1.23, 1.17, 1.08)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.07, 10.95, 10.42)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.05, 4.68, 3.98)
+
+pane-narrow-files light: egui/wpf-parity/f60551cd/pane/light-narrow-files.png | wpf/parity/pane/pane-narrow-files-light.png
+22 comparable anchors, 9 residual rows
+pane.tab.1	visual	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	hit	[667.04, 60.0, 102.96, 32.0]	[667, 60, 110, 32]	[-0.04, 0.0, 7.04, 0.0]
+pane.tab.1	text	[696.0, 67.5, 52.69, 17.0]	[703, 68.1, 52.683333333333394, 16.799999999999997]	[7.0, 0.6, -0.01, -0.2]
+pane.tab.2	visual	[770.0, 60.0, 110.0, 32.0]	[777, 60, 103, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2	hit	[770.0, 60.0, 78.0, 32.0]	[777, 60, 78, 32]	[7.0, 0.0, 0.0, 0.0]
+pane.tab.2	text	[806.0, 67.5, 30.66, 17.0]	[813, 68.1, 30.656666666666638, 16.799999999999997]	[7.0, 0.6, -0.0, -0.2]
+pane.tab.2.close	visual	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	hit	[848.0, 60.0, 32.0, 32.0]	[855, 60, 25, 32]	[7.0, 0.0, -7.0, 0.0]
+pane.tab.2.close	text	[859.52, 66.5, 8.97, 19.0]	[867, 65.9, 8.960000000000036, 19.200000000000003]	[7.48, -0.6, -0.01, 0.2]
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.17% changed pixels	RGB mean abs. difference (10.72, 10.75, 10.47)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	4.82% changed pixels	RGB mean abs. difference (3.4, 3.32, 3.19)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.06, 10.93, 10.41)
+region pixels	titlebar	35.92% changed pixels	RGB mean abs. difference (5.05, 4.69, 3.98)
+
+pane-narrow-full-browser light: egui/wpf-parity/f60551cd/pane/light-narrow-full-browser.png | wpf/parity/pane/pane-narrow-full-browser-light.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	75.59% changed pixels	RGB mean abs. difference (5.99, 5.78, 4.73)
+region pixels	chat	83.63% changed pixels	RGB mean abs. difference (5.04, 4.76, 3.64)
+region pixels	pane	86.04% changed pixels	RGB mean abs. difference (5.08, 4.8, 3.65)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.08, 10.96, 10.43)
+region pixels	titlebar	10.49% changed pixels	RGB mean abs. difference (15.19, 14.96, 14.52)
+
+pane-narrow-full-chat light: egui/wpf-parity/f60551cd/pane/light-narrow-full-chat.png | wpf/parity/pane/pane-narrow-full-chat-light.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.59% changed pixels	RGB mean abs. difference (9.25, 9.38, 9.29)
+region pixels	chat	21.89% changed pixels	RGB mean abs. difference (9.74, 9.84, 9.78)
+region pixels	chat-surface	21.89% changed pixels	RGB mean abs. difference (9.74, 9.84, 9.78)
+region pixels	composer	16.87% changed pixels	RGB mean abs. difference (6.03, 5.84, 5.53)
+region pixels	pane	10.54% changed pixels	RGB mean abs. difference (3.85, 3.86, 3.88)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.38% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.83)
+
+pane-narrow-many-tabs light: egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs.png | wpf/parity/pane/pane-narrow-many-tabs-light.png
+8 comparable anchors, 5 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.78% changed pixels	RGB mean abs. difference (10.76, 10.77, 10.48)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.54, 3.42, 3.22)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.0, 4.63, 3.93)
+
+pane-narrow-many-tabs@scroll-hover light: egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll-hover.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-hover-light.png
+8 comparable anchors, 6 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.78% changed pixels	RGB mean abs. difference (10.81, 10.82, 10.52)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	7.00% changed pixels	RGB mean abs. difference (3.74, 3.6, 3.39)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	35.88% changed pixels	RGB mean abs. difference (4.95, 4.59, 3.89)
+
+pane-narrow-many-tabs@scroll light: egui/wpf-parity/f60551cd/pane/light-narrow-many-tabs@scroll.png | wpf/parity/pane/pane-narrow-many-tabs@scroll-light.png
+8 comparable anchors, 6 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tabs.scroll	egui only
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.77% changed pixels	RGB mean abs. difference (10.78, 10.79, 10.5)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.08, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	6.97% changed pixels	RGB mean abs. difference (3.61, 3.48, 3.27)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.03, 4.67, 3.97)
+
+pane-narrow-servers light: egui/wpf-parity/f60551cd/pane/light-narrow-servers.png | wpf/parity/pane/pane-narrow-servers-light.png
+11 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 611.04, 547.0]	[48, 40, 606, 547]	[0.0, 0.0, -5.04, 0.0]
+region bounds	composer	[112.0, 419.0, 483.03, 158.0]	[112, 427, 478, 150]	[0.0, 8.0, -5.03, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.11% changed pixels	RGB mean abs. difference (10.56, 10.58, 10.29)
+region pixels	chat	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	chat-surface	31.20% changed pixels	RGB mean abs. difference (15.04, 15.09, 14.81)
+region pixels	composer	28.86% changed pixels	RGB mean abs. difference (10.85, 10.39, 9.57)
+region pixels	pane	4.62% changed pixels	RGB mean abs. difference (2.83, 2.72, 2.55)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.41)
+region pixels	titlebar	35.91% changed pixels	RGB mean abs. difference (5.05, 4.68, 3.98)
+
+pane-wide-browser light: egui/wpf-parity/f60551cd/pane/light-wide-browser.png | wpf/parity/pane/pane-wide-browser-light.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	58.46% changed pixels	RGB mean abs. difference (11.7, 11.64, 10.96)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	88.44% changed pixels	RGB mean abs. difference (7.08, 6.72, 5.45)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.99% changed pixels	RGB mean abs. difference (17.36, 16.69, 15.36)
+
+pane-wide-browser@hover light: egui/wpf-parity/f60551cd/pane/light-wide-browser@hover.png | wpf/parity/pane/pane-wide-browser@hover-light.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	58.75% changed pixels	RGB mean abs. difference (11.72, 11.65, 10.97)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	89.12% changed pixels	RGB mean abs. difference (7.13, 6.77, 5.49)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.3, 16.63, 15.3)
+
+pane-wide-browser@keyboard light: egui/wpf-parity/f60551cd/pane/light-wide-browser@keyboard.png | wpf/parity/pane/pane-wide-browser@keyboard-light.png
+12 comparable anchors, 11 residual rows
+pane.tab.1	WPF only
+pane.tab.2	visual	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	hit	[504.0, 60.0, 66.0, 32.0]	[614, 60, 110, 32]	[110.0, 0.0, 44.0, 0.0]
+pane.tab.2	text	[504.0, 67.5, 20.25, 17.0]	[650, 68.1, 28.23666666666668, 16.799999999999997]	[146.0, 0.6, 7.99, -0.2]
+pane.tab.3	visual	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	hit	[570.0, 60.0, 110.0, 32.0]	[724, 60, 110, 32]	[154.0, 0.0, 0.0, 0.0]
+pane.tab.3	text	[606.0, 67.5, 38.41, 17.0]	[760, 68.1, 38.40333333333331, 16.799999999999997]	[154.0, 0.6, -0.01, -0.2]
+pane.tab.4	visual	[680.0, 60.0, 200.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -154.0, 0.0]
+pane.tab.4	hit	[680.0, 60.0, 168.0, 32.0]	[834, 60, 46, 32]	[154.0, 0.0, -122.0, 0.0]
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[870, 68.1, 10, 16.799999999999997]	[154.0, 0.6, -107.0, -0.2]
+pane.tab.4.close	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	58.52% changed pixels	RGB mean abs. difference (11.8, 11.73, 11.05)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	88.57% changed pixels	RGB mean abs. difference (7.32, 6.95, 5.66)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.32, 16.65, 15.32)
+
+pane-wide-diff light: egui/wpf-parity/f60551cd/pane/light-wide-diff.png | wpf/parity/pane/pane-wide-diff-light.png
+13 comparable anchors, 21 residual rows
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	33.13% changed pixels	RGB mean abs. difference (11.9, 11.84, 11.52)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	30.53% changed pixels	RGB mean abs. difference (7.54, 7.2, 6.74)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.3, 16.63, 15.3)
+
+pane-wide-diff@expanded light: egui/wpf-parity/f60551cd/pane/light-wide-diff@expanded.png | wpf/parity/pane/pane-wide-diff@expanded-light.png
+13 comparable anchors, 66 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.10.10.number.new	egui only
+pane.diff.unified.10.10.number.old	egui only
+pane.diff.unified.10.10.sign	egui only
+pane.diff.unified.11.11.number.new	egui only
+pane.diff.unified.11.11.number.old	egui only
+pane.diff.unified.11.11.sign	egui only
+pane.diff.unified.12.12.number.new	egui only
+pane.diff.unified.12.12.number.old	egui only
+pane.diff.unified.12.12.sign	egui only
+pane.diff.unified.13.13.number.new	egui only
+pane.diff.unified.13.13.number.old	egui only
+pane.diff.unified.13.13.sign	egui only
+pane.diff.unified.14.14.number.new	egui only
+pane.diff.unified.14.14.number.old	egui only
+pane.diff.unified.14.14.sign	egui only
+pane.diff.unified.15.15.number.new	egui only
+pane.diff.unified.15.15.number.old	egui only
+pane.diff.unified.15.15.sign	egui only
+pane.diff.unified.16.16.number.new	egui only
+pane.diff.unified.16.16.number.old	egui only
+pane.diff.unified.16.16.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified.7.7.number.new	egui only
+pane.diff.unified.7.7.number.old	egui only
+pane.diff.unified.7.7.sign	egui only
+pane.diff.unified.8.8.number.new	egui only
+pane.diff.unified.8.8.number.old	egui only
+pane.diff.unified.8.8.sign	egui only
+pane.diff.unified.9.9.number.new	egui only
+pane.diff.unified.9.9.number.old	egui only
+pane.diff.unified.9.9.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	39.85% changed pixels	RGB mean abs. difference (17.08, 16.7, 16.79)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	45.90% changed pixels	RGB mean abs. difference (19.4, 18.32, 18.8)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+pane-wide-diff@fold light: egui/wpf-parity/f60551cd/pane/light-wide-diff@fold.png | wpf/parity/pane/pane-wide-diff@fold-light.png
+13 comparable anchors, 29 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.17._.number.new	egui only
+pane.diff.unified.17._.number.old	egui only
+pane.diff.unified.17._.sign	egui only
+pane.diff.unified.18.18.number.new	egui only
+pane.diff.unified.18.18.number.old	egui only
+pane.diff.unified.18.18.sign	egui only
+pane.diff.unified.19.19.number.new	egui only
+pane.diff.unified.19.19.number.old	egui only
+pane.diff.unified.19.19.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified._.17.number.new	egui only
+pane.diff.unified._.17.number.old	egui only
+pane.diff.unified._.17.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+pane.document.scrollbar.left	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	38.13% changed pixels	RGB mean abs. difference (14.93, 14.41, 14.44)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	41.95% changed pixels	RGB mean abs. difference (14.46, 13.06, 13.42)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+pane-wide-diff@menu-empty light: egui/wpf-parity/f60551cd/pane/light-wide-diff@menu-empty.png | wpf/parity/pane/pane-wide-diff@menu-empty-light.png
+16 comparable anchors, 26 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit recorded only by egui
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit recorded only by egui
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	31.48% changed pixels	RGB mean abs. difference (11.24, 11.21, 10.93)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	26.73% changed pixels	RGB mean abs. difference (6.02, 5.76, 5.39)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.35, 16.68, 15.36)
+
+pane-wide-diff@menu-selection light: egui/wpf-parity/f60551cd/pane/light-wide-diff@menu-selection.png | wpf/parity/pane/pane-wide-diff@menu-selection-light.png
+16 comparable anchors, 26 residual rows
+menu.item.pane.document.add	visual	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.add	hit	[508.0, 206.0, 240.0, 32.0]	[508, 207, 196, 32]	[0.0, 1.0, -44.0, 0.0]
+menu.item.pane.document.copy	visual	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.item.pane.document.copy	hit	[508.0, 174.0, 240.0, 32.0]	[508, 173, 196, 32]	[0.0, -1.0, -44.0, 0.0]
+menu.surface.pane.document	visual	[504.0, 170.0, 248.0, 72.0]	[504, 168, 204, 76]	[0.0, -2.0, -44.0, 4.0]
+pane.diff.unified.1.1.number.new	egui only
+pane.diff.unified.1.1.number.old	egui only
+pane.diff.unified.1.1.sign	egui only
+pane.diff.unified.2.2.number.new	egui only
+pane.diff.unified.2.2.number.old	egui only
+pane.diff.unified.2.2.sign	egui only
+pane.diff.unified.3.3.number.new	egui only
+pane.diff.unified.3.3.number.old	egui only
+pane.diff.unified.3.3.sign	egui only
+pane.diff.unified.4._.number.new	egui only
+pane.diff.unified.4._.number.old	egui only
+pane.diff.unified.4._.sign	egui only
+pane.diff.unified.5.5.number.new	egui only
+pane.diff.unified.5.5.number.old	egui only
+pane.diff.unified.5.5.sign	egui only
+pane.diff.unified.6.6.number.new	egui only
+pane.diff.unified.6.6.number.old	egui only
+pane.diff.unified.6.6.sign	egui only
+pane.diff.unified._.4.number.new	egui only
+pane.diff.unified._.4.number.old	egui only
+pane.diff.unified._.4.sign	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	32.88% changed pixels	RGB mean abs. difference (11.51, 11.47, 11.15)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	29.95% changed pixels	RGB mean abs. difference (6.65, 6.34, 5.89)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.29, 16.62, 15.3)
+
+pane-wide-diff@side light: egui/wpf-parity/f60551cd/pane/light-wide-diff@side.png | wpf/parity/pane/pane-wide-diff@side-light.png
+13 comparable anchors, 31 residual rows
+pane.diff.fold.4.4	egui only
+pane.diff.new.1.1.number.new	egui only
+pane.diff.new.1.1.sign	egui only
+pane.diff.new.17.17.number.new	egui only
+pane.diff.new.17.17.sign	egui only
+pane.diff.new.18.18.number.new	egui only
+pane.diff.new.18.18.sign	egui only
+pane.diff.new.19.19.number.new	egui only
+pane.diff.new.19.19.sign	egui only
+pane.diff.new.2.2.number.new	egui only
+pane.diff.new.2.2.sign	egui only
+pane.diff.new.3.3.number.new	egui only
+pane.diff.new.3.3.sign	egui only
+pane.diff.new.4.4.number.new	egui only
+pane.diff.new.4.4.sign	egui only
+pane.diff.old.1.1.number.old	egui only
+pane.diff.old.1.1.sign	egui only
+pane.diff.old.17.17.number.old	egui only
+pane.diff.old.17.17.sign	egui only
+pane.diff.old.18.18.number.old	egui only
+pane.diff.old.18.18.sign	egui only
+pane.diff.old.19.19.number.old	egui only
+pane.diff.old.19.19.sign	egui only
+pane.diff.old.2.2.number.old	egui only
+pane.diff.old.2.2.sign	egui only
+pane.diff.old.3.3.number.old	egui only
+pane.diff.old.3.3.sign	egui only
+pane.diff.old.4.4.number.old	egui only
+pane.diff.old.4.4.sign	egui only
+pane.document.scrollbar.left	egui only
+pane.document.scrollbar.right	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	38.20% changed pixels	RGB mean abs. difference (13.67, 13.68, 13.36)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	42.11% changed pixels	RGB mean abs. difference (11.58, 11.39, 10.94)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+pane-wide-empty light: egui/wpf-parity/f60551cd/pane/light-wide-empty.png | wpf/parity/pane/pane-wide-empty-light.png
+12 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.86% changed pixels	RGB mean abs. difference (9.0, 9.09, 8.95)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	2.45% changed pixels	RGB mean abs. difference (0.91, 0.89, 0.86)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.99% changed pixels	RGB mean abs. difference (17.37, 16.7, 15.37)
+
+pane-wide-files light: egui/wpf-parity/f60551cd/pane/light-wide-files.png | wpf/parity/pane/pane-wide-files-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.14% changed pixels	RGB mean abs. difference (9.48, 9.56, 9.42)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.10% changed pixels	RGB mean abs. difference (2.01, 1.98, 1.95)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.08, 10.96, 10.44)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.29, 16.62, 15.29)
+
+pane-wide-files@git-hover light: egui/wpf-parity/f60551cd/pane/light-wide-files@git-hover.png | wpf/parity/pane/pane-wide-files@git-hover-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.31% changed pixels	RGB mean abs. difference (9.54, 9.61, 9.46)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.48% changed pixels	RGB mean abs. difference (2.14, 2.1, 2.04)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.33, 16.66, 15.33)
+
+pane-wide-files@keyboard light: egui/wpf-parity/f60551cd/pane/light-wide-files@keyboard.png | wpf/parity/pane/pane-wide-files@keyboard-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.48% changed pixels	RGB mean abs. difference (10.12, 10.18, 9.99)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.86% changed pixels	RGB mean abs. difference (3.47, 3.41, 3.25)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.29, 16.62, 15.3)
+
+pane-wide-files@selected light: egui/wpf-parity/f60551cd/pane/light-wide-files@selected.png | wpf/parity/pane/pane-wide-files@selected-light.png
+24 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	23.54% changed pixels	RGB mean abs. difference (10.08, 10.12, 9.88)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	8.58% changed pixels	RGB mean abs. difference (3.37, 3.24, 2.98)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.41)
+region pixels	titlebar	56.99% changed pixels	RGB mean abs. difference (17.39, 16.72, 15.39)
+
+pane-wide-full-browser light: egui/wpf-parity/f60551cd/pane/light-wide-full-browser.png | wpf/parity/pane/pane-wide-full-browser-light.png
+15 comparable anchors, 2 residual rows
+pane.tab.4	text	[716.0, 67.5, 117.0, 17.0]	[716, 68.1, 124, 16.799999999999997]	[0.0, 0.6, 7.0, -0.2]
+pane.tab.chat	text	[92.0, 67.5, 97.94, 17.0]	[92, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 10.06, -0.2]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	75.59% changed pixels	RGB mean abs. difference (5.99, 5.78, 4.73)
+region pixels	chat	83.63% changed pixels	RGB mean abs. difference (5.04, 4.77, 3.64)
+region pixels	pane	86.04% changed pixels	RGB mean abs. difference (5.08, 4.81, 3.66)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	10.51% changed pixels	RGB mean abs. difference (15.24, 15.01, 14.57)
+
+pane-wide-full-chat light: egui/wpf-parity/f60551cd/pane/light-wide-full-chat.png | wpf/parity/pane/pane-wide-full-chat-light.png
+8 comparable anchors, 1 residual rows
+pane.tab.4	text	[760.0, 67.5, 104.94, 17.0]	[760, 68.1, 108, 16.799999999999997]	[0.0, 0.6, 3.06, -0.2]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	composer	[112.0, 455.0, 784.0, 122.0]	[112, 455, 784, 122]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	20.59% changed pixels	RGB mean abs. difference (9.25, 9.38, 9.29)
+region pixels	chat	21.89% changed pixels	RGB mean abs. difference (9.74, 9.84, 9.77)
+region pixels	chat-surface	21.89% changed pixels	RGB mean abs. difference (9.74, 9.84, 9.77)
+region pixels	composer	16.87% changed pixels	RGB mean abs. difference (6.03, 5.84, 5.53)
+region pixels	pane	10.54% changed pixels	RGB mean abs. difference (3.85, 3.86, 3.88)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.08, 10.96, 10.43)
+region pixels	titlebar	5.36% changed pixels	RGB mean abs. difference (1.9, 1.84, 1.74)
+
+pane-wide-many-tabs light: egui/wpf-parity/f60551cd/pane/light-wide-many-tabs.png | wpf/parity/pane/pane-wide-many-tabs-light.png
+8 comparable anchors, 9 residual rows
+pane.tab.1	WPF only
+pane.tab.10	egui only
+pane.tab.11	egui only
+pane.tab.11.close	egui only
+pane.tab.2	WPF only
+pane.tab.3	WPF only
+pane.tab.4	WPF only
+pane.tab.8	egui only
+pane.tab.9	egui only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.95% changed pixels	RGB mean abs. difference (9.78, 9.83, 9.64)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	4.95% changed pixels	RGB mean abs. difference (2.67, 2.58, 2.43)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	57.00% changed pixels	RGB mean abs. difference (17.39, 16.72, 15.39)
+
+pane-wide-servers light: egui/wpf-parity/f60551cd/pane/light-wide-servers.png | wpf/parity/pane/pane-wide-servers-light.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.22% changed pixels	RGB mean abs. difference (9.45, 9.52, 9.36)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	3.28% changed pixels	RGB mean abs. difference (1.95, 1.9, 1.82)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.08, 10.95, 10.43)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.29, 16.62, 15.3)
+
+pane-wide-servers@add light: egui/wpf-parity/f60551cd/pane/light-wide-servers@add.png | wpf/parity/pane/pane-wide-servers@add-light.png
+16 comparable anchors, 10 residual rows
+menu.item.pane.tab.browser	visual	[707.0, 101.0, 240.0, 32.0]	[796, 101, 152, 32]	[89.0, 0.0, -88.0, 0.0]
+menu.item.pane.tab.browser	hit recorded only by egui
+menu.item.pane.tab.browser	text	[719.0, 108.5, 52.38, 17.0]	[807, 108.6, 52.36000000000001, 16.8]	[88.0, 0.1, -0.02, -0.2]
+menu.item.pane.tab.files	visual	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	hit	[707.0, 133.0, 240.0, 32.0]	[796, 135, 152, 32]	[89.0, 2.0, -88.0, 0.0]
+menu.item.pane.tab.files	text	[719.0, 140.5, 28.25, 17.0]	[807, 142.6, 28.236666666666668, 16.8]	[88.0, 2.1, -0.01, -0.2]
+menu.item.pane.tab.terminal	visual	[707.0, 165.0, 240.0, 32.0]	[796, 169, 152, 32]	[89.0, 4.0, -88.0, 0.0]
+menu.item.pane.tab.terminal	hit recorded only by egui
+menu.item.pane.tab.terminal	text	[719.0, 172.5, 55.16, 17.0]	[807, 176.6, 55.160000000000004, 16.8]	[88.0, 4.1, 0.0, -0.2]
+menu.surface.pane.add	WPF only
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.85% changed pixels	RGB mean abs. difference (10.03, 10.07, 9.85)
+region pixels	chat	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	chat-surface	34.63% changed pixels	RGB mean abs. difference (15.93, 16.14, 16.12)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	11.58% changed pixels	RGB mean abs. difference (3.26, 3.14, 2.93)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.32, 16.65, 15.32)
+
+pane-wide-servers@hover light: egui/wpf-parity/f60551cd/pane/light-wide-servers@hover.png | wpf/parity/pane/pane-wide-servers@hover-light.png
+13 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.82% changed pixels	RGB mean abs. difference (10.13, 10.13, 9.87)
+region pixels	chat	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	chat-surface	34.64% changed pixels	RGB mean abs. difference (15.93, 16.15, 16.13)
+region pixels	composer	31.45% changed pixels	RGB mean abs. difference (13.7, 13.07, 12.09)
+region pixels	pane	11.50% changed pixels	RGB mean abs. difference (3.5, 3.29, 2.96)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.41)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+term-bash-prompt light: egui/wpf-parity/f60551cd/pane/light-bash-prompt.png | wpf/parity/pane/term-bash-prompt-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.10% changed pixels	RGB mean abs. difference (12.04, 11.73, 11.49)
+region pixels	chat	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	chat-surface	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	9.78% changed pixels	RGB mean abs. difference (7.8, 6.88, 6.62)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.41)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.36, 16.68, 15.36)
+
+term-exited light: egui/wpf-parity/f60551cd/pane/light-exited.png | wpf/parity/pane/term-exited-light.png
+11 comparable anchors, 2 residual rows
+terminal.status.restart	visual	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+terminal.status.restart	hit	[881.0, 551.0, 71.0, 32.0]	[884, 551, 68, 32]	[3.0, 0.0, -3.0, 0.0]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.84% changed pixels	RGB mean abs. difference (11.04, 10.91, 10.65)
+region pixels	chat	34.71% changed pixels	RGB mean abs. difference (15.99, 16.21, 16.19)
+region pixels	chat-surface	34.71% changed pixels	RGB mean abs. difference (15.99, 16.21, 16.19)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	6.89% changed pixels	RGB mean abs. difference (5.51, 5.01, 4.71)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.07, 10.95, 10.42)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+term-htop-full light: egui/wpf-parity/f60551cd/pane/light-htop-full.png | wpf/parity/pane/term-htop-full-light.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	6.73% changed pixels	RGB mean abs. difference (5.09, 4.76, 4.52)
+region pixels	chat	5.85% changed pixels	RGB mean abs. difference (4.02, 3.61, 3.41)
+region pixels	pane	5.91% changed pixels	RGB mean abs. difference (4.04, 3.62, 3.42)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	10.49% changed pixels	RGB mean abs. difference (15.19, 14.96, 14.51)
+
+term-htop light: egui/wpf-parity/f60551cd/pane/light-htop.png | wpf/parity/pane/term-htop-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.37% changed pixels	RGB mean abs. difference (11.88, 11.6, 11.32)
+region pixels	chat	34.71% changed pixels	RGB mean abs. difference (15.99, 16.21, 16.18)
+region pixels	chat-surface	34.71% changed pixels	RGB mean abs. difference (15.99, 16.21, 16.18)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	10.39% changed pixels	RGB mean abs. difference (7.45, 6.58, 6.24)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.32, 16.65, 15.32)
+
+term-panel-fullchat light: egui/wpf-parity/f60551cd/pane/light-panel-fullchat.png | wpf/parity/pane/term-panel-fullchat-light.png
+11 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 491]	[0.0, 56.0, 0.0, -56.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 96, 912, 322]	[0.0, 56.0, 0.0, -225.0]
+region bounds	composer	[112.0, 291.34, 784.0, 122.0]	[112, 286, 784, 122]	[0.0, -5.34, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	25.09% changed pixels	RGB mean abs. difference (10.18, 9.75, 9.16)
+region pixels	chat	26.98% changed pixels	RGB mean abs. difference (10.79, 10.26, 9.63)
+region pixels	chat-surface	26.98% changed pixels	RGB mean abs. difference (10.79, 10.26, 9.63)
+region pixels	composer	24.43% changed pixels	RGB mean abs. difference (8.49, 8.15, 7.56)
+region pixels	pane	8.19% changed pixels	RGB mean abs. difference (2.9, 2.79, 2.59)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	5.37% changed pixels	RGB mean abs. difference (1.94, 1.88, 1.78)
+
+term-panel-maximised light: egui/wpf-parity/f60551cd/pane/light-panel-maximised.png | wpf/parity/pane/term-panel-maximised-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	6.43% changed pixels	RGB mean abs. difference (4.97, 4.66, 4.5)
+region pixels	chat	5.59% changed pixels	RGB mean abs. difference (4.13, 3.75, 3.63)
+region pixels	chat-surface	5.59% changed pixels	RGB mean abs. difference (4.13, 3.75, 3.63)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.41)
+region pixels	titlebar	9.30% changed pixels	RGB mean abs. difference (11.98, 11.79, 11.43)
+
+term-panel-open light: egui/wpf-parity/f60551cd/pane/light-panel-open.png | wpf/parity/pane/term-panel-open-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.85% changed pixels	RGB mean abs. difference (11.06, 10.65, 10.34)
+region pixels	chat	26.70% changed pixels	RGB mean abs. difference (11.78, 11.28, 10.96)
+region pixels	chat-surface	26.70% changed pixels	RGB mean abs. difference (11.78, 11.28, 10.96)
+region pixels	composer	24.46% changed pixels	RGB mean abs. difference (8.49, 8.15, 7.55)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.39% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.84)
+
+term-panel-open@hover light: egui/wpf-parity/f60551cd/pane/light-panel-open@hover.png | wpf/parity/pane/term-panel-open@hover-light.png
+6 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	25.01% changed pixels	RGB mean abs. difference (11.07, 10.66, 10.35)
+region pixels	chat	26.88% changed pixels	RGB mean abs. difference (11.8, 11.29, 10.97)
+region pixels	chat-surface	26.88% changed pixels	RGB mean abs. difference (11.8, 11.29, 10.97)
+region pixels	composer	24.46% changed pixels	RGB mean abs. difference (8.49, 8.15, 7.55)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.97, 10.44)
+region pixels	titlebar	5.35% changed pixels	RGB mean abs. difference (1.91, 1.85, 1.76)
+
+term-panel-open@paste light: egui/wpf-parity/f60551cd/pane/light-panel-open@paste.png | wpf/parity/pane/term-panel-open@paste-light.png
+11 comparable anchors, 2 residual rows
+dialog.paste.action.cancel	text recorded only by egui
+dialog.paste.action.paste	text recorded only by egui
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	22.87% changed pixels	RGB mean abs. difference (7.32, 7.07, 6.85)
+card	7.59% changed pixels	RGB mean abs. difference (6.77, 6.68, 6.47)
+outside card	26.18% changed pixels	RGB mean abs. difference (7.43, 7.15, 6.93)
+region pixels	chat	24.48% changed pixels	RGB mean abs. difference (7.79, 7.48, 7.25)
+region pixels	chat-surface	24.48% changed pixels	RGB mean abs. difference (7.79, 7.48, 7.25)
+region pixels	composer	13.61% changed pixels	RGB mean abs. difference (5.11, 4.96, 4.64)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (6.81, 7.45, 7.04)
+region pixels	titlebar	5.30% changed pixels	RGB mean abs. difference (1.27, 1.23, 1.17)
+
+term-panel-open@search light: egui/wpf-parity/f60551cd/pane/light-panel-open@search.png | wpf/parity/pane/term-panel-open@search-light.png
+11 comparable anchors, 1 residual rows
+terminal.search.query	text	[604.0, 472.5, 35.25, 17.0]	[605, 469.9, 33.99333333333333, 16.2]	[1.0, -2.6, -1.26, -0.8]
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	27.16% changed pixels	RGB mean abs. difference (11.36, 10.98, 10.71)
+region pixels	chat	29.32% changed pixels	RGB mean abs. difference (12.12, 11.64, 11.38)
+region pixels	chat-surface	29.32% changed pixels	RGB mean abs. difference (12.12, 11.64, 11.38)
+region pixels	composer	24.46% changed pixels	RGB mean abs. difference (8.49, 8.15, 7.55)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.38% changed pixels	RGB mean abs. difference (1.99, 1.93, 1.83)
+
+term-panel-rename light: egui/wpf-parity/f60551cd/pane/light-panel-rename.png | wpf/parity/pane/term-panel-rename-light.png
+7 comparable anchors, 2 residual rows
+terminal.panel.tab.1	text	[292.0, 424.5, 34.0, 17.0]	[292, 422.1, 30.78666666666669, 16.80000000000001]	[0.0, -2.4, -3.21, -0.2]
+terminal.panel.tab.1.rename	egui only
+region bounds	chat	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 547]	[0.0, 0.0, 0.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 912.0, 547.0]	[48, 40, 912, 365]	[0.0, 0.0, 0.0, -182.0]
+region bounds	composer	[112.0, 278.0, 784.0, 122.0]	[112, 273, 784, 122]	[0.0, -5.0, 0.0, 0.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	25.12% changed pixels	RGB mean abs. difference (11.16, 10.74, 10.42)
+region pixels	chat	27.01% changed pixels	RGB mean abs. difference (11.89, 11.38, 11.05)
+region pixels	chat-surface	27.01% changed pixels	RGB mean abs. difference (11.89, 11.38, 11.05)
+region pixels	composer	24.46% changed pixels	RGB mean abs. difference (8.49, 8.15, 7.55)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	5.39% changed pixels	RGB mean abs. difference (2.0, 1.94, 1.84)
+
+term-powershell-prompt light: egui/wpf-parity/f60551cd/pane/light-powershell-prompt.png | wpf/parity/pane/term-powershell-prompt-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	21.75% changed pixels	RGB mean abs. difference (9.93, 9.97, 9.97)
+region pixels	chat	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	chat-surface	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	4.42% changed pixels	RGB mean abs. difference (2.97, 2.87, 3.15)
+region pixels	sidebar	17.24% changed pixels	RGB mean abs. difference (10.08, 10.95, 10.43)
+region pixels	titlebar	56.96% changed pixels	RGB mean abs. difference (17.3, 16.63, 15.3)
+
+term-search light: egui/wpf-parity/f60551cd/pane/light-search.png | wpf/parity/pane/term-search-light.png
+13 comparable anchors, 1 residual rows
+terminal.search.query	text	[516.0, 150.5, 43.22, 17.0]	[517, 147.9, 41.690000000000005, 16.2]	[1.0, -2.6, -1.53, -0.8]
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	27.60% changed pixels	RGB mean abs. difference (14.42, 14.31, 13.92)
+region pixels	chat	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	chat-surface	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	17.79% changed pixels	RGB mean abs. difference (13.25, 12.8, 12.2)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.3, 16.63, 15.3)
+
+term-selection light: egui/wpf-parity/f60551cd/pane/light-selection.png | wpf/parity/pane/term-selection-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	24.24% changed pixels	RGB mean abs. difference (11.94, 11.64, 11.42)
+region pixels	chat	34.71% changed pixels	RGB mean abs. difference (15.99, 16.21, 16.19)
+region pixels	chat-surface	34.71% changed pixels	RGB mean abs. difference (15.99, 16.21, 16.19)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	10.11% changed pixels	RGB mean abs. difference (7.58, 6.68, 6.45)
+region pixels	sidebar	17.22% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	56.98% changed pixels	RGB mean abs. difference (17.31, 16.64, 15.31)
+
+term-vim-full light: egui/wpf-parity/f60551cd/pane/light-vim-full.png | wpf/parity/pane/term-vim-full-light.png
+9 comparable anchors, 0 residual rows
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	7.66% changed pixels	RGB mean abs. difference (5.61, 5.75, 5.45)
+region pixels	chat	6.89% changed pixels	RGB mean abs. difference (4.62, 4.74, 4.46)
+region pixels	pane	6.99% changed pixels	RGB mean abs. difference (4.65, 4.78, 4.49)
+region pixels	sidebar	17.23% changed pixels	RGB mean abs. difference (10.05, 10.93, 10.4)
+region pixels	titlebar	10.49% changed pixels	RGB mean abs. difference (15.19, 14.96, 14.52)
+
+term-vim light: egui/wpf-parity/f60551cd/pane/light-vim.png | wpf/parity/pane/term-vim-light.png
+8 comparable anchors, 0 residual rows
+region bounds	chat	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	chat-surface	[48.0, 40.0, 448.0, 547.0]	[48, 40, 443, 547]	[0.0, 0.0, -5.0, 0.0]
+region bounds	composer	[112.0, 387.0, 320.0, 190.0]	[110, 395, 320, 182]	[-2.0, 8.0, 0.0, -8.0]
+region bounds	sidebar	[0.0, 0.0, 48.0, 587.0]	[0, 0, 48, 587]	[0.0, 0.0, 0.0, 0.0]
+region bounds	titlebar	[0.0, 0.0, 960.0, 40.0]	[0, 0, 960, 40]	[0.0, 0.0, 0.0, 0.0]
+whole	25.42% changed pixels	RGB mean abs. difference (12.48, 12.69, 12.32)
+region pixels	chat	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	chat-surface	34.70% changed pixels	RGB mean abs. difference (15.99, 16.2, 16.18)
+region pixels	composer	31.73% changed pixels	RGB mean abs. difference (13.94, 13.3, 12.3)
+region pixels	pane	12.81% changed pixels	RGB mean abs. difference (8.82, 9.08, 8.53)
+region pixels	sidebar	17.25% changed pixels	RGB mean abs. difference (10.09, 10.96, 10.44)
+region pixels	titlebar	56.97% changed pixels	RGB mean abs. difference (17.3, 16.63, 15.3)

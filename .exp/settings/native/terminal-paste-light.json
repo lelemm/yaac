@@ -1,0 +1,9 @@
+[
+  {
+    "state": null
+  },
+  {
+    "result": "failed",
+    "error": "Paste confirmation did not focus Cancel: \nAt line:45 char:49\n+ ... n.cancel') {throw \"Paste confirmation did not focus Cancel: $(FocusId ...\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : OperationStopped: (Paste confirmat... focus Cancel: :String) [], RuntimeException\n    + FullyQualifiedErrorId : Paste confirmation did not focus Cancel:"
+  }
+]

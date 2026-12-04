@@ -1,0 +1,39 @@
+[
+  {
+    "state": null
+  },
+  {
+    "command": "settings.action",
+    "payload": {
+      "id": "keys.record/commander",
+      "values": {
+        "key": "K",
+        "ctrl": true,
+        "alt": false,
+        "shift": false,
+        "command": false
+      }
+    }
+  },
+  {
+    "state": null
+  },
+  {
+    "command": "dialog.cancel",
+    "payload": {
+      "id": "keyboardConflict",
+      "instance": ""
+    }
+  },
+  {
+    "state": null
+  },
+  {
+    "result": "pass",
+    "scope": [
+      "Invoke arms the Commander shortcut recorder",
+      "Ctrl+K opens the conflict on Cancel",
+      "Escape restores focus and preserves Ctrl+Space"
+    ]
+  }
+]
