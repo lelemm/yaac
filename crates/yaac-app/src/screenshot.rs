@@ -304,6 +304,8 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("44", "unseen"),
     ("dock-mark-read-wide", "dock-mark-read-wide"),
     ("dock-mark-read-narrow", "dock-mark-read-narrow"),
+    ("dock-row-states", "dock-row-states"),
+    ("dock-row-states-read", "dock-row-states-read"),
     ("45", "ordering-menu"),
     ("46", "pill-relations"),
     ("47", "pill-workers"),
@@ -2592,6 +2594,19 @@ git diff --check
             app.open(&threads::fix(), None);
             app.ui.focus_card = None;
             app.apply(vec![crate::app::Action::OpenArchive(threads::billing())]);
+        }
+        "dock-row-states" | "dock-row-states-read" => {
+            app.open(&threads::orchestrator(), None);
+            app.ui.panel = PanelMode::Docked;
+            for key in [threads::billing(), threads::users()] {
+                if let Some(thread) = app.client.state.threads.get_mut(&key) {
+                    thread.summary.state = yaac_protocol::ThreadState::Done;
+                }
+            }
+            app.client.set_view(&threads::billing(), yaac_core::state::ViewPatch {
+                unseen: Some(id == "dock-row-states"), ..Default::default()
+            });
+            app.pump_demo();
         }
         "dock-mark-read-wide" | "dock-mark-read-narrow" => {
             play(app, Scene::BudgetTimeLimit);

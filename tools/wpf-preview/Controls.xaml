@@ -207,21 +207,19 @@
     </ControlTemplate.Triggers>
   </ControlTemplate>
 
+  <ControlTemplate x:Key="YaacVerticalListTemplate" TargetType="ListBox">
+    <ScrollViewer x:Name="ScrollViewer" Focusable="False" Tag="{TemplateBinding Tag}"
+                  Background="{TemplateBinding Background}"
+                  CanContentScroll="{TemplateBinding ScrollViewer.CanContentScroll}"
+                  VerticalScrollBarVisibility="{TemplateBinding ScrollViewer.VerticalScrollBarVisibility}"
+                  HorizontalScrollBarVisibility="{TemplateBinding ScrollViewer.HorizontalScrollBarVisibility}"
+                  Template="{StaticResource YaacVerticalViewport}">
+      <ItemsPresenter Margin="{TemplateBinding Padding}" />
+    </ScrollViewer>
+  </ControlTemplate>
+
   <Style x:Key="YaacVerticalList" TargetType="ListBox">
-    <Setter Property="Template">
-      <Setter.Value>
-        <ControlTemplate TargetType="ListBox">
-          <ScrollViewer x:Name="ScrollViewer" Focusable="False" Tag="{TemplateBinding Tag}"
-                        Background="{TemplateBinding Background}"
-                        CanContentScroll="{TemplateBinding ScrollViewer.CanContentScroll}"
-                        VerticalScrollBarVisibility="{TemplateBinding ScrollViewer.VerticalScrollBarVisibility}"
-                        HorizontalScrollBarVisibility="{TemplateBinding ScrollViewer.HorizontalScrollBarVisibility}"
-                        Template="{StaticResource YaacVerticalViewport}">
-            <ItemsPresenter Margin="{TemplateBinding Padding}" />
-          </ScrollViewer>
-        </ControlTemplate>
-      </Setter.Value>
-    </Setter>
+    <Setter Property="Template" Value="{StaticResource YaacVerticalListTemplate}" />
   </Style>
 
   <Style x:Key="YaacSettingsMenuList" TargetType="ListBox" BasedOn="{StaticResource YaacVerticalList}">

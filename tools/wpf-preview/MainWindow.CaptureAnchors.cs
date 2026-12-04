@@ -356,6 +356,12 @@ public partial class MainWindow
                 && CaptureDescendant<Button>(row, "PillRowButton") is { } button)
                 Surface(anchor, button, true);
         }
+        if (CaptureDescendant<ScrollBar>(AgentsPane.DockRows, "PART_VerticalScrollBar") is { } dockScroll)
+        {
+            Surface("agents.scroll", dockScroll, true);
+            if (CaptureDescendant<Track>(dockScroll, "PART_Track")?.Thumb is { } thumb)
+                Surface("agents.scroll.thumb", thumb, true);
+        }
         foreach (var element in CaptureControls(AgentsPane.Docked))
         {
             var id = AutomationProperties.GetAutomationId(element);
