@@ -1,0 +1,77 @@
+Job 8c86e855d5e24c568d6077093bda4760
+{
+  "job": "8c86e855d5e24c568d6077093bda4760",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "64",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 160319,
+      "rendererToControllerBytes": 235,
+      "seconds": 7.15
+    },
+    {
+      "theme": "light",
+      "scene": "64",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157693,
+      "rendererToControllerBytes": 235,
+      "seconds": 5.387
+    },
+    {
+      "theme": "dark",
+      "scene": "64@hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157696,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.841
+    },
+    {
+      "theme": "light",
+      "scene": "64@hover",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157697,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.747
+    },
+    {
+      "theme": "dark",
+      "scene": "64@keyboard",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157693,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.861
+    },
+    {
+      "theme": "light",
+      "scene": "64@keyboard",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157694,
+      "rendererToControllerBytes": 235,
+      "seconds": 5.293
+    }
+  ],
+  "type": "capture",
+  "seconds": 29.163
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-commander-evidence/.exp/result/commander/batch-1
+Host elapsed: 36.295 s

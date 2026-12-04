@@ -1,0 +1,55 @@
+Job 004ac5581ef249af935bdbde833798e6
+{
+  "job": "004ac5581ef249af935bdbde833798e6",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "64@min",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 160313,
+      "rendererToControllerBytes": 235,
+      "seconds": 8.023
+    },
+    {
+      "theme": "light",
+      "scene": "64@min",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157687,
+      "rendererToControllerBytes": 235,
+      "seconds": 3.249
+    },
+    {
+      "theme": "dark",
+      "scene": "64@scrolled",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 163375,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.764
+    },
+    {
+      "theme": "light",
+      "scene": "64@scrolled",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 157700,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.807
+    }
+  ],
+  "type": "capture",
+  "seconds": 19.615
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-commander-evidence/.exp/result/commander/batch-2
+Host elapsed: 27.268 s
