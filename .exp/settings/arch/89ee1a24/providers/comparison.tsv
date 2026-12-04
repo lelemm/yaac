@@ -1,0 +1,325 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+13 dark: WPF capture missing
+13 light: WPF capture missing
+13c dark: WPF capture missing
+13c light: WPF capture missing
+13d dark: WPF capture missing
+13d light: WPF capture missing
+13d@hover dark: WPF capture missing
+13d@hover light: WPF capture missing
+13d@menu dark: WPF capture missing
+13d@menu light: WPF capture missing
+13f dark: WPF capture missing
+13f light: WPF capture missing
+13h dark: WPF capture missing
+13h light: WPF capture missing
+13i dark: WPF capture missing
+13i light: WPF capture missing
+13l dark: WPF capture missing
+13l light: WPF capture missing
+13l@min dark: WPF capture missing
+13l@min light: WPF capture missing
+13n dark: WPF capture missing
+13n light: WPF capture missing
+13r dark: WPF capture missing
+13r light: WPF capture missing
+13t dark: WPF capture missing
+13t light: WPF capture missing
+14 dark: WPF capture missing
+14 light: WPF capture missing
+15 dark: WPF capture missing
+15 light: WPF capture missing
+16 dark: WPF capture missing
+16 light: WPF capture missing
+16f dark: WPF capture missing
+16f light: WPF capture missing
+22 dark: WPF capture missing
+22 light: WPF capture missing
+22k dark: WPF capture missing
+22k light: WPF capture missing
+32 dark: WPF capture missing
+32 light: WPF capture missing
+32i dark: WPF capture missing
+32i light: WPF capture missing
+32p dark: WPF capture missing
+32p light: WPF capture missing
+34 dark: WPF capture missing
+34 light: WPF capture missing
+34s dark: WPF capture missing
+34s light: WPF capture missing
+49 dark: WPF capture missing
+49 light: WPF capture missing
+49@fallback dark: WPF capture missing
+49@fallback light: WPF capture missing
+49@focus dark: WPF capture missing
+49@focus light: WPF capture missing
+49@hover dark: WPF capture missing
+49@hover light: WPF capture missing
+49@language dark: WPF capture missing
+49@language light: WPF capture missing
+49@min dark: WPF capture missing
+49@min light: WPF capture missing
+49@min-language dark: WPF capture missing
+49@min-language light: WPF capture missing
+49@renderer dark: WPF capture missing
+49@renderer light: WPF capture missing
+49@stale dark: WPF capture missing
+49@stale light: WPF capture missing
+67 dark: WPF capture missing
+67 light: WPF capture missing
+67@capture dark: WPF capture missing
+67@capture light: WPF capture missing
+67@column dark: WPF capture missing
+67@column light: WPF capture missing
+67@min dark: WPF capture missing
+67@min light: WPF capture missing
+67@unbound dark: WPF capture missing
+67@unbound light: WPF capture missing
+68 dark: WPF capture missing
+68 light: WPF capture missing
+68@diagnosis-error dark: WPF capture missing
+68@diagnosis-error light: WPF capture missing
+68@min dark: WPF capture missing
+68@min light: WPF capture missing
+68@offer dark: WPF capture missing
+68@offer light: WPF capture missing
+68@pc-update dark: WPF capture missing
+68@pc-update light: WPF capture missing
+68@ready dark: WPF capture missing
+68@ready light: WPF capture missing
+68@report dark: WPF capture missing
+68@report light: WPF capture missing
+68@retry dark: WPF capture missing
+68@retry light: WPF capture missing
+narrow-360x480-settings-targets dark: WPF capture missing
+narrow-360x480-settings-targets light: WPF capture missing
+narrow-720x480-settings-keys dark: WPF capture missing
+narrow-720x480-settings-keys light: WPF capture missing
+narrow-720x600-settings-pages dark: WPF capture missing
+narrow-720x600-settings-pages light: WPF capture missing
+narrow-720x600-settings-update dark: WPF capture missing
+narrow-720x600-settings-update light: WPF capture missing
+narrow-960-settings-update dark: WPF capture missing
+narrow-960-settings-update light: WPF capture missing
+settings-advanced dark: WPF capture missing
+settings-advanced light: WPF capture missing
+settings-advanced@clear-cache dark: WPF capture missing
+settings-advanced@clear-cache light: WPF capture missing
+settings-advanced@min dark: WPF capture missing
+settings-advanced@min light: WPF capture missing
+settings-advanced@offer dark: WPF capture missing
+settings-advanced@offer light: WPF capture missing
+settings-advanced@ready dark: WPF capture missing
+settings-advanced@ready light: WPF capture missing
+settings-advanced@retry dark: WPF capture missing
+settings-advanced@retry light: WPF capture missing
+settings-advanced@send dark: WPF capture missing
+settings-advanced@send light: WPF capture missing
+settings-advanced@target dark: WPF capture missing
+settings-advanced@target light: WPF capture missing
+settings-advanced@transfer dark: WPF capture missing
+settings-advanced@transfer light: WPF capture missing
+settings-advanced@wsl-error dark: WPF capture missing
+settings-advanced@wsl-error light: WPF capture missing
+settings-android dark: WPF capture missing
+settings-android light: WPF capture missing
+settings-android@focus dark: WPF capture missing
+settings-android@focus light: WPF capture missing
+settings-android@listening dark: WPF capture missing
+settings-android@listening light: WPF capture missing
+settings-android@min dark: WPF capture missing
+settings-android@min light: WPF capture missing
+settings-appearance dark: WPF capture missing
+settings-appearance light: WPF capture missing
+settings-appearance@custom dark: WPF capture missing
+settings-appearance@custom light: WPF capture missing
+settings-appearance@font-menu dark: WPF capture missing
+settings-appearance@font-menu light: WPF capture missing
+settings-appearance@limits dark: WPF capture missing
+settings-appearance@limits light: WPF capture missing
+settings-appearance@min dark: WPF capture missing
+settings-appearance@min light: WPF capture missing
+settings-appearance@step-focus dark: WPF capture missing
+settings-appearance@step-focus light: WPF capture missing
+settings-appearance@theme-menu dark: WPF capture missing
+settings-appearance@theme-menu light: WPF capture missing
+settings-approvals dark: WPF capture missing
+settings-approvals light: WPF capture missing
+settings-approvals@focus dark: WPF capture missing
+settings-approvals@focus light: WPF capture missing
+settings-approvals@menu dark: WPF capture missing
+settings-approvals@menu light: WPF capture missing
+settings-approvals@min dark: WPF capture missing
+settings-approvals@min light: WPF capture missing
+settings-approvals@selected dark: WPF capture missing
+settings-approvals@selected light: WPF capture missing
+settings-approvals@stale dark: WPF capture missing
+settings-approvals@stale light: WPF capture missing
+settings-hubs dark: WPF capture missing
+settings-hubs light: WPF capture missing
+settings-hubs@add dark: WPF capture missing
+settings-hubs@add light: WPF capture missing
+settings-hubs@min dark: WPF capture missing
+settings-hubs@min light: WPF capture missing
+settings-hubs@remove dark: WPF capture missing
+settings-hubs@remove light: WPF capture missing
+settings-hubs@rename dark: WPF capture missing
+settings-hubs@rename light: WPF capture missing
+settings-hubs@retire dark: WPF capture missing
+settings-hubs@retire light: WPF capture missing
+settings-hubs@retire-blocked dark: WPF capture missing
+settings-hubs@retire-blocked light: WPF capture missing
+settings-keyboard dark: WPF capture missing
+settings-keyboard light: WPF capture missing
+settings-notifications dark: WPF capture missing
+settings-notifications light: WPF capture missing
+settings-notifications@focus dark: WPF capture missing
+settings-notifications@focus light: WPF capture missing
+settings-notifications@hover dark: WPF capture missing
+settings-notifications@hover light: WPF capture missing
+settings-notifications@menu dark: WPF capture missing
+settings-notifications@menu light: WPF capture missing
+settings-notifications@min dark: WPF capture missing
+settings-notifications@min light: WPF capture missing
+settings-notifications@off dark: WPF capture missing
+settings-notifications@off light: WPF capture missing
+settings-skills dark: WPF capture missing
+settings-skills light: WPF capture missing
+settings-skills@editor dark: WPF capture missing
+settings-skills@editor light: WPF capture missing
+settings-skills@long dark: WPF capture missing
+settings-skills@long light: WPF capture missing
+settings-skills@min dark: WPF capture missing
+settings-skills@min light: WPF capture missing
+settings-skills@name-hover dark: WPF capture missing
+settings-skills@name-hover light: WPF capture missing
+settings-skills@new dark: WPF capture missing
+settings-skills@new light: WPF capture missing
+settings-skills@remove dark: WPF capture missing
+settings-skills@remove light: WPF capture missing
+settings-terminal dark: WPF capture missing
+settings-terminal light: WPF capture missing
+settings-terminal@changed dark: WPF capture missing
+settings-terminal@changed light: WPF capture missing
+settings-terminal@focus dark: WPF capture missing
+settings-terminal@focus light: WPF capture missing
+settings-terminal@hover dark: WPF capture missing
+settings-terminal@hover light: WPF capture missing
+settings-terminal@min dark: WPF capture missing
+settings-terminal@min light: WPF capture missing
+
+17 dark: egui/wpf-parity/f60551cd/settings/17-settings-providers-dark.png | wpf/parity/settings/17-dark.png
+61 comparable anchors, 0 residual rows
+whole	3.61% changed pixels	RGB mean abs. difference (2.32, 2.36, 2.4)
+region pixels	settings	3.61% changed pixels	RGB mean abs. difference (2.32, 2.36, 2.4)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+17@add dark: egui/wpf-parity/f60551cd/settings/17@add-settings-providers-dark.png | wpf/parity/settings/17@add-dark.png
+45 comparable anchors, 0 residual rows
+whole	9.53% changed pixels	RGB mean abs. difference (3.13, 3.22, 3.29)
+region pixels	settings	9.53% changed pixels	RGB mean abs. difference (3.13, 3.22, 3.29)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+17@min dark: egui/wpf-parity/f60551cd/settings/17@min-settings-providers-dark.png | wpf/parity/settings/17@min-dark.png
+49 comparable anchors, 1 residual rows
+settings.row.provider.devbox.codex-work.caption	text	[244.0, 567.0, 325.94, 14.0]	[244, 566.8, 331, 14.399999999999977]	[0.0, -0.2, 5.06, 0.4]
+whole	4.79% changed pixels	RGB mean abs. difference (3.06, 3.1, 3.15)
+region pixels	settings	4.79% changed pixels	RGB mean abs. difference (3.06, 3.1, 3.15)
+region pixels	titlebar	2.45% changed pixels	RGB mean abs. difference (1.1, 1.13, 1.17)
+
+17@models dark: egui/wpf-parity/f60551cd/settings/17@models-settings-providers-dark.png | wpf/parity/settings/17@models-dark.png
+58 comparable anchors, 3 residual rows
+settings.row.provider.devbox.codex.model.gpt-6.1-terra	visual	[260.0, 588.0, 525.0, 32.0]	[260, 588, 768, 32]	[0.0, 0.0, 243.0, 0.0]
+settings.row.provider.devbox.codex.model.gpt-6.2-astra	visual	[260.0, 556.0, 525.0, 32.0]	[260, 556, 768, 32]	[0.0, 0.0, 243.0, 0.0]
+settings.row.provider.devbox.codex.model.gpt-6.2-sol	visual	[260.0, 524.0, 525.0, 32.0]	[260, 524, 768, 32]	[0.0, 0.0, 243.0, 0.0]
+whole	3.41% changed pixels	RGB mean abs. difference (2.2, 2.23, 2.27)
+region pixels	settings	3.41% changed pixels	RGB mean abs. difference (2.2, 2.23, 2.27)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+17@offline dark: egui/wpf-parity/f60551cd/settings/17@offline-settings-providers-dark.png | wpf/parity/settings/17@offline-dark.png
+40 comparable anchors, 1 residual rows
+settings.row.providerAttention.local.claude.caption	text	[244.0, 575.0, 268.78, 14.0]	[244, 582, 0, 0]	[0.0, 7.0, -268.78, -14.0]
+whole	2.58% changed pixels	RGB mean abs. difference (1.61, 1.64, 1.68)
+region pixels	settings	2.58% changed pixels	RGB mean abs. difference (1.61, 1.64, 1.68)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+17@target dark: egui/wpf-parity/f60551cd/settings/17@target-settings-providers-dark.png | wpf/parity/settings/17@target-dark.png
+61 comparable anchors, 7 residual rows
+menu.item.settings.providerTarget.devbox	egui only
+menu.item.settings.providerTarget.gpu-box	egui only
+menu.item.settings.providerTarget.legacy	egui only
+menu.item.settings.providerTarget.local	egui only
+menu.item.settings.providerTarget.staging	egui only
+menu.item.settings.providerTarget.wsl-ubuntu	egui only
+menu.surface.settings.providerTarget	egui only
+whole	7.12% changed pixels	RGB mean abs. difference (3.11, 3.21, 3.35)
+region pixels	settings	7.12% changed pixels	RGB mean abs. difference (3.11, 3.21, 3.35)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+narrow-720x600-providers dark: egui/wpf-parity/f60551cd/settings/narrow-720x600-providers-settings-providers-dark.png | wpf/parity/settings/narrow-720x600-providers-dark.png
+35 comparable anchors, 3 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+whole	4.43% changed pixels	RGB mean abs. difference (3.11, 3.13, 3.18)
+region pixels	settings	4.43% changed pixels	RGB mean abs. difference (3.11, 3.13, 3.18)
+region pixels	titlebar	3.63% changed pixels	RGB mean abs. difference (3.42, 3.46, 3.5)
+
+17 light: egui/wpf-parity/f60551cd/settings/17-settings-providers-light.png | wpf/parity/settings/17-light.png
+61 comparable anchors, 0 residual rows
+whole	3.63% changed pixels	RGB mean abs. difference (2.46, 2.39, 2.28)
+region pixels	settings	3.63% changed pixels	RGB mean abs. difference (2.46, 2.39, 2.28)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+17@add light: egui/wpf-parity/f60551cd/settings/17@add-settings-providers-light.png | wpf/parity/settings/17@add-light.png
+45 comparable anchors, 0 residual rows
+whole	9.55% changed pixels	RGB mean abs. difference (2.24, 2.2, 2.06)
+region pixels	settings	9.55% changed pixels	RGB mean abs. difference (2.24, 2.2, 2.06)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+17@min light: egui/wpf-parity/f60551cd/settings/17@min-settings-providers-light.png | wpf/parity/settings/17@min-light.png
+49 comparable anchors, 1 residual rows
+settings.row.provider.devbox.codex-work.caption	text	[244.0, 567.0, 325.94, 14.0]	[244, 566.8, 331, 14.399999999999977]	[0.0, -0.2, 5.06, 0.4]
+whole	4.82% changed pixels	RGB mean abs. difference (3.24, 3.15, 3.01)
+region pixels	settings	4.82% changed pixels	RGB mean abs. difference (3.24, 3.15, 3.01)
+region pixels	titlebar	2.50% changed pixels	RGB mean abs. difference (1.17, 1.12, 1.05)
+
+17@models light: egui/wpf-parity/f60551cd/settings/17@models-settings-providers-light.png | wpf/parity/settings/17@models-light.png
+58 comparable anchors, 3 residual rows
+settings.row.provider.devbox.codex.model.gpt-6.1-terra	visual	[260.0, 588.0, 525.0, 32.0]	[260, 588, 768, 32]	[0.0, 0.0, 243.0, 0.0]
+settings.row.provider.devbox.codex.model.gpt-6.2-astra	visual	[260.0, 556.0, 525.0, 32.0]	[260, 556, 768, 32]	[0.0, 0.0, 243.0, 0.0]
+settings.row.provider.devbox.codex.model.gpt-6.2-sol	visual	[260.0, 524.0, 525.0, 32.0]	[260, 524, 768, 32]	[0.0, 0.0, 243.0, 0.0]
+whole	3.44% changed pixels	RGB mean abs. difference (2.33, 2.27, 2.16)
+region pixels	settings	3.44% changed pixels	RGB mean abs. difference (2.33, 2.27, 2.16)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+17@offline light: egui/wpf-parity/f60551cd/settings/17@offline-settings-providers-light.png | wpf/parity/settings/17@offline-light.png
+40 comparable anchors, 1 residual rows
+settings.row.providerAttention.local.claude.caption	text	[244.0, 575.0, 268.78, 14.0]	[244, 582, 0, 0]	[0.0, 7.0, -268.78, -14.0]
+whole	2.60% changed pixels	RGB mean abs. difference (1.71, 1.66, 1.58)
+region pixels	settings	2.60% changed pixels	RGB mean abs. difference (1.71, 1.66, 1.58)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+17@target light: egui/wpf-parity/f60551cd/settings/17@target-settings-providers-light.png | wpf/parity/settings/17@target-light.png
+61 comparable anchors, 7 residual rows
+menu.item.settings.providerTarget.devbox	egui only
+menu.item.settings.providerTarget.gpu-box	egui only
+menu.item.settings.providerTarget.legacy	egui only
+menu.item.settings.providerTarget.local	egui only
+menu.item.settings.providerTarget.staging	egui only
+menu.item.settings.providerTarget.wsl-ubuntu	egui only
+menu.surface.settings.providerTarget	egui only
+whole	7.21% changed pixels	RGB mean abs. difference (3.19, 3.08, 2.88)
+region pixels	settings	7.21% changed pixels	RGB mean abs. difference (3.19, 3.08, 2.88)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+narrow-720x600-providers light: egui/wpf-parity/f60551cd/settings/narrow-720x600-providers-settings-providers-light.png | wpf/parity/settings/narrow-720x600-providers-light.png
+35 comparable anchors, 3 residual rows
+settings.back	text	[44.0, 11.5, 97.75, 17.0]	[44, 11.9, 94, 16.200000000000003]	[0.0, 0.4, -3.75, -0.8]
+settings.needs	text recorded only by egui
+settings.page-selector	text recorded only by egui
+whole	4.46% changed pixels	RGB mean abs. difference (3.27, 3.2, 3.05)
+region pixels	settings	4.46% changed pixels	RGB mean abs. difference (3.27, 3.2, 3.05)
+region pixels	titlebar	3.62% changed pixels	RGB mean abs. difference (3.59, 3.5, 3.35)

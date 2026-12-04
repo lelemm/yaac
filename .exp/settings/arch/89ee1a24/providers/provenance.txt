@@ -1,0 +1,3 @@
+controller 89ee1a24e750024702196c3feb2bc62feef309b0
+renderer assembly 89ee1a24e750024702196c3feb2bc62feef309b0
+apphost and self-contained runtime 3289955268ae5083f3ca039490ad8c499672c539

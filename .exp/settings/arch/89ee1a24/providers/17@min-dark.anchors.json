@@ -1,0 +1,888 @@
+{
+  "viewport": [
+    960,
+    600
+  ],
+  "anchors": {
+    "titlebar.close": {
+      "visual": [
+        920,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        920,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.maximize": {
+      "visual": [
+        888,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        888,
+        4,
+        32,
+        32
+      ]
+    },
+    "titlebar.minimize": {
+      "visual": [
+        856,
+        4,
+        32,
+        32
+      ],
+      "hit": [
+        856,
+        4,
+        32,
+        32
+      ]
+    },
+    "settings.scroll": {
+      "visual": [
+        952,
+        40,
+        4,
+        314.859437751004
+      ],
+      "hit": [
+        948,
+        40,
+        12,
+        560
+      ]
+    },
+    "settings.back": {
+      "visual": [
+        8,
+        4,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        4,
+        204,
+        32
+      ],
+      "text": [
+        44,
+        12.1,
+        97.76666666666668,
+        16.799999999999997
+      ]
+    },
+    "settings.nav.targets": {
+      "visual": [
+        8,
+        48,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        48,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        55.6,
+        47.643333333333345,
+        16.800000000000004
+      ]
+    },
+    "settings.nav.providers": {
+      "visual": [
+        8,
+        80,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        80,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        87.6,
+        59.406666666666666,
+        16.799999999999997
+      ]
+    },
+    "settings.nav.skills": {
+      "visual": [
+        8,
+        112,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        112,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        119.6,
+        31.22,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.approvals": {
+      "visual": [
+        8,
+        144,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        144,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        151.6,
+        62.75,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.appearance": {
+      "visual": [
+        8,
+        176,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        176,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        183.6,
+        75.13666666666667,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.window": {
+      "visual": [
+        8,
+        208,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        208,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        215.6,
+        51.57666666666667,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.android": {
+      "visual": [
+        8,
+        240,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        240,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        247.6,
+        50.373333333333335,
+        16.799999999999983
+      ]
+    },
+    "settings.nav.keyboard": {
+      "visual": [
+        8,
+        272,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        272,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        279.6,
+        60.07333333333334,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.terminal": {
+      "visual": [
+        8,
+        304,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        304,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        311.6,
+        55.16,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.notifications": {
+      "visual": [
+        8,
+        336,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        336,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        343.6,
+        80.70333333333333,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.hubs": {
+      "visual": [
+        8,
+        368,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        368,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        375.6,
+        32.016666666666666,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.advanced": {
+      "visual": [
+        8,
+        400,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        400,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        407.6,
+        61.74000000000001,
+        16.80000000000001
+      ]
+    },
+    "settings.nav.about": {
+      "visual": [
+        8,
+        432,
+        204,
+        32
+      ],
+      "hit": [
+        8,
+        432,
+        204,
+        32
+      ],
+      "text": [
+        20,
+        439.6,
+        38.97666666666667,
+        16.80000000000001
+      ]
+    },
+    "settings.title": {
+      "visual": [
+        244,
+        64,
+        692,
+        28
+      ],
+      "text": [
+        244,
+        66,
+        90.27999999999997,
+        24
+      ]
+    },
+    "settings.section.providerTarget": {
+      "visual": [
+        244,
+        116,
+        603,
+        32
+      ],
+      "text": [
+        244,
+        122.4,
+        85.95333333333332,
+        19.200000000000017
+      ]
+    },
+    "settings.section.providerTarget.action": {
+      "visual": [
+        863,
+        116,
+        73,
+        32
+      ],
+      "hit": [
+        863,
+        116,
+        73,
+        32
+      ],
+      "text": [
+        875,
+        124.1,
+        48.89999999999998,
+        16.80000000000001
+      ]
+    },
+    "settings.row.providerTarget": {
+      "visual": [
+        244,
+        156,
+        436,
+        32
+      ],
+      "text": [
+        244,
+        163.6,
+        41.56666666666666,
+        16.80000000000001
+      ]
+    },
+    "settings.row.providerTarget.choice": {
+      "visual": [
+        882,
+        156,
+        62,
+        32
+      ],
+      "hit": [
+        882,
+        156,
+        62,
+        32
+      ],
+      "text": [
+        890,
+        163.6,
+        46,
+        16.80000000000001
+      ]
+    },
+    "settings.row.providerDiscovery": {
+      "visual": [
+        244,
+        188,
+        644,
+        48
+      ],
+      "text": [
+        244,
+        195.6,
+        176.42333333333335,
+        16.80000000000001
+      ]
+    },
+    "settings.row.providerDiscovery.caption": {
+      "visual": [
+        244,
+        214,
+        644,
+        16
+      ],
+      "text": [
+        244,
+        214.8,
+        313.74,
+        14.400000000000006
+      ]
+    },
+    "settings.row.providerDiscovery.toggle": {
+      "visual": [
+        904,
+        203,
+        32,
+        18
+      ],
+      "hit": [
+        900,
+        199,
+        40,
+        26
+      ]
+    },
+    "settings.section.providerInstances": {
+      "visual": [
+        244,
+        260,
+        570,
+        32
+      ],
+      "text": [
+        244,
+        266.4,
+        153.08000000000004,
+        19.19999999999999
+      ]
+    },
+    "settings.section.providerInstances.action": {
+      "visual": [
+        830,
+        260,
+        106,
+        32
+      ],
+      "hit": [
+        830,
+        260,
+        106,
+        32
+      ],
+      "text": [
+        842,
+        268.1,
+        81,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex": {
+      "visual": [
+        244,
+        300,
+        331,
+        48
+      ],
+      "text": [
+        244,
+        307.6,
+        41.39666666666665,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.caption": {
+      "visual": [
+        244,
+        326,
+        331,
+        16
+      ],
+      "text": [
+        244,
+        326.8,
+        134.13666666666666,
+        14.399999999999977
+      ]
+    },
+    "settings.row.provider.devbox.codex.toggle": {
+      "visual": [
+        904,
+        315,
+        32,
+        18
+      ],
+      "hit": [
+        900,
+        311,
+        40,
+        26
+      ]
+    },
+    "settings.row.provider.devbox.codex.action.refresh": {
+      "visual": [
+        690,
+        308,
+        73,
+        32
+      ],
+      "hit": [
+        690,
+        308,
+        73,
+        32
+      ],
+      "text": [
+        702,
+        316.1,
+        48.89999999999998,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.status": {
+      "visual": [
+        591,
+        314,
+        83,
+        20
+      ],
+      "text": [
+        635.4033333333333,
+        315.6,
+        38.59666666666669,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.home": {
+      "visual": [
+        260,
+        348,
+        588,
+        48
+      ],
+      "text": [
+        260,
+        355.6,
+        89.33333333333337,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.home.caption": {
+      "visual": [
+        260,
+        374,
+        588,
+        16
+      ],
+      "text": [
+        260,
+        374.8,
+        110.38,
+        14.399999999999977
+      ]
+    },
+    "settings.row.provider.devbox.codex.home.action.change": {
+      "visual": [
+        864,
+        356,
+        72,
+        32
+      ],
+      "hit": [
+        864,
+        356,
+        72,
+        32
+      ],
+      "text": [
+        876,
+        364.1,
+        47.543333333333294,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.tools": {
+      "visual": [
+        260,
+        396,
+        628,
+        48
+      ],
+      "text": [
+        260,
+        403.6,
+        195.88,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.tools.caption": {
+      "visual": [
+        260,
+        422,
+        628,
+        16
+      ],
+      "text": [
+        260,
+        422.8,
+        205.76333333333332,
+        14.399999999999977
+      ]
+    },
+    "settings.row.provider.devbox.codex.tools.toggle": {
+      "visual": [
+        904,
+        411,
+        32,
+        18
+      ],
+      "hit": [
+        900,
+        407,
+        40,
+        26
+      ]
+    },
+    "settings.row.provider.devbox.codex.trust": {
+      "visual": [
+        260,
+        444,
+        628,
+        48
+      ],
+      "text": [
+        260,
+        451.6,
+        173.7733333333333,
+        16.80000000000001
+      ]
+    },
+    "settings.row.provider.devbox.codex.trust.caption": {
+      "visual": [
+        260,
+        470,
+        628,
+        16
+      ],
+      "text": [
+        260,
+        470.8,
+        291.0433333333333,
+        14.399999999999977
+      ]
+    },
+    "settings.row.provider.devbox.codex.trust.toggle": {
+      "visual": [
+        904,
+        459,
+        32,
+        18
+      ],
+      "hit": [
+        900,
+        455,
+        40,
+        26
+      ]
+    },
+    "settings.row.provider.devbox.codex.modelGuidance": {
+      "visual": [
+        260,
+        492,
+        676,
+        32
+      ],
+      "hit": [
+        260,
+        492,
+        676,
+        32
+      ],
+      "text": [
+        268,
+        499.6,
+        167.10333333333335,
+        16.799999999999955
+      ]
+    },
+    "settings.row.provider.devbox.codex-work": {
+      "visual": [
+        244,
+        540,
+        331,
+        48
+      ],
+      "text": [
+        244,
+        547.6,
+        84.42666666666668,
+        16.799999999999955
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.caption": {
+      "visual": [
+        244,
+        566,
+        331,
+        16
+      ],
+      "text": [
+        244,
+        566.8,
+        331,
+        14.399999999999977
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.toggle": {
+      "visual": [
+        904,
+        555,
+        32,
+        18
+      ],
+      "hit": [
+        900,
+        551,
+        40,
+        26
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.action.refresh": {
+      "visual": [
+        690,
+        548,
+        73,
+        32
+      ],
+      "hit": [
+        690,
+        548,
+        73,
+        32
+      ],
+      "text": [
+        702,
+        556.1,
+        48.89999999999998,
+        16.799999999999955
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.action.edit": {
+      "visual": [
+        763,
+        548,
+        49,
+        32
+      ],
+      "hit": [
+        763,
+        548,
+        49,
+        32
+      ],
+      "text": [
+        775,
+        556.1,
+        24.950000000000045,
+        16.799999999999955
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.action.remove": {
+      "visual": [
+        812,
+        548,
+        76,
+        32
+      ],
+      "hit": [
+        812,
+        548,
+        76,
+        32
+      ],
+      "text": [
+        824,
+        556.1,
+        51,
+        16.799999999999955
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.status": {
+      "visual": [
+        591,
+        554,
+        83,
+        20
+      ],
+      "text": [
+        635.4033333333333,
+        555.6,
+        38.59666666666669,
+        16.799999999999955
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.home": {
+      "visual": [
+        260,
+        588,
+        588,
+        12
+      ],
+      "text": [
+        260,
+        595.6,
+        89.33333333333337,
+        4.399999999999977
+      ]
+    },
+    "settings.row.provider.devbox.codex-work.home.action.change": {
+      "visual": [
+        864,
+        596,
+        72,
+        4
+      ],
+      "hit": [
+        864,
+        596,
+        72,
+        4
+      ]
+    }
+  },
+  "regions": {
+    "titlebar": [
+      0,
+      0,
+      960,
+      40
+    ],
+    "settings": [
+      0,
+      0,
+      960,
+      600
+    ]
+  }
+}

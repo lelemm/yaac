@@ -1,0 +1,52 @@
+{
+    "job":  "41239483c2a647c8a2c325916cff94d2",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "17",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  140219,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  12.539
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "17",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  136580,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.522
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "17@add",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  137960,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.416
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "17@add",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  137962,
+                         "rendererToControllerBytes":  235,
+                         "seconds":  2.493
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  23.331
+}
