@@ -19,6 +19,17 @@ public sealed class TimelineRail : Canvas
     }
 }
 
+public sealed class TimelineScrollbar : Canvas
+{
+    protected override AutomationPeer OnCreateAutomationPeer() => new ScrollbarPeer(this);
+
+    private sealed class ScrollbarPeer(TimelineScrollbar owner) : FrameworkElementAutomationPeer(owner)
+    {
+        protected override AutomationControlType GetAutomationControlTypeCore() => AutomationControlType.ScrollBar;
+        protected override string GetClassNameCore() => nameof(TimelineScrollbar);
+    }
+}
+
 public partial class TranscriptView
 {
     private sealed record RailCell(Button Hit, Border Ring, int First, int End, int DashFirst, int DashEnd, JsonElement Group);
@@ -28,7 +39,19 @@ public partial class TranscriptView
     private Prompt[] railEntries = [];
     private RailCell[] railCells = [];
     private RailDash[] railDashes = [];
-    private Size? measuredRailViewport;
+    private sealed record RailViewport(Size Size, string? First, string? Last, bool AtStart, bool AtEnd);
+    private RailViewport? measuredRailViewport;
+    private bool railViewportQueued;
+    private int railStart, railEnd;
+    private Button? earlierPage, laterPage;
+    private TimelineScrollbar? railTrack;
+    private Border? railThumb;
+    private bool railBrowsing;
+    private bool pendingRailReveal;
+    private int? pendingRailGroup;
+    private double? lastDragTop;
+    private Rect restThumb, activeThumb;
+    private double? railGrab;
     private Size? projectedRailViewport;
     private string? railCursor;
     private int visibleRailPrompt = -1;
@@ -51,19 +74,37 @@ public partial class TranscriptView
 
     private void MeasureTimelineViewport()
     {
-        if (Command is null || Timeline is null || viewport is null || string.IsNullOrEmpty(threadId)
-            || railEntries.Length == 0 || !IsAncestorOf(viewport) || viewport.ActualHeight <= 0)
+        if (railViewportQueued || Command is null || Timeline is null || viewport is null
+            || string.IsNullOrEmpty(threadId) || railEntries.Length == 0)
             return;
-        var inset = DesignResources.Number("timeline.endInset");
-        Canvas.SetTop(Timeline, viewport.TranslatePoint(new Point(), TimelineHost).Y + inset);
-        var size = new Size((float)ActualWidth, (float)viewport.ActualHeight);
-        if (size == measuredRailViewport) return;
-        measuredRailViewport = size;
-        Command("transcript.timelineViewport", new { width = size.Width, height = size.Height, threadId });
+        railViewportQueued = true;
+        Dispatcher.BeginInvoke(System.Windows.Threading.DispatcherPriority.Loaded, new Action(ReportTimelineViewport));
     }
 
-    internal bool TimelineCaptureReady => railEntries.Length == 0 || measuredRailViewport is null
-        || projectedRailViewport == measuredRailViewport;
+    private void ReportTimelineViewport()
+    {
+        railViewportQueued = false;
+        if (pendingPin is not null || Command is null || viewport is null || scroll is null
+            || railEntries.Length == 0 || !IsAncestorOf(viewport) || viewport.ActualHeight <= 0)
+            return;
+        Canvas.SetTop(Timeline, viewport.TranslatePoint(new Point(), TimelineHost).Y + DesignResources.Number("timeline.endInset"));
+        var (first, last) = VisiblePromptRange();
+        var size = new Size((float)ActualWidth, (float)viewport.ActualHeight);
+        var atStart = scroll.VerticalOffset <= 1 && page.Value("older").OptionalText() is null;
+        var atEnd = AtBottom() && !historyAway && page.Value("newer").OptionalText() is null;
+        var next = new RailViewport(size, first < 0 ? null : prompts[first].Id, last < 0 ? null : prompts[last].Id, atStart, atEnd);
+        if (next == measuredRailViewport) return;
+        measuredRailViewport = next;
+        Command("transcript.timelineViewport", new {
+            width = size.Width, height = size.Height, first = next.First, last = next.Last, atStart, atEnd, threadId
+        });
+    }
+
+    internal bool TimelineCaptureReady => railEntries.Length == 0
+        || measuredRailViewport is { } measured && projectedRailViewport == measured.Size;
+
+    private void RailInput(string id, double? value = null) =>
+        Command?.Invoke("transcript.timelineRail", new { id, value, threadId });
 
     private static int RailIndex(JsonElement value) => value.TryGetInt32(out var number) ? number : 0;
 
@@ -73,16 +114,29 @@ public partial class TranscriptView
         {
             measuredRailViewport = null;
             railCursor = null;
+            railBrowsing = false;
+            pendingRailReveal = false;
+            pendingRailGroup = null;
+            if (railGrab.HasValue) Timeline.ReleaseMouseCapture();
         }
         if (railGroupOpen && Window.GetWindow(this) is MainWindow window) window.DismissDialogMenu();
         ClearTimelineHover();
+        var focusedPage = earlierPage?.IsKeyboardFocused == true ? "earlier"
+            : laterPage?.IsKeyboardFocused == true ? "later" : null;
         Timeline.Children.Clear();
+        earlierPage = laterPage = null;
+        railTrack = null;
+        railThumb = null;
+        Timeline.Background = null;
+        railStart = RailIndex(view.Value("start"));
+        railEnd = RailIndex(view.Value("end"));
         railCells = [];
         railDashes = [];
         var bounds = view.Value("bounds").Elements().ToArray();
         projectedRailViewport = bounds.Length == 2 ? new Size(bounds[0].GetSingle(), bounds[1].GetSingle()) : null;
-        railEntries = view.Value("entries").Elements().Select(marker => new Prompt(marker.Value("id").Text(),
-            marker.Value("title").Text(), marker.Value("stamp").OptionalText(), marker.Value("boundary").Flag())).ToArray();
+        if (switched || view.TryGetProperty("entries", out _))
+            railEntries = view.Value("entries").Elements().Select(marker => new Prompt(marker.Value("id").Text(),
+                marker.Value("title").Text(), null, marker.Value("boundary").Flag())).ToArray();
         if (railEntries.Length == 0 || projectedRailViewport is not { } size)
         {
             Timeline.Focusable = false;
@@ -98,6 +152,7 @@ public partial class TranscriptView
             ? (hoverIndex, hover.Value("detail").Text()) : null;
         AutomationProperties.SetName(Timeline, view.Value("label").Text());
         var column = DesignResources.Number("timeline.column");
+        var markWidth = view.Value("markWidth").GetDouble();
         Timeline.Width = column;
         Timeline.Height = Math.Max(0, size.Height - 2 * DesignResources.Number("timeline.endInset"));
         var marks = new Canvas { IsHitTestVisible = false };
@@ -141,7 +196,7 @@ public partial class TranscriptView
             var ring = new Border { IsHitTestVisible = false };
             ring.SetResourceReference(Border.CornerRadiusProperty, "Design.radius.control.corners");
             ring.SetResourceReference(Border.BorderThicknessProperty, "Design.line.focus.thickness");
-            var hit = new Button { Style = (Style)FindResource("TimelineCell"), Width = column, Height = column,
+            var hit = new Button { Style = (Style)FindResource("TimelineCell"), Width = markWidth, Height = data.Value("height").GetDouble(),
                 Focusable = false, IsTabStop = false, Cursor = Cursors.Hand, Content = ring };
             var end = RailIndex(data.Value("end"));
             var cell = new RailCell(hit, ring, first, end, RailIndex(data.Value("dashFirst")),
@@ -162,7 +217,140 @@ public partial class TranscriptView
             return cell;
         }).ToArray();
         Timeline.Focusable = railDashes.Length > 0;
+        earlierPage = AddRailPage(view.Value("earlier"), "earlier", view.Value("more").Text());
+        laterPage = AddRailPage(view.Value("later"), "later", view.Value("more").Text());
+        AddRailScrollbar(view.Value("scrollbar"));
         UpdateTimeline();
+        if (focusedPage is not null)
+        {
+            var replacement = focusedPage == "earlier" ? earlierPage : laterPage;
+            if (replacement is not null) replacement.Focus();
+            else if (Timeline.Focus())
+                SetTimelineCursor(focusedPage == "earlier" ? railStart : railEnd - 1);
+        }
+        if (pendingRailReveal && Array.FindIndex(railEntries, marker => marker.Id == railCursor) is var cursor
+            && cursor >= railStart && cursor < railEnd)
+        {
+            pendingRailReveal = false;
+            if (pendingRailGroup == cursor && Timeline.IsKeyboardFocused &&
+                railCells.FirstOrDefault(cell => cell.First <= cursor && cursor < cell.End) is { } group)
+                OpenTimelineGroup(group);
+            pendingRailGroup = null;
+        }
+    }
+
+    private void ResumeRailFollowing()
+    {
+        if (!railBrowsing) return;
+        railBrowsing = false;
+        RailInput("follow");
+    }
+
+    private void BrowseRail(string action, double? value = null)
+    {
+        railBrowsing = true;
+        RailInput(action, value);
+    }
+
+    private static Rect RailBounds(JsonElement json)
+    {
+        var bounds = json.Elements().Select(value => value.GetDouble()).ToArray();
+        return new Rect(bounds[0], bounds[1], bounds[2], bounds[3]);
+    }
+
+    private static void PositionRailPart(FrameworkElement element, Rect bounds)
+    {
+        Canvas.SetLeft(element, bounds.X);
+        Canvas.SetTop(element, bounds.Y);
+        element.Width = bounds.Width;
+        element.Height = bounds.Height;
+    }
+
+    private Button? AddRailPage(JsonElement data, string direction, string more)
+    {
+        if (data.ValueKind != JsonValueKind.Object) return null;
+        var label = data.Value("label").Text();
+        var button = new Button { Style = (Style)FindResource("TimelinePage"), Content = more, ToolTip = label };
+        AutomationProperties.SetAutomationId(button, "timeline." + direction);
+        AutomationProperties.SetName(button, label);
+        button.MouseEnter += (_, _) => ClearTimelineHover();
+        button.Click += (_, _) => BrowseRail(direction);
+        PositionRailPart(button, RailBounds(data.Value("bounds")));
+        Timeline.Children.Add(button);
+        return button;
+    }
+
+    private void AddRailScrollbar(JsonElement data)
+    {
+        if (data.ValueKind != JsonValueKind.Object) return;
+        Timeline.Background = Brushes.Transparent;
+        railTrack = new TimelineScrollbar { Background = Brushes.Transparent };
+        AutomationProperties.SetAutomationId(railTrack, "timeline.scrollbar");
+        AutomationProperties.SetName(railTrack, data.Value("label").Text());
+        restThumb = RailBounds(data.Value("thumb"));
+        activeThumb = RailBounds(data.Value("activeThumb"));
+        PositionRailPart(railTrack, RailBounds(data.Value("track")));
+        railTrack.MouseEnter += (_, _) => { ClearTimelineHover(); PaintRailScrollbar(); };
+        railTrack.MouseLeave += (_, _) => PaintRailScrollbar();
+        railTrack.MouseLeftButtonDown += (_, args) =>
+        {
+            var y = args.GetPosition(Timeline).Y;
+            var onThumb = y >= restThumb.Top && y <= restThumb.Bottom;
+            if (!Timeline.CaptureMouse()) return;
+            railGrab = onThumb ? y - restThumb.Top : restThumb.Height / 2;
+            lastDragTop = null;
+            if (!onThumb) DragRailTo(y);
+            PaintRailScrollbar();
+            args.Handled = true;
+        };
+        Timeline.Children.Add(railTrack);
+        railThumb = new Border { IsHitTestVisible = false };
+        railThumb.SetResourceReference(Border.BackgroundProperty, "YaacMuted");
+        Timeline.Children.Add(railThumb);
+        PaintRailScrollbar();
+    }
+
+    internal (FrameworkElement Track, FrameworkElement Thumb)? TimelineScrollbarCapture =>
+        railTrack is not null && railThumb is not null ? (railTrack, railThumb) : null;
+
+    private void PaintRailScrollbar()
+    {
+        if (railTrack is null || railThumb is null) return;
+        var active = railTrack.IsMouseOver || railGrab.HasValue;
+        var bounds = active ? activeThumb : restThumb;
+        PositionRailPart(railThumb, bounds);
+        railThumb.CornerRadius = new CornerRadius(bounds.Width / 2);
+        railThumb.Opacity = active ? 1 : DesignResources.Number("scroll.restAlpha");
+    }
+
+    private void DragRailTo(double y)
+    {
+        if (railGrab is not { } grab || y - grab == lastDragTop) return;
+        lastDragTop = y - grab;
+        BrowseRail("drag", lastDragTop);
+    }
+
+    private void TimelineDrag(object sender, MouseEventArgs args) => DragRailTo(args.GetPosition(Timeline).Y);
+
+    private void TimelineDragEnd(object sender, MouseButtonEventArgs args)
+    {
+        if (railGrab is null) return;
+        Timeline.ReleaseMouseCapture();
+        args.Handled = true;
+    }
+
+    private void TimelineLostCapture(object sender, MouseEventArgs args)
+    {
+        railGrab = null;
+        lastDragTop = null;
+        PaintRailScrollbar();
+    }
+
+    private void TimelineWheel(object sender, MouseWheelEventArgs args)
+    {
+        if (railTrack is null || (Keyboard.Modifiers & ModifierKeys.Control) != 0) return;
+        BrowseRail("wheel", WheelPoints(args));
+        args.Handled = true;
     }
 
     private static int? OptionalRailIndex(JsonElement value) =>
@@ -171,7 +359,8 @@ public partial class TranscriptView
     private int TimelineCursor()
     {
         var cursor = Array.FindIndex(railEntries, marker => marker.Id == railCursor);
-        return cursor >= 0 ? cursor : Math.Max(0, visibleRailPrompt);
+        if (pendingRailReveal && cursor >= 0) return cursor;
+        return Math.Clamp(cursor >= 0 ? cursor : visibleRailPrompt, railStart, Math.Max(railStart, railEnd - 1));
     }
 
     private void SetTimelineCursor(int index)
@@ -193,22 +382,32 @@ public partial class TranscriptView
 
     private void TimelineKey(object sender, KeyEventArgs args)
     {
-        if (Keyboard.Modifiers != ModifierKeys.None || railEntries.Length == 0) return;
+        if (Keyboard.Modifiers != ModifierKeys.None || railDashes.Length == 0) return;
         var cursor = TimelineCursor();
         railKeyboard = true;
-        switch (args.Key)
+        var next = args.Key switch
         {
-            case Key.Up: SetTimelineCursor(Math.Max(0, cursor - 1)); break;
-            case Key.Down: SetTimelineCursor(Math.Min(railEntries.Length - 1, cursor + 1)); break;
-            case Key.Home: SetTimelineCursor(0); break;
-            case Key.End: SetTimelineCursor(railEntries.Length - 1); break;
-            case Key.Enter: ScrollToPrompt(railEntries[cursor]); break;
-            case Key.Space:
-                if (railCells.FirstOrDefault(cell => cell.First <= cursor && cursor < cell.End) is { } group)
-                    OpenTimelineGroup(group);
-                break;
-            default: return;
+            Key.Up => Math.Max(0, cursor - 1),
+            Key.Down => Math.Min(railEntries.Length - 1, cursor + 1),
+            Key.Home => 0,
+            Key.End => railEntries.Length - 1,
+            _ => -1,
+        };
+        if (next >= 0)
+        {
+            pendingRailGroup = null;
+            SetTimelineCursor(next);
+            pendingRailReveal = next < railStart || next >= railEnd;
+            if (pendingRailReveal) BrowseRail("reveal", next);
         }
+        else if (args.Key == Key.Enter) ScrollToPrompt(railEntries[cursor]);
+        else if (args.Key == Key.Space)
+        {
+            if (railCells.FirstOrDefault(cell => cell.First <= cursor && cursor < cell.End) is { } group)
+                OpenTimelineGroup(group);
+            else if (pendingRailReveal) pendingRailGroup = cursor;
+        }
+        else return;
         args.Handled = true;
     }
 
@@ -218,7 +417,8 @@ public partial class TranscriptView
         ClearTimelineHover();
         var choices = cell.Group.Elements().Skip(1).Select((entry, index) =>
             (entry.Value("id").Text(), Index: cell.First + index)).ToDictionary(choice => choice.Item1, choice => choice.Index);
-        var origin = cell.Hit.TranslatePoint(new Point(cell.Hit.Width, -cell.Hit.Height), root);
+        var column = DesignResources.Number("timeline.column");
+        var origin = cell.Hit.TranslatePoint(new Point(column, -column), root);
         var anchor = new Rect(origin, new Size(cell.Hit.Width, cell.Hit.Height));
         railGroupOpen = true;
         window.OpenDialogMenu(Timeline, "timeline.group", cell.Group, id =>
@@ -230,9 +430,8 @@ public partial class TranscriptView
             itemStyle: (Style)FindResource("YaacSettingsMenuItem"));
     }
 
-    private void UpdateTimeline()
+    private (int First, int Last) VisiblePromptRange()
     {
-        if (railDashes.Length == 0) return;
         var firstVisible = -1;
         var lastVisible = -1;
         foreach (var (row, top, bottom) in RealizedRows())
@@ -248,6 +447,14 @@ public partial class TranscriptView
             if (row <= firstVisible || firstPrompt < 0 && row <= lastVisible) firstPrompt = number;
             if (row <= lastVisible) lastPrompt = number;
         }
+        return (firstPrompt, lastPrompt);
+    }
+
+    private void UpdateTimeline()
+    {
+        MeasureTimelineViewport();
+        if (railDashes.Length == 0) return;
+        var (firstPrompt, lastPrompt) = VisiblePromptRange();
         visibleRailPrompt = Array.FindIndex(railEntries, marker => !marker.Boundary &&
             promptNumbers.TryGetValue(marker.Id, out var index) && index == firstPrompt);
         foreach (var dash in railDashes)

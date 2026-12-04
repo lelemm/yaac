@@ -448,6 +448,7 @@ public partial class TranscriptView : UserControl
 
     public void JumpToBottom()
     {
+        ResumeRailFollowing();
         pageDirection = null;
         if (historyAway)
         {
@@ -461,6 +462,7 @@ public partial class TranscriptView : UserControl
 
     public bool NavigatePrompt(int direction)
     {
+        ResumeRailFollowing();
         if (direction == 0 || prompts.Length == 0)
             return false;
         var anchor = CapturePin();
@@ -485,6 +487,7 @@ public partial class TranscriptView : UserControl
 
     private void ScrollToPrompt(Prompt prompt)
     {
+        ResumeRailFollowing();
         jumpingLatest = false;
         pageDirection = null;
         if ((prompt.Boundary ? byId : promptRows).TryGetValue(prompt.Id, out var row))
@@ -634,18 +637,21 @@ public partial class TranscriptView : UserControl
         follow = false;
     }
 
+    private static double WheelPoints(MouseWheelEventArgs wheel) => -wheel.Delta * (100.0 / 120.0);
+
     private void ScrollInput(object sender, InputEventArgs e)
     {
         if (scroll is null)
             return;
         if (e is MouseWheelEventArgs wheel)
         {
-            ScrollManuallyBy(-wheel.Delta * (100.0 / 120.0));
+            ScrollManuallyBy(WheelPoints(wheel));
             e.Handled = true;
         }
         else if (e is MouseButtonEventArgs { ChangedButton: MouseButton.Left }
             && FindAncestor<ScrollBar>(e.OriginalSource as DependencyObject) is not null)
         {
+            ResumeRailFollowing();
             BeginManualScroll();
             scrollingBar = true;
         }
@@ -665,6 +671,7 @@ public partial class TranscriptView : UserControl
             return;
         pageDirection = delta < 0 ? "older" : "newer";
         var offset = Math.Clamp(scroll.VerticalOffset + delta, 0, scroll.ScrollableHeight);
+        if (offset != scroll.VerticalOffset) ResumeRailFollowing();
         if (resumeAtBottom && !historyAway && (delta > 0 && offset >= scroll.ScrollableHeight - 1 ||
             scroll.ScrollableHeight < 1 && page.Value("older").OptionalText() is null))
             SetPin(new ScrollPin(null, 0, 0, true), report: true);
