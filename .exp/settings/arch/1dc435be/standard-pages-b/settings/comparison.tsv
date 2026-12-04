@@ -1,0 +1,79 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+13d@menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-dark.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/13d@menu-dark.png
+62 comparable anchors, 18 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+whole	7.07% changed pixels	RGB mean abs. difference (2.64, 2.72, 2.83)
+region pixels	settings	7.07% changed pixels	RGB mean abs. difference (2.64, 2.72, 2.83)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-keyboard dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-keyboard-settings-keyboard-default-dark.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-keyboard-dark.png
+98 comparable anchors, 2 residual rows
+settings.row.key.commander.caption	text	[244.0, 213.0, 422.94, 14.0]	[244, 212.8, 430, 14.400000000000006]	[0.0, -0.2, 7.06, 0.4]
+settings.row.key.forward.shortcut	text	[690.53, 729.5, 146.47, 17.0]	[697, 729.6, 141, 16.799999999999955]	[6.47, 0.1, -5.47, -0.2]
+whole	5.60% changed pixels	RGB mean abs. difference (3.72, 3.79, 3.89)
+region pixels	settings	5.60% changed pixels	RGB mean abs. difference (3.72, 3.79, 3.89)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-notifications dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-notifications-settings-notifications-dark.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-notifications-dark.png
+24 comparable anchors, 0 residual rows
+whole	1.29% changed pixels	RGB mean abs. difference (0.9, 0.9, 0.9)
+region pixels	settings	1.29% changed pixels	RGB mean abs. difference (0.9, 0.9, 0.9)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+13d@menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-light.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/13d@menu-light.png
+62 comparable anchors, 18 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+whole	7.15% changed pixels	RGB mean abs. difference (2.66, 2.57, 2.42)
+region pixels	settings	7.15% changed pixels	RGB mean abs. difference (2.66, 2.57, 2.42)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-keyboard light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-keyboard-settings-keyboard-default-light.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-keyboard-light.png
+98 comparable anchors, 2 residual rows
+settings.row.key.commander.caption	text	[244.0, 213.0, 422.94, 14.0]	[244, 212.8, 430, 14.400000000000006]	[0.0, -0.2, 7.06, 0.4]
+settings.row.key.forward.shortcut	text	[690.53, 729.5, 146.47, 17.0]	[697, 729.6, 141, 16.799999999999955]	[6.47, 0.1, -5.47, -0.2]
+whole	5.61% changed pixels	RGB mean abs. difference (4.01, 3.87, 3.65)
+region pixels	settings	5.61% changed pixels	RGB mean abs. difference (4.01, 3.87, 3.65)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-notifications light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-notifications-settings-notifications-light.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-notifications-light.png
+24 comparable anchors, 0 residual rows
+whole	1.31% changed pixels	RGB mean abs. difference (0.93, 0.91, 0.88)
+region pixels	settings	1.31% changed pixels	RGB mean abs. difference (0.93, 0.91, 0.88)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

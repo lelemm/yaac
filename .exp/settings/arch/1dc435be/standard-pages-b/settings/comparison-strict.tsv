@@ -1,0 +1,144 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+13d@menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-dark.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/13d@menu-dark.png
+62 comparable anchors, 19 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+settings-keyboard dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-keyboard-settings-keyboard-default-dark.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-keyboard-dark.png
+98 comparable anchors, 41 residual rows
+settings.row.key.back.action.clear	visual	[853.0, 674.0, 57.0, 32.0]	[854, 674, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.back.action.clear	hit	[853.0, 674.0, 57.0, 32.0]	[854, 674, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.back.caption	visual	[244.0, 692.0, 429.53, 16.0]	[244, 692, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.commander.action.clear	visual	[853.0, 194.0, 57.0, 32.0]	[854, 194, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.commander.action.clear	hit	[853.0, 194.0, 57.0, 32.0]	[854, 194, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.commander.caption	visual	[244.0, 212.0, 429.53, 16.0]	[244, 212, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.commander.caption	text	[244.0, 213.0, 422.94, 14.0]	[244, 212.8, 430, 14.400000000000006]	[0.0, -0.2, 7.06, 0.4]
+settings.row.key.find-thread.action.clear	visual	[853.0, 290.0, 57.0, 32.0]	[854, 290, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.find-thread.action.clear	hit	[853.0, 290.0, 57.0, 32.0]	[854, 290, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.find-thread.caption	visual	[244.0, 308.0, 429.53, 16.0]	[244, 308, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.forward.action.clear	visual	[853.0, 722.0, 57.0, 32.0]	[854, 722, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.forward.action.clear	hit	[853.0, 722.0, 57.0, 32.0]	[854, 722, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.forward.caption	visual	[244.0, 740.0, 429.53, 16.0]	[244, 740, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.forward.shortcut	text	[690.53, 729.5, 146.47, 17.0]	[697, 729.6, 141, 16.799999999999955]	[6.47, 0.1, -5.47, -0.2]
+settings.row.key.history.action.clear	visual	[853.0, 770.0, 57.0, 30.0]	[854, 770, 56, 30]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.history.action.clear	hit	[853.0, 770.0, 57.0, 30.0]	[854, 770, 56, 30]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.history.caption	visual	[244.0, 788.0, 429.53, 12.0]	[244, 788, 430, 12]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.jump-to-bottom.action.clear	visual	[853.0, 386.0, 57.0, 32.0]	[854, 386, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.jump-to-bottom.action.clear	hit	[853.0, 386.0, 57.0, 32.0]	[854, 386, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.jump-to-bottom.caption	visual	[244.0, 404.0, 429.53, 16.0]	[244, 404, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.needs-next.action.clear	visual	[853.0, 338.0, 57.0, 32.0]	[854, 338, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.needs-next.action.clear	hit	[853.0, 338.0, 57.0, 32.0]	[854, 338, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.needs-next.caption	visual	[244.0, 356.0, 429.53, 16.0]	[244, 356, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.next-message.action.clear	visual	[853.0, 482.0, 57.0, 32.0]	[854, 482, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-message.action.clear	hit	[853.0, 482.0, 57.0, 32.0]	[854, 482, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-message.caption	visual	[244.0, 500.0, 429.53, 16.0]	[244, 500, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.next-thread.action.clear	visual	[853.0, 578.0, 57.0, 32.0]	[854, 578, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-thread.action.clear	hit	[853.0, 578.0, 57.0, 32.0]	[854, 578, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-thread.caption	visual	[244.0, 596.0, 429.53, 16.0]	[244, 596, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.next-unseen.action.clear	visual	[853.0, 530.0, 57.0, 32.0]	[854, 530, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-unseen.action.clear	hit	[853.0, 530.0, 57.0, 32.0]	[854, 530, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-unseen.caption	visual	[244.0, 548.0, 429.53, 16.0]	[244, 548, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.prev-message.action.clear	visual	[853.0, 434.0, 57.0, 32.0]	[854, 434, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-message.action.clear	hit	[853.0, 434.0, 57.0, 32.0]	[854, 434, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-message.caption	visual	[244.0, 452.0, 429.53, 16.0]	[244, 452, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.prev-thread.action.clear	visual	[853.0, 626.0, 57.0, 32.0]	[854, 626, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-thread.action.clear	hit	[853.0, 626.0, 57.0, 32.0]	[854, 626, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-thread.caption	visual	[244.0, 644.0, 429.53, 16.0]	[244, 644, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.search-threads.action.clear	visual	[853.0, 242.0, 57.0, 32.0]	[854, 242, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.search-threads.action.clear	hit	[853.0, 242.0, 57.0, 32.0]	[854, 242, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.search-threads.caption	visual	[244.0, 260.0, 429.53, 16.0]	[244, 260, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+
+settings-notifications dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-notifications-settings-notifications-dark.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-notifications-dark.png
+24 comparable anchors, 2 residual rows
+settings.row.notificationSound.choice	visual	[974.84, 244.0, 77.16, 32.0]	[975, 244, 77, 32]	[0.16, 0.0, -0.16, 0.0]
+settings.row.notificationSound.choice	hit	[974.84, 244.0, 77.16, 32.0]	[975, 244, 77, 32]	[0.16, 0.0, -0.16, 0.0]
+
+13d@menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-light.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/13d@menu-light.png
+62 comparable anchors, 19 residual rows
+menu.item.settings.wsl.Debian	visual	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	hit	[256.0, 714.0, 293.0, 32.0]	[203, 714, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Debian	text	[292.0, 721.5, 44.41, 17.0]	[239, 721.6, 44.39333333333332, 16.799999999999955]	[-53.0, 0.1, -0.02, -0.2]
+menu.item.settings.wsl.Ubuntu	visual	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	hit	[256.0, 682.0, 293.0, 32.0]	[203, 682, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu	text	[292.0, 689.5, 102.72, 17.0]	[239, 689.6, 87, 16.799999999999955]	[-53.0, 0.1, -15.72, -0.2]
+menu.item.settings.wsl.Ubuntu-24.04	visual	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	hit	[256.0, 746.0, 293.0, 32.0]	[203, 746, 269, 32]	[-53.0, 0.0, -24.0, 0.0]
+menu.item.settings.wsl.Ubuntu-24.04	text	[292.0, 753.5, 86.31, 17.0]	[239, 753.6, 86.31333333333333, 16.799999999999955]	[-53.0, 0.1, 0.0, -0.2]
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+settings-keyboard light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-keyboard-settings-keyboard-default-light.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-keyboard-light.png
+98 comparable anchors, 41 residual rows
+settings.row.key.back.action.clear	visual	[853.0, 674.0, 57.0, 32.0]	[854, 674, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.back.action.clear	hit	[853.0, 674.0, 57.0, 32.0]	[854, 674, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.back.caption	visual	[244.0, 692.0, 429.53, 16.0]	[244, 692, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.commander.action.clear	visual	[853.0, 194.0, 57.0, 32.0]	[854, 194, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.commander.action.clear	hit	[853.0, 194.0, 57.0, 32.0]	[854, 194, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.commander.caption	visual	[244.0, 212.0, 429.53, 16.0]	[244, 212, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.commander.caption	text	[244.0, 213.0, 422.94, 14.0]	[244, 212.8, 430, 14.400000000000006]	[0.0, -0.2, 7.06, 0.4]
+settings.row.key.find-thread.action.clear	visual	[853.0, 290.0, 57.0, 32.0]	[854, 290, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.find-thread.action.clear	hit	[853.0, 290.0, 57.0, 32.0]	[854, 290, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.find-thread.caption	visual	[244.0, 308.0, 429.53, 16.0]	[244, 308, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.forward.action.clear	visual	[853.0, 722.0, 57.0, 32.0]	[854, 722, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.forward.action.clear	hit	[853.0, 722.0, 57.0, 32.0]	[854, 722, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.forward.caption	visual	[244.0, 740.0, 429.53, 16.0]	[244, 740, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.forward.shortcut	text	[690.53, 729.5, 146.47, 17.0]	[697, 729.6, 141, 16.799999999999955]	[6.47, 0.1, -5.47, -0.2]
+settings.row.key.history.action.clear	visual	[853.0, 770.0, 57.0, 30.0]	[854, 770, 56, 30]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.history.action.clear	hit	[853.0, 770.0, 57.0, 30.0]	[854, 770, 56, 30]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.history.caption	visual	[244.0, 788.0, 429.53, 12.0]	[244, 788, 430, 12]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.jump-to-bottom.action.clear	visual	[853.0, 386.0, 57.0, 32.0]	[854, 386, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.jump-to-bottom.action.clear	hit	[853.0, 386.0, 57.0, 32.0]	[854, 386, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.jump-to-bottom.caption	visual	[244.0, 404.0, 429.53, 16.0]	[244, 404, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.needs-next.action.clear	visual	[853.0, 338.0, 57.0, 32.0]	[854, 338, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.needs-next.action.clear	hit	[853.0, 338.0, 57.0, 32.0]	[854, 338, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.needs-next.caption	visual	[244.0, 356.0, 429.53, 16.0]	[244, 356, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.next-message.action.clear	visual	[853.0, 482.0, 57.0, 32.0]	[854, 482, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-message.action.clear	hit	[853.0, 482.0, 57.0, 32.0]	[854, 482, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-message.caption	visual	[244.0, 500.0, 429.53, 16.0]	[244, 500, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.next-thread.action.clear	visual	[853.0, 578.0, 57.0, 32.0]	[854, 578, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-thread.action.clear	hit	[853.0, 578.0, 57.0, 32.0]	[854, 578, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-thread.caption	visual	[244.0, 596.0, 429.53, 16.0]	[244, 596, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.next-unseen.action.clear	visual	[853.0, 530.0, 57.0, 32.0]	[854, 530, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-unseen.action.clear	hit	[853.0, 530.0, 57.0, 32.0]	[854, 530, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.next-unseen.caption	visual	[244.0, 548.0, 429.53, 16.0]	[244, 548, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.prev-message.action.clear	visual	[853.0, 434.0, 57.0, 32.0]	[854, 434, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-message.action.clear	hit	[853.0, 434.0, 57.0, 32.0]	[854, 434, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-message.caption	visual	[244.0, 452.0, 429.53, 16.0]	[244, 452, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.prev-thread.action.clear	visual	[853.0, 626.0, 57.0, 32.0]	[854, 626, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-thread.action.clear	hit	[853.0, 626.0, 57.0, 32.0]	[854, 626, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.prev-thread.caption	visual	[244.0, 644.0, 429.53, 16.0]	[244, 644, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+settings.row.key.search-threads.action.clear	visual	[853.0, 242.0, 57.0, 32.0]	[854, 242, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.search-threads.action.clear	hit	[853.0, 242.0, 57.0, 32.0]	[854, 242, 56, 32]	[1.0, 0.0, -1.0, 0.0]
+settings.row.key.search-threads.caption	visual	[244.0, 260.0, 429.53, 16.0]	[244, 260, 430, 16]	[0.0, 0.0, 0.47, 0.0]
+
+settings-notifications light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-notifications-settings-notifications-light.png | .exp/settings/arch/1dc435be/standard-pages-b/settings/settings-notifications-light.png
+24 comparable anchors, 2 residual rows
+settings.row.notificationSound.choice	visual	[974.84, 244.0, 77.16, 32.0]	[975, 244, 77, 32]	[0.16, 0.0, -0.16, 0.0]
+settings.row.notificationSound.choice	hit	[974.84, 244.0, 77.16, 32.0]	[975, 244, 77, 32]	[0.16, 0.0, -0.16, 0.0]
