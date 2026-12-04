@@ -1,0 +1,45 @@
+settings: visual/hit tolerance 1.0 DIP, text/shortcut tolerance 2.0 DIPs.
+Pixel metrics are exact, including rasterized text, antialiasing, shadows and background differences.
+egui reference commit f60551cd at 1 px/DIP.
+
+13d@menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-dark.png | .exp/settings/arch/6b8a5459/theme-menu/settings/13d@menu-dark.png
+62 comparable anchors, 9 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+whole	5.76% changed pixels	RGB mean abs. difference (2.32, 2.38, 2.46)
+region pixels	settings	5.76% changed pixels	RGB mean abs. difference (2.32, 2.38, 2.46)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+settings-appearance@theme-menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@theme-menu-settings-appearance-dark.png | .exp/settings/arch/6b8a5459/theme-menu/settings/settings-appearance@theme-menu-dark.png
+43 comparable anchors, 0 residual rows
+whole	2.51% changed pixels	RGB mean abs. difference (1.35, 1.37, 1.39)
+region pixels	settings	2.51% changed pixels	RGB mean abs. difference (1.35, 1.37, 1.39)
+region pixels	titlebar	1.83% changed pixels	RGB mean abs. difference (0.82, 0.85, 0.88)
+
+13d@menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-light.png | .exp/settings/arch/6b8a5459/theme-menu/settings/13d@menu-light.png
+62 comparable anchors, 9 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+whole	5.82% changed pixels	RGB mean abs. difference (2.37, 2.28, 2.15)
+region pixels	settings	5.82% changed pixels	RGB mean abs. difference (2.37, 2.28, 2.15)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)
+
+settings-appearance@theme-menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@theme-menu-settings-appearance-light.png | .exp/settings/arch/6b8a5459/theme-menu/settings/settings-appearance@theme-menu-light.png
+43 comparable anchors, 0 residual rows
+whole	2.57% changed pixels	RGB mean abs. difference (1.41, 1.38, 1.33)
+region pixels	settings	2.57% changed pixels	RGB mean abs. difference (1.41, 1.38, 1.33)
+region pixels	titlebar	1.87% changed pixels	RGB mean abs. difference (0.88, 0.84, 0.79)

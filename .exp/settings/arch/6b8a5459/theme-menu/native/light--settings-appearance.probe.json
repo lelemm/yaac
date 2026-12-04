@@ -1,0 +1,140 @@
+{
+    "pid":  7688,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x8200f6",
+                       "focusedId":  "settings.row.themeMode.choice",
+                       "focusedName":  "Theme",
+                       "elements":  {
+                                        "settings.row.themeMode.choice":  {
+                                                                              "name":  "Theme",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.themeMode.system":  null,
+                                        "menu.item.settings.themeMode.light":  null,
+                                        "menu.item.settings.themeMode.dark":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x8200f6",
+                       "focusedId":  "menu.item.settings.themeMode.light",
+                       "focusedName":  "Light",
+                       "elements":  {
+                                        "settings.row.themeMode.choice":  {
+                                                                              "name":  "Theme",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.themeMode.system":  {
+                                                                                    "name":  "Follow the system",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.themeMode.light":  {
+                                                                                   "name":  "Light",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.themeMode.dark":  {
+                                                                                  "name":  "Dark",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.item.settings.themeMode.system",
+                                                        "menu.item.settings.themeMode.light",
+                                                        "menu.item.settings.themeMode.dark"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x8200f6",
+                       "focusedId":  "menu.item.settings.themeMode.system",
+                       "focusedName":  "Follow the system",
+                       "elements":  {
+                                        "settings.row.themeMode.choice":  {
+                                                                              "name":  "Theme",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.themeMode.system":  {
+                                                                                    "name":  "Follow the system",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.themeMode.light":  {
+                                                                                   "name":  "Light",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.themeMode.dark":  {
+                                                                                  "name":  "Dark",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "menu.item.settings.themeMode.system"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x8200f6",
+                       "focusedId":  "menu.item.settings.themeMode.light",
+                       "focusedName":  "Light",
+                       "elements":  {
+                                        "settings.row.themeMode.choice":  {
+                                                                              "name":  "Theme",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.themeMode.system":  {
+                                                                                    "name":  "Follow the system",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "menu.item.settings.themeMode.light":  {
+                                                                                   "name":  "Light",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.settings.themeMode.dark":  {
+                                                                                  "name":  "Dark",
+                                                                                  "itemStatus":  ""
+                                                                              }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.settings.themeMode.light"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x8200f6",
+                       "focusedId":  "settings.row.themeMode.choice",
+                       "focusedName":  "Theme",
+                       "elements":  {
+                                        "settings.row.themeMode.choice":  {
+                                                                              "name":  "Theme",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "menu.item.settings.themeMode.system":  null,
+                                        "menu.item.settings.themeMode.light":  null,
+                                        "menu.item.settings.themeMode.dark":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.themeMode.choice",
+                                        "absent":  [
+                                                       "menu.item.settings.themeMode.system",
+                                                       "menu.item.settings.themeMode.light",
+                                                       "menu.item.settings.themeMode.dark"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x8200f6",
+    "title":  "YAAC · WPF demo"
+}

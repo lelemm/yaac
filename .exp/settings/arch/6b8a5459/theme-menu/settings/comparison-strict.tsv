@@ -1,0 +1,84 @@
+settings: zero geometric allowance at 0.01 DIP precision; text/shortcut tolerance 2.0 DIPs.
+egui reference commit f60551cd at 1 px/DIP.
+
+13d@menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-dark.png | .exp/settings/arch/6b8a5459/theme-menu/settings/13d@menu-dark.png
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+settings-appearance@theme-menu dark: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@theme-menu-settings-appearance-dark.png | .exp/settings/arch/6b8a5459/theme-menu/settings/settings-appearance@theme-menu-dark.png
+43 comparable anchors, 25 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[882, 184, 170, 136]	[0.0, 0.0, 0.22, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+settings.row.themeMode.choice	hit	[1006.53, 148.0, 45.47, 32.0]	[1007, 148, 45, 32]	[0.47, 0.0, -0.47, 0.0]
+
+13d@menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/13d@menu-settings-wsl-distros-light.png | .exp/settings/arch/6b8a5459/theme-menu/settings/13d@menu-light.png
+62 comparable anchors, 10 residual rows
+menu.surface.settings.wsl	WPF only
+settings.flow.addDistro.reason	visual	[524.0, 728.0, 83.19, 32.0]	[524, 728, 83, 32]	[0.0, 0.0, -0.19, 0.0]
+settings.flow.addDistro.reason	text	[524.0, 728.0, 83.19, 32.0]	[524, 736.8, 83, 14.399999999999977]	[0.0, 8.8, -0.19, -17.6]
+settings.row.ssh:devbox.caption	WPF only
+settings.row.ssh:gpu-box.caption	WPF only
+settings.row.ssh:legacy.caption	WPF only
+settings.row.ssh:staging.caption	WPF only
+settings.row.wsl:wsl-debian.caption	WPF only
+settings.row.wsl:wsl-ubuntu-deploy.caption	WPF only
+settings.row.wsl:wsl-ubuntu.caption	WPF only
+
+settings-appearance@theme-menu light: .exp/settings/egui/wpf-parity/f60551cd/settings/settings-appearance@theme-menu-settings-appearance-light.png | .exp/settings/arch/6b8a5459/theme-menu/settings/settings-appearance@theme-menu-light.png
+43 comparable anchors, 25 residual rows
+menu.item.settings.themeMode.custom	visual	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.custom	hit	[886.0, 284.0, 161.78, 32.0]	[886, 284, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	visual	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.dark	hit	[886.0, 252.0, 161.78, 32.0]	[886, 252, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	visual	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.light	hit	[886.0, 220.0, 161.78, 32.0]	[886, 220, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	visual	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.item.settings.themeMode.system	hit	[886.0, 188.0, 161.78, 32.0]	[886, 188, 162, 32]	[0.0, 0.0, 0.22, 0.0]
+menu.surface.settings.themeMode	visual	[882.0, 184.0, 169.78, 136.0]	[882, 184, 170, 136]	[0.0, 0.0, 0.22, 0.0]
+settings.row.codeFont.action.import	visual	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.action.import	hit	[832.28, 556.0, 112.0, 32.0]	[832, 556, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.codeFont.choice	visual	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.codeFont.choice	hit	[952.28, 556.0, 99.72, 32.0]	[952, 556, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.fontSize.action.reset	visual	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.reset	hit	[871.97, 356.0, 60.0, 32.0]	[872, 356, 60, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	visual	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.action.smaller	hit	[935.97, 356.0, 32.0, 32.0]	[936, 356, 32, 32]	[0.03, 0.0, 0.0, 0.0]
+settings.row.fontSize.caption	visual	[244.0, 374.0, 611.97, 16.0]	[244, 374, 612, 16]	[0.0, 0.0, 0.03, 0.0]
+settings.row.fontSize.value	visual	[967.97, 356.0, 44.03, 32.0]	[968, 356, 44, 32]	[0.03, 0.0, -0.03, 0.0]
+settings.row.normalFont.action.import	visual	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.action.import	hit	[832.28, 452.0, 112.0, 32.0]	[832, 452, 112, 32]	[-0.28, 0.0, 0.0, 0.0]
+settings.row.normalFont.choice	visual	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.normalFont.choice	hit	[952.28, 452.0, 99.72, 32.0]	[952, 452, 100, 32]	[-0.28, 0.0, 0.28, 0.0]
+settings.row.themeMode.choice	visual	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]
+settings.row.themeMode.choice	hit	[1003.94, 148.0, 48.06, 32.0]	[1004, 148, 48, 32]	[0.06, 0.0, -0.06, 0.0]

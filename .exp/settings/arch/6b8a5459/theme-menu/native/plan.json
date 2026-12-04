@@ -1,0 +1,10 @@
+{
+  "focusId": "settings.row.themeMode.choice",
+  "watchIds": ["settings.row.themeMode.choice", "menu.item.settings.themeMode.system", "menu.item.settings.themeMode.light", "menu.item.settings.themeMode.dark"],
+  "steps": [
+    {"key":"Enter","present":["menu.item.settings.themeMode.system","menu.item.settings.themeMode.light","menu.item.settings.themeMode.dark"]},
+    {"key":"Home","focused":"menu.item.settings.themeMode.system"},
+    {"key":"Down","focused":"menu.item.settings.themeMode.light"},
+    {"key":"Escape","focused":"settings.row.themeMode.choice","absent":["menu.item.settings.themeMode.system","menu.item.settings.themeMode.light","menu.item.settings.themeMode.dark"]}
+  ]
+}
