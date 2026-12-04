@@ -1,0 +1,122 @@
+{
+    "pid":  2632,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x1e5024c",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "agents.dock.row.gpu-box:t-index":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1e5024c",
+                       "focusedId":  "agents.spawned-by.link",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "agents.dock.row.gpu-box:t-index":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "agents.spawned-by.link",
+                                        "absent":  [
+                                                       "agents.dock.row.gpu-box:t-index"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x1e5024c",
+                       "focusedId":  "agents.budget.time",
+                       "focusedName":  "1 h since you acted · no time limit",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "agents.dock.row.gpu-box:t-index":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "agents.budget.time"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x1e5024c",
+                       "focusedId":  "agents.spawned-by.link",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  {
+                                                                       "name":  "Migrate auth module · orchestrator",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "agents.dock.row.gpu-box:t-index":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "agents.spawned-by.link"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x1e5024c",
+                       "focusedId":  "",
+                       "focusedName":  "Yaac.WpfPreview.Views.AgentsEntry",
+                       "elements":  {
+                                        "agents.budget.time":  {
+                                                                   "name":  "1 h since you acted · no time limit",
+                                                                   "itemStatus":  ""
+                                                               },
+                                        "agents.spawned-by.link":  null,
+                                        "agents.dock.row.gpu-box:t-index":  {
+                                                                                "name":  "index-rebuild\nneeds you · approval\nYAAC worker · Claude · opus-5.5 · gpu-box\nneeds you · approval",
+                                                                                "itemStatus":  ""
+                                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "absent":  [
+                                                       "agents.spawned-by.link"
+                                                   ],
+                                        "present":  [
+                                                        "agents.dock.row.gpu-box:t-index"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x1e5024c",
+    "title":  "YAAC · WPF demo"
+}

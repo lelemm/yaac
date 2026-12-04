@@ -1,0 +1,9 @@
+Fixture	PNG bytes match	RGB match	Anchor data match	Pixel difference bounds
+dark--02	False	False	True	(928, 287, 934, 296)
+dark--03@from	True	True	True	None
+dark--narrow-720x600-chat	True	True	True	None
+dark--narrow-960x600-browser	True	True	True	None
+light--02	True	True	True	None
+light--03@from	True	True	True	None
+light--narrow-720x600-chat	True	True	True	None
+light--narrow-960x600-browser	True	True	True	None

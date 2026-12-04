@@ -1,0 +1,91 @@
+Fixture	Anchor	Field	Round 3 WPF	Candidate WPF	Pinned egui	Candidate delta
+dark:02	agents.budget.time	visual	[997, 99, 178, 14]	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+dark:02	agents.budget.time	hit	None	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+dark:02	agents.budget.time	text	[997, 98.8, 178, 14.4]	[1000, 99.8, 178, 14.4]	[1000.0, 100.0, 178.03, 14.0]	0.4
+dark:02	agents.section.spawned-by	visual	[989, 127, 282, 32]	[989, 125, 282, 32]	[988.0, 124.0, 284.0, 32.0]	2.0
+dark:02	agents.section.spawned-by	text	[1001, 135.8, 87, 14.4]	[1001, 133.8, 87, 14.4]	[1000.0, 133.0, 87.25, 14.0]	1.0
+dark:02	agents.title	visual	[1000, 50, 202, 19]	[1000, 50, 202, 19]	[1000.0, 50.5, 113.84, 19.0]	88.16
+dark:02	agents.title	text	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000.0, 50.5, 113.84, 19.0]	0.6
+dark:02	agents.undock	visual	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+dark:02	agents.undock	hit	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+dark:02	agents.undock	text	None	None	[1212.0, 51.5, 47.53, 17.0]	None
+dark:03@from	agents.budget.time	visual	[997, 99, 178, 14]	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+dark:03@from	agents.budget.time	hit	None	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+dark:03@from	agents.budget.time	text	[997, 98.8, 178, 14.4]	[1000, 99.8, 178, 14.4]	[1000.0, 100.0, 178.03, 14.0]	0.4
+dark:03@from	agents.section.spawned-by	visual	[989, 127, 282, 32]	[989, 125, 282, 32]	[988.0, 124.0, 284.0, 32.0]	2.0
+dark:03@from	agents.section.spawned-by	text	[1001, 135.8, 64.83333333333334, 14.4]	[1001, 133.8, 64.83333333333334, 14.4]	[1000.0, 133.0, 64.84, 14.0]	1.0
+dark:03@from	agents.spawned-by.link	visual	[1066, 127, 203, 32]	[1070, 134, 187, 14]	[1068.84, 133.0, 186.0, 14.0]	1.16
+dark:03@from	agents.spawned-by.link	hit	[1066, 127, 203, 32]	[1070, 134, 187, 14]	[1068.84, 133.0, 186.0, 14.0]	1.16
+dark:03@from	agents.spawned-by.link	text	None	[1070, 133.8, 187, 14.4]	[1068.84, 133.0, 186.0, 14.0]	1.16
+dark:03@from	agents.section.siblings	visual	[989, 167, 282, 32]	[989, 165, 282, 32]	[988.0, 164.0, 284.0, 32.0]	2.0
+dark:03@from	agents.section.siblings	text	[1001, 175.8, 41.24333333333334, 14.4]	[1001, 173.8, 41.24333333333334, 14.4]	[1000.0, 173.0, 41.25, 14.0]	1.0
+dark:03@from	agents.title	visual	[1000, 50, 202, 19]	[1000, 50, 202, 19]	[1000.0, 50.5, 113.84, 19.0]	88.16
+dark:03@from	agents.title	text	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000.0, 50.5, 113.84, 19.0]	0.6
+dark:03@from	agents.undock	visual	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+dark:03@from	agents.undock	hit	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+dark:03@from	agents.undock	text	None	None	[1212.0, 51.5, 47.53, 17.0]	None
+dark:narrow-720x600-chat	agents.floating.pill	visual	[664, 251, 44, 194]	[664, 251, 44, 194]	[664.0, 251.0, 44.0, 194.0]	0.0
+dark:narrow-720x600-chat	agents.pill.row.0	visual	[670, 273, 32, 32]	[670, 273, 32, 32]	[670.0, 273.0, 32.0, 32.0]	0.0
+dark:narrow-720x600-chat	agents.pill.row.0	hit	[670, 273, 32, 32]	[670, 273, 32, 32]	[670.0, 273.0, 32.0, 32.0]	0.0
+dark:narrow-720x600-chat	agents.pill.row.1	visual	[670, 305, 32, 32]	[670, 305, 32, 32]	[670.0, 305.0, 32.0, 32.0]	0.0
+dark:narrow-720x600-chat	agents.pill.row.1	hit	[670, 305, 32, 32]	[670, 305, 32, 32]	[670.0, 305.0, 32.0, 32.0]	0.0
+dark:narrow-720x600-chat	agents.pill.row.2	visual	[670, 362, 32, 32]	[670, 362, 32, 32]	[670.0, 362.0, 32.0, 32.0]	0.0
+dark:narrow-720x600-chat	agents.pill.row.2	hit	[670, 362, 32, 32]	[670, 362, 32, 32]	[670.0, 362.0, 32.0, 32.0]	0.0
+dark:narrow-720x600-chat	composer.controls.agents	visual	[413, 532, 80, 28]	[413, 530, 80, 32]	[430.03, 522.0, 82.88, 32.0]	17.03
+dark:narrow-720x600-chat	composer.controls.agents	hit	[413, 532, 80, 28]	[413, 530, 80, 32]	[430.03, 522.0, 82.88, 32.0]	17.03
+dark:narrow-720x600-chat	composer.controls.agents	text	None	None	[438.03, 529.5, 66.53, 17.0]	None
+dark:narrow-960x600-browser	agents.floating.pill	visual	[440, 231, 44, 194]	[440, 231, 44, 194]	[440.0, 231.0, 44.0, 194.0]	0.0
+dark:narrow-960x600-browser	agents.pill.row.0	visual	[446, 253, 32, 32]	[446, 253, 32, 32]	[446.0, 253.0, 32.0, 32.0]	0.0
+dark:narrow-960x600-browser	agents.pill.row.0	hit	[446, 253, 32, 32]	[446, 253, 32, 32]	[446.0, 253.0, 32.0, 32.0]	0.0
+dark:narrow-960x600-browser	agents.pill.row.1	visual	[446, 285, 32, 32]	[446, 285, 32, 32]	[446.0, 285.0, 32.0, 32.0]	0.0
+dark:narrow-960x600-browser	agents.pill.row.1	hit	[446, 285, 32, 32]	[446, 285, 32, 32]	[446.0, 285.0, 32.0, 32.0]	0.0
+dark:narrow-960x600-browser	agents.pill.row.2	visual	[446, 342, 32, 32]	[446, 342, 32, 32]	[446.0, 342.0, 32.0, 32.0]	0.0
+dark:narrow-960x600-browser	agents.pill.row.2	hit	[446, 342, 32, 32]	[446, 342, 32, 32]	[446.0, 342.0, 32.0, 32.0]	0.0
+dark:narrow-960x600-browser	composer.controls.agents	visual	[112, 562, 80, 28]	[112, 558, 80, 32]	[112.0, 558.0, 82.88, 32.0]	2.88
+dark:narrow-960x600-browser	composer.controls.agents	hit	[112, 562, 80, 28]	[112, 558, 80, 32]	[112.0, 558.0, 82.88, 32.0]	2.88
+dark:narrow-960x600-browser	composer.controls.agents	text	None	None	[120.0, 565.5, 66.53, 17.0]	None
+light:02	agents.budget.time	visual	[997, 99, 178, 14]	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+light:02	agents.budget.time	hit	None	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+light:02	agents.budget.time	text	[997, 98.8, 178, 14.4]	[1000, 99.8, 178, 14.4]	[1000.0, 100.0, 178.03, 14.0]	0.4
+light:02	agents.section.spawned-by	visual	[989, 127, 282, 32]	[989, 125, 282, 32]	[988.0, 124.0, 284.0, 32.0]	2.0
+light:02	agents.section.spawned-by	text	[1001, 135.8, 87, 14.4]	[1001, 133.8, 87, 14.4]	[1000.0, 133.0, 87.25, 14.0]	1.0
+light:02	agents.title	visual	[1000, 50, 202, 19]	[1000, 50, 202, 19]	[1000.0, 50.5, 113.84, 19.0]	88.16
+light:02	agents.title	text	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000.0, 50.5, 113.84, 19.0]	0.6
+light:02	agents.undock	visual	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+light:02	agents.undock	hit	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+light:02	agents.undock	text	None	None	[1212.0, 51.5, 47.53, 17.0]	None
+light:03@from	agents.budget.time	visual	[997, 99, 178, 14]	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+light:03@from	agents.budget.time	hit	None	[1000, 91, 186, 32]	[1000.0, 91.0, 186.03, 32.0]	0.03
+light:03@from	agents.budget.time	text	[997, 98.8, 178, 14.4]	[1000, 99.8, 178, 14.4]	[1000.0, 100.0, 178.03, 14.0]	0.4
+light:03@from	agents.section.spawned-by	visual	[989, 127, 282, 32]	[989, 125, 282, 32]	[988.0, 124.0, 284.0, 32.0]	2.0
+light:03@from	agents.section.spawned-by	text	[1001, 135.8, 64.83333333333334, 14.4]	[1001, 133.8, 64.83333333333334, 14.4]	[1000.0, 133.0, 64.84, 14.0]	1.0
+light:03@from	agents.spawned-by.link	visual	[1066, 127, 203, 32]	[1070, 134, 187, 14]	[1068.84, 133.0, 186.0, 14.0]	1.16
+light:03@from	agents.spawned-by.link	hit	[1066, 127, 203, 32]	[1070, 134, 187, 14]	[1068.84, 133.0, 186.0, 14.0]	1.16
+light:03@from	agents.spawned-by.link	text	None	[1070, 133.8, 187, 14.4]	[1068.84, 133.0, 186.0, 14.0]	1.16
+light:03@from	agents.section.siblings	visual	[989, 167, 282, 32]	[989, 165, 282, 32]	[988.0, 164.0, 284.0, 32.0]	2.0
+light:03@from	agents.section.siblings	text	[1001, 175.8, 41.24333333333334, 14.4]	[1001, 173.8, 41.24333333333334, 14.4]	[1000.0, 173.0, 41.25, 14.0]	1.0
+light:03@from	agents.title	visual	[1000, 50, 202, 19]	[1000, 50, 202, 19]	[1000.0, 50.5, 113.84, 19.0]	88.16
+light:03@from	agents.title	text	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000, 49.9, 113.86000000000001, 19.200000000000003]	[1000.0, 50.5, 113.84, 19.0]	0.6
+light:03@from	agents.undock	visual	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+light:03@from	agents.undock	hit	[1202, 44, 70, 32]	[1202, 44, 70, 32]	[1200.0, 44.0, 72.0, 32.0]	2.0
+light:03@from	agents.undock	text	None	None	[1212.0, 51.5, 47.53, 17.0]	None
+light:narrow-720x600-chat	agents.floating.pill	visual	[664, 251, 44, 194]	[664, 251, 44, 194]	[664.0, 251.0, 44.0, 194.0]	0.0
+light:narrow-720x600-chat	agents.pill.row.0	visual	[670, 273, 32, 32]	[670, 273, 32, 32]	[670.0, 273.0, 32.0, 32.0]	0.0
+light:narrow-720x600-chat	agents.pill.row.0	hit	[670, 273, 32, 32]	[670, 273, 32, 32]	[670.0, 273.0, 32.0, 32.0]	0.0
+light:narrow-720x600-chat	agents.pill.row.1	visual	[670, 305, 32, 32]	[670, 305, 32, 32]	[670.0, 305.0, 32.0, 32.0]	0.0
+light:narrow-720x600-chat	agents.pill.row.1	hit	[670, 305, 32, 32]	[670, 305, 32, 32]	[670.0, 305.0, 32.0, 32.0]	0.0
+light:narrow-720x600-chat	agents.pill.row.2	visual	[670, 362, 32, 32]	[670, 362, 32, 32]	[670.0, 362.0, 32.0, 32.0]	0.0
+light:narrow-720x600-chat	agents.pill.row.2	hit	[670, 362, 32, 32]	[670, 362, 32, 32]	[670.0, 362.0, 32.0, 32.0]	0.0
+light:narrow-720x600-chat	composer.controls.agents	visual	[413, 532, 80, 28]	[413, 530, 80, 32]	[430.03, 522.0, 82.88, 32.0]	17.03
+light:narrow-720x600-chat	composer.controls.agents	hit	[413, 532, 80, 28]	[413, 530, 80, 32]	[430.03, 522.0, 82.88, 32.0]	17.03
+light:narrow-720x600-chat	composer.controls.agents	text	None	None	[438.03, 529.5, 66.53, 17.0]	None
+light:narrow-960x600-browser	agents.floating.pill	visual	[440, 231, 44, 194]	[440, 231, 44, 194]	[440.0, 231.0, 44.0, 194.0]	0.0
+light:narrow-960x600-browser	agents.pill.row.0	visual	[446, 253, 32, 32]	[446, 253, 32, 32]	[446.0, 253.0, 32.0, 32.0]	0.0
+light:narrow-960x600-browser	agents.pill.row.0	hit	[446, 253, 32, 32]	[446, 253, 32, 32]	[446.0, 253.0, 32.0, 32.0]	0.0
+light:narrow-960x600-browser	agents.pill.row.1	visual	[446, 285, 32, 32]	[446, 285, 32, 32]	[446.0, 285.0, 32.0, 32.0]	0.0
+light:narrow-960x600-browser	agents.pill.row.1	hit	[446, 285, 32, 32]	[446, 285, 32, 32]	[446.0, 285.0, 32.0, 32.0]	0.0
+light:narrow-960x600-browser	agents.pill.row.2	visual	[446, 342, 32, 32]	[446, 342, 32, 32]	[446.0, 342.0, 32.0, 32.0]	0.0
+light:narrow-960x600-browser	agents.pill.row.2	hit	[446, 342, 32, 32]	[446, 342, 32, 32]	[446.0, 342.0, 32.0, 32.0]	0.0
+light:narrow-960x600-browser	composer.controls.agents	visual	[112, 562, 80, 28]	[112, 558, 80, 32]	[112.0, 558.0, 82.88, 32.0]	2.88
+light:narrow-960x600-browser	composer.controls.agents	hit	[112, 562, 80, 28]	[112, 558, 80, 32]	[112.0, 558.0, 82.88, 32.0]	2.88
+light:narrow-960x600-browser	composer.controls.agents	text	None	None	[120.0, 565.5, 66.53, 17.0]	None

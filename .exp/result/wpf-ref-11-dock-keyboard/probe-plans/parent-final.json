@@ -1,0 +1,10 @@
+{
+  "focusId": "agents.budget.time",
+  "watchIds": ["agents.budget.time", "agents.spawned-by.link", "agents.dock.row.gpu-box:t-index"],
+  "steps": [
+    {"key":"Tab", "focused":"agents.spawned-by.link", "absent":["agents.dock.row.gpu-box:t-index"]},
+    {"key":"Shift+Tab", "focused":"agents.budget.time"},
+    {"key":"Tab", "focused":"agents.spawned-by.link"},
+    {"key":"Enter", "absent":["agents.spawned-by.link"], "present":["agents.dock.row.gpu-box:t-index"]}
+  ]
+}
