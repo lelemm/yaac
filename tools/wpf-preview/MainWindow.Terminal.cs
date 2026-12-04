@@ -152,7 +152,7 @@ public partial class MainWindow
     {
         var binding = shortcuts.FirstOrDefault(p => p.Value.Id == ToggleTerminal);
         var tip = "Terminal";
-        System.Windows.Automation.AutomationProperties.SetName(ComposerPane.TerminalToggle, tip);
+        AutomationProperties.SetName(ComposerPane.TerminalToggle, tip);
         if (binding.Value != null)
         {
             var m = binding.Key.Modifiers;

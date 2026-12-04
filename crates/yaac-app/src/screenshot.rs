@@ -3635,7 +3635,7 @@ pub(crate) fn pane(app: &mut YaacApp, scene: &str) {
     b.hold_requests(&app.client, &key);
 }
 
-fn enable_fixture_terminal(app: &mut YaacApp, key: &ThreadKey) {
+fn enable_fixture_terminal(app: &mut YaacApp, key: &yaac_core::ThreadKey) {
     if let Some(t) = app.client.state.targets.iter_mut().find(|t| t.entry.id == key.target) {
         t.entry.state.daemon = Some(yaac_protocol::attach::DaemonSummary {
             build: "demo".into(),
