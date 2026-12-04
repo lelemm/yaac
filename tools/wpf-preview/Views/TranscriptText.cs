@@ -14,6 +14,7 @@ namespace Yaac.WpfPreview.Views;
 internal sealed class TranscriptText : ContentControl
 {
     private readonly string key;
+    private readonly TranscriptRow? probeRow;
     private readonly TranscriptRowState state;
     private readonly Func<string?> copyMessage;
     private readonly Action<JsonElement> openPeer;
@@ -32,17 +33,26 @@ internal sealed class TranscriptText : ContentControl
 
     private static readonly object CodePadding = new();
 
-    public TranscriptText(string key, TranscriptRowState state, Func<string?> copyMessage, Action<JsonElement> openPeer)
+    public TranscriptText(string key, TranscriptRowState state, Func<string?> copyMessage, Action<JsonElement> openPeer,
+        TranscriptRow? probeRow = null)
     {
         this.key = key;
+        this.probeRow = probeRow;
         this.state = state;
         this.copyMessage = copyMessage;
         this.openPeer = openPeer;
         Visibility = Visibility.Collapsed;
     }
 
+    protected override Size MeasureOverride(Size constraint)
+    {
+        using var probe = ChatOpenRowTiming.Time(probeRow, ChatOpenRowTiming.Stage.Text);
+        return base.MeasureOverride(constraint);
+    }
+
     private TextBox CreatePlain()
     {
+        using var probe = ChatOpenRowTiming.Time(probeRow, ChatOpenRowTiming.Stage.Editor);
         var box = new TextBox { TextWrapping = TextWrapping.Wrap, AcceptsReturn = true, IsUndoEnabled = false };
         InitializeBox(box);
         box.SelectionChanged += (_, _) =>
@@ -55,6 +65,7 @@ internal sealed class TranscriptText : ContentControl
 
     private RichTextBox CreateRich()
     {
+        using var probe = ChatOpenRowTiming.Time(probeRow, ChatOpenRowTiming.Stage.Editor);
         var box = new RichTextBox
         {
             Document = new FlowDocument { PagePadding = new Thickness(0), TextAlignment = TextAlignment.Left },

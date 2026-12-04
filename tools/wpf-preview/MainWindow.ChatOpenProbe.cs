@@ -41,6 +41,7 @@ public partial class MainWindow
         chatOpenStart = Stopwatch.GetTimestamp();
         chatOpenCpu = UiCpu();
         ChatOpenNativeTiming.Start();
+        Views.ChatOpenRowTiming.Start();
         CompositionTarget.Rendering += CaptureFirstFixtureReply;
         Send("sidebar.open", new { id = probe.GetProperty("ready").GetString() });
     }
@@ -53,6 +54,7 @@ public partial class MainWindow
         var cpuMs = (UiCpu() - chatOpenCpu) / 10_000.0;
         ChatOpenNativeTiming.Stop();
         var realizedRows = TranscriptPane.FixtureRealizedRows();
+        var rowProfile = TranscriptPane.FixtureRowProfile();
         var pages = chatOpenPages;
         var pageBytes = chatOpenBytes;
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
@@ -74,6 +76,7 @@ public partial class MainWindow
                 {
                     phase = entry.Item1, ms = ChatOpenNativeTiming.Milliseconds(entry.Item2),
                 })).Append(JsonSerializer.Serialize(new { phase = "realized rows", count = realizedRows })));
+            File.WriteAllLines(Path.ChangeExtension(chatOpenMetrics!, ".rows.jsonl"), rowProfile);
             QuitWindow();
         }));
     }

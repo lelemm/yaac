@@ -124,6 +124,7 @@ public sealed partial class TranscriptRowView : UserControl
 
     protected override Size MeasureOverride(Size constraint)
     {
+        using var probe = ChatOpenRowTiming.Time(row, ChatOpenRowTiming.Stage.Row);
         plate.MaxWidth = boundKind == "user" ? constraint.Width * UserBubbleShare : double.PositiveInfinity;
         return base.MeasureOverride(constraint);
     }
@@ -474,7 +475,7 @@ public sealed partial class TranscriptRowView : UserControl
     {
         var bound = row;
         return new TranscriptText(key, state!, () => ReferenceEquals(bound, row) ? CopyMessage() : null,
-            descriptor => { if (ReferenceEquals(bound, row)) Submit(descriptor, false); });
+            descriptor => { if (ReferenceEquals(bound, row)) Submit(descriptor, false); }, bound);
     }
 
     private void UpdateDetails(JsonElement data, bool force = false)

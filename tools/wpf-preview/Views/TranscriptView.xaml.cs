@@ -577,6 +577,8 @@ public partial class TranscriptView : UserControl
         return null;
     }
 
+    internal string[] FixtureRowProfile() => ChatOpenRowTiming.Finish(RealizedContainers());
+
     internal int FixtureRealizedRows()
     {
         if (panel is null || !double.IsFinite(panel.ViewportWidth) || !double.IsFinite(panel.ViewportHeight)
