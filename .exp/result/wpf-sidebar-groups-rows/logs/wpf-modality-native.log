@@ -1,0 +1,27 @@
+Job e31883a9b36e427cb26ce2fa6de76dfb
+{
+  "job": "e31883a9b36e427cb26ce2fa6de76dfb",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "discovery",
+      "passed": true,
+      "controllerToRendererBytes": 680796,
+      "rendererToControllerBytes": 4982,
+      "seconds": 61.007
+    },
+    {
+      "theme": "light",
+      "scene": "discovery",
+      "passed": true,
+      "controllerToRendererBytes": 558631,
+      "rendererToControllerBytes": 4982,
+      "seconds": 52.389
+    }
+  ],
+  "type": "probe",
+  "seconds": 116.577
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-sidebar-groups-rows/target/wpf-modality-native
+Host elapsed: 125.818 s

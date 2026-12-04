@@ -1,0 +1,879 @@
+{
+    "pid":  4116,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle",
+                       "focusedName":  "Collapse Portal API",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.newThread",
+                       "focusedName":  "New Thread",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "menu.surface.sidebar.group-context",
+                                                        "menu.item.section.archiveAll",
+                                                        "menu.item.section.discovered",
+                                                        "menu.item.section.showOlder"
+                                                    ],
+                                        "focused":  "menu.item.section.newThread"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.group-context"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+                       "focusedName":  "More actions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.newThread",
+                       "focusedName":  "New Thread",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "menu.surface.sidebar.group-context",
+                                                        "menu.item.section.archiveAll",
+                                                        "menu.item.section.discovered",
+                                                        "menu.item.section.showOlder"
+                                                    ],
+                                        "focused":  "menu.item.section.newThread"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+                       "focusedName":  "More actions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.group-context"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.newThread",
+                       "focusedName":  "New Thread",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "menu.surface.sidebar.group-context",
+                                                        "menu.item.section.archiveAll",
+                                                        "menu.item.section.discovered",
+                                                        "menu.item.section.showOlder"
+                                                    ],
+                                        "focused":  "menu.item.section.newThread"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+                       "focusedName":  "More actions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more",
+                                        "absent":  [
+                                                       "menu.surface.sidebar.group-context"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Hide discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Hide discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  {
+                                                                                                                                           "name":  "Discovered",
+                                                                                                                                           "itemStatus":  ""
+                                                                                                                                       },
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                                        "present":  [
+                                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                                        "absent":  [
+                                                       "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle",
+                       "focusedName":  "Collapse Portal API",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle",
+                       "focusedName":  "Expand Portal API · 4",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Expand Portal API · 4",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle",
+                       "focusedName":  "Collapse Portal API",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.newThread",
+                       "focusedName":  "New Thread",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "focused":  "menu.item.section.newThread"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.archiveAll",
+                       "focusedName":  "Archive all (14)…",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.section.archiveAll"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.muteAll",
+                       "focusedName":  "Mute all…",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.section.muteAll"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "menu.item.section.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  {
+                                                                                   "name":  "",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "menu.item.section.archiveAll":  {
+                                                                             "name":  "Archive all (14)…",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  {
+                                                                            "name":  "New Thread",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.section.muteAll":  {
+                                                                          "name":  "Mute all…",
+                                                                          "itemStatus":  ""
+                                                                      },
+                                        "menu.item.section.discovered":  {
+                                                                             "name":  "Show 10 discovered sessions",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.section.showOlder":  {
+                                                                            "name":  "Show older",
+                                                                            "itemStatus":  ""
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.section.discovered"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Hide discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Hide discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  {
+                                                                                                                                           "name":  "Discovered",
+                                                                                                                                           "itemStatus":  ""
+                                                                                                                                       },
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                                        "present":  [
+                                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.sidebar.group-context"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x25000a4",
+                       "focusedId":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                       "focusedName":  "Show 10 discovered sessions",
+                       "elements":  {
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.toggle":  {
+                                                                                                                                          "name":  "Collapse Portal API",
+                                                                                                                                          "itemStatus":  ""
+                                                                                                                                      },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered":  {
+                                                                                                                                              "name":  "Show 10 discovered sessions",
+                                                                                                                                              "itemStatus":  ""
+                                                                                                                                          },
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.more":  {
+                                                                                                                                        "name":  "More actions",
+                                                                                                                                        "itemStatus":  ""
+                                                                                                                                    },
+                                        "menu.surface.sidebar.group-context":  null,
+                                        "menu.item.section.archiveAll":  null,
+                                        "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption":  null,
+                                        "menu.item.section.newThread":  null,
+                                        "menu.item.section.muteAll":  null,
+                                        "menu.item.section.discovered":  null,
+                                        "menu.item.section.showOlder":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.discovered",
+                                        "absent":  [
+                                                       "sidebar.group.control.677C703A646576626F782F706F7274616C2D6170697C6D3A646576626F78.caption"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x25000a4",
+    "title":  "YAAC · WPF demo"
+}

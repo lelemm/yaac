@@ -1,0 +1,7 @@
+theme	pose	size	changed_pixels	same_anchors
+dark	discovery	(1280, 800)	0	True
+dark	discovery@more	(1280, 800)	0	True
+dark	discovery@focus	(1280, 800)	0	True
+light	discovery	(1280, 800)	0	True
+light	discovery@more	(1280, 800)	0	True
+light	discovery@focus	(1280, 800)	0	True
