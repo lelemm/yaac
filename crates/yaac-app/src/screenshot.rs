@@ -2027,31 +2027,27 @@ fn setup_scene(app: &mut YaacApp, id: &str) {
             }
         }
         "source-hover" | "source-expanded" | "source-native-hover" | "source-native-expanded" | "source-unattributed" => {
-            use yaac_protocol::{ItemBody, ItemId};
+            use yaac_protocol::{ItemId, MessageClientKind, MessageDevice, MessageSource};
 
             play(app, Scene::LongConversation);
             let key = threads::parser();
-            app.open(&key, None);
-            app.pump_demo();
-            let state = &mut app.client.state;
-            state.hub.message_source = true;
-            let client_id = state.client_id.clone().unwrap();
-            let transcript = state.transcripts.get_mut(&key).unwrap();
             let item_id = ItemId::new("pl31-u");
-            let mut item = transcript.item(&item_id).unwrap().clone();
-            if let ItemBody::UserMessage(message) = &mut item.body {
-                message.sent_from = match id {
-                    "source-native-hover" | "source-native-expanded" => Some(yaac_protocol::MessageSource::OutsideYaac),
+            app.client.state.hub.message_source = true;
+            if let Some(hub) = &hub {
+                let source = match id {
+                    "source-native-hover" | "source-native-expanded" => Some(MessageSource::OutsideYaac),
                     "source-unattributed" => None,
-                    _ => Some(yaac_protocol::MessageSource::Device {
-                        device: yaac_protocol::MessageDevice {
-                            hostname: "workstation".into(), kind: yaac_protocol::MessageClientKind::Egui,
-                        },
-                        client_id,
+                    _ => Some(MessageSource::Device {
+                        device: MessageDevice { hostname: "workstation".into(), kind: MessageClientKind::Egui },
+                        client_id: app.client.state.client_id.clone().unwrap(),
                     }),
                 };
+                if let Some(source) = source {
+                    hub.set_message_source_fixture(&key, &item_id, source);
+                }
             }
-            transcript.upsert(item, transcript.revision + 1);
+            app.open(&key, None);
+            app.pump_demo();
             if matches!(id, "source-hover" | "source-native-hover" | "source-unattributed") {
                 app.ui.timeline.force_stamp = Some(item_id);
             } else {
