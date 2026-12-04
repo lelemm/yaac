@@ -3385,6 +3385,9 @@ impl YaacApp {
         // repaint. Arrivals from a real hub wake the window through the link's waker.
         self.updater.poll();
         let arrived = self.pump_demo();
+        if let Some(at) = self.client.history_prefetch_deadline() {
+            ctx.request_repaint_after(at.saturating_duration_since(std::time::Instant::now()));
+        }
         if let Some(open) = self.client.notification_open.pop_front() {
             if !self.client.notification_open.is_empty() { ctx.request_repaint(); }
             let (loc, item) = (open.location, open.item_id);

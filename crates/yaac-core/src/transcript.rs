@@ -7,6 +7,9 @@ use yaac_protocol::{
     RequestState, Seq, ThreadEffective, ThreadEvent, ThreadEventParams, TurnId, TurnOrigin, UploadId,
 };
 
+/// Label at the loaded edge of an opening history window.
+pub const PARTIAL_HEAD_LABEL: &str = "Earlier in this turn…";
+
 /// Hover help for a transcript link outside the external browser's supported schemes.
 pub const LINK_SCHEME_REASON: &str = "Only HTTP and HTTPS links can open in the browser.";
 
@@ -51,14 +54,23 @@ pub struct ResetLoad {
 /// Item edits can arrive while their original turn is still being fetched.
 #[derive(Clone, Debug)]
 pub(crate) struct OpeningHistory {
-    pub(crate) turn: TurnId,
+    pub(crate) queued: bool,
+    pub(crate) resume_at: std::time::Instant,
+    pub(crate) viewport_ready: bool,
     events: Vec<ThreadEventParams>,
     pub(crate) covered: HashMap<ItemId, Seq>,
 }
 
 impl OpeningHistory {
-    pub(crate) fn new(turn: TurnId) -> Self {
-        Self { turn, events: Vec::new(), covered: HashMap::new() }
+    pub(crate) fn new() -> Self {
+        Self {
+            queued: false,
+            // Hidden windows and clients with no renderer still finish paging.
+            resume_at: std::time::Instant::now() + std::time::Duration::from_millis(750),
+            viewport_ready: false,
+            events: Vec::new(),
+            covered: HashMap::new(),
+        }
     }
 }
 
@@ -111,6 +123,8 @@ pub struct Transcript {
     /// Whether a request for an older page is in flight.
     pub loading_older: bool,
     pub(crate) opening_history: Option<OpeningHistory>,
+    /// Turn whose earlier items still lie beyond the opening history edge.
+    pub partial_head: Option<TurnId>,
     /// New journaled conversation messages, excluding snapshots and history pages.
     pub message_arrivals: usize,
     /// Cursor and request state at the newer edge of a historical window.
@@ -160,6 +174,15 @@ impl Transcript {
     /// Index of an item.
     pub fn index_of(&self, id: &ItemId) -> Option<usize> {
         self.index.get(id).copied()
+    }
+
+    /// Whether the opening reader can release the remaining continuation pages.
+    pub fn opening_viewport_pending(&self) -> bool {
+        self.opening_history.as_ref().is_some_and(|opening| !opening.viewport_ready)
+    }
+
+    pub fn partial_head_label(&self) -> Option<&'static str> {
+        self.partial_head.as_ref().map(|_| PARTIAL_HEAD_LABEL)
     }
 
     /// Whether the transcript has been loaded (snapshot or replay applied).
@@ -341,8 +364,9 @@ impl Transcript {
                     self.active_turn = None;
                 }
             }
-            ThreadEvent::ItemStarted(e) | ThreadEvent::ItemCompleted(e) => self.apply_item(&e.item, rev),
-            ThreadEvent::ItemUpdated(e) => self.apply_item(&e.item, rev),
+            ThreadEvent::ItemStarted(e) => self.apply_item(&e.item, rev, true),
+            ThreadEvent::ItemCompleted(e) => self.apply_item(&e.item, rev, false),
+            ThreadEvent::ItemUpdated(e) => self.apply_item(&e.item, rev, false),
             ThreadEvent::ItemDelta(e) => {
                 if let Some(&i) = self.index.get(&e.item_id) {
                     append_delta(&mut self.items[i].body, &e.field, &e.delta);
@@ -382,7 +406,7 @@ impl Transcript {
         }
     }
 
-    fn apply_item(&mut self, item: &Item, rev: u64) {
+    fn apply_item(&mut self, item: &Item, rev: u64, started: bool) {
         if let Some(prompts) = &mut self.prompts
             && let Some(prompt) = yaac_protocol::TimelinePrompt::of(item, false)
         {
@@ -392,7 +416,7 @@ impl Transcript {
                 prompts.push(prompt);
             }
         }
-        if self.opening_history.as_ref().is_some_and(|opening| opening.turn == item.turn_id)
+        if !started && self.opening_history.is_some() && self.partial_head.as_ref() == Some(&item.turn_id)
             && !self.index.contains_key(&item.id)
             && !matches!(&item.body, ItemBody::Request(r) if crate::hints::request_is_open(&r.state))
         {
@@ -470,7 +494,7 @@ impl Transcript {
 
     fn trim_history_from(&mut self, newest: bool, overlap: Option<&TurnId>) -> bool {
         const WINDOW: usize = 360;
-        if self.items.len() <= WINDOW || self.loading_older || self.loading_newer {
+        if self.items.len() <= WINDOW || self.loading_older || self.loading_newer || self.partial_head.is_some() {
             return false;
         }
         let protected = |item: &Item| {
@@ -529,9 +553,14 @@ impl Transcript {
         self.prepend_history_at(items, rev, false);
     }
 
-    /// Opening a chat keeps the live end even if the prefetched turn is large.
-    pub(crate) fn prepend_history_at(&mut self, items: Vec<Item>, rev: u64, keep_live_end: bool) {
-        let opening = self.opening_history.take();
+    /// Extend the opening edge while retaining the live end.
+    pub(crate) fn prepend_opening_history(&mut self, items: Vec<Item>, continued: bool, rev: u64) {
+        self.partial_head = items.last().filter(|_| continued).map(|item| item.turn_id.clone());
+        self.prepend_history_at(items, rev, true);
+    }
+
+    fn prepend_history_at(&mut self, items: Vec<Item>, rev: u64, keep_live_end: bool) {
+        let mut opening = self.opening_history.take();
         let overlap = self.items.first().map(|item| item.turn_id.clone());
         let mut moved = BTreeSet::new();
         let mut inserted = BTreeSet::new();
@@ -561,22 +590,27 @@ impl Transcript {
         self.items = older;
         self.revs = older_revs;
         self.index = self.items.iter().enumerate().map(|(i, item)| (item.id.clone(), i)).collect();
-        if let Some(opening) = opening {
-            for event in opening.events {
-                if let Some(id) = changed_item(&event.event)
-                    && inserted.contains(id)
-                    && opening.covered.get(id).is_some_and(|&seq| event.position_after().seq > seq)
-                {
+        if let Some(opening) = &mut opening {
+            opening.events.retain(|event| {
+                let Some(id) = changed_item(&event.event) else { return false };
+                if !inserted.contains(id) {
+                    return self.partial_head.is_some() && !self.index.contains_key(id);
+                }
+                if opening.covered.get(id).is_some_and(|&seq| event.position_after().seq > seq) {
                     self.apply_body(&event.event, rev);
                 }
-            }
+                false
+            });
             let shown = self.position.map_or(Seq(0), |pos| pos.seq);
-            for (id, seq) in opening.covered {
+            for (id, seq) in std::mem::take(&mut opening.covered) {
                 if seq > shown && inserted.contains(&id) {
                     self.covered_items.insert(id, seq);
                     self.covered_through = self.covered_through.max(seq);
                 }
             }
+        }
+        if self.partial_head.is_some() {
+            self.opening_history = opening;
         }
         self.revision = rev;
         if self.trim_history_from(!keep_live_end, overlap.as_ref()) && !keep_live_end {
@@ -620,5 +654,48 @@ fn append_delta(body: &mut ItemBody, field: &DeltaField, delta: &str) {
         (ItemBody::Reasoning(r), DeltaField::Reasoning) => r.reasoning.push_str(delta),
         (ItemBody::ToolCall(t), DeltaField::Output) => t.output.push_str(delta),
         _ => {}
+    }
+}
+
+
+#[cfg(test)]
+mod opening_tests {
+    use super::*;
+    use yaac_protocol::{AgentMessageItem, Epoch, ItemDeltaEvent, ItemStatus};
+
+    fn message(id: &str, text: &str) -> Item {
+        Item {
+            id: id.into(), turn_id: "turn".into(), status: ItemStatus::Completed,
+            body: ItemBody::AgentMessage(AgentMessageItem { text: text.into() }),
+            started_at: None, completed_at: None,
+        }
+    }
+
+    #[test]
+    fn opening_chunks_preserve_row_identity_and_replay_uncovered_edits() {
+        let mut t = Transcript::new();
+        t.replace_all(vec![message("end", "End")], 1);
+        t.position = Some(JournalPosition { epoch: Epoch(1), seq: Seq(5) });
+        t.partial_head = Some("turn".into());
+        t.opening_history = Some(OpeningHistory::new());
+        assert_eq!(t.partial_head_label(), Some(PARTIAL_HEAD_LABEL));
+        let original_row_rev = t.revs[0];
+
+        let delta = ThreadEventParams {
+            thread_id: "thread".into(), epoch: Epoch(1), seq: Seq(6),
+            event: ThreadEvent::ItemDelta(ItemDeltaEvent {
+                item_id: "start".into(), field: DeltaField::Text, delta: "!".into(),
+            }),
+        };
+        t.apply(&delta, 2);
+        t.prepend_opening_history(vec![message("middle", "Middle")], true, 3);
+        assert_eq!(t.partial_head_label(), Some(PARTIAL_HEAD_LABEL));
+        t.opening_history.as_mut().unwrap().covered.insert("start".into(), Seq(5));
+        t.prepend_opening_history(vec![message("start", "Start")], false, 4);
+        assert_eq!(t.partial_head_label(), None);
+        assert_eq!(t.index_of(&"end".into()), Some(2));
+        assert_eq!(t.revs[2], original_row_rev);
+        assert_eq!(t.message_arrivals, 0);
+        assert!(matches!(&t.items()[0].body, ItemBody::AgentMessage(m) if m.text == "Start!"));
     }
 }

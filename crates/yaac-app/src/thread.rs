@@ -826,7 +826,9 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
     let mut tops = Vec::with_capacity(bl.len());
     // Keep the space under the header outside the scroll extent and its hit/paint clip.
     ui.add_space(yaac_core::timeline::MARGIN);
-    let mut y = 0.0;
+    let partial_head = t.partial_head_label();
+    let head_height = if partial_head.is_some() { yaac_core::design::row::ACTIVITY } else { 0.0 };
+    let mut y = head_height;
     let metrics = Metrics::of(ui, width);
     for (i, b) in bl.iter().enumerate() {
         tops.push(y);
@@ -1061,6 +1063,12 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
         // fractional correction of the offset could round it a whole pixel the other way,
         // stepping the content against the wheel.
         let origin = viewport_top - view.top();
+        if let Some(label) = partial_head.filter(|_| view.top() < head_height) {
+            let rect = Rect::from_min_size(pos2(x0, origin), vec2(width, head_height));
+            let response = ui.put(rect, egui::Label::new(egui::RichText::new(label).weak()).selectable(false));
+            crate::anchors::record_visible(ui.ctx(), ui.clip_rect(), "transcript.partial-head",
+                crate::anchors::Anchor { visual: response.rect, hit: None, text: Some(response.rect) });
+        }
         for (i, b) in bl.iter().enumerate() {
             let top = tops[i];
             let est = heights[i];
@@ -1311,6 +1319,7 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
         }
         app.ui.timeline.last = Some((key.clone(), entries.into_iter().map(|e| e.item).zip(etops).collect(), view_top));
     }
+    let visible_history = reading.is_some();
     if matches!(app.ui.history.current().map(|e| &e.place), Some(yaac_core::history::Place::Thread(k)) if k == key) && reading.is_some() {
         app.ui.history.set_anchor(reading);
     }
@@ -1461,6 +1470,9 @@ pub(crate) fn transcript(ui: &mut egui::Ui, app: &mut YaacApp, map: &AttentionMa
             app.ui.timeline.go_to = Some(item);
         }
         _ => {}
+    }
+    if visible_history && !ui.ctx().will_discard() && app.client.history_viewport_ready(key) {
+        ui.ctx().request_repaint();
     }
 }
 

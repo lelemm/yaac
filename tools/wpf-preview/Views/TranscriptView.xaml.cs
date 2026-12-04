@@ -64,6 +64,7 @@ public partial class TranscriptView : UserControl
     private string latestShortcut = "";
     private JsonElement latestCopy;
     private bool latestQueued;
+    private bool openingViewportQueued;
 
     public event Action<string, object?>? Command;
 
@@ -86,7 +87,11 @@ public partial class TranscriptView : UserControl
             if (Mouse.LeftButton == MouseButtonState.Released)
                 EndScrollbarScroll();
         };
-        Unloaded += (_, _) => reportTimer.Stop();
+        Unloaded += (_, _) =>
+        {
+            reportTimer.Stop();
+            CancelOpeningViewportReport();
+        };
         SizeChanged += (_, _) =>
         {
             UpdateLatest();
@@ -174,6 +179,7 @@ public partial class TranscriptView : UserControl
         var oldIndex = anchored?.Index ?? -1;
         if (switched)
         {
+            CancelOpeningViewportReport();
             selection.Clear();
             scrollingBar = false;
             if (thread is not null)
@@ -385,6 +391,13 @@ public partial class TranscriptView : UserControl
 
         scrollTarget = nextScrollTarget;
         selectingThread = false;
+        if (page.Value("opening").Flag() && IsVisible && items.Count > 0 && !openingViewportQueued)
+        {
+            openingViewportQueued = true;
+            CompositionTarget.Rendering += ReportOpeningViewport;
+        }
+        else if (!page.Value("opening").Flag())
+            CancelOpeningViewportReport();
         if (structureChanged || dataChanged)
             selection.QueueRefresh();
         UpdateLatest();
@@ -570,7 +583,7 @@ public partial class TranscriptView : UserControl
         var height = panel?.ViewportHeight ?? 0;
         foreach (var visible in RealizedRows())
         {
-            if (visible.Bottom > 0 && visible.Top < height)
+            if (visible.Row.Kind != "historyEdge" && visible.Bottom > 0 && visible.Top < height)
                 return visible;
         }
         return null;
@@ -693,6 +706,24 @@ public partial class TranscriptView : UserControl
         UpdateLatest();
         UpdateTimeline();
         MaybePage();
+    }
+
+    private void CancelOpeningViewportReport()
+    {
+        if (!openingViewportQueued) return;
+        openingViewportQueued = false;
+        CompositionTarget.Rendering -= ReportOpeningViewport;
+    }
+
+    private void ReportOpeningViewport(object? sender, EventArgs args)
+    {
+        if (!IsVisible)
+            CancelOpeningViewportReport();
+        else if (FirstVisibleRow() is not null)
+        {
+            CancelOpeningViewportReport();
+            Command?.Invoke("transcript.historyViewportReady", new { threadId });
+        }
     }
 
     private void QueueAnchorReport()

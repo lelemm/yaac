@@ -300,7 +300,8 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             .lock()
             .expect("repaint deadline")
             .is_some_and(|at| at <= Instant::now())
-            || composer::markdown_deadline(&app).is_some_and(|at| at <= Instant::now());
+            || composer::markdown_deadline(&app).is_some_and(|at| at <= Instant::now())
+            || app.client.history_prefetch_deadline().is_some_and(|at| at <= Instant::now());
         if once || due {
             once = false;
             refresh_browser = true;
@@ -513,6 +514,7 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
             .into_iter()
             .chain(browser_deadline)
             .chain(composer::markdown_deadline(&app))
+            .chain(app.client.history_prefetch_deadline())
             .min();
         let input = match next {
             Some(at) => receiver.recv_timeout(at.saturating_duration_since(Instant::now())),

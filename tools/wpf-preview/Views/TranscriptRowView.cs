@@ -295,7 +295,7 @@ public sealed partial class TranscriptRowView : UserControl
         }
         var user = kind == "user";
         card = kind is "workflow" or "artifact" or "request" or "approval" or "permission" or "question" or "form" or "budget" or "dialog";
-        var activity = kind is "activity" or "tool" or "file" or "call" or "notice" or "worked" or "changes";
+        var activity = kind is "activity" or "tool" or "file" or "call" or "notice" or "worked" or "changes" or "historyEdge";
         var tone = TranscriptColors.Tone(data.Value("tone").Text(), activity ? TranscriptColors.Muted : TranscriptColors.Text);
 
         plate.HorizontalAlignment = user ? HorizontalAlignment.Right : HorizontalAlignment.Stretch;

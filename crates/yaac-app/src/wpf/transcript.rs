@@ -1002,6 +1002,12 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
             projection.block(block, &mut open_runs);
         }
         let anchor = (!preview).then(|| restore.and_then(|anchor| projection.anchor(anchor))).flatten();
+        if let Some(label) = t.partial_head_label() {
+            projection.rows.insert(0, json!({
+                "id": "~partial-head", "kind": "historyEdge",
+                "title": label,
+            }));
+        }
         (projection.rows, anchor, timeline)
     } else {
         (Vec::new(), None, None)
@@ -1034,6 +1040,7 @@ fn conversation(app: &YaacApp, map: &AttentionMap, markdown: &mut super::markdow
     let anchor_token = restore.map(|a| format!("{}:{}", a.offset, a.item));
     let page = transcript.map(|t| json!({
         "older": t.older_cursor, "newer": t.newer_cursor,
+        "opening": t.opening_viewport_pending(),
         "loading": t.loading.is_some() || t.loading_older || t.loading_newer,
     }));
     let now = app.now();
@@ -1136,6 +1143,10 @@ pub(super) fn command(app: &mut YaacApp, name: &str, p: &Value) -> Result<(), St
         {
             app.ui.timeline.native_viewport = Some((width as f32, height as f32));
         }
+        return Ok(());
+    }
+    if name == "transcript.historyViewportReady" {
+        app.client.history_viewport_ready(&k);
         return Ok(());
     }
     if name == "transcript.page" {
