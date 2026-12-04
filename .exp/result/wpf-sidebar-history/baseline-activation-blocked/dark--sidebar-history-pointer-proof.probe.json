@@ -1,0 +1,10 @@
+{
+    "pid":  9784,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x21e0224",
+    "error":  "Dedicated window 0x21e0224 (PID 9784) lacks foreground; actual 0x40020 (PID 5192)."
+}

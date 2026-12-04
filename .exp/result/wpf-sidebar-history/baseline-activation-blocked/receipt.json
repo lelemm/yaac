@@ -1,0 +1,26 @@
+{
+    "job":  "2fc591d9ba5444848f1640da39190c53",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "sidebar-history-pointer-proof",
+                         "passed":  false,
+                         "sidebarHistoryPointer":  true,
+                         "controllerToRendererBytes":  159120,
+                         "rendererToControllerBytes":  975,
+                         "seconds":  11.587
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "sidebar-history-pointer-proof",
+                         "passed":  false,
+                         "sidebarHistoryPointer":  true,
+                         "controllerToRendererBytes":  137588,
+                         "rendererToControllerBytes":  514,
+                         "seconds":  5.416
+                     }
+                 ],
+    "type":  "probe",
+    "seconds":  19.94
+}

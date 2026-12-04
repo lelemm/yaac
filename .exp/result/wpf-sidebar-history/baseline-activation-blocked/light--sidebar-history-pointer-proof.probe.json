@@ -1,0 +1,10 @@
+{
+    "pid":  9816,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x28e029e",
+    "error":  "Dedicated window 0x28e029e (PID 9816) lacks foreground; actual 0x40020 (PID 5192)."
+}

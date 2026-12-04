@@ -1,0 +1,62 @@
+{
+  "pointerRetainedFocus": {
+    "baselineOverlayOpacity": 0.12,
+    "candidatePlate": "Transparent"
+  },
+  "keyboardFocusRing": {
+    "dark": "#C9CED6",
+    "light": "#3A4050"
+  },
+  "projectedStates": {
+    "hover": {
+      "dark": {
+        "fill": "#242830",
+        "ink": "#E6E8EC"
+      },
+      "light": {
+        "fill": "#ECEEF1",
+        "ink": "#1A1D23"
+      }
+    },
+    "press": {
+      "dark": {
+        "fill": "#303540",
+        "ink": "#E6E8EC"
+      },
+      "light": {
+        "fill": "#DDE1E7",
+        "ink": "#1A1D23"
+      }
+    },
+    "history/search menu": {
+      "dark": {
+        "fill": "#303540",
+        "ink": "#E6E8EC"
+      },
+      "light": {
+        "fill": "#DDE1E7",
+        "ink": "#1A1D23"
+      }
+    },
+    "overflow menu": {
+      "dark": {
+        "fill": "#303540",
+        "ink": "#E6E8EC"
+      },
+      "light": {
+        "fill": "#DDE1E7",
+        "ink": "#1A1D23"
+      }
+    },
+    "disabled": {
+      "dark": {
+        "fill": "Transparent",
+        "ink": "#8891A0"
+      },
+      "light": {
+        "fill": "Transparent",
+        "ink": "#646E7C"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+    "pid":  7616,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+
+               ],
+    "hwnd":  "0x22600f6",
+    "error":  "The fixed UI Automation element does not own its center."
+}

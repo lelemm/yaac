@@ -1,0 +1,13 @@
+{
+  "focusId": "sidebar.bar.collapse",
+  "watchIds": ["sidebar.bar.new", "sidebar.bar.collapse", "sidebar.bar.back", "sidebar.bar.forward", "sidebar.search.input", "sidebar.search.order", "sidebar.search.group"],
+  "steps": [
+    {"key": "Tab", "focused": "sidebar.bar.back"},
+    {"key": "Shift+F10"},
+    {"key": "Escape", "focused": "sidebar.bar.back"},
+    {"key": "Shift+Tab", "focused": "sidebar.bar.collapse"},
+    {"key": "Shift+Tab", "focused": "sidebar.bar.new"},
+    {"key": "Tab", "focused": "sidebar.bar.collapse"},
+    {"key": "Tab", "focused": "sidebar.bar.back"}
+  ]
+}

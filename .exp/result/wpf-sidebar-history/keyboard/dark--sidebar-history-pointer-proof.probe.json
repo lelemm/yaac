@@ -1,0 +1,328 @@
+{
+    "pid":  2012,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.collapse",
+                       "focusedName":  "Collapse sidebar",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.back",
+                       "focusedName":  "Back",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.bar.back"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.back",
+                       "focusedName":  "Back",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  null,
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "sidebar.bar.back"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.collapse",
+                       "focusedName":  "Collapse sidebar",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.bar.collapse"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.new",
+                       "focusedName":  "New thread",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.bar.new"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.collapse",
+                       "focusedName":  "Collapse sidebar",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.bar.collapse"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x26800c6",
+                       "focusedId":  "sidebar.bar.back",
+                       "focusedName":  "Back",
+                       "elements":  {
+                                        "sidebar.bar.new":  {
+                                                                "name":  "New thread",
+                                                                "itemStatus":  ""
+                                                            },
+                                        "sidebar.bar.collapse":  {
+                                                                     "name":  "Collapse sidebar",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.bar.back":  {
+                                                                 "name":  "Back",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "sidebar.bar.forward":  {
+                                                                    "name":  "Forward",
+                                                                    "itemStatus":  ""
+                                                                },
+                                        "sidebar.search.input":  {
+                                                                     "name":  "Search threads",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.order":  {
+                                                                     "name":  "Order",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "sidebar.search.group":  {
+                                                                     "name":  "Group",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.bar.back"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x26800c6",
+    "title":  "YAAC · WPF demo"
+}
