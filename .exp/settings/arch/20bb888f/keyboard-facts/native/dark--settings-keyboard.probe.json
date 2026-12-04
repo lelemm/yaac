@@ -1,0 +1,179 @@
+{
+    "pid":  7436,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.shortcut",
+                       "focusedName":  "Shortcut for Commander: Ctrl+Space",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.action.clear",
+                       "focusedName":  "Clear",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "settings.row.key.commander.action.clear"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.shortcut",
+                       "focusedName":  "Shortcut for Commander: Ctrl+Space",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "settings.row.key.commander.shortcut"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.shortcut",
+                       "focusedName":  "Shortcut for Commander: Press a shortcut…",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Press a shortcut…",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "settings.row.key.commander.shortcut"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.shortcut",
+                       "focusedName":  "Shortcut for Commander: Ctrl+Space",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.key.commander.shortcut"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.shortcut",
+                       "focusedName":  "Shortcut for Commander: Press a shortcut…",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Press a shortcut…",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "settings.row.key.commander.shortcut"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xec028e",
+                       "focusedId":  "settings.row.key.commander.shortcut",
+                       "focusedName":  "Shortcut for Commander: Ctrl+Space",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "settings.row.key.commander.action.clear":  {
+                                                                                        "name":  "Clear",
+                                                                                        "itemStatus":  ""
+                                                                                    }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "settings.row.key.commander.shortcut"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xec028e",
+    "title":  "YAAC · WPF demo"
+}

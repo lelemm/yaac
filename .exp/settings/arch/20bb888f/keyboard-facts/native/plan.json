@@ -1,0 +1,12 @@
+{
+  "focusId": "settings.row.key.commander.shortcut",
+  "watchIds": ["settings.title", "settings.row.key.commander.shortcut", "settings.row.key.commander.action.clear"],
+  "steps": [
+    {"key":"Tab","focused":"settings.row.key.commander.action.clear"},
+    {"key":"Shift+Tab","focused":"settings.row.key.commander.shortcut"},
+    {"key":"Space","focused":"settings.row.key.commander.shortcut"},
+    {"key":"Escape","focused":"settings.row.key.commander.shortcut"},
+    {"key":"Enter","focused":"settings.row.key.commander.shortcut"},
+    {"key":"Escape","focused":"settings.row.key.commander.shortcut"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "focusId": "dialog.keyboardConflict.action.cancel",
+  "watchIds": ["settings.title", "settings.row.key.commander.shortcut", "dialog.keyboardConflict.action.replace", "dialog.keyboardConflict.action.cancel"],
+  "steps": [
+    {"key":"Tab","focused":"dialog.keyboardConflict.action.replace"},
+    {"key":"Shift+Tab","focused":"dialog.keyboardConflict.action.cancel"},
+    {"key":"Escape","present":["settings.title","settings.row.key.commander.shortcut"],"absent":["dialog.keyboardConflict.action.replace","dialog.keyboardConflict.action.cancel"]}
+  ]
+}

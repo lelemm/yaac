@@ -1,0 +1,121 @@
+{
+    "pid":  7808,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xf200a4",
+                       "focusedId":  "dialog.keyboardConflict.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "dialog.keyboardConflict.action.replace":  {
+                                                                                       "name":  "Replace",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "dialog.keyboardConflict.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0xf200a4",
+                       "focusedId":  "dialog.keyboardConflict.action.replace",
+                       "focusedName":  "Replace",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "dialog.keyboardConflict.action.replace":  {
+                                                                                       "name":  "Replace",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "dialog.keyboardConflict.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.keyboardConflict.action.replace"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0xf200a4",
+                       "focusedId":  "dialog.keyboardConflict.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "dialog.keyboardConflict.action.replace":  {
+                                                                                       "name":  "Replace",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "dialog.keyboardConflict.action.cancel":  {
+                                                                                      "name":  "Cancel",
+                                                                                      "itemStatus":  ""
+                                                                                  }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "dialog.keyboardConflict.action.cancel"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xf200a4",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "settings.title":  {
+                                                               "name":  "Keyboard",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "settings.row.key.commander.shortcut":  {
+                                                                                    "name":  "Shortcut for Commander: Ctrl+Space",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "dialog.keyboardConflict.action.replace":  null,
+                                        "dialog.keyboardConflict.action.cancel":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "settings.title",
+                                                        "settings.row.key.commander.shortcut"
+                                                    ],
+                                        "absent":  [
+                                                       "dialog.keyboardConflict.action.replace",
+                                                       "dialog.keyboardConflict.action.cancel"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xf200a4",
+    "title":  "YAAC · WPF demo"
+}
