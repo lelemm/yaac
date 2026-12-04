@@ -439,7 +439,7 @@
                      Margin="4,0,0,3" Visibility="Collapsed" />
           <WrapPanel x:Name="ForkActions" Margin="6,0,0,0" />
           <Button x:Name="TerminalToggle" Visibility="Collapsed" Style="{StaticResource ComposerIconButton}"
-                  Margin="{DynamicResource Design.space.xs.left}" AutomationProperties.Name="Terminal"
+                  Margin="{DynamicResource Design.space.xs.left}"
                   AutomationProperties.AutomationId="composer.controls.terminal">
             <TextBlock Text="{DynamicResource Design.icons.terminal}" FontFamily="{DynamicResource YaacIconFont}"
                        FontSize="{DynamicResource Design.row.icon}" />

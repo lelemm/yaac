@@ -1029,7 +1029,7 @@ fn composer_button(ui: &mut egui::Ui, p: &Palette, primary: bool, label: &str, h
     if hint.is_some() && crate::ux::button_size(ui, &text).x > ui.max_rect().width() {
         text.hint = None;
     }
-    crate::ux::button_elided_at(ui, p, &text, enabled, anchor)
+    crate::ux::button_elided(ui, p, &text, enabled, anchor)
 }
 
 fn composer_action(ui: &mut egui::Ui, p: &Palette, id: &str, primary: bool, label: &str, hint: Option<&str>, enabled: bool) -> egui::Response {

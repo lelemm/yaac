@@ -1096,6 +1096,12 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
     setup(app, "03");
     app.pump_demo();
     let key = threads::billing();
+    enable_fixture_terminal(app, &key);
+    app.ui.panel = PanelMode::Pill;
+    app.ui.chat_width = yaac_core::shell_layout::ChatWidth::Points(800.0);
+    if let Some(thread) = app.client.state.threads.get_mut(&key) {
+        thread.summary.spawned_by = None;
+    }
     let bypass = id.ends_with("-idle");
     let hovered = id.ends_with("-hover") || id.ends_with("-pressed");
     let pressed = id.ends_with("-pressed");
@@ -1107,7 +1113,9 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
             && let Some(mode) = transcript.effective.as_ref()
                 .and_then(|effective| effective.modes.iter().find(|mode| mode.never_asks()))
         {
-            app.client.state.next_settings.entry(key.clone()).or_default().mode = Some(mode.id.clone());
+            let next = app.client.state.next_settings.entry(key.clone()).or_default();
+            next.mode = Some(mode.id.clone());
+            next.effort = Some("medium".into());
         }
     }
     if bypass {
@@ -3627,12 +3635,7 @@ pub(crate) fn pane(app: &mut YaacApp, scene: &str) {
     b.hold_requests(&app.client, &key);
 }
 
-/// A terminal scene: a session fed one of yaac-term's recorded fixtures (the same bytes the WPF
-/// renderer replays), pinned to the fixture's 69 × 28 grid.
-pub(crate) fn terminal(app: &mut YaacApp, scene: &str) {
-    use crate::terminal::SessionState;
-    let key = threads::orchestrator();
-    app.open(&key, None);
+fn enable_fixture_terminal(app: &mut YaacApp, key: &ThreadKey) {
     if let Some(t) = app.client.state.targets.iter_mut().find(|t| t.entry.id == key.target) {
         t.entry.state.daemon = Some(yaac_protocol::attach::DaemonSummary {
             build: "demo".into(),
@@ -3646,6 +3649,15 @@ pub(crate) fn terminal(app: &mut YaacApp, scene: &str) {
             terminal_unavailable_reason: None,
         });
     }
+}
+
+/// A terminal scene: a session fed one of yaac-term's recorded fixtures (the same bytes the WPF
+/// renderer replays), pinned to the fixture's 69 × 28 grid.
+pub(crate) fn terminal(app: &mut YaacApp, scene: &str) {
+    use crate::terminal::SessionState;
+    let key = threads::orchestrator();
+    app.open(&key, None);
+    enable_fixture_terminal(app, &key);
     let fixture = |name: &str| -> &'static [u8] {
         match name {
             "vim" => include_bytes!("../../yaac-term/fixtures/vim.vt"),
