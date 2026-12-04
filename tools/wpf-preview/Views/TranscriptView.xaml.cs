@@ -613,11 +613,11 @@ public partial class TranscriptView : UserControl
             return null;
         }
 
-        foreach (var (id, keyboard) in new[] { ("chat-open-newest-reply", true), ("newest-prompt", false) })
+        foreach (var id in new[] { "chat-open-newest-reply", "newest-prompt" })
         {
             var item = RealizedContainers().Single(entry => entry.Row.Id == id).Container;
             var text = Preview(item) ?? throw new InvalidOperationException("The fixture did not defer its editor.");
-            text.ValidateFixturePromotion(keyboard);
+            text.ValidateFixtureWrap();
         }
     }
 

@@ -60,7 +60,6 @@ public partial class MainWindow
         CompositionTarget.Rendering -= CaptureFirstFixtureReply;
         Dispatcher.BeginInvoke(DispatcherPriority.Background, new Action(() =>
         {
-            Activate();
             TranscriptPane.ValidateFixtureLazyEditors();
             File.WriteAllText(chatOpenMetrics!, JsonSerializer.Serialize(new
             {
