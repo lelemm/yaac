@@ -1,0 +1,275 @@
+{
+    "pid":  4596,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline.earlier",
+                       "focusedName":  "162 earlier prompts",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "162 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  null,
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline.earlier",
+                       "focusedName":  "131 earlier prompts",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "131 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  {
+                                                               "name":  "31 later prompts",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline.earlier",
+                                        "present":  [
+                                                        "timeline.earlier",
+                                                        "timeline.later",
+                                                        "transcript.row.pl191-u"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline.later",
+                       "focusedName":  "31 later prompts",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "131 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  {
+                                                               "name":  "31 later prompts",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "timeline.later"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "162 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  null,
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "timeline.earlier",
+                                                        "transcript.row.pl191-u"
+                                                    ],
+                                        "absent":  [
+                                                       "timeline.later"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "timeline.earlier":  null,
+                                        "timeline.later":  {
+                                                               "name":  "162 later prompts",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "timeline.later",
+                                                        "transcript.row.pl191-u"
+                                                    ],
+                                        "absent":  [
+                                                       "timeline.earlier"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Rebase on main and resolve conflicts."
+                                                     },
+                                        "timeline.earlier":  null,
+                                        "timeline.later":  {
+                                                               "name":  "162 later prompts",
+                                                               "itemStatus":  ""
+                                                           },
+                                        "transcript.row.pl191-u":  null,
+                                        "transcript.row.parser-1":  {
+                                                                        "name":  "",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "transcript.jump":  {
+                                                                "name":  "Latest messages",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.row.parser-1",
+                                                        "transcript.jump"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "162 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  null,
+                                        "transcript.row.pl191-u":  null,
+                                        "transcript.row.parser-1":  {
+                                                                        "name":  "",
+                                                                        "itemStatus":  ""
+                                                                    },
+                                        "transcript.jump":  {
+                                                                "name":  "Latest messages",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "timeline.earlier"
+                                                    ],
+                                        "absent":  [
+                                                       "timeline.later"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x30500dc",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Fix the CRLF case first."
+                                                     },
+                                        "timeline.earlier":  {
+                                                                 "name":  "162 earlier prompts",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "timeline.later":  null,
+                                        "transcript.row.pl191-u":  {
+                                                                       "name":  "",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "transcript.row.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.row.pl191-u"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.row.parser-1"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x30500dc",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,13 @@
+scene	theme	renderer	frame	rail	cells	controls	compactions	visible strokes	stroke periods	first cell	last cell
+timeline-earlier-proof	dark	WPF	[1280, 800]	[280, 100, 32, 488]	18	earlier, later, scrollbar	0	35	[12]	pl122-u	pl155-u
+timeline-earlier-proof	dark	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	18	earlier, later, scrollbar	0	35	[12]	pl122-u	pl155-u
+timeline-earlier-proof	light	WPF	[1280, 800]	[280, 100, 32, 488]	18	earlier, later, scrollbar	0	35	[12]	pl122-u	pl155-u
+timeline-earlier-proof	light	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	18	earlier, later, scrollbar	0	35	[12]	pl122-u	pl155-u
+narrow-720x600-timeline-earlier-proof	dark	WPF	[720, 600]	[48, 100, 32, 288]	9	earlier, later, scrollbar	0	18	[12]	pl156-u	pl172-u
+narrow-720x600-timeline-earlier-proof	dark	egui	[720.0, 600.0]	[48.0, 100.0, 32.0, 288.0]	9	earlier, later, scrollbar	0	18	[12]	pl156-u	pl172-u
+narrow-720x600-timeline-earlier-proof	light	WPF	[720, 600]	[48, 100, 32, 288]	9	earlier, later, scrollbar	0	18	[12]	pl156-u	pl172-u
+narrow-720x600-timeline-earlier-proof	light	egui	[720.0, 600.0]	[48.0, 100.0, 32.0, 288.0]	9	earlier, later, scrollbar	0	18	[12]	pl156-u	pl172-u
+narrow-720x600-timeline-short-proof	dark	WPF	[720, 600]	[48, 100, 32, 288]	2	—	0	6	[12]	parser-1	pl2-u
+narrow-720x600-timeline-short-proof	dark	egui	[720.0, 600.0]	[48.0, 100.0, 32.0, 288.0]	2	—	0	6	[12]	parser-1	pl2-u
+narrow-720x600-timeline-short-proof	light	WPF	[720, 600]	[48, 100, 32, 288]	2	—	0	6	[12]	parser-1	pl2-u
+narrow-720x600-timeline-short-proof	light	egui	[720.0, 600.0]	[48.0, 100.0, 32.0, 288.0]	2	—	0	6	[12]	parser-1	pl2-u

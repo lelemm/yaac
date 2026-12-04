@@ -1,0 +1,129 @@
+{
+    "pid":  2524,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x35f0304",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Fix the CRLF case first."
+                                                     },
+                                        "menu.surface.timeline.group":  null,
+                                        "transcript.row.pl0-u":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x35f0304",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "menu.surface.timeline.group":  null,
+                                        "transcript.row.pl0-u":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x35f0304",
+                       "focusedId":  "menu.item.timeline.prompt.parser-1",
+                       "focusedName":  "Try the new parser on the sample files.",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "menu.surface.timeline.group":  {
+                                                                            "name":  "",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "transcript.row.pl0-u":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "menu.item.timeline.prompt.parser-1",
+                                        "present":  [
+                                                        "menu.surface.timeline.group"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x35f0304",
+                       "focusedId":  "menu.item.timeline.prompt.pl0-u",
+                       "focusedName":  "Run the new parser over the sample files and tell me what breaks.",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "menu.surface.timeline.group":  {
+                                                                            "name":  "",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "transcript.row.pl0-u":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "menu.item.timeline.prompt.pl0-u"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x35f0304",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Run the new parser over the sample files and tell me what breaks."
+                                                     },
+                                        "menu.surface.timeline.group":  null,
+                                        "transcript.row.pl0-u":  {
+                                                                     "name":  "",
+                                                                     "itemStatus":  ""
+                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline",
+                                        "present":  [
+                                                        "transcript.row.pl0-u"
+                                                    ],
+                                        "absent":  [
+                                                       "menu.surface.timeline.group"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x35f0304",
+    "title":  "YAAC · WPF demo"
+}

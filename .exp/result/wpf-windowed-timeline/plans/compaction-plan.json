@@ -1,0 +1,9 @@
+{
+  "focusId": "timeline",
+  "watchIds": ["timeline", "transcript.compaction.compact-between"],
+  "steps": [
+    {"key":"Home","focused":"timeline"},
+    {"key":"Down","focused":"timeline","itemStatus":{"id":"timeline","value":"Context compacted"}},
+    {"key":"Enter","focused":"timeline","present":["transcript.compaction.compact-between"]}
+  ]
+}

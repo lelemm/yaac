@@ -1,0 +1,29 @@
+scene	theme	renderer	frame	rail	cells	controls	compactions	visible strokes	stroke periods	first cell	last cell
+timeline-bottom	dark	WPF	[1280, 800]	[280, 100, 32, 488]	18	earlier, scrollbar	0	35	[12]	pl157-u	pl190-u
+timeline-bottom	dark	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	18	earlier, scrollbar	0	35	[12]	pl157-u	pl190-u
+timeline-bottom	light	WPF	[1280, 800]	[280, 100, 32, 488]	18	earlier, scrollbar	0	35	[12]	pl157-u	pl190-u
+timeline-bottom	light	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	18	earlier, scrollbar	0	35	[12]	pl157-u	pl190-u
+timeline-middle	dark	WPF	[1280, 800]	[280, 100, 32, 488]	18	earlier, later, scrollbar	0	35	[12]	pl67-u	pl100-u
+timeline-middle	dark	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	18	earlier, later, scrollbar	0	35	[12]	pl61-u	pl94-u
+timeline-middle	light	WPF	[1280, 800]	[280, 100, 32, 488]	18	earlier, later, scrollbar	0	35	[12]	pl67-u	pl100-u
+timeline-middle	light	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	18	earlier, later, scrollbar	0	35	[12]	pl61-u	pl94-u
+timeline-short	dark	WPF	[1280, 800]	[280, 100, 32, 488]	2	—	0	6	[12]	parser-1	pl2-u
+timeline-short	dark	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	2	—	0	6	[12]	parser-1	pl2-u
+timeline-short	light	WPF	[1280, 800]	[280, 100, 32, 488]	2	—	0	6	[12]	parser-1	pl2-u
+timeline-short	light	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	2	—	0	6	[12]	parser-1	pl2-u
+100	dark	WPF	[1280, 800]	[280, 100, 32, 488]	13	—	0	33	[12]	parser-1	pl30-u
+100	dark	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	13	—	0	33	[12]	parser-1	pl30-u
+100	light	WPF	[1280, 800]	[280, 100, 32, 488]	13	—	0	33	[12]	parser-1	pl30-u
+100	light	egui	[1280.0, 800.0]	[280.0, 100.0, 32.0, 488.0]	13	—	0	33	[12]	parser-1	pl30-u
+100@e-pane	dark	WPF	[960, 600]	[48, 100, 32, 256]	8	earlier, later, scrollbar	0	16	[12]	pl10-u	pl24-u
+100@e-pane	dark	egui	[960.0, 600.0]	[48.0, 100.0, 32.0, 252.0]	8	earlier, later, scrollbar	0	15	[12]	pl4-u	pl17-u
+100@e-pane	light	WPF	[960, 600]	[48, 100, 32, 256]	8	earlier, later, scrollbar	0	16	[12]	pl10-u	pl24-u
+100@e-pane	light	egui	[960.0, 600.0]	[48.0, 100.0, 32.0, 252.0]	8	earlier, later, scrollbar	0	15	[12]	pl4-u	pl17-u
+feedback-960-compaction	dark	WPF	[960, 600]	[48, 116, 32, 272]	2	—	2	6	[2, 10, 12]	c-prompt-1	c-prompt-2
+feedback-960-compaction	dark	egui	[960.0, 600.0]	[48.0, 116.0, 32.0, 272.0]	2	—	2	6	[2, 10, 12]	c-prompt-1	c-prompt-2
+feedback-960-compaction	light	WPF	[960, 600]	[48, 116, 32, 272]	2	—	2	6	[2, 10, 12]	c-prompt-1	c-prompt-2
+feedback-960-compaction	light	egui	[960.0, 600.0]	[48.0, 116.0, 32.0, 272.0]	2	—	2	6	[2, 10, 12]	c-prompt-1	c-prompt-2
+narrow-720x600-chat	dark	WPF	[720, 600]		0	—	0	0	[]	—	—
+narrow-720x600-chat	dark	egui	[720.0, 600.0]		0	—	0	0	[]	—	—
+narrow-720x600-chat	light	WPF	[720, 600]		0	—	0	0	[]	—	—
+narrow-720x600-chat	light	egui	[720.0, 600.0]		0	—	0	0	[]	—	—

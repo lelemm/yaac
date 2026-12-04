@@ -1,0 +1,10 @@
+{
+  "focusId":"timeline",
+  "watchIds":["timeline","menu.surface.timeline.group","transcript.row.pl0-u"],
+  "steps":[
+    {"key":"Home","focused":"timeline"},
+    {"key":"Space","focused":"menu.item.timeline.prompt.parser-1","present":["menu.surface.timeline.group"]},
+    {"key":"Down","focused":"menu.item.timeline.prompt.pl0-u"},
+    {"key":"Enter","focused":"timeline","present":["transcript.row.pl0-u"],"absent":["menu.surface.timeline.group"]}
+  ]
+}
