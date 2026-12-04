@@ -2,6 +2,7 @@ using System.Text;
 using System.Text.Json;
 using System.Windows;
 using System.Windows.Automation;
+using System.Windows.Automation.Peers;
 using System.Windows.Controls;
 using System.Windows.Data;
 using System.Windows.Documents;
@@ -25,6 +26,10 @@ internal sealed class TranscriptText : ContentControl
     private string text = "";
     private string mode = "";
     private bool setting;
+    private bool promotingPreview;
+    private Presentation? deferredPresentation;
+
+    private sealed record Presentation(string Value, string Format, JsonElement Blocks);
 
     private sealed record Piece(string Kind, string Text, string? Language = null, JsonElement Data = default)
     {
@@ -44,6 +49,86 @@ internal sealed class TranscriptText : ContentControl
         this.openPeer = openPeer;
         this.inUserBubble = inUserBubble;
         Visibility = Visibility.Collapsed;
+        MouseEnter += (_, _) => MaterializePreview();
+    }
+
+    protected override AutomationPeer OnCreateAutomationPeer() => deferredPresentation is null
+        ? base.OnCreateAutomationPeer() : new TranscriptEditorPeer(this);
+
+    private sealed class TranscriptEditorPeer(TranscriptText owner) : FrameworkElementAutomationPeer(owner)
+    {
+        protected override List<AutomationPeer>? GetChildrenCore()
+        {
+            owner.MaterializePreview();
+            return base.GetChildrenCore();
+        }
+    }
+
+    protected override void OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)
+    {
+        base.OnGotKeyboardFocus(e);
+        if (ReferenceEquals(e.NewFocus, this) && deferredPresentation is not null)
+        {
+            MaterializePreview();
+            (Content as UIElement)?.Focus();
+        }
+    }
+
+    internal void MaterializePreview()
+    {
+        if (deferredPresentation is not { } pending)
+            return;
+        var hadLayout = IsArrangeValid && ActualWidth > 0;
+        deferredPresentation = null;
+        ClearValue(FocusableProperty);
+        promotingPreview = true;
+        try { Show(pending.Value, pending.Format, pending.Blocks); }
+        finally { promotingPreview = false; }
+        if (hadLayout)
+            UpdateLayout();
+    }
+
+    private bool DeferPresentation(string value, string format, JsonElement blocks)
+    {
+        if (promotingPreview || plain is not null || rich is not null || value.Length == 0)
+            return false;
+        if (deferredPresentation is { } pending && value == pending.Value && format == pending.Format
+            && TranscriptJson.Same(blocks, pending.Blocks))
+            return true;
+
+        TextBlock label;
+        if (format == "text")
+            label = new TextBlock { Text = value };
+        else if (format == "markdown" && blocks.ValueKind == JsonValueKind.Array && blocks.GetArrayLength() == 1
+            && blocks[0].Value("kind").Text() == "paragraph"
+            && !blocks[0].Value("spans").Elements().Any(span => span.Value("link").OptionalText() is not null
+                || span.Value("pill").ValueKind == JsonValueKind.Object || span.Value("code").Flag()))
+        {
+            // Reuse the editor's native inline spans and font/line metrics for ordinary paragraphs.
+            var block = blocks[0];
+            var paragraph = (Paragraph)BlockFor(new Piece("paragraph", block.Value("text").Text(), Data: block));
+            label = new TextBlock
+            {
+                LineHeight = paragraph.LineHeight,
+                LineStackingStrategy = paragraph.LineStackingStrategy,
+                Margin = paragraph.Margin,
+            };
+            while (paragraph.Inlines.FirstInline is { } inline)
+            {
+                paragraph.Inlines.Remove(inline);
+                label.Inlines.Add(inline);
+            }
+        }
+        else
+            return false;
+
+        label.TextWrapping = TextWrapping.Wrap;
+        label.SetResourceReference(TextBlock.FontFamilyProperty, YaacFonts.UiResource);
+        deferredPresentation = new Presentation(value, format, blocks);
+        Focusable = true;
+        Content = label;
+        Visibility = Visibility.Visible;
+        return true;
     }
 
     protected override Size MeasureOverride(Size constraint)
@@ -111,11 +196,12 @@ internal sealed class TranscriptText : ContentControl
     {
         TextBox editor => editor.Text.Length,
         RichTextBox editor => editor.Document.ContentStart.GetOffsetToPosition(editor.Document.ContentEnd),
-        _ => 0,
+        _ => deferredPresentation?.Value.Length ?? 0,
     };
 
     internal int SelectionOffset(Point position)
     {
+        MaterializePreview();
         if (Content is TextBox plainEditor)
         {
             var point = TranslatePoint(position, plainEditor);
@@ -138,6 +224,7 @@ internal sealed class TranscriptText : ContentControl
     /// under <paramref name="position"/>, in <see cref="SelectionOffset"/>'s offsets.</summary>
     internal (int Start, int End)? ClickRange(Point position, int clicks)
     {
+        MaterializePreview();
         if (Content is TextBox plainEditor)
         {
             var at = plainEditor.GetCharacterIndexFromPoint(TranslatePoint(position, plainEditor), snapToText: true);
@@ -322,6 +409,14 @@ internal sealed class TranscriptText : ContentControl
 
     public void Show(string value, string format, JsonElement markdown = default)
     {
+        if (DeferPresentation(value, format, markdown))
+            return;
+        if (deferredPresentation is not null)
+        {
+            deferredPresentation = null;
+            ClearValue(FocusableProperty);
+            Content = null;
+        }
         if (value == text && format == mode && TranscriptJson.Same(markdown, renderedBlocks))
             return;
         if (value.Length == 0)
