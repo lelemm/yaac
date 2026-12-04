@@ -42,6 +42,7 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("narrow-720x600-chat", "conversation"),
     ("narrow-720x600-composer-proof", "composer-actions-proof"),
     ("narrow-720x600-sender", "worker-sender"),
+    ("narrow-720x600-running-commands", "running-process-overflow"),
     ("narrow-864x600-files", "files-tab"),
     ("narrow-959x600-browser", "browser-tab"),
     ("narrow-960x600-browser", "browser-split"),
@@ -510,6 +511,7 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("143@e-min", "bang-block-running"),
     ("143@e-pane", "bang-block-running"),
     ("143@process", "running-process"),
+    ("143@process-overflow", "running-process-overflow"),
     ("144", "bang-block-done"),
     ("144@e-min", "bang-block-done"),
     ("144@e-pane", "bang-block-done"),
@@ -1118,6 +1120,7 @@ pub(crate) fn setup(app: &mut YaacApp, id: &str) {
             "browser" | "browser-update" => "pane-wide-browser",
             "files" | "chat" => "pane-wide-files",
             "sender" => "03@from",
+            "running-commands" => "143@process-overflow",
             "many-tabs" => "pane-narrow-many-tabs",
             "large-paste" => "39@large-paste",
             "approval" => "01",
@@ -1355,20 +1358,29 @@ pub(crate) fn setup(app: &mut YaacApp, id: &str) {
         app.files.large_paste = Some(crate::files::LargePaste { draft, target: None, text: "Log from the failing run.\n".repeat(500) });
         return;
     }
-    if id == "143@process" {
+    if matches!(id, "143@process" | "143@process-overflow") {
         setup(app, "143");
         if let Some(key) = app.client.state.selected_thread().cloned() {
             if let Some(target) = app.client.state.targets.iter_mut().find(|t| t.entry.id == key.target) {
                 target.commands_current = true;
             }
             if let Some(record) = app.client.state.threads.get_mut(&key) {
-                record.summary.running_commands = Some(vec![yaac_protocol::RunningCommand {
+                let command = yaac_protocol::RunningCommand {
                     id: "build-check".into(),
                     command: "cargo test -p users -- --nocapture".into(),
                     observed_at: yaac_core::time::timestamp(app.demo.as_ref().unwrap().now() - 18),
                     can_stop: true,
                     controller: None,
-                }]);
+                };
+                let mut commands = vec![command.clone()];
+                if id == "143@process-overflow" {
+                    commands.extend((1..8).map(|i| yaac_protocol::RunningCommand {
+                        id: format!("build-check-{i}").into(),
+                        command: format!("cargo test -p service-{i} --all-features --locked -- --nocapture"),
+                        ..command.clone()
+                    }));
+                }
+                record.summary.running_commands = Some(commands);
             }
         }
         return;
