@@ -1,0 +1,80 @@
+{
+    "pid":  3684,
+    "session":  2,
+    "passed":  false,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x6400a4",
+                       "focusedId":  "settings.row.transferStart.action.activate",
+                       "focusedName":  "Transfer hub…",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  null,
+                                        "dialog.hubTransfer.action.cancel":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x6400a4",
+                       "focusedId":  "dialog.hubTransfer.action.cancel",
+                       "focusedName":  "Cancel",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "dialog.hubTransfer.action.cancel",
+                                        "present":  [
+                                                        "dialog.hubTransfer.action.confirm"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x6400a4",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "settings.row.transferStart.action.activate":  {
+                                                                                           "name":  "Transfer hub…",
+                                                                                           "itemStatus":  ""
+                                                                                       },
+                                        "dialog.hubTransfer.action.confirm":  {
+                                                                                  "name":  "Transfer",
+                                                                                  "itemStatus":  ""
+                                                                              },
+                                        "dialog.hubTransfer.action.cancel":  {
+                                                                                 "name":  "Cancel",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "dialog.hubTransfer.action.confirm",
+                                        "present":  [
+                                                        "dialog.hubTransfer.action.cancel"
+                                                    ]
+                                    },
+                       "matched":  false
+                   }
+               ],
+    "hwnd":  "0x6400a4",
+    "title":  "YAAC · WPF demo",
+    "error":  "UI Automation expectation failed after Tab."
+}
