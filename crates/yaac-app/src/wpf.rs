@@ -527,7 +527,9 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                 let payload = &frame["payload"];
                 // The fixed composer probe admits only window measurements and four inert
                 // composer commands. Everything else stops here, before ordinary dispatch.
-                if composer_proof && !matches!(command, "shell.windowGeometry" | "shell.viewport" | "shell.systemTheme") {
+                if composer_proof && !matches!(command,
+                    "shell.windowGeometry" | "shell.viewport" | "shell.systemTheme" | "transcript.timelineViewport")
+                {
                     if let Err(message) = composer::record_proof_command(&mut app, command, payload) {
                         return Err(io::Error::other(message));
                     }
