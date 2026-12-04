@@ -1,5 +1,6 @@
 using System.ComponentModel;
 using System.Globalization;
+using System.Text;
 using System.Text.Json;
 using System.Windows.Media;
 
@@ -78,6 +79,9 @@ internal sealed class SidebarItem(SidebarItemKind kind, string id) : INotifyProp
     public SidebarItemKind Kind { get; } = kind;
     public string SectionId { get; private set; } = "";
     public bool GappedHeader { get; private set; }
+    // The grouping key may contain separators and paths. Child control IDs use its stable byte encoding.
+    public string HeaderControlId { get; } = kind == SidebarItemKind.Header
+        ? "sidebar.group.control." + Convert.ToHexString(Encoding.UTF8.GetBytes(id)) : "";
     public string OlderFetchId => State.IsOlderFetch ? "sidebar.group." + SectionId + ".older.fetch" : "";
     public string AutomationId => Kind switch
     {
