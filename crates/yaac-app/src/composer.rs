@@ -175,6 +175,7 @@ fn text_box(ui: &mut egui::Ui, text: &mut String, id: egui::Id, placeholder: &st
         .max_height(height)
         .min_scrolled_height(height)
         .auto_shrink([false, false])
+        .stick_to_bottom(crate::ux::with_forced(ui.ctx(), "composer.editor.scroll-end", Default::default()).selected)
         .scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysHidden);
     if let Some(offset) = crate::ux_side::take_scroll(ui.ctx(), SCROLL_ANCHOR) {
         scroll = scroll.vertical_scroll_offset(offset);

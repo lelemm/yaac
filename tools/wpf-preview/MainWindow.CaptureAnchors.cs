@@ -20,6 +20,7 @@ public partial class MainWindow
         var regions = new Dictionary<string, double[]>();
         var inboxEditorHitChecks = new Dictionary<string, object>();
         object? composerEditorHitChecks = null;
+        object? composerEditorScroll = null;
         void Record(string id, Rect visual, bool hit = false, Rect? text = null, Rect? hitBounds = null)
         {
             if (visual.IsEmpty || visual.Width <= 0 || visual.Height <= 0) return;
@@ -278,6 +279,22 @@ public partial class MainWindow
         {
             var bounds = Rect.Intersect(BoundsIn(composerViewport, root), new Rect(size));
             Record("composer.editor.viewport", bounds);
+            var caret = composerEditor.GetRectFromCharacterIndex(composerEditor.CaretIndex);
+            var viewportOrigin = composerViewport.TranslatePoint(new Point(), composerEditor);
+            if (CaptureDescendant<ScrollBar>(composerEditor, "PART_VerticalScrollBar") is { } editorScrollbar &&
+                IsIncludedInCapture(editorScrollbar, root))
+                Surface("composer.editor.scroll", editorScrollbar, editorScrollbar.IsEnabled);
+            composerEditorScroll = new
+            {
+                maxRows = composerEditor.MaxLines,
+                lineCount = composerEditor.LineCount,
+                extent = composerEditor.ExtentHeight,
+                viewport = composerEditor.ViewportHeight,
+                offset = composerEditor.VerticalOffset,
+                caretAtEnd = composerEditor.CaretIndex == composerEditor.Text.Length,
+                caretVisible = !caret.IsEmpty && caret.Top >= viewportOrigin.Y &&
+                    caret.Bottom <= viewportOrigin.Y + composerViewport.ActualHeight,
+            };
             if (composerEditor.IsEnabled && composerEditor.IsHitTestVisible && !bounds.IsEmpty && bounds.Width > 1)
             {
                 var midY = bounds.Top + bounds.Height / 2;
@@ -714,7 +731,7 @@ public partial class MainWindow
         File.WriteAllText(Path.ChangeExtension(file, ".anchors.json"), JsonSerializer.Serialize(new
         {
             viewport = new[] { size.Width, size.Height }, anchors, regions,
-            composerEditorHitChecks,
+            composerEditorHitChecks, composerEditorScroll,
             inboxEditorHitChecks = inboxEditorHitChecks.Count > 0 ? inboxEditorHitChecks : null,
         }, new JsonSerializerOptions { WriteIndented = true, DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull }));
     }

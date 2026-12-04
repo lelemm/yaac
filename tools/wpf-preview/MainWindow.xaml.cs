@@ -252,6 +252,7 @@ public partial class MainWindow : Window
                 TranscriptPane.ApplyTimelineCapturePose(this);
             }
             if (IsIncludedInCapture(TranscriptPreviewPane, root)) TranscriptPreviewPane.PrepareCapture();
+            if (IsIncludedInCapture(ComposerPane, root)) ComposerPane.PrepareEditorCapture();
             root.UpdateLayout();
             var bitmap = new RenderTargetBitmap((int)dimensions.Width, (int)dimensions.Height, 96, 96, PixelFormats.Pbgra32);
             bitmap.Render(root);

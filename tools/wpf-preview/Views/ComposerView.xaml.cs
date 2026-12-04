@@ -63,6 +63,14 @@ public partial class ComposerView : UserControl
     public event Action<string, object?>? Command;
     internal event Action<bool>? DropOverlayChanged;
     internal int CaretIndex => Editor.CaretIndex;
+    private bool captureEditorEnd;
+
+    internal void PrepareEditorCapture()
+    {
+        if (!captureEditorEnd) return;
+        Editor.CaretIndex = Editor.Text.Length;
+        Editor.ScrollToEnd();
+    }
 
     internal void ApplyViewport(double width, double height)
     {
@@ -231,6 +239,7 @@ public partial class ComposerView : UserControl
         RenderVoice(Field(view, "voice"));
         RenderCall(Field(view, "call"));
         var pose = Field(view, "capturePose");
+        captureEditorEnd = Field(pose, "editorEnd").ComposerFlag();
         SetCapturePose(SendButton, Field(pose, "send").String());
         SetCapturePose(AttachButton, Field(pose, "attach").String());
         SetCapturePose(VoiceButton, Field(pose, "voice").String());
