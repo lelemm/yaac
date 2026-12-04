@@ -7,7 +7,7 @@ using Path = System.Windows.Shapes.Path;
 
 namespace Yaac.WpfPreview.Views;
 
-// The native PR badge remains beside this line with its existing focus and flyouts.
+// The retained native PR control and its optional tail occupy separate shared metadata slots.
 public sealed class DockAgentMetadata : Panel
 {
     public static readonly DependencyProperty DataProperty = DependencyProperty.Register(
@@ -21,14 +21,36 @@ public sealed class DockAgentMetadata : Panel
         set => SetValue(DataProperty, value);
     }
 
+    private PullRequestBadge? pullRequest;
+    public PullRequestBadge? PullRequest
+    {
+        get => pullRequest;
+        set
+        {
+            if (pullRequest is not null)
+                Children.Remove(pullRequest);
+            pullRequest = value;
+            if (value is not null)
+                Children.Add(value);
+            Rebuild();
+        }
+    }
+
+    private FrameworkElement?[] parts = [];
     private int[] dropOrder = [];
     private double[] widths = [];
     private int branch = -1;
+    private int pr = -1;
+    private int prTail = -1;
 
     private void Rebuild()
     {
-        Children.Clear();
-        branch = -1;
+        for (int i = Children.Count - 1; i >= 0; i--)
+            if (!ReferenceEquals(Children[i], PullRequest))
+                Children.RemoveAt(i);
+
+        branch = pr = prTail = -1;
+        var items = new List<FrameworkElement?>();
         var priorities = new List<(int Drop, int Index)>();
         if (Data is AgentsData data && data.DockMeta.ValueKind == JsonValueKind.Array)
         {
@@ -42,56 +64,89 @@ public sealed class DockAgentMetadata : Panel
                     "git" => Git(item),
                     "workers" => WithIcon("people", item.Number("count").ToString(CultureInfo.InvariantCulture)),
                     "model" or "target" => Caption(item.StringField("name")),
+                    "pr" => PullRequest,
                     _ => null
                 };
-                if (control is null)
+                if (kind == "prState" && pr >= 0)
+                    prTail = items.Count;
+                else if (control is null)
                     continue;
                 if (kind == "branch")
-                    branch = Children.Count;
+                    branch = items.Count;
+                else if (kind == "pr")
+                    pr = items.Count;
                 if (item.OptionalNumber("drop") is int drop)
-                    priorities.Add((drop, Children.Count));
-                Children.Add(control);
+                    priorities.Add((drop, items.Count));
+                items.Add(control);
+                if (control is not null && !ReferenceEquals(control, PullRequest))
+                {
+                    control.IsHitTestVisible = false;
+                    Children.Add(control);
+                }
             }
         }
-        widths = new double[Children.Count];
+        parts = items.ToArray();
+        widths = new double[parts.Length];
         dropOrder = priorities.OrderBy(part => part.Drop).Select(part => part.Index).ToArray();
     }
 
     protected override Size MeasureOverride(Size available)
     {
         double gap = DesignResources.Number("space.s");
-        double total = -gap;
-        for (int i = 0; i < Children.Count; i++)
+        double total = 0;
+        int shown = 0;
+        var measure = new Size(double.PositiveInfinity, available.Height);
+        (double number, double tail) = pr < 0 || PullRequest is null ? (0, 0) : PullRequest.MeasureInlineParts(measure);
+        for (int i = 0; i < parts.Length; i++)
         {
-            Children[i].Measure(new Size(double.PositiveInfinity, available.Height));
-            widths[i] = Children[i].DesiredSize.Width;
-            total += widths[i] + gap;
+            if (i == pr)
+                widths[i] = number + (prTail < 0 ? tail : 0);
+            else if (i == prTail)
+                widths[i] = tail;
+            else if (parts[i] is { } part)
+            {
+                part.Measure(measure);
+                widths[i] = part.DesiredSize.Width;
+            }
+
+            if (widths[i] > 0)
+            {
+                total += widths[i] + (shown > 0 && i != prTail ? gap : 0);
+                shown++;
+            }
         }
 
         foreach (int i in dropOrder)
         {
             if (total <= available.Width)
                 break;
-            total -= widths[i] + gap;
+            if (widths[i] <= 0)
+                continue;
+            total -= widths[i] + (shown > 1 && i != prTail ? gap : 0);
             widths[i] = 0;
+            shown--;
         }
-        if (total > available.Width && branch >= 0)
+        if (total > available.Width && branch >= 0 && parts[branch] is { } branchLabel)
         {
             widths[branch] = Math.Max(0, widths[branch] - (total - available.Width));
-            Children[branch].Measure(new Size(widths[branch], available.Height));
+            branchLabel.Measure(new Size(widths[branch], available.Height));
         }
-        double height = DesignResources.Number("type.caption.line");
-        return new Size(Math.Max(0, Math.Min(total, available.Width)), height);
+        bool showTail = prTail < 0 || widths[prTail] > 0;
+        PullRequest?.SetInlineTailVisible(showTail);
+        return new Size(Math.Max(0, Math.Min(total, available.Width)), DesignResources.Number("type.caption.line"));
     }
 
     protected override Size ArrangeOverride(Size final)
     {
         double gap = DesignResources.Number("space.s");
         double x = 0;
-        for (int i = 0; i < Children.Count; i++)
+        for (int i = 0; i < parts.Length; i++)
         {
-            double width = Math.Clamp(widths[i], 0, Math.Max(0, final.Width - x));
-            Children[i].Arrange(new Rect(x, 0, width, width > 0 ? final.Height : 0));
+            if (parts[i] is not { } part)
+                continue;
+            double desired = widths[i] + (i == pr && prTail >= 0 ? widths[prTail] : 0);
+            double width = Math.Clamp(desired, 0, Math.Max(0, final.Width - x));
+            part.Arrange(new Rect(x, 0, width, width > 0 ? final.Height : 0));
             if (width > 0)
                 x += width + gap;
         }
