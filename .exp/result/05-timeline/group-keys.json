@@ -1,0 +1,9 @@
+{
+  "focusId": "timeline",
+  "watchIds": ["timeline", "menu.surface.timeline.group", "menu.item.timeline.prompt.parser-1", "transcript.jump"],
+  "steps": [
+    {"key": "Home", "focused":"timeline"},
+    {"key": "Space", "focused":"menu.item.timeline.prompt.parser-1", "present":["menu.surface.timeline.group"]},
+    {"key": "Enter", "focused":"timeline", "absent":["menu.surface.timeline.group"], "present":["transcript.jump"]}
+  ]
+}

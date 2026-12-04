@@ -1,0 +1,30 @@
+{
+    "job":  "ead635e99f2b45f49d4a273aeb95cb5f",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "100",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125612,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  10.543
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "100",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125613,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  2.872
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  16.243
+}

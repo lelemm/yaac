@@ -1,0 +1,345 @@
+{
+    "pid":  3152,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Summarise what changed for the release notes."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    }
+                   },
+                   {
+                       "key":  "Home",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Home",
+                                        "focused":  "timeline",
+                                        "itemStatus":  {
+                                                           "id":  "timeline",
+                                                           "value":  "Try the new parser on the sample files."
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Down",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Run the new parser over the sample files and tell me what breaks."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Down",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Up",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Up",
+                                        "focused":  "timeline",
+                                        "itemStatus":  {
+                                                           "id":  "timeline",
+                                                           "value":  "Try the new parser on the sample files."
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "menu.item.timeline.prompt.parser-1",
+                       "focusedName":  "Try the new parser on the sample files.",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  {
+                                                                            "name":  "",
+                                                                            "itemStatus":  ""
+                                                                        },
+                                        "menu.item.timeline.prompt.parser-1":  {
+                                                                                   "name":  "Try the new parser on the sample files.",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "menu.surface.timeline.group",
+                                                        "menu.item.timeline.prompt.parser-1"
+                                                    ],
+                                        "focused":  "menu.item.timeline.prompt.parser-1"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "absent":  [
+                                                       "menu.surface.timeline.group"
+                                                   ],
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Try the new parser on the sample files."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  {
+                                                                "name":  "Latest messages",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "transcript.jump"
+                                                    ],
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "End",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  {
+                                                                "name":  "Latest messages",
+                                                                "itemStatus":  ""
+                                                            }
+                                    },
+                       "expected":  {
+                                        "key":  "End",
+                                        "focused":  "timeline",
+                                        "itemStatus":  {
+                                                           "id":  "timeline",
+                                                           "value":  "Merge it when CI is green."
+                                                       }
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "",
+                       "focusedName":  "",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x19024c",
+                       "focusedId":  "timeline",
+                       "focusedName":  "Message timeline",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  "Merge it when CI is green."
+                                                     },
+                                        "timeline.cell.parser-1":  {
+                                                                       "name":  "Try the new parser on the sample files.",
+                                                                       "itemStatus":  ""
+                                                                   },
+                                        "timeline.cell.pl29-u":  {
+                                                                     "name":  "Rebase on main and resolve conflicts.",
+                                                                     "itemStatus":  ""
+                                                                 },
+                                        "menu.surface.timeline.group":  null,
+                                        "menu.item.timeline.prompt.parser-1":  null,
+                                        "transcript.jump":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "timeline"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x19024c",
+    "title":  "YAAC · WPF demo"
+}

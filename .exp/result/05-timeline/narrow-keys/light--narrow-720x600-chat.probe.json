@@ -1,0 +1,117 @@
+{
+    "pid":  2732,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x11700d6",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x11700d6",
+                       "focusedId":  "sidebar.footer.settings",
+                       "focusedName":  "Settings",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "sidebar.footer.settings",
+                                        "absent":  [
+                                                       "timeline.cell.parser-1"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x11700d6",
+                       "focusedId":  "sidebar.footer.status",
+                       "focusedName":  "Usage and hub",
+                       "elements":  {
+                                        "timeline":  {
+                                                         "name":  "Message timeline",
+                                                         "itemStatus":  ""
+                                                     },
+                                        "sidebar.footer.status":  {
+                                                                      "name":  "Usage and hub",
+                                                                      "itemStatus":  ""
+                                                                  },
+                                        "sidebar.footer.settings":  {
+                                                                        "name":  "Settings",
+                                                                        "itemStatus":  ""
+                                                                    }
+                                    },
+                       "clientDipBeforeKey":  [
+                                                  720,
+                                                  600
+                                              ],
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "sidebar.footer.status",
+                                        "absent":  [
+                                                       "timeline.cell.parser-1"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x11700d6",
+    "title":  "YAAC · WPF demo",
+    "geometry":  {
+                     "RequestedClientDip":  [
+                                                720,
+                                                600
+                                            ],
+                     "ActualClientDip":  [
+                                             720,
+                                             600
+                                         ],
+                     "OuterPx":  [
+                                     280,
+                                     76,
+                                     1000,
+                                     676
+                                 ],
+                     "WorkAreaPx":  [
+                                        0,
+                                        0,
+                                        1280,
+                                        752
+                                    ],
+                     "Dpi":  96,
+                     "Outcome":  "verified"
+                 }
+}

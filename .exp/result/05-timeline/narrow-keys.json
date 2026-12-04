@@ -1,0 +1,8 @@
+{
+  "focusId": "sidebar.footer.status",
+  "watchIds": ["timeline", "sidebar.footer.status", "sidebar.footer.settings"],
+  "steps": [
+    {"key": "Tab", "focused": "sidebar.footer.settings", "absent": ["timeline.cell.parser-1"]},
+    {"key": "Shift+Tab", "focused": "sidebar.footer.status", "absent": ["timeline.cell.parser-1"]}
+  ]
+}

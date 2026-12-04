@@ -1,0 +1,16 @@
+{
+  "focusId": "timeline",
+  "watchIds": ["timeline", "timeline.cell.parser-1", "timeline.cell.pl29-u", "menu.surface.timeline.group", "menu.item.timeline.prompt.parser-1", "transcript.jump"],
+  "steps": [
+    {"key": "Home", "focused": "timeline", "itemStatus": {"id":"timeline", "value":"Try the new parser on the sample files."}},
+    {"key": "Down", "focused": "timeline"},
+    {"key": "Up", "focused": "timeline", "itemStatus": {"id":"timeline", "value":"Try the new parser on the sample files."}},
+    {"key": "Space", "present": ["menu.surface.timeline.group", "menu.item.timeline.prompt.parser-1"], "focused": "menu.item.timeline.prompt.parser-1"},
+    {"key": "Escape", "absent": ["menu.surface.timeline.group"], "focused": "timeline"},
+    {"key": "Enter", "present": ["transcript.jump"], "focused": "timeline"},
+    {"key": "End", "focused": "timeline", "itemStatus": {"id":"timeline", "value":"Merge it when CI is green."}},
+    {"key": "Enter", "focused": "timeline"},
+    {"key": "Shift+Tab"},
+    {"key": "Tab", "focused": "timeline"}
+  ]
+}

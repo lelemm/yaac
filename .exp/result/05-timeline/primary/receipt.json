@@ -1,0 +1,96 @@
+{
+    "job":  "cd79fd22231a4f90a0822c6d7af96768",
+    "session":  2,
+    "fixtures":  [
+                     {
+                         "theme":  "dark",
+                         "scene":  "100",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125612,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  7.334
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "100",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125613,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  2.842
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "100@group",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125612,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  3.189
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "100@group",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125613,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  3.112
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "100@keyboard",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125612,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  2.716
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "100@keyboard",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  125613,
+                         "rendererToControllerBytes":  343,
+                         "seconds":  2.813
+                     },
+                     {
+                         "theme":  "dark",
+                         "scene":  "feedback-1280-compaction",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  102004,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.701
+                     },
+                     {
+                         "theme":  "light",
+                         "scene":  "feedback-1280-compaction",
+                         "passed":  true,
+                         "exitCode":  0,
+                         "png":  true,
+                         "anchors":  true,
+                         "controllerToRendererBytes":  102005,
+                         "rendererToControllerBytes":  344,
+                         "seconds":  2.668
+                     }
+                 ],
+    "type":  "capture",
+    "seconds":  30.576
+}

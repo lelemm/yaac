@@ -1,0 +1,115 @@
+theme	scene	anchor	egui	wpf	strict-delta	viewport-relative-delta
+dark	100@e-min	timeline.visual	[48.0, 100.0, 32.0, 288.0]	[72, 100, 32, 288]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.parser-1.visual	[48.0, 100.0, 32.0, 32.0]	[72, 100, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.parser-1.hit	[48.0, 100.0, 32.0, 32.0]	[72, 100, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl1-u.visual	[48.0, 132.0, 32.0, 32.0]	[72, 132, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl1-u.hit	[48.0, 132.0, 32.0, 32.0]	[72, 132, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl13-u.visual	[48.0, 228.0, 32.0, 32.0]	[72, 228, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl13-u.hit	[48.0, 228.0, 32.0, 32.0]	[72, 228, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl17-u.visual	[48.0, 260.0, 32.0, 32.0]	[72, 260, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl17-u.hit	[48.0, 260.0, 32.0, 32.0]	[72, 260, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl21-u.visual	[48.0, 292.0, 32.0, 32.0]	[72, 292, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl21-u.hit	[48.0, 292.0, 32.0, 32.0]	[72, 292, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl25-u.visual	[48.0, 324.0, 32.0, 32.0]	[72, 324, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl25-u.hit	[48.0, 324.0, 32.0, 32.0]	[72, 324, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl29-u.visual	[48.0, 356.0, 32.0, 32.0]	[72, 356, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl29-u.hit	[48.0, 356.0, 32.0, 32.0]	[72, 356, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl5-u.visual	[48.0, 164.0, 32.0, 32.0]	[72, 164, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl5-u.hit	[48.0, 164.0, 32.0, 32.0]	[72, 164, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl9-u.visual	[48.0, 196.0, 32.0, 32.0]	[72, 196, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.cell.pl9-u.hit	[48.0, 196.0, 32.0, 32.0]	[72, 196, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.tooltip.visual	[88.0, 158.0, 280.0, 60.0]	[112, 158, 280, 60]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+dark	100@e-min	timeline.tooltip.text	[100.0, 171.59, 179.53, 33.61]	[124, 171.6, 179.5233333333333, 33.60000000000002]	[24.0, 0.01, -0.01, -0.01]	[0.0, 0.01, -0.01, -0.01]
+dark	100@e-pane	timeline.visual	[48.0, 100.0, 32.0, 252.0]	[48, 100, 32, 260]	[0.0, 0.0, 0.0, 8.0]	[0.0, 0.0, 0.0, 8.0]
+dark	100@e-pane	timeline.cell.parser-1.visual	[48.0, 114.0, 32.0, 32.0]	[48, 102, 32, 32]	[0.0, -12.0, 0.0, 0.0]	[0.0, -12.0, 0.0, 0.0]
+dark	100@e-pane	timeline.cell.parser-1.hit	[48.0, 114.0, 32.0, 32.0]	[48, 102, 32, 32]	[0.0, -12.0, 0.0, 0.0]	[0.0, -12.0, 0.0, 0.0]
+dark	100@e-pane	timeline.cell.pl11-u.visual	None	[48, 198, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl11-u.hit	None	[48, 198, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl13-u.visual	[48.0, 210.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl13-u.hit	[48.0, 210.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl15-u.visual	None	[48, 230, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl15-u.hit	None	[48, 230, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl18-u.visual	[48.0, 242.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl18-u.hit	[48.0, 242.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl20-u.visual	None	[48, 262, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl20-u.hit	None	[48, 262, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl22-u.visual	[48.0, 274.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl22-u.hit	[48.0, 274.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl24-u.visual	None	[48, 294, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl24-u.hit	None	[48, 294, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl26-u.visual	[48.0, 306.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl26-u.hit	[48.0, 306.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl28-u.visual	None	[48, 326, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl28-u.hit	None	[48, 326, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl3-u.visual	None	[48, 134, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl3-u.hit	None	[48, 134, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl5-u.visual	[48.0, 146.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl5-u.hit	[48.0, 146.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl7-u.visual	None	[48, 166, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl7-u.hit	None	[48, 166, 32, 32]	None	None
+dark	100@e-pane	timeline.cell.pl9-u.visual	[48.0, 178.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.cell.pl9-u.hit	[48.0, 178.0, 32.0, 32.0]	None	None	None
+dark	100@e-pane	timeline.tooltip.visual	[88.0, 142.55, 280.0, 60.0]	[88, 145, 280, 60]	[0.0, 2.45, 0.0, 0.0]	[0.0, 2.45, 0.0, 0.0]
+dark	100@e-pane	timeline.tooltip.text	[100.0, 156.14, 179.53, 33.61]	[100, 158.6, 179.5233333333333, 33.60000000000002]	[0.0, 2.46, -0.01, -0.01]	[0.0, 2.46, -0.01, -0.01]
+dark	feedback-1280-spawn-from-claude	timeline.visual	None	None	None	None
+dark	feedback-1280-spawn-from-codex	timeline.visual	None	None	None	None
+dark	feedback-1280-spawn-unresolved	timeline.visual	None	None	None	None
+dark	narrow-720x600-chat	timeline.visual	None	None	None	None
+dark	narrow-960x600-browser	timeline.visual	None	None	None	None
+light	100@e-min	timeline.visual	[48.0, 100.0, 32.0, 288.0]	[72, 100, 32, 288]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.parser-1.visual	[48.0, 100.0, 32.0, 32.0]	[72, 100, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.parser-1.hit	[48.0, 100.0, 32.0, 32.0]	[72, 100, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl1-u.visual	[48.0, 132.0, 32.0, 32.0]	[72, 132, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl1-u.hit	[48.0, 132.0, 32.0, 32.0]	[72, 132, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl13-u.visual	[48.0, 228.0, 32.0, 32.0]	[72, 228, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl13-u.hit	[48.0, 228.0, 32.0, 32.0]	[72, 228, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl17-u.visual	[48.0, 260.0, 32.0, 32.0]	[72, 260, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl17-u.hit	[48.0, 260.0, 32.0, 32.0]	[72, 260, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl21-u.visual	[48.0, 292.0, 32.0, 32.0]	[72, 292, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl21-u.hit	[48.0, 292.0, 32.0, 32.0]	[72, 292, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl25-u.visual	[48.0, 324.0, 32.0, 32.0]	[72, 324, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl25-u.hit	[48.0, 324.0, 32.0, 32.0]	[72, 324, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl29-u.visual	[48.0, 356.0, 32.0, 32.0]	[72, 356, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl29-u.hit	[48.0, 356.0, 32.0, 32.0]	[72, 356, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl5-u.visual	[48.0, 164.0, 32.0, 32.0]	[72, 164, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl5-u.hit	[48.0, 164.0, 32.0, 32.0]	[72, 164, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl9-u.visual	[48.0, 196.0, 32.0, 32.0]	[72, 196, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.cell.pl9-u.hit	[48.0, 196.0, 32.0, 32.0]	[72, 196, 32, 32]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.tooltip.visual	[88.0, 158.0, 280.0, 60.0]	[112, 158, 280, 60]	[24.0, 0.0, 0.0, 0.0]	[0.0, 0.0, 0.0, 0.0]
+light	100@e-min	timeline.tooltip.text	[100.0, 171.59, 179.53, 33.61]	[124, 171.6, 179.5233333333333, 33.60000000000002]	[24.0, 0.01, -0.01, -0.01]	[0.0, 0.01, -0.01, -0.01]
+light	100@e-pane	timeline.visual	[48.0, 100.0, 32.0, 252.0]	[48, 100, 32, 260]	[0.0, 0.0, 0.0, 8.0]	[0.0, 0.0, 0.0, 8.0]
+light	100@e-pane	timeline.cell.parser-1.visual	[48.0, 114.0, 32.0, 32.0]	[48, 102, 32, 32]	[0.0, -12.0, 0.0, 0.0]	[0.0, -12.0, 0.0, 0.0]
+light	100@e-pane	timeline.cell.parser-1.hit	[48.0, 114.0, 32.0, 32.0]	[48, 102, 32, 32]	[0.0, -12.0, 0.0, 0.0]	[0.0, -12.0, 0.0, 0.0]
+light	100@e-pane	timeline.cell.pl11-u.visual	None	[48, 198, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl11-u.hit	None	[48, 198, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl13-u.visual	[48.0, 210.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl13-u.hit	[48.0, 210.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl15-u.visual	None	[48, 230, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl15-u.hit	None	[48, 230, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl18-u.visual	[48.0, 242.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl18-u.hit	[48.0, 242.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl20-u.visual	None	[48, 262, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl20-u.hit	None	[48, 262, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl22-u.visual	[48.0, 274.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl22-u.hit	[48.0, 274.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl24-u.visual	None	[48, 294, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl24-u.hit	None	[48, 294, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl26-u.visual	[48.0, 306.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl26-u.hit	[48.0, 306.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl28-u.visual	None	[48, 326, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl28-u.hit	None	[48, 326, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl3-u.visual	None	[48, 134, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl3-u.hit	None	[48, 134, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl5-u.visual	[48.0, 146.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl5-u.hit	[48.0, 146.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl7-u.visual	None	[48, 166, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl7-u.hit	None	[48, 166, 32, 32]	None	None
+light	100@e-pane	timeline.cell.pl9-u.visual	[48.0, 178.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.cell.pl9-u.hit	[48.0, 178.0, 32.0, 32.0]	None	None	None
+light	100@e-pane	timeline.tooltip.visual	[88.0, 142.55, 280.0, 60.0]	[88, 145, 280, 60]	[0.0, 2.45, 0.0, 0.0]	[0.0, 2.45, 0.0, 0.0]
+light	100@e-pane	timeline.tooltip.text	[100.0, 156.14, 179.53, 33.61]	[100, 158.6, 179.5233333333333, 33.60000000000002]	[0.0, 2.46, -0.01, -0.01]	[0.0, 2.46, -0.01, -0.01]
+light	feedback-1280-spawn-from-claude	timeline.visual	None	None	None	None
+light	feedback-1280-spawn-from-codex	timeline.visual	None	None	None	None
+light	feedback-1280-spawn-unresolved	timeline.visual	None	None	None	None
+light	narrow-720x600-chat	timeline.visual	None	None	None	None
+light	narrow-960x600-browser	timeline.visual	None	None	None	None
