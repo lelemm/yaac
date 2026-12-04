@@ -1,0 +1,156 @@
+{
+    "pid":  6116,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0xa100d6",
+                       "focusedId":  "transcript.card.r-fix.command.fold",
+                       "focusedName":  "Show all 6 lines",
+                       "elements":  {
+                                        "transcript.card.r-fix.command.fold":  {
+                                                                                   "name":  "Show all 6 lines",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.command.copy":  {
+                                                                                   "name":  "Copy",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    }
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0xa100d6",
+                       "focusedId":  "transcript.card.r-fix.command.fold",
+                       "focusedName":  "Show fewer lines",
+                       "elements":  {
+                                        "transcript.card.r-fix.command.fold":  {
+                                                                                   "name":  "Show fewer lines",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.command.copy":  {
+                                                                                   "name":  "Copy",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "transcript.card.r-fix.command.fold"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0xa100d6",
+                       "focusedId":  "transcript.card.r-fix.command.fold",
+                       "focusedName":  "Show all 6 lines",
+                       "elements":  {
+                                        "transcript.card.r-fix.command.fold":  {
+                                                                                   "name":  "Show all 6 lines",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.command.copy":  {
+                                                                                   "name":  "Copy",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.card.r-fix.command.fold"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0xa100d6",
+                       "focusedId":  "transcript.card.r-fix.command.copy",
+                       "focusedName":  "Copy",
+                       "elements":  {
+                                        "transcript.card.r-fix.command.fold":  {
+                                                                                   "name":  "Show all 6 lines",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.command.copy":  {
+                                                                                   "name":  "Copy",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.card.r-fix.command.copy"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0xa100d6",
+                       "focusedId":  "transcript.card.r-fix.command.copy",
+                       "focusedName":  "Copied",
+                       "elements":  {
+                                        "transcript.card.r-fix.command.fold":  {
+                                                                                   "name":  "Show all 6 lines",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.command.copy":  {
+                                                                                   "name":  "Copied",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "focused":  "transcript.card.r-fix.command.copy"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0xa100d6",
+                       "focusedId":  "transcript.card.r-fix.command.copy",
+                       "focusedName":  "Copied",
+                       "elements":  {
+                                        "transcript.card.r-fix.command.fold":  {
+                                                                                   "name":  "Show all 6 lines",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.command.copy":  {
+                                                                                   "name":  "Copied",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "transcript.card.r-fix.approval:allow"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0xa100d6",
+    "title":  "YAAC · WPF demo"
+}

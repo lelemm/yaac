@@ -1,0 +1,194 @@
+{
+    "pid":  4052,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x3b0304",
+                       "focusedId":  "transcript.card.r-index.originLink",
+                       "focusedName":  "index-rebuild",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  {
+                                                                                   "name":  "index-rebuild",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.openWorker":  {
+                                                                                   "name":  "Open",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    }
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x3b0304",
+                       "focusedId":  "transcript.card.r-index.originLink",
+                       "focusedName":  "index-rebuild",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  {
+                                                                                   "name":  "index-rebuild",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.openWorker":  {
+                                                                                   "name":  "Open",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "present":  [
+                                                        "transcript.card.r-index.approval:allow",
+                                                        "transcript.card.r-index.approval:deny"
+                                                    ],
+                                        "focused":  "transcript.card.r-index.originLink"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x3b0304",
+                       "focusedId":  "transcript.card.r-index.openWorker",
+                       "focusedName":  "Open",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  {
+                                                                                   "name":  "index-rebuild",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.openWorker":  {
+                                                                                   "name":  "Open",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.card.r-index.openWorker"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x3b0304",
+                       "focusedId":  "transcript.card.r-index.originLink",
+                       "focusedName":  "index-rebuild",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  {
+                                                                                   "name":  "index-rebuild",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.openWorker":  {
+                                                                                   "name":  "Open",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "transcript.card.r-index.originLink"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x3b0304",
+                       "focusedId":  "transcript.card.r-index.approval:allow",
+                       "focusedName":  "Allow once",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  null,
+                                        "transcript.card.r-index.openWorker":  null,
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "present":  [
+                                                        "transcript.card.r-index.approval:allow",
+                                                        "transcript.card.r-index.approval:deny"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.card.r-index.originLink",
+                                                       "transcript.card.r-index.openWorker"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x3b0304",
+    "title":  "YAAC · WPF demo"
+}

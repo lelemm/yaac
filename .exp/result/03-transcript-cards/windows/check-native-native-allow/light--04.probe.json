@@ -1,0 +1,130 @@
+{
+    "pid":  5992,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x3a00bc",
+                       "focusedId":  "transcript.card.r-index.approval:allow",
+                       "focusedName":  "Allow once",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  null,
+                                        "transcript.card.r-index.openWorker":  null,
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  "Run a command"
+                                                                          }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x3a00bc",
+                       "focusedId":  "transcript.card.r-index.approval:deny",
+                       "focusedName":  "Deny",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  null,
+                                        "transcript.card.r-index.openWorker":  null,
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  "Run a command"
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.card.r-index.approval:deny"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x3a00bc",
+                       "focusedId":  "transcript.card.r-index.approval:allow",
+                       "focusedName":  "Allow once",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  null,
+                                        "transcript.card.r-index.openWorker":  null,
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   },
+                                        "transcript.card.r-index.approval:deny":  {
+                                                                                      "name":  "Deny",
+                                                                                      "itemStatus":  ""
+                                                                                  },
+                                        "transcript.card.r-index.command.copy":  {
+                                                                                     "name":  "Copy",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Run a command",
+                                                                              "itemStatus":  "Run a command"
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "transcript.card.r-index.approval:allow"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x3a00bc",
+                       "focusedId":  "transcript.row.i3",
+                       "focusedName":  "",
+                       "elements":  {
+                                        "transcript.card.r-index.originLink":  null,
+                                        "transcript.card.r-index.openWorker":  null,
+                                        "transcript.card.r-index.approval:allow":  null,
+                                        "transcript.card.r-index.approval:deny":  null,
+                                        "transcript.card.r-index.command.copy":  null,
+                                        "transcript.card.r-index.title":  {
+                                                                              "name":  "Confirmed",
+                                                                              "itemStatus":  "Confirmed"
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "present":  [
+                                                        "transcript.card.r-index.title"
+                                                    ],
+                                        "absent":  [
+                                                       "transcript.card.r-index.approval:allow",
+                                                       "transcript.card.r-index.approval:deny"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "transcript.card.r-index.title",
+                                                           "value":  "Confirmed"
+                                                       },
+                                        "focused":  "transcript.row.i3"
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x3a00bc",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,60 @@
+{
+    "pid":  6292,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x4a00dc",
+                       "focusedId":  "transcript.agent.b1.from",
+                       "focusedName":  "Migrate auth module · orchestrator",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  {
+                                                                         "name":  "Migrate auth module · orchestrator",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "transcript.row.b1":  {
+                                                                  "name":  "",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "transcript.row.o4":  null,
+                                        "transcript.card.r-index.originLink":  null,
+                                        "transcript.card.r-index.approval:allow":  null
+                                    }
+                   },
+                   {
+                       "key":  "Space",
+                       "foregroundHwnd":  "0x4a00dc",
+                       "focusedId":  "Rows",
+                       "focusedName":  "Transcript",
+                       "elements":  {
+                                        "transcript.agent.b1.from":  null,
+                                        "transcript.row.b1":  null,
+                                        "transcript.row.o4":  {
+                                                                  "name":  "",
+                                                                  "itemStatus":  ""
+                                                              },
+                                        "transcript.card.r-index.originLink":  {
+                                                                                   "name":  "index-rebuild",
+                                                                                   "itemStatus":  ""
+                                                                               },
+                                        "transcript.card.r-index.approval:allow":  {
+                                                                                       "name":  "Allow once",
+                                                                                       "itemStatus":  ""
+                                                                                   }
+                                    },
+                       "expected":  {
+                                        "key":  "Space",
+                                        "absent":  [
+                                                       "transcript.agent.b1.from"
+                                                   ],
+                                        "present":  [
+                                                        "transcript.row.o4"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x4a00dc",
+    "title":  "YAAC · WPF demo"
+}

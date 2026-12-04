@@ -1,0 +1,53 @@
+{
+  "focusId": "transcript.row.b4.raw-trigger",
+  "watchIds": [
+    "transcript.row.b4.raw-trigger",
+    "transcript.row.b4.raw",
+    "menu.surface.transcript.tool",
+    "menu.item.transcript.tool.raw"
+  ],
+  "steps": [
+    {
+      "key": "Shift+F10",
+      "present": [
+        "menu.surface.transcript.tool",
+        "menu.item.transcript.tool.raw"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "transcript.row.b4.raw-trigger",
+      "absent": [
+        "menu.surface.transcript.tool"
+      ]
+    },
+    {
+      "key": "Shift+F10",
+      "present": [
+        "menu.surface.transcript.tool",
+        "menu.item.transcript.tool.raw"
+      ]
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.row.b4.raw-trigger",
+      "absent": [
+        "menu.surface.transcript.tool"
+      ]
+    },
+    {
+      "key": "Shift+F10",
+      "present": [
+        "menu.surface.transcript.tool",
+        "menu.item.transcript.tool.raw"
+      ]
+    },
+    {
+      "key": "Escape",
+      "focused": "transcript.row.b4.raw-trigger",
+      "absent": [
+        "menu.surface.transcript.tool"
+      ]
+    }
+  ]
+}

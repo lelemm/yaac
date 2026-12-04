@@ -1,0 +1,180 @@
+{
+    "pid":  2824,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "transcript.row.b4.raw-trigger",
+                       "focusedName":  "Expand tool details",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  null,
+                                        "menu.item.transcript.tool.raw":  null
+                                    }
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "menu.item.transcript.tool.raw",
+                       "focusedName":  "Show raw",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  {
+                                                                             "name":  "",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.transcript.tool.raw":  {
+                                                                              "name":  "Show raw",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "menu.surface.transcript.tool",
+                                                        "menu.item.transcript.tool.raw"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "transcript.row.b4.raw-trigger",
+                       "focusedName":  "Expand tool details",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  null,
+                                        "menu.item.transcript.tool.raw":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "transcript.row.b4.raw-trigger",
+                                        "absent":  [
+                                                       "menu.surface.transcript.tool"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "menu.item.transcript.tool.raw",
+                       "focusedName":  "Show raw",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  {
+                                                                             "name":  "",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.transcript.tool.raw":  {
+                                                                              "name":  "Show raw",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "menu.surface.transcript.tool",
+                                                        "menu.item.transcript.tool.raw"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "transcript.row.b4.raw-trigger",
+                       "focusedName":  "Expand tool details",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  null,
+                                        "menu.item.transcript.tool.raw":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "transcript.row.b4.raw-trigger",
+                                        "absent":  [
+                                                       "menu.surface.transcript.tool"
+                                                   ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+F10",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "menu.item.transcript.tool.raw",
+                       "focusedName":  "Hide raw",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  {
+                                                                             "name":  "",
+                                                                             "itemStatus":  ""
+                                                                         },
+                                        "menu.item.transcript.tool.raw":  {
+                                                                              "name":  "Hide raw",
+                                                                              "itemStatus":  ""
+                                                                          }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+F10",
+                                        "present":  [
+                                                        "menu.surface.transcript.tool",
+                                                        "menu.item.transcript.tool.raw"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Escape",
+                       "foregroundHwnd":  "0x93029e",
+                       "focusedId":  "transcript.row.b4.raw-trigger",
+                       "focusedName":  "Expand tool details",
+                       "elements":  {
+                                        "transcript.row.b4.raw-trigger":  {
+                                                                              "name":  "Expand tool details",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "transcript.row.b4.raw":  null,
+                                        "menu.surface.transcript.tool":  null,
+                                        "menu.item.transcript.tool.raw":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Escape",
+                                        "focused":  "transcript.row.b4.raw-trigger",
+                                        "absent":  [
+                                                       "menu.surface.transcript.tool"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x93029e",
+    "title":  "YAAC · WPF demo"
+}

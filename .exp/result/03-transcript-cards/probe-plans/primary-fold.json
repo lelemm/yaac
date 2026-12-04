@@ -1,0 +1,32 @@
+{
+  "focusId": "transcript.card.r-fix.command.fold",
+  "watchIds": [
+    "transcript.card.r-fix.command.fold",
+    "transcript.card.r-fix.command.copy",
+    "transcript.card.r-fix.approval:allow"
+  ],
+  "steps": [
+    {
+      "key": "Space",
+      "focused": "transcript.card.r-fix.command.fold"
+    },
+    {
+      "key": "Enter",
+      "focused": "transcript.card.r-fix.command.fold"
+    },
+    {
+      "key": "Tab",
+      "focused": "transcript.card.r-fix.command.copy"
+    },
+    {
+      "key": "Space",
+      "focused": "transcript.card.r-fix.command.copy"
+    },
+    {
+      "key": "Escape",
+      "present": [
+        "transcript.card.r-fix.approval:allow"
+      ]
+    }
+  ]
+}

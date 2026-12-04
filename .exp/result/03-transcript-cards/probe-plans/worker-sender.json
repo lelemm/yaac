@@ -1,0 +1,21 @@
+{
+  "focusId": "transcript.agent.b1.from",
+  "watchIds": [
+    "transcript.agent.b1.from",
+    "transcript.row.b1",
+    "transcript.row.o4",
+    "transcript.card.r-index.originLink",
+    "transcript.card.r-index.approval:allow"
+  ],
+  "steps": [
+    {
+      "key": "Space",
+      "absent": [
+        "transcript.agent.b1.from"
+      ],
+      "present": [
+        "transcript.row.o4"
+      ]
+    }
+  ]
+}

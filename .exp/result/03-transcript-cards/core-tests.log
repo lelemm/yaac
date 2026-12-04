@@ -1,0 +1,98 @@
+load=4.24, available=16472708 KiB, swap free=1208648 KiB (was 1208648)
+   Compiling yaac-protocol v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-03/crates/yaac-protocol)
+   Compiling yaac-core v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-03/crates/yaac-core)
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/requests.rs:39:1
+   |
+39 | / pub enum ApprovalLine {
+40 | |     Explaining,
+41 | |     Change(String),
+42 | |     Note(String),
+43 | |     Metadata { folder: Option<String>, actor: Option<&'static str> },
+44 | | }
+   | |_^
+   |
+   = note: requested on the command line with `-W missing-debug-implementations`
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:836:1
+    |
+836 | / pub struct NavigationEntry {
+837 | |     pub id: &'static str,
+838 | |     pub command: crate::commands::Cmd,
+839 | |     pub label: String,
+840 | |     pub enabled: bool,
+841 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar_discovery.rs:195:1
+    |
+195 | / pub enum OlderLine {
+196 | |     Fetch,
+197 | |     Status(String, bool),
+198 | |     Result(ThreadKey, String),
+199 | | }
+    | |_^
+
+warning: `yaac-core` (lib test) generated 3 warnings
+    Finished `test` profile [unoptimized] target(s) in 26.42s
+     Running unittests src/lib.rs (/home/leandro-menezes/yaac-exp/.wt/target-shared/debug/build/yaac-core/65208c0c1e384d82/out/yaac_core-65208c0c1e384d82)
+
+running 5 tests
+test settings::targets_page::tests::aliases_are_action_arguments_and_the_picker_is_cancellable ... ok
+test settings::targets_page::tests::every_action_id_declares_its_destructive_effect_separately_from_style ... ok
+test shell_layout::measured_action_rows_move_the_helper_first_and_keep_the_decisions_together ... ok
+test turns::tests::compaction_splits_activity_runs_and_stays_visible_outside_worked_fold ... ok
+test shell_layout::action_breakpoints_match_the_shared_layout_at_intermediate_widths ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 250 filtered out; finished in 0.00s
+
+   Compiling yaac-core v0.1.0 (/home/leandro-menezes/yaac-exp/.wt/wpf-ref-03/crates/yaac-core)
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+  --> crates/yaac-core/src/requests.rs:39:1
+   |
+39 | / pub enum ApprovalLine {
+40 | |     Explaining,
+41 | |     Change(String),
+42 | |     Note(String),
+43 | |     Metadata { folder: Option<String>, actor: Option<&'static str> },
+44 | | }
+   | |_^
+   |
+   = note: requested on the command line with `-W missing-debug-implementations`
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar.rs:836:1
+    |
+836 | / pub struct NavigationEntry {
+837 | |     pub id: &'static str,
+838 | |     pub command: crate::commands::Cmd,
+839 | |     pub label: String,
+840 | |     pub enabled: bool,
+841 | | }
+    | |_^
+
+warning: type does not implement `Debug`; consider adding `#[derive(Debug)]` or a manual implementation
+   --> crates/yaac-core/src/sidebar_discovery.rs:195:1
+    |
+195 | / pub enum OlderLine {
+196 | |     Fetch,
+197 | |     Status(String, bool),
+198 | |     Result(ThreadKey, String),
+199 | | }
+    | |_^
+
+warning: `yaac-core` (lib) generated 3 warnings
+    Finished `test` profile [unoptimized] target(s) in 11.85s
+     Running tests/request_copies.rs (/home/leandro-menezes/yaac-exp/.wt/target-shared/debug/build/yaac-core/198e4e9f4c4d1888/out/request_copies-198e4e9f4c4d1888)
+
+running 6 tests
+test a_copys_origin_line_links_the_workers_name ... ok
+test leaving_while_a_worker_subscription_is_in_flight_defers_its_read ... ok
+test an_evicted_transcript_lets_go_of_its_subscription ... ok
+test cold_root_loads_worker_and_all_ancestors_share_its_answer ... ok
+test open_copies_stack_by_depth_then_arrival_including_forms ... ok
+test harness_worker_uses_its_parent_chain_at_any_depth ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s

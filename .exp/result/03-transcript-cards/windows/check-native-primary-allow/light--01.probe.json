@@ -1,0 +1,119 @@
+{
+    "pid":  7924,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x4700bc",
+                       "focusedId":  "transcript.card.r-fix.approval:allow",
+                       "focusedName":  "Allow once",
+                       "elements":  {
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-fix.approval:allow-thread":  {
+                                                                                            "name":  "Allow for this thread",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "transcript.card.r-fix.approval:deny":  {
+                                                                                    "name":  "Deny",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.card.r-fix.title":  {
+                                                                            "name":  "Run a command",
+                                                                            "itemStatus":  "Run a command"
+                                                                        }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x4700bc",
+                       "focusedId":  "transcript.card.r-fix.approval:allow-thread",
+                       "focusedName":  "Allow for this thread",
+                       "elements":  {
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-fix.approval:allow-thread":  {
+                                                                                            "name":  "Allow for this thread",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "transcript.card.r-fix.approval:deny":  {
+                                                                                    "name":  "Deny",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.card.r-fix.title":  {
+                                                                            "name":  "Run a command",
+                                                                            "itemStatus":  "Run a command"
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "transcript.card.r-fix.approval:allow-thread"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Shift+Tab",
+                       "foregroundHwnd":  "0x4700bc",
+                       "focusedId":  "transcript.card.r-fix.approval:allow",
+                       "focusedName":  "Allow once",
+                       "elements":  {
+                                        "transcript.card.r-fix.approval:allow":  {
+                                                                                     "name":  "Allow once",
+                                                                                     "itemStatus":  ""
+                                                                                 },
+                                        "transcript.card.r-fix.approval:allow-thread":  {
+                                                                                            "name":  "Allow for this thread",
+                                                                                            "itemStatus":  ""
+                                                                                        },
+                                        "transcript.card.r-fix.approval:deny":  {
+                                                                                    "name":  "Deny",
+                                                                                    "itemStatus":  ""
+                                                                                },
+                                        "transcript.card.r-fix.title":  {
+                                                                            "name":  "Run a command",
+                                                                            "itemStatus":  "Run a command"
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Shift+Tab",
+                                        "focused":  "transcript.card.r-fix.approval:allow"
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x4700bc",
+                       "focusedId":  "transcript.row.f5",
+                       "focusedName":  "",
+                       "elements":  {
+                                        "transcript.card.r-fix.approval:allow":  null,
+                                        "transcript.card.r-fix.approval:allow-thread":  null,
+                                        "transcript.card.r-fix.approval:deny":  null,
+                                        "transcript.card.r-fix.title":  {
+                                                                            "name":  "Confirmed",
+                                                                            "itemStatus":  "Confirmed"
+                                                                        }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "absent":  [
+                                                       "transcript.card.r-fix.approval:allow",
+                                                       "transcript.card.r-fix.approval:allow-thread",
+                                                       "transcript.card.r-fix.approval:deny"
+                                                   ],
+                                        "itemStatus":  {
+                                                           "id":  "transcript.card.r-fix.title",
+                                                           "value":  "Confirmed"
+                                                       }
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x4700bc",
+    "title":  "YAAC · WPF demo"
+}

@@ -1,0 +1,31 @@
+{
+  "focusId": "transcript.card.r-fix.approval:allow",
+  "watchIds": [
+    "transcript.card.r-fix.approval:allow",
+    "transcript.card.r-fix.approval:allow-thread",
+    "transcript.card.r-fix.approval:deny",
+    "transcript.card.r-fix.title"
+  ],
+  "steps": [
+    {
+      "key": "Tab",
+      "focused": "transcript.card.r-fix.approval:allow-thread"
+    },
+    {
+      "key": "Shift+Tab",
+      "focused": "transcript.card.r-fix.approval:allow"
+    },
+    {
+      "key": "Enter",
+      "absent": [
+        "transcript.card.r-fix.approval:allow",
+        "transcript.card.r-fix.approval:allow-thread",
+        "transcript.card.r-fix.approval:deny"
+      ],
+      "itemStatus": {
+        "id": "transcript.card.r-fix.title",
+        "value": "Confirmed"
+      }
+    }
+  ]
+}

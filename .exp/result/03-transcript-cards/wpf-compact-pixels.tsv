@@ -1,0 +1,11 @@
+scene	theme	reference pixels	candidate pixels	frame differing pixels	scope crop box	crop differing pixels	aligned overlap dimensions	aligned crop differing pixels
+02@compact	dark	(1000, 600)	(1000, 600)	248706	(312, 80, 632, 324)	19869	(314, 244)	23489
+02@fit-tabs	dark	(1000, 600)	(1000, 600)	114594	(412, 112, 732, 324)	21746	(311, 203)	16530
+feedback-720-pane	dark	(720, 600)	(720, 600)	71740	(112, 164, 656, 356)	23967	(543, 192)	7439
+feedback-720-request	dark	(720, 600)	(720, 600)	98802	(112, 100, 656, 380)	65313	(543, 256)	53810
+feedback-960-request	dark	(960, 600)	(960, 600)	94855	(112, 136, 896, 416)	70561	(783, 280)	71443
+02@compact	light	(1000, 600)	(1000, 600)	249327	(312, 80, 632, 324)	20004	(314, 244)	23605
+02@fit-tabs	light	(1000, 600)	(1000, 600)	114670	(412, 112, 732, 324)	21729	(311, 203)	16513
+feedback-720-pane	light	(720, 600)	(720, 600)	72397	(112, 164, 656, 356)	23937	(543, 192)	7483
+feedback-720-request	light	(720, 600)	(720, 600)	99687	(112, 100, 656, 380)	65602	(543, 256)	53868
+feedback-960-request	light	(960, 600)	(960, 600)	95364	(112, 136, 896, 416)	70605	(783, 280)	71790

@@ -1,0 +1,24 @@
+{
+  "focusId": "transcript.card.r-index.openWorker",
+  "watchIds": [
+    "transcript.card.r-index.originLink",
+    "transcript.card.r-index.openWorker",
+    "transcript.card.r-index.approval:allow",
+    "transcript.card.r-index.approval:deny",
+    "transcript.card.r-index.command.copy",
+    "transcript.card.r-index.title"
+  ],
+  "steps": [
+    {
+      "key": "Space",
+      "present": [
+        "transcript.card.r-index.approval:allow",
+        "transcript.card.r-index.approval:deny"
+      ],
+      "absent": [
+        "transcript.card.r-index.originLink",
+        "transcript.card.r-index.openWorker"
+      ]
+    }
+  ]
+}
