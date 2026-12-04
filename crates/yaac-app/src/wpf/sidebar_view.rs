@@ -157,6 +157,30 @@ fn wpf_project_header_turns_discovery_off_and_on_again() {
 
 #[cfg(test)]
 #[test]
+fn wpf_group_discovery_and_older_menu_actions_are_dispatched() {
+    let ctx = egui::Context::default();
+    let mut app = crate::app::tests::demo_app(&ctx);
+    crate::screenshot::setup(&mut app, "discovery");
+    let section_id = "g|p:devbox/portal-api|m:devbox";
+    let header = |app: &YaacApp| {
+        let snapshot = view(app, &AttentionMap::compute(&app.client.state), 0);
+        snapshot["sections"].as_array().unwrap().iter()
+            .find(|section| section["id"] == section_id).unwrap()["header"].clone()
+    };
+    let params = |id| json!({ "sectionId": section_id, "action": id });
+
+    assert_eq!(header(&app)["sessionToggle"]["revealed"], false);
+    command(&mut app, &ctx, "sidebar.action", &params("section.discovered")).unwrap();
+    assert_eq!(header(&app)["sessionToggle"]["revealed"], true);
+    command(&mut app, &ctx, "sidebar.action", &params("section.discovered")).unwrap();
+    assert_eq!(header(&app)["sessionToggle"]["revealed"], false);
+    command(&mut app, &ctx, "sidebar.action", &params("section.showOlder")).unwrap();
+    assert!(app.demo.as_ref().unwrap().requests().iter()
+        .any(|(_, method, _)| method == yaac_protocol::methods::names::THREAD_OLDER));
+}
+
+#[cfg(test)]
+#[test]
 fn wpf_sidebar_metadata_keeps_provider_identity_and_only_marks_actual_forks() {
     let ctx = egui::Context::default();
     let mut app = crate::app::tests::demo_app(&ctx);
@@ -755,6 +779,8 @@ pub(super) fn command(
             section_action(app, s, p),
         "section.toggle"
         | "section.sessions"
+        | "section.discovered"
+        | "section.showOlder"
         | "section.olderFetch"
         | "section.drop"
         | "section.newThread"

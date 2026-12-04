@@ -80,8 +80,11 @@ internal sealed class SidebarItem(SidebarItemKind kind, string id) : INotifyProp
     public string SectionId { get; private set; } = "";
     public bool GappedHeader { get; private set; }
     // The grouping key may contain separators and paths. Child control IDs use its stable byte encoding.
-    public string HeaderControlId { get; } = kind == SidebarItemKind.Header
-        ? "sidebar.group.control." + Convert.ToHexString(Encoding.UTF8.GetBytes(id)) : "";
+    public string HeaderControlId { get; } = kind == SidebarItemKind.Header ? GroupControlId(id) : "";
+    public string DiscoveryCaptionId { get; } = kind == SidebarItemKind.Caption
+        ? GroupControlId(id[..^".discovered.header".Length]) + ".caption" : "";
+    private static string GroupControlId(string id) =>
+        "sidebar.group.control." + Convert.ToHexString(Encoding.UTF8.GetBytes(id));
     public string OlderFetchId => State.IsOlderFetch ? "sidebar.group." + SectionId + ".older.fetch" : "";
     public string AutomationId => Kind switch
     {

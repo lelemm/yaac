@@ -162,7 +162,8 @@ public partial class MainWindow
             {
                 var id = AutomationProperties.GetAutomationId(element);
                 if (id.StartsWith("sidebar.group.control.", StringComparison.Ordinal) && element.DataContext is Views.SidebarItem header)
-                    id = header.AutomationId + id[id.LastIndexOf('.')..];
+                    id = header.Kind == Views.SidebarItemKind.Caption ? header.AutomationId
+                        : header.AutomationId + id[id.LastIndexOf('.')..];
                 if ((!id.StartsWith("sidebar.row.", StringComparison.Ordinal) &&
                      !id.StartsWith("sidebar.group.", StringComparison.Ordinal)) || !IsIncludedInCapture(element, root))
                     continue;
