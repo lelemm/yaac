@@ -1,0 +1,10 @@
+{
+  "focusId": "timeline",
+  "watchIds": ["timeline", "transcript.row.pl31-u", "transcript.row.pl17-u"],
+  "steps": [
+    {"key": "End", "focused": "timeline", "itemStatus": {"id": "timeline", "value": "Merge it when CI is green."}},
+    {"key": "Up", "focused": "timeline", "itemStatus": {"id": "timeline", "value": "Check the benchmark again after the rebase."}},
+    {"key": "Down", "focused": "timeline", "itemStatus": {"id": "timeline", "value": "Merge it when CI is green."}},
+    {"key": "Enter", "focused": "timeline"}
+  ]
+}

@@ -1,0 +1,334 @@
+[
+  {
+    "scene": "100",
+    "theme": "dark",
+    "viewport": [
+      [
+        1280,
+        800
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "transcriptHitTrack": [
+      [
+        1195,
+        72,
+        17,
+        544
+      ],
+      [
+        1268,
+        72,
+        12,
+        544
+      ]
+    ],
+    "timeline": [
+      [
+        280,
+        100,
+        32,
+        488
+      ],
+      [
+        280,
+        100,
+        32,
+        488
+      ]
+    ],
+    "composerEditor": [
+      [
+        392,
+        636,
+        776,
+        66
+      ],
+      [
+        392,
+        636,
+        776,
+        66
+      ]
+    ],
+    "sharedTranscriptRows": 16,
+    "preChangeOnlyTranscriptRowIds": [],
+    "candidateOnlyTranscriptRowIds": [],
+    "sharedRowsMovedHorizontally": {},
+    "commandActionIdsPreserved": true,
+    "pinnedEguiPngExact": true
+  },
+  {
+    "scene": "100",
+    "theme": "light",
+    "viewport": [
+      [
+        1280,
+        800
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "transcriptHitTrack": [
+      [
+        1195,
+        72,
+        17,
+        544
+      ],
+      [
+        1268,
+        72,
+        12,
+        544
+      ]
+    ],
+    "timeline": [
+      [
+        280,
+        100,
+        32,
+        488
+      ],
+      [
+        280,
+        100,
+        32,
+        488
+      ]
+    ],
+    "composerEditor": [
+      [
+        392,
+        636,
+        776,
+        66
+      ],
+      [
+        392,
+        636,
+        776,
+        66
+      ]
+    ],
+    "sharedTranscriptRows": 16,
+    "preChangeOnlyTranscriptRowIds": [],
+    "candidateOnlyTranscriptRowIds": [],
+    "sharedRowsMovedHorizontally": {},
+    "commandActionIdsPreserved": true,
+    "pinnedEguiPngExact": true
+  },
+  {
+    "scene": "narrow-720x600-chat",
+    "theme": "dark",
+    "viewport": [
+      [
+        720,
+        600
+      ],
+      [
+        720,
+        600
+      ]
+    ],
+    "transcriptHitTrack": [
+      [
+        671,
+        150,
+        17,
+        238
+      ],
+      [
+        708,
+        150,
+        12,
+        238
+      ]
+    ],
+    "timeline": [
+      null,
+      null
+    ],
+    "composerEditor": [
+      [
+        124,
+        408,
+        520,
+        66
+      ],
+      [
+        124,
+        408,
+        520,
+        66
+      ]
+    ],
+    "sharedTranscriptRows": 5,
+    "preChangeOnlyTranscriptRowIds": [],
+    "candidateOnlyTranscriptRowIds": [],
+    "sharedRowsMovedHorizontally": {},
+    "commandActionIdsPreserved": true,
+    "pinnedEguiPngExact": true
+  },
+  {
+    "scene": "narrow-720x600-chat",
+    "theme": "light",
+    "viewport": [
+      [
+        720,
+        600
+      ],
+      [
+        720,
+        600
+      ]
+    ],
+    "transcriptHitTrack": [
+      [
+        671,
+        150,
+        17,
+        238
+      ],
+      [
+        708,
+        150,
+        12,
+        238
+      ]
+    ],
+    "timeline": [
+      null,
+      null
+    ],
+    "composerEditor": [
+      [
+        124,
+        408,
+        520,
+        66
+      ],
+      [
+        124,
+        408,
+        520,
+        66
+      ]
+    ],
+    "sharedTranscriptRows": 5,
+    "preChangeOnlyTranscriptRowIds": [],
+    "candidateOnlyTranscriptRowIds": [],
+    "sharedRowsMovedHorizontally": {},
+    "commandActionIdsPreserved": true,
+    "pinnedEguiPngExact": true
+  },
+  {
+    "scene": "143@process",
+    "theme": "dark",
+    "viewport": [
+      [
+        1280,
+        800
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "transcriptHitTrack": [
+      [
+        1195,
+        88,
+        17,
+        450
+      ],
+      [
+        1268,
+        88,
+        12,
+        450
+      ]
+    ],
+    "timeline": [
+      null,
+      null
+    ],
+    "composerEditor": [
+      [
+        392,
+        636,
+        776,
+        66
+      ],
+      [
+        392,
+        636,
+        776,
+        66
+      ]
+    ],
+    "sharedTranscriptRows": 5,
+    "preChangeOnlyTranscriptRowIds": [],
+    "candidateOnlyTranscriptRowIds": [],
+    "sharedRowsMovedHorizontally": {},
+    "commandActionIdsPreserved": true,
+    "pinnedEguiPngExact": true
+  },
+  {
+    "scene": "143@process",
+    "theme": "light",
+    "viewport": [
+      [
+        1280,
+        800
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "transcriptHitTrack": [
+      [
+        1195,
+        88,
+        17,
+        450
+      ],
+      [
+        1268,
+        88,
+        12,
+        450
+      ]
+    ],
+    "timeline": [
+      null,
+      null
+    ],
+    "composerEditor": [
+      [
+        392,
+        636,
+        776,
+        66
+      ],
+      [
+        392,
+        636,
+        776,
+        66
+      ]
+    ],
+    "sharedTranscriptRows": 5,
+    "preChangeOnlyTranscriptRowIds": [],
+    "candidateOnlyTranscriptRowIds": [],
+    "sharedRowsMovedHorizontally": {},
+    "commandActionIdsPreserved": true,
+    "pinnedEguiPngExact": true
+  }
+]
