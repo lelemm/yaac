@@ -109,6 +109,12 @@ pub(crate) const SCREENS: &[(&str, &str)] = &[
     ("feedback-960-composer-fence", "composer-fence"),
     ("feedback-1280-composer-fence", "composer-fence"),
     ("feedback-1280-composer-fence-long", "composer-fence-scrolled"),
+    ("feedback-720-composer-editor-short", "composer-editor-short"),
+    ("feedback-720-composer-editor-cap", "composer-editor-cap"),
+    ("feedback-720-composer-editor-overflow", "composer-editor-overflow"),
+    ("feedback-1280-composer-editor-short", "composer-editor-short"),
+    ("feedback-1280-composer-editor-cap", "composer-editor-cap"),
+    ("feedback-1280-composer-editor-overflow", "composer-editor-overflow"),
     ("feedback-1280-code-prose", "user-code-prose"),
     ("feedback-1280-code-languages", "agent-code-languages"),
     ("feedback-1280-glyphs", "transcript-symbols"),
@@ -1191,7 +1197,41 @@ fn composer_footer(app: &mut YaacApp, id: &str) {
     app.ui.layout_size = scene_size(id).map(Into::into);
 }
 
+pub(crate) fn composer_editor_fixture(id: &str) -> bool {
+    matches!(id,
+        "feedback-720-composer-editor-short" | "feedback-720-composer-editor-cap" | "feedback-720-composer-editor-overflow"
+        | "feedback-1280-composer-editor-short" | "feedback-1280-composer-editor-cap" | "feedback-1280-composer-editor-overflow")
+}
+
+fn composer_editor(app: &mut YaacApp, id: &str) {
+    setup(app, "03");
+    let overflow = id.ends_with("-overflow");
+    let text = if overflow {
+        let wrapped = "The synthetic input wraps while the composer keeps enough room for the transcript. ".repeat(8);
+        let lines = (1..=24).map(|index| format!("Synthetic line {index}\n")).collect::<String>();
+        format!("{wrapped}\n\n```text\n{lines}```\nEnd of synthetic draft.")
+    } else if id.ends_with("-cap") {
+        (1..=yaac_core::compose::MAX_ROWS).map(|index| format!("Synthetic line {index}")).collect::<Vec<_>>().join("\n")
+    } else {
+        "Short synthetic draft.".into()
+    };
+    app.client.state.drafts.entry(threads::billing()).or_default().text = text;
+    if overflow {
+        app.ui.forced.insert("composer.editor.scroll-end".into(), yaac_core::design::Interaction {
+            selected: true, ..Default::default()
+        });
+    }
+    app.ui.focus_composer = false;
+    app.ui.scroll_to = None;
+    app.ui.scroll_end = true;
+    app.ui.layout_size = scene_size(id).map(Into::into);
+}
+
 pub(crate) fn setup(app: &mut YaacApp, id: &str) {
+    if composer_editor_fixture(id) {
+        composer_editor(app, id);
+        return;
+    }
     if composer_footer_fixture(id) {
         composer_footer(app, id);
         return;

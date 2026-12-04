@@ -332,6 +332,7 @@ pub(super) fn view(app: &YaacApp, map: &AttentionMap, insert: Option<&Value>) ->
     let mut v = json!({
         "key": draft_key, "focus": app.ui.focus_composer,
         "capturePose": {
+            "editorEnd": app.ui.forced.contains_key("composer.editor.scroll-end"),
             "send": capture_pose(app, "composer.action.send"),
             "attach": capture_pose(app, "composer.attach.pick"),
             "voice": capture_pose(app, "composer.voice"),
