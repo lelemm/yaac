@@ -125,7 +125,7 @@ public partial class MainWindow
         {
             var inset = DesignResources.Number("control.padX");
             var vertical = DesignResources.Number("control.inputPadY");
-            button.UseLayoutRounding = false;
+            button.UseLayoutRounding = true;
             button.Padding = new Thickness(inset, vertical, inset, vertical);
             if (hint == "Enter")
                 shortcut.SetResourceReference(MinWidthProperty, "Design.type.caption.size");

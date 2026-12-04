@@ -83,7 +83,7 @@
 
   <Style x:Key="YaacDocumentScrollbar" TargetType="ScrollBar">
     <Setter Property="Focusable" Value="False" />
-    <Setter Property="UseLayoutRounding" Value="False" />
+    <Setter Property="UseLayoutRounding" Value="True" />
     <Setter Property="MinWidth" Value="0" />
     <Setter Property="MinHeight" Value="0" />
     <Setter Property="Template">
@@ -152,7 +152,7 @@
                 <Style TargetType="Track">
                   <Style.Triggers>
                     <DataTrigger Binding="{Binding Tag, RelativeSource={RelativeSource AncestorType=ScrollBar}}" Value="design">
-                      <Setter Property="UseLayoutRounding" Value="False" />
+                      <Setter Property="UseLayoutRounding" Value="True" />
                     </DataTrigger>
                   </Style.Triggers>
                 </Style>
