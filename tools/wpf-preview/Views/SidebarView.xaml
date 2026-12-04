@@ -26,7 +26,57 @@
         </Trigger>
       </Style.Triggers>
     </Style>
-    <Style x:Key="SidebarHeaderButton" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
+    <Style x:Key="SidebarHeaderFocus" TargetType="Control">
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate>
+            <Border BorderBrush="{DynamicResource YaacFocus}"
+                    BorderThickness="{DynamicResource Design.line.focus.thickness}"
+                    CornerRadius="{DynamicResource Design.radius.control.corners}"
+                    IsHitTestVisible="False" />
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="SidebarHeaderAction" TargetType="Button" BasedOn="{StaticResource YaacQuietButton}">
+      <Setter Property="FocusVisualStyle" Value="{StaticResource SidebarHeaderFocus}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="Plate" Background="{TemplateBinding Background}"
+                    CornerRadius="{DynamicResource Design.radius.control.corners}"
+                    SnapsToDevicePixels="True">
+              <ContentPresenter Margin="{TemplateBinding Padding}" RecognizesAccessKey="True"
+                                HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacHover}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <Trigger Property="IsPressed" Value="True">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacPressed}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <DataTrigger Binding="{Binding ContextMenu.IsOpen, RelativeSource={RelativeSource TemplatedParent}}" Value="True">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacPressed}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </DataTrigger>
+              <Trigger Property="Tag" Value="menu-open">
+                <Setter TargetName="Plate" Property="Background" Value="{DynamicResource YaacPressed}" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacText}" />
+              </Trigger>
+              <Trigger Property="IsEnabled" Value="False">
+                <Setter TargetName="Plate" Property="Background" Value="Transparent" />
+                <Setter Property="Foreground" Value="{DynamicResource YaacUnavailable}" />
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="SidebarHeaderButton" TargetType="Button" BasedOn="{StaticResource SidebarHeaderAction}">
       <Setter Property="Width" Value="{DynamicResource Design.row.iconHit}" />
       <Setter Property="Height" Value="{DynamicResource Design.row.iconHit}" />
       <Setter Property="Padding" Value="0" />
@@ -399,7 +449,7 @@
     <DockPanel>
       <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center"
                   shell:WindowChrome.IsHitTestVisibleInChrome="True">
-        <Button x:Name="NewButton" Click="OnNew" Style="{StaticResource YaacQuietButton}" Visibility="Collapsed"
+        <Button x:Name="NewButton" Click="OnNew" Style="{StaticResource SidebarHeaderAction}" Visibility="Collapsed"
                 Height="{DynamicResource Design.control.height}" FontSize="{DynamicResource Design.type.ui.size}"
                 Padding="{DynamicResource Design.control.padX.horizontal}"
                 AutomationProperties.AutomationId="sidebar.bar.new"
@@ -424,7 +474,7 @@
           <Button x:Name="ForwardButton" Style="{StaticResource SidebarHeaderButton}" Content="{DynamicResource Design.icons.forward}"
                   AutomationProperties.AutomationId="sidebar.bar.forward"
                   AutomationProperties.Name="Forward" ToolTip="Forward (Alt+Right)" />
-          <Button x:Name="NeedsButton" Style="{StaticResource YaacQuietButton}" Visibility="Collapsed"
+          <Button x:Name="NeedsButton" Style="{StaticResource SidebarHeaderAction}" Visibility="Collapsed"
                   Foreground="{DynamicResource YaacFailure}" Height="{DynamicResource Design.row.iconHit}"
                   Padding="{DynamicResource Design.space.s.horizontal}" VerticalAlignment="Center"
                   shell:WindowChrome.IsHitTestVisibleInChrome="True">
