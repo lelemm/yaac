@@ -1,0 +1,13 @@
+# Dock row states, metadata and scrollbar
+
+The candidate starts at combined `41bf8a43`. Code `9076dc3b4cd11afd366631a1903aedd348bd0e6b` adds the WPF dock row projection and scrollbar. Code `388ba5516c090412702ec1755605a329300fb4e4` applies the dock-only inline PR presentation. The documentation follow-up is `c761d185be010b288daa0fea0bb3f430a9857ec7`.
+
+Both renderers ran the same isolated fleet fixtures in both themes. The Arch egui build and Windows controller came from 9076dc3b. The final Windows renderer came from 388ba551 and reused that controller through the official Rust build-input guard. The six Windows captures passed in the serial Arch VM queue. [Runtime hashes](runtime.sha256) · [Windows capture receipt](wpf/receipt.json).
+
+The paired images show the running Search row, done-unread Billing row and done-read Users row. Billing has a bold title and the shared-color dot beside its state. The done-read comparison loses the dot and returns to regular title weight. Both engines produced 16 exact unread-color pixels in the Billing row in each theme and zero in the read comparison. The dock has no unread row outline. The dot uses the projected unseen brush. The default fixtures are blue, and a custom theme can supply a different swatch. [Dark comparisons, egui then WPF within each pair](dark-dock-comparison.png) · [Light comparisons](light-dock-comparison.png) · [Recorded measurements](state-and-scrollbar.tsv).
+
+The WPF dock footer uses the shared provider, branch, Git parts, model and target descriptors, in that order, with shared integer drop priorities. The native PR action shows the shared inline number and keeps its existing click, context menu, status hints and other-PR flyout. The Users row now fits its Git counts beside the compact PR. Billing's Git group is still pruned in WPF when the same row also shows its PR status and +1 control. The egui comparison keeps those counts and drops the optional PR tail. This is a remaining content difference in that fixture. The card and pill keep their existing presentation and actions.
+
+The 132 overflow fixture shows the shared 12 DIP scrollbar gutter and a 4-pixel resting thumb in both engines. The sampled cross-sections have matching color values in dark and light. The renderer uses the common reserved-gutter style. This evidence covers the resting paint.
+
+Both guarded WPF keyboard probes moved focus from Undock to Mark all as read and activated it with Enter. Billing's accessible row changed from “done · unread” to “done,” the read Users and running Search states stayed intact, and focus returned to Undock. The probes exercised the synthetic Mark action. [Native receipt and traces](native) · [State assertions](native-states.tsv).

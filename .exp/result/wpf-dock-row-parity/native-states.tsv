@@ -1,0 +1,3 @@
+Theme	Initial Billing state	After Mark	Users read both times	Search still running	Focus after Mark
+dark	done · unread	done	True	True	agents.undock
+light	done · unread	done	True	True	agents.undock

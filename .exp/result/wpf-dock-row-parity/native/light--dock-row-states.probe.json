@@ -1,0 +1,113 @@
+{
+    "pid":  9576,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x940298",
+                       "focusedId":  "agents.undock",
+                       "focusedName":  "Undock",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  {
+                                                                 "name":  "Mark all as read",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "agents.dock.row.devbox:t-billing":  {
+                                                                                 "name":  "billing-service\ndone · unread\nYAAC worker · Claude · opus-5.5 · devbox\nmerged, 14 tests pass",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "agents.dock.row.local:t-users":  {
+                                                                              "name":  "users-service\ndone\nYAAC worker · Claude · opus-5.5 · local\nmerged, 14 tests pass",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "agents.dock.row.gpu-box:t-search":  {
+                                                                                 "name":  "search-service\nrunning · sending · Fast\nYAAC worker · Claude · opus-5.5 · gpu-box\nrebuilding the index",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    }
+                   },
+                   {
+                       "key":  "Tab",
+                       "foregroundHwnd":  "0x940298",
+                       "focusedId":  "agents.mark-read",
+                       "focusedName":  "Mark all as read",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  {
+                                                                 "name":  "Mark all as read",
+                                                                 "itemStatus":  ""
+                                                             },
+                                        "agents.dock.row.devbox:t-billing":  {
+                                                                                 "name":  "billing-service\ndone · unread\nYAAC worker · Claude · opus-5.5 · devbox\nmerged, 14 tests pass",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "agents.dock.row.local:t-users":  {
+                                                                              "name":  "users-service\ndone\nYAAC worker · Claude · opus-5.5 · local\nmerged, 14 tests pass",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "agents.dock.row.gpu-box:t-search":  {
+                                                                                 "name":  "search-service\nrunning · sending · Fast\nYAAC worker · Claude · opus-5.5 · gpu-box\nrebuilding the index",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Tab",
+                                        "focused":  "agents.mark-read",
+                                        "present":  [
+                                                        "agents.dock.row.devbox:t-billing",
+                                                        "agents.dock.row.local:t-users",
+                                                        "agents.dock.row.gpu-box:t-search"
+                                                    ]
+                                    },
+                       "matched":  true
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x940298",
+                       "focusedId":  "agents.undock",
+                       "focusedName":  "Undock",
+                       "elements":  {
+                                        "agents.undock":  {
+                                                              "name":  "Undock",
+                                                              "itemStatus":  ""
+                                                          },
+                                        "agents.mark-read":  null,
+                                        "agents.dock.row.devbox:t-billing":  {
+                                                                                 "name":  "billing-service\ndone\nYAAC worker · Claude · opus-5.5 · devbox\nmerged, 14 tests pass",
+                                                                                 "itemStatus":  ""
+                                                                             },
+                                        "agents.dock.row.local:t-users":  {
+                                                                              "name":  "users-service\ndone\nYAAC worker · Claude · opus-5.5 · local\nmerged, 14 tests pass",
+                                                                              "itemStatus":  ""
+                                                                          },
+                                        "agents.dock.row.gpu-box:t-search":  {
+                                                                                 "name":  "search-service\nrunning · sending · Fast\nYAAC worker · Claude · opus-5.5 · gpu-box\nrebuilding the index",
+                                                                                 "itemStatus":  ""
+                                                                             }
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "focused":  "agents.undock",
+                                        "absent":  [
+                                                       "agents.mark-read"
+                                                   ],
+                                        "present":  [
+                                                        "agents.dock.row.devbox:t-billing",
+                                                        "agents.dock.row.local:t-users",
+                                                        "agents.dock.row.gpu-box:t-search"
+                                                    ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x940298",
+    "title":  "YAAC · WPF demo"
+}
