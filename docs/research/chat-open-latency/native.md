@@ -10,6 +10,7 @@ inside projection application. The figures describe overlapping native scopes wi
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 01 | 322.89 | 281.25 | 7.38 | 1.71 | 173.17 | 15.67 |
 | 02 | 303.85 | 296.88 | 7.19 | 1.60 | 165.24 | 14.95 |
+| Counted control | 344.34 | 296.88 | 8.54 | 1.86 | 184.64 | 15.50 |
 
 Projection application is `TranscriptView.Render`, from reading the current view patch
 through row synchronization. Timeline is `RenderTimeline`. Measure and arrange are the
@@ -36,6 +37,25 @@ settled controller transcript with more history available than the first cold fr
 Warm reopening still spent 104–123 ms measuring native transcript rows with the
 history already in the controller. The cold-to-warm comparison changes several caches
 together and does not isolate JIT compilation from control and font initialization.
+
+## Viewport-first experiment
+
+This renderer-only variant measures the requested viewport first. It restores the same
+half-viewport overscan after the first rendering callback, with a Background dispatcher
+operation. The existing anchor and recycling logic still apply to that second layout.
+The probe checks that the panel received finite positive dimensions on both axes at
+the marker and counts realized ListBox containers after reading the end clocks.
+
+| Cold variants, three runs each | Wall ms, median (range) | UI CPU ms, median | Transcript measure ms, median | Arranged rows counted at marker |
+| --- | ---: | ---: | ---: | ---: |
+| Original | 322.89 (303.85–344.34) | 296.88 | 173.17 | 17 in the counted run |
+| Viewport first | 306.72 (302.81–334.28) | 265.63 | 143.80 | 11 in each run |
+
+The controller and fixture binaries are identical for this diagnostic A/B. Each first
+WPF frame reflected one page and 85,072 bytes. The measured layout work went down and
+wall ranges overlapped. The prototype schedules one bounded overscan pass after the
+marker. The results cover work up to first content. Completion time and per-chunk
+buffer measurements remain a separate experiment.
 
 ## Existing implementation
 
