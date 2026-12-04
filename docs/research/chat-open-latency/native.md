@@ -18,6 +18,25 @@ scope. The probe leaves native work outside these methods and Rust projection ti
 unattributed. The initial ObservableCollection changes and timeline construction occur
 within a roughly 7 ms scope. The first experiment targets transcript measurement.
 
+## Settled same-process reopen
+
+The warm probe first opened the same chat and waited for the backfill to settle. It used
+the normal blank-draft command to leave the chat, then started clocks immediately before
+the ordinary sidebar command reopened it. This preserves the process, runtime/JIT state
+and controller transcript cache. The preceding cold open is outside each warm interval.
+Only the warm WPF result is used here; the egui entry in each diagnostic job is a cold
+fixture control. Returning to the thread rebuilds the native row model, now from a
+settled controller transcript with more history available than the first cold frame.
+
+| Warm sample | Wall ms | UI CPU ms | Pages | Result bytes | Projection apply ms | Timeline ms | Measure ms | Arrange ms | Realized rows |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 01 | 176.61 | 156.25 | 0 | 0 | 10.80 | 7.01 | 103.59 | 19.51 | 17 |
+| 02 | 201.88 | 187.50 | 0 | 0 | 11.26 | 7.37 | 123.08 | 20.96 | 17 |
+
+Warm reopening still spent 104–123 ms measuring native transcript rows with the
+history already in the controller. The cold-to-warm comparison changes several caches
+together and does not isolate JIT compilation from control and font initialization.
+
 ## Existing implementation
 
 The ListBox binds to transcript row data and uses pixel scrolling, `CanContentScroll`,
@@ -25,7 +44,12 @@ virtualization, and recycling. Its custom `IScrollInfo` panel estimates row heig
 realizes a viewport plus a half-viewport buffer on each side. It keeps focused containers
 when recycling offscreen rows and restores the visible row's offset after measurement.
 WPF's control performance guidance recommends container recycling and preserving state
-by item. This implementation already follows both patterns. [WPF control performance](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/optimizing-performance-controls) · [ListBox scrolling](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/controls/how-to-improve-the-scrolling-performance-of-a-listbox)
+by item. This implementation already follows both patterns. The ListBox is in a
+star-height grid row. The panel uses the available width and height as its viewport, then
+calls each row's Measure with that width and unconstrained height, which supplies the
+natural wrapped height for the pixel offsets. The two diagnostic scopes combine native
+container work, nested text measurement, and the panel's cheap cached/estimated-height
+offset pass. [WPF control performance](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/optimizing-performance-controls) · [ListBox scrolling](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/controls/how-to-improve-the-scrolling-performance-of-a-listbox)
 
 Each realized row binds a selectable text control and a row-specific visual tree. Plain
 text uses a TextBox and rich markdown uses a RichTextBox with a FlowDocument. The Rust
