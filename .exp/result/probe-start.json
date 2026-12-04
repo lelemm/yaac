@@ -1,0 +1,10 @@
+{
+  "focusId": "composer.notice.startWsl",
+  "watchIds": ["composer.notice.startWsl", "wsl.notice.wsl-ubuntu.start", "window.notice.text"],
+  "steps": [
+    {
+      "key": "Enter",
+      "absent": ["composer.notice.startWsl", "wsl.notice.wsl-ubuntu.start", "window.notice.text"]
+    }
+  ]
+}

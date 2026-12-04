@@ -1,0 +1,27 @@
+Job 16a6f2ed0583414699c761b0826b889b
+{
+  "job": "16a6f2ed0583414699c761b0826b889b",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "34",
+      "passed": true,
+      "controllerToRendererBytes": 129675,
+      "rendererToControllerBytes": 1015,
+      "seconds": 10.011
+    },
+    {
+      "theme": "light",
+      "scene": "34",
+      "passed": true,
+      "controllerToRendererBytes": 129677,
+      "rendererToControllerBytes": 1015,
+      "seconds": 5.109
+    }
+  ],
+  "type": "probe",
+  "seconds": 17.898
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-notices/target/wpf-native-start
+Host elapsed: 25.836 s

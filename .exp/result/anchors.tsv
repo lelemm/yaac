@@ -1,0 +1,29 @@
+scene	theme	anchor	field	egui	baseline_wpf	final_wpf	baseline_error	final_error
+notice-offline	dark	window.notice.1	text	-	-	[507, 775.9, 246, 16.2]	-	-
+notice-offline	dark	window.notice.1	visual	[608.0, 736.0, 343.5, 56.0]	-	[502, 773, 276, 22]	-	106.0
+notice-offline	dark	window.notice.1.dismiss	hit	[907.5, 748.0, 32.0, 32.0]	-	[758, 773, 20, 22]	-	149.5
+notice-offline	dark	window.notice.1.dismiss	visual	[907.5, 748.0, 32.0, 32.0]	-	[758, 773, 20, 22]	-	149.5
+notice-offline	light	window.notice.1	text	-	-	[507, 775.9, 246, 16.2]	-	-
+notice-offline	light	window.notice.1	visual	[608.0, 736.0, 343.5, 56.0]	-	[502, 773, 276, 22]	-	106.0
+notice-offline	light	window.notice.1.dismiss	hit	[907.5, 748.0, 32.0, 32.0]	-	[758, 773, 20, 22]	-	149.5
+notice-offline	light	window.notice.1.dismiss	visual	[907.5, 748.0, 32.0, 32.0]	-	[758, 773, 20, 22]	-	149.5
+notice-result	dark	window.notice.500	text	-	-	[499, 775.9, 260.78000000000003, 16.2]	-	-
+notice-result	dark	window.notice.500	visual	[601.0, 736.0, 358.44, 56.0]	-	[494, 773, 291, 22]	-	107.0
+notice-result	dark	window.notice.500.dismiss	hit	[915.44, 748.0, 32.0, 32.0]	-	[765, 773, 20, 22]	-	150.44
+notice-result	dark	window.notice.500.dismiss	visual	[915.44, 748.0, 32.0, 32.0]	-	[765, 773, 20, 22]	-	150.44
+notice-result	light	window.notice.500	text	-	-	[499, 775.9, 260.78000000000003, 16.2]	-	-
+notice-result	light	window.notice.500	visual	[601.0, 736.0, 358.44, 56.0]	-	[494, 773, 291, 22]	-	107.0
+notice-result	light	window.notice.500.dismiss	hit	[915.44, 748.0, 32.0, 32.0]	-	[765, 773, 20, 22]	-	150.44
+notice-result	light	window.notice.500.dismiss	visual	[915.44, 748.0, 32.0, 32.0]	-	[765, 773, 20, 22]	-	150.44
+notice-legacy-stop	dark	window.notice.500	text	-	-	[551, 775.9, 157.75333333333333, 16.2]	-	-
+notice-legacy-stop	dark	window.notice.500	visual	[654.0, 736.0, 251.59, 56.0]	-	[546, 773, 188, 22]	-	108.0
+notice-legacy-stop	dark	window.notice.500.dismiss	hit	[861.59, 748.0, 32.0, 32.0]	-	[714, 773, 20, 22]	-	147.59
+notice-legacy-stop	dark	window.notice.500.dismiss	visual	[861.59, 748.0, 32.0, 32.0]	-	[714, 773, 20, 22]	-	147.59
+notice-legacy-stop	light	window.notice.500	text	-	-	[551, 775.9, 157.75333333333333, 16.2]	-	-
+notice-legacy-stop	light	window.notice.500	visual	[654.0, 736.0, 251.59, 56.0]	-	[546, 773, 188, 22]	-	108.0
+notice-legacy-stop	light	window.notice.500.dismiss	hit	[861.59, 748.0, 32.0, 32.0]	-	[714, 773, 20, 22]	-	147.59
+notice-legacy-stop	light	window.notice.500.dismiss	visual	[861.59, 748.0, 32.0, 32.0]	-	[714, 773, 20, 22]	-	147.59
+34	dark	composer.notice.startWsl	hit	-	-	[380, 757, 57, 28]	-	-
+34	dark	composer.notice.startWsl	visual	-	-	[380, 757, 57, 28]	-	-
+34	light	composer.notice.startWsl	hit	-	-	[380, 757, 57, 28]	-	-
+34	light	composer.notice.startWsl	visual	-	-	[380, 757, 57, 28]	-	-

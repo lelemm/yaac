@@ -1,0 +1,77 @@
+Job 56f96ff07ddc4ebfa096b7ec29a7dadc
+{
+  "job": "56f96ff07ddc4ebfa096b7ec29a7dadc",
+  "session": 2,
+  "fixtures": [
+    {
+      "theme": "dark",
+      "scene": "notice-recovered",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 101163,
+      "rendererToControllerBytes": 235,
+      "seconds": 8.122
+    },
+    {
+      "theme": "light",
+      "scene": "notice-recovered",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 101164,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.493
+    },
+    {
+      "theme": "dark",
+      "scene": "notice-result",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 101236,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.493
+    },
+    {
+      "theme": "light",
+      "scene": "notice-result",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 101237,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.48
+    },
+    {
+      "theme": "dark",
+      "scene": "notice-legacy-stop",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 101221,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.444
+    },
+    {
+      "theme": "light",
+      "scene": "notice-legacy-stop",
+      "passed": true,
+      "exitCode": 0,
+      "png": true,
+      "anchors": true,
+      "controllerToRendererBytes": 101222,
+      "rendererToControllerBytes": 235,
+      "seconds": 2.54
+    }
+  ],
+  "type": "capture",
+  "seconds": 23.339
+}
+Results: /home/leandro-menezes/yaac-exp/.wt/wpf-notices/target/wpf-after-rest
+Host elapsed: 31.140 s

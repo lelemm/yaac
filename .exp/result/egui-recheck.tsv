@@ -1,0 +1,11 @@
+scene	theme	before_size	after_size	changed_pixels	same_anchors	same_regions
+notice-offline	dark	(1280, 800)	(1280, 800)	0	True	True
+notice-offline	light	(1280, 800)	(1280, 800)	0	True	True
+notice-recovered	dark	(1280, 800)	(1280, 800)	0	True	True
+notice-recovered	light	(1280, 800)	(1280, 800)	0	True	True
+notice-result	dark	(1280, 800)	(1280, 800)	0	True	True
+notice-result	light	(1280, 800)	(1280, 800)	0	True	True
+notice-legacy-stop	dark	(1280, 800)	(1280, 800)	0	True	True
+notice-legacy-stop	light	(1280, 800)	(1280, 800)	0	True	True
+34	dark	(1280, 800)	(1280, 800)	0	True	True
+34	light	(1280, 800)	(1280, 800)	0	True	True

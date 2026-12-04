@@ -1,0 +1,11 @@
+scene	theme	egui_size	baseline_wpf_size	final_wpf_size	before_full_diff	after_full_diff	before_footer_diff	after_footer_diff
+notice-offline	dark	(1280, 800)	(1280, 800)	(1280, 800)	190354	190354	81349	81349
+notice-offline	light	(1280, 800)	(1280, 800)	(1280, 800)	190888	190888	81432	81432
+notice-recovered	dark	(1280, 800)	(1280, 800)	(1280, 800)	55186	55186	4688	4688
+notice-recovered	light	(1280, 800)	(1280, 800)	(1280, 800)	55505	55505	4688	4688
+notice-result	dark	(1280, 800)	(1280, 800)	(1280, 800)	190597	190597	81992	81992
+notice-result	light	(1280, 800)	(1280, 800)	(1280, 800)	191157	191157	82073	82073
+notice-legacy-stop	dark	(1280, 800)	(1280, 800)	(1280, 800)	185875	185875	77218	77218
+notice-legacy-stop	light	(1280, 800)	(1280, 800)	(1280, 800)	186378	186378	77296	77296
+34	dark	(1280, 800)	(1280, 800)	(1280, 800)	61714	45007	19026	2319
+34	light	(1280, 800)	(1280, 800)	(1280, 800)	61936	45231	19023	2318

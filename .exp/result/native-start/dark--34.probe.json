@@ -1,0 +1,43 @@
+{
+    "pid":  7456,
+    "session":  2,
+    "passed":  true,
+    "events":  [
+                   {
+                       "key":  "Start",
+                       "foregroundHwnd":  "0x11900d6",
+                       "focusedId":  "composer.notice.startWsl",
+                       "focusedName":  "Start it",
+                       "elements":  {
+                                        "composer.notice.startWsl":  {
+                                                                         "name":  "Start it",
+                                                                         "itemStatus":  ""
+                                                                     },
+                                        "wsl.notice.wsl-ubuntu.start":  null,
+                                        "window.notice.text":  null
+                                    }
+                   },
+                   {
+                       "key":  "Enter",
+                       "foregroundHwnd":  "0x11900d6",
+                       "focusedId":  "",
+                       "focusedName":  "YAAC · WPF demo",
+                       "elements":  {
+                                        "composer.notice.startWsl":  null,
+                                        "wsl.notice.wsl-ubuntu.start":  null,
+                                        "window.notice.text":  null
+                                    },
+                       "expected":  {
+                                        "key":  "Enter",
+                                        "absent":  [
+                                                       "composer.notice.startWsl",
+                                                       "wsl.notice.wsl-ubuntu.start",
+                                                       "window.notice.text"
+                                                   ]
+                                    },
+                       "matched":  true
+                   }
+               ],
+    "hwnd":  "0x11900d6",
+    "title":  "YAAC · WPF demo"
+}
