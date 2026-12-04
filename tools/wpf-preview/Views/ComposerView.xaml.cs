@@ -594,6 +594,14 @@ public partial class ComposerView : UserControl
         QueueCaretScroll();
     }
 
+    internal Rect EditorCaretBounds()
+    {
+        var caret = Editor.CaretIndex;
+        return caret > 0 && caret == Editor.Text.Length
+            ? Editor.GetRectFromCharacterIndex(caret - 1, trailingEdge: true)
+            : Editor.GetRectFromCharacterIndex(caret);
+    }
+
     private void QueueCaretScroll()
     {
         if (caretScrollQueued) return;
@@ -604,7 +612,7 @@ public partial class ComposerView : UserControl
             caretScrollQueued = false;
             if (identity != (key, textKey) || !Editor.IsKeyboardFocusWithin || Editor.ExtentHeight <= Editor.ViewportHeight)
                 return;
-            var caret = Editor.GetRectFromCharacterIndex(Editor.CaretIndex);
+            var caret = EditorCaretBounds();
             if (caret.IsEmpty || TranscriptView.FindVisual<ScrollContentPresenter>(Editor) is not { } viewport)
                 return;
             var top = viewport.TranslatePoint(new Point(), Editor).Y;
