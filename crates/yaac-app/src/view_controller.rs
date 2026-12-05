@@ -816,6 +816,7 @@ fn view(
         "commander": navigation::command_view(app),
     });
     if app.ui.platform == yaac_core::input::Platform::Android {
+        shell["touchCommands"] = json!(navigation::android_touch_commands(app));
         shell["publicNotices"] = json!(app.client.window_notice().into_iter().map(|notice| json!({
             "id": format!("status:{}", notice.id),
             "fallback": { "summary": notice.text, "state": "" },
@@ -1264,6 +1265,10 @@ fn dispatch(
         }
         "shell.focusComposerDone" => {
             app.ui.focus_composer = false;
+            None
+        }
+        "shell.touchCommand" => {
+            navigation::android_touch_command(app, ctx, payload);
             None
         }
         "shell.shortcut" => {
