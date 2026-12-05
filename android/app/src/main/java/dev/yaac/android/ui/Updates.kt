@@ -32,6 +32,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import dev.yaac.android.core.AppUpdates
+import dev.yaac.android.core.PolishCapture
 import dev.yaac.android.core.AppUpdates.State
 import dev.yaac.android.core.FrameJson
 import dev.yaac.android.core.NativeController
@@ -48,6 +49,7 @@ import dev.yaac.android.core.text
  */
 @Composable
 fun rememberUpdateCards(): List<Card> {
+    if (PolishCapture.enabled) return PolishCapture.cards
     val hubs = YaacRuntime.ordered.filter { it.hub != null }.map { UpdateCards.HubShell(it.key, it.name, it.store.view("shell")) }
     val own = AppUpdates.ownBuild?.toString()
     val latest = AppUpdates.latestBuild?.toString()
@@ -106,7 +108,7 @@ fun UpdatesRow() {
             Column(Modifier.weight(1f)) {
                 T("Check for updates", type.ui.copy(fontSize = 16.sp))
                 val hubs = YaacRuntime.ordered.filter { it.hub != null }
-                val builds = hubs.mapNotNull { rt -> rt.store.view("shell")["hub"]["build"].text?.let { if (hubs.size > 1) "${rt.name} $it" else "hub $it" } }
+                val builds = if (PolishCapture.enabled) PolishCapture.builds else hubs.mapNotNull { rt -> rt.store.view("shell")["hub"]["build"].text?.let { if (hubs.size > 1) "${rt.name} $it" else "hub $it" } }
                 T((listOf("This app ${AppUpdates.ownBuild ?: "?"}") + builds).joinToString(" · ")
                     + (AppUpdates.latestBuild?.let { " · latest $it" } ?: ""), type.small, c.muted)
             }
@@ -127,14 +129,15 @@ private fun UpdateCardList(cards: List<Card>, phoneCardAlways: Boolean) {
     if (phone != null) PhoneCard(phone, hubCount)
     else if (phoneCardAlways) PhoneProgress(null)
     for (card in cards.filterIsInstance<Card.Hub>()) {
-        val rt = YaacRuntime.running[card.key] ?: continue
+        val rt = YaacRuntime.running[card.key]
+        if (rt == null && !PolishCapture.enabled) continue
         val drafts = remember(card.key) { mutableStateMapOf<String, String>() }
         Column(Modifier.fillMaxWidth().padding(top = 12.dp)) {
             T("Update YAAC on ${card.name}", type.ui.copy(fontSize = 15.sp))
             val row = card.row
             // The hub controller's own row: the button with its confirmation, then each step
             // the hub reports, or the reason it refused (an unsupported host says why).
-            if (row != null) SettingsRow(row, "pc.${card.key}.", drafts) { cmd, payload -> rt.controller.send(cmd, payload) }
+            if (row != null) SettingsRow(row, "pc.${card.key}.", drafts) { cmd, payload -> rt?.controller?.send(cmd, payload) }
             else T("${card.name} runs YAAC ${card.hubBuild ?: "?"}. The button appears once it has answered.", type.small, c.muted)
         }
     }
