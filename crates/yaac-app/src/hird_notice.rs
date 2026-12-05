@@ -60,7 +60,12 @@ pub(crate) fn show(ctx: &egui::Context, _inventory: &mut Inventory, client: &mut
         ui.label("O HIRD tem pastas próprias. Ao migrar, o hub selecionado e seus alvos ativos baixam os próprios componentes. Mantenha o YAAC e seus dados até conferir as conexões, os hubs e as conversas.");
         #[cfg(feature = "hub")]
         _inventory.draw(ui);
-        if let Some((_, status)) = &client.hird_migration { ui.label(status); }
+        if let Some((_, status)) = &client.hird_migration {
+            ui.label(status);
+            if ["cannot identify this WSL distribution", "HIRD already has a profile or an unfinished import", "unknown variant `installedByYaac`"].iter().any(|message| status.contains(message)) {
+                ui.label("Atualize o YAAC do hub para o build 1096 ou posterior antes de tentar novamente. No Windows com hub em WSL, confira se ambos foram atualizados.");
+            }
+        }
         let label = match &client.hird_migration { Some((_, s)) if s.lines().any(|l| l.starts_with("Falhou:")) => "Tentar migrar novamente", Some(_) => "Consultar progresso", None => "Migrar este hub e seus alvos" };
         if ui.add_enabled(client.state.hub.build.is_some(), egui::Button::new(label)).clicked() {
             client.hird_migration_action();

@@ -34,7 +34,14 @@ internal fun HirdNotice(migrate: (() -> Unit)?, status: String?) {
             if (migrate != null) {
                 TextButton(onClick = migrate) { Text(when { status == null -> "Migrar hub e alvos"; status.lineSequence().any { it.startsWith("Falhou:") } -> "Tentar migrar novamente"; else -> "Consultar progresso" }) }
             }
-            if (status != null) Text(status)
+            if (status != null) {
+                Text(status)
+                if (status.contains("cannot identify this WSL distribution") ||
+                    status.contains("HIRD already has a profile or an unfinished import") ||
+                    status.contains("unknown variant `installedByYaac`")) {
+                    Text("Atualize o YAAC do hub para o build 1096 ou posterior antes de tentar novamente. No Windows com hub em WSL, confira se ambos foram atualizados.")
+                }
+            }
         } },
         confirmButton = { TextButton(onClick = {
             try {

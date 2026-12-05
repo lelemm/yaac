@@ -32,9 +32,26 @@ export async function prepareHird(home: string, env: NodeJS.ProcessEnv, tag: str
     }
     return {};
   }
-  if (phase !== "prepare" || !/^[a-zA-Z0-9_-]{1,128}$/.test(migration)) throw new Error("invalid migration operation");
+  if ((phase !== "prepare" && phase !== "prepareAfterRollback") || !/^[a-zA-Z0-9_-]{1,128}$/.test(migration)) throw new Error("invalid migration operation");
   if (fs.existsSync(staged) || fs.existsSync(path.join(home, intent))) throw new Error("another HIRD migration is pending");
-  if (dest === path.resolve(home) || fs.existsSync(path.join(dest, "state.json"))) throw new Error("HIRD already has daemon state");
+  const source = await fs.promises.realpath(home);
+  if (source === dest || source.startsWith(dest + path.sep) || dest.startsWith(source + path.sep))
+    throw new Error("overlapping YAAC and HIRD daemon directories");
+  if (fs.existsSync(path.join(dest, "state.json"))) {
+    if (phase !== "prepareAfterRollback") throw new Error("HIRD already has daemon state");
+    // The current YAAC daemon owns the predecessor writer claim. Only archive a
+    // sealed copy from this predecessor, made before the hub rolled back.
+    const marker = path.join(dest, "yaac-predecessor.json");
+    const invalid = () => new Error(`O estado HIRD em ${dest} não corresponde à cópia da tentativa anterior.`);
+    if (await fs.promises.realpath(dest) !== dest || !fs.existsSync(marker) ||
+        !(await fs.promises.lstat(marker)).isFile() || !(await fs.promises.lstat(path.join(dest, "state.json"))).isFile()) throw invalid();
+    const { predecessor, seal } = JSON.parse(await fs.promises.readFile(marker, "utf8"));
+    const hash = createHash("sha256");
+    for await (const chunk of fs.createReadStream(path.join(dest, "state.json"))) hash.update(chunk);
+    if (typeof predecessor !== "string" || await fs.promises.realpath(predecessor) !== source || hash.digest("hex") !== seal) throw invalid();
+    const archive = await fs.promises.mkdtemp(path.join(path.dirname(dest), ".hird-before-retry-"));
+    await fs.promises.rename(dest, path.join(archive, "daemon"));
+  }
   const base = `https://github.com/lelemm/hird/releases/download/${tag}/`;
   const get = async (name: string) => {
     const res = await fetch(base + name, { signal: AbortSignal.timeout(120_000) });

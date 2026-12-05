@@ -13,7 +13,10 @@ parser.add_argument(
     choices=["hub-only", "target", "bad-checksum", "import-conflict"],
     default="target",
 )
+parser.add_argument("--previous-yaac", type=P.Path, help="Reproduce the build 1095 SSH import failure before retrying")
 args = parser.parse_args()
+if args.previous_yaac and args.case != "target":
+    parser.error("--previous-yaac requires --case target")
 yaac = args.yaac.resolve()
 tmp = tempfile.TemporaryDirectory(prefix="yaac-hird-test-")
 root = P.Path(tmp.name)
@@ -137,6 +140,9 @@ has_target = args.case != "hub-only"
             "hubId": "h-e2e",
             "clientId": "c-e2e",
             "hub": {"always": True},
+            "ssh": [{"host": "example.invalid", "port": 22, "user": "fixture",
+                     "record": {"kind": "installedByYaac", "line": "ssh-ed25519 AAAA yaac:test:1",
+                                "comment": "yaac:test:1", "atMs": 1}}],
             "targets": (
                 [
                     {
@@ -156,7 +162,7 @@ if args.case == "import-conflict":
     conflict = P.Path(env["HIRD_DATA_DIR"]) / "drafts.json"
     conflict.parent.mkdir(parents=True)
     conflict.write_text("existing HIRD data")
-proc = sp.Popen([yaac, "hub"], env=env, stdout=sys.stderr, stderr=sp.STDOUT)
+proc = sp.Popen([args.previous_yaac.resolve() if args.previous_yaac else yaac, "hub"], env=env, stdout=sys.stderr, stderr=sp.STDOUT)
 
 
 def call(args, timeout=330):
@@ -182,6 +188,16 @@ try:
                 break
             time.sleep(1)
         time.sleep(1)
+    if args.previous_yaac:
+        previous = call([args.previous_yaac.resolve(), "hird-migration", "upgrade", "previous"])
+        assert previous.returncode and "unknown variant `installedByYaac`" in previous.stderr, previous
+        assert (P.Path(env["HIRD_DATA_DIR"]) / "yaac-import.pending").is_file()
+        assert (P.Path(env["HIRD_HOME"]) / "yaac-predecessor.json").is_file()
+        # The update changes the YAAC hub build. Restart only this isolated test hub.
+        assert call([args.previous_yaac.resolve(), "quit"]).returncode == 0
+        proc.wait(timeout=15)
+        proc = sp.Popen([yaac, "hub"], env=env, stdout=sys.stderr, stderr=sp.STDOUT)
+        time.sleep(5)
     cmd = call([yaac, "hird-migration", "upgrade", "e2e"])
     print(cmd.returncode, cmd.stderr, flush=True)
     log = P.Path(env["YAAC_DATA_DIR"]) / "hird-migration/e2e"
@@ -199,6 +215,10 @@ try:
         sys.exit(0)
     assert cmd.returncode == 0
 
+    record = json.loads((P.Path(env["HIRD_CONFIG_DIR"]) / "hub.json").read_text())["ssh"][0]["record"]
+    assert record["kind"] == "installedByHird" and record["comment"] == "yaac:test:1"
+    if args.previous_yaac:
+        assert list(P.Path(env["HIRD_HOME"]).parent.glob(".hird-before-retry-*/daemon/state.json"))
     if windows:
         with winreg.OpenKey(winreg.HKEY_CURRENT_USER, env["YAAC_AUTOSTART_KEY"]) as key:
             try:

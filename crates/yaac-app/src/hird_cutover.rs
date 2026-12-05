@@ -245,12 +245,14 @@ fn cutover(
         .settings_file()
         .try_exists()
         .map_err(|e| e.to_string())?
-        || new.data_dir.join("yaac-import.pending").exists()
     {
-        return Err(
-            "HIRD already has a profile or an unfinished import; review it before cutover".into(),
-        );
+        return Err(format!(
+            "O HIRD já tem um perfil em {}. Confira qual hub deseja manter.",
+            new.config_dir.display()
+        ));
     }
+    let rolled_back = crate::hird_migration::recover_ssh_import(state, &new, &hello["hubId"])
+        .map_err(|e| e.to_string())?;
     let targets = hello["targets"]
         .as_array()
         .ok_or("YAAC did not list targets")?;
@@ -346,7 +348,12 @@ fn cutover(
     let preparation = (|| -> Result<()> {
         for target in &active {
             progress(&format!("Preparando hirdd em {}.", target["name"]))?;
-            let result = on_target(&client, target, "prepare")?;
+            let phase = if rolled_back {
+                "prepareAfterRollback"
+            } else {
+                "prepare"
+            };
+            let result = on_target(&client, target, phase)?;
             staged.push(*target);
             if let Some(path) = result["bridge"].as_str() {
                 bridge = Some(output(Command::new("wslpath").args(["-u", path]))?);
@@ -396,7 +403,12 @@ fn cutover(
         if let Some(path) = bridge {
             import.env("HIRD_WINDOWS_INTEROP_EXE", path);
         }
-        output(import.arg("import-yaac").arg(backup))?;
+        let view = crate::hird_migration::import_view(&backup).map_err(|e| e.to_string())?;
+        output(
+            import
+                .arg("import-yaac")
+                .arg(view.as_ref().map_or(backup, |dir| dir.path().join("hub"))),
+        )?;
         progress("Iniciando HIRD e conferindo a identidade do hub e as conexões dos alvos.")?;
         fs::write(new.data_dir.join("yaac-import.verify"), op).map_err(|e| e.to_string())?;
         started = true;
@@ -527,6 +539,31 @@ fn system_cmd(mode: &str, stage: &str, args: &[&str]) -> Result<String> {
     )
 }
 
+fn distro_from_unc(root: &str) -> Option<&str> {
+    let unc = root.trim().strip_prefix(r"\\")?;
+    let (host, share) = unc.split_once('\\')?;
+    let name = share.trim_end_matches('\\');
+    ((host.eq_ignore_ascii_case("wsl.localhost") || host.eq_ignore_ascii_case("wsl$"))
+        && !name.is_empty()
+        && !name.contains(['\\', '/', '\0']))
+    .then_some(name)
+}
+
+#[test]
+fn system_service_resolves_the_registered_wsl_root() {
+    assert_eq!(
+        distro_from_unc(r"\\wsl.localhost\Work Ubuntu\"),
+        Some("Work Ubuntu")
+    );
+    assert_eq!(
+        distro_from_unc(r"\\WSL$\Ubuntu-24.04"),
+        Some("Ubuntu-24.04")
+    );
+    for other in [r"C:\", r"\\server\Ubuntu", r"\\wsl$\Ubuntu\etc", r"\\wsl$\"] {
+        assert_eq!(distro_from_unc(other), None);
+    }
+}
+
 fn privileged(mode: &str) -> Result<Command> {
     Ok(if mode == "wsl" {
         let distro = std::env::var("WSL_DISTRO_NAME")
@@ -537,7 +574,13 @@ fn privileged(mode: &str) -> Result<Command> {
                     .ok()
                     .filter(|s| !s.is_empty())
             })
-            .ok_or("cannot identify this WSL distribution")?;
+            .or_else(|| {
+                // A systemd service can lack WSL_DISTRO_NAME. The UNC share for the
+                // distro root carries its registered name, including custom names.
+                let unc = output(Command::new("wslpath").args(["-w", "/"])).ok()?;
+                distro_from_unc(&unc).map(str::to_owned)
+            })
+            .ok_or("Não foi possível identificar a distribuição deste hub WSL. Confira a saída de wslpath -w / dentro da distribuição.")?;
         let mut c = Command::new("/mnt/c/Windows/System32/wsl.exe");
         c.args(["-d", &distro, "-u", "root", "--exec", "sh"]);
         c
