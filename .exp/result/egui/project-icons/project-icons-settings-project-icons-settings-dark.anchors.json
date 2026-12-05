@@ -1,0 +1,937 @@
+{
+  "anchors": {
+    "settings.back": {
+      "hit": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        44.0,
+        11.5,
+        97.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        4.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.about": {
+      "hit": [
+        8.0,
+        464.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        471.5,
+        38.97,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        464.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.advanced": {
+      "hit": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        439.5,
+        61.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        432.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.android": {
+      "hit": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        279.5,
+        50.38,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        272.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.appearance": {
+      "hit": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        215.5,
+        75.13,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        208.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.approvals": {
+      "hit": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        183.5,
+        62.75,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        176.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.hubs": {
+      "hit": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        407.5,
+        32.03,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        400.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.keyboard": {
+      "hit": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        311.5,
+        60.06,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        304.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.notifications": {
+      "hit": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        375.5,
+        80.69,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        368.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.projects": {
+      "hit": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        87.5,
+        51.09,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        80.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.providers": {
+      "hit": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        119.5,
+        59.41,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        112.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.skills": {
+      "hit": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        151.5,
+        31.22,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        144.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.targets": {
+      "hit": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        55.5,
+        47.66,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        48.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.terminal": {
+      "hit": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        343.5,
+        55.16,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        336.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.nav.window": {
+      "hit": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ],
+      "text": [
+        20.0,
+        247.5,
+        51.56,
+        17.0
+      ],
+      "visual": [
+        8.0,
+        240.0,
+        204.0,
+        32.0
+      ]
+    },
+    "settings.projects.add.devbox": {
+      "hit": [
+        932.53,
+        268.0,
+        111.47,
+        32.0
+      ],
+      "text": [
+        944.53,
+        275.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        932.53,
+        268.0,
+        111.47,
+        32.0
+      ]
+    },
+    "settings.projects.add.gpu-box": {
+      "hit": [
+        932.53,
+        424.0,
+        111.47,
+        32.0
+      ],
+      "text": [
+        944.53,
+        431.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        932.53,
+        424.0,
+        111.47,
+        32.0
+      ]
+    },
+    "settings.projects.add.legacy": {
+      "hit": [
+        932.53,
+        632.0,
+        111.47,
+        32.0
+      ],
+      "text": [
+        944.53,
+        639.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        932.53,
+        632.0,
+        111.47,
+        32.0
+      ]
+    },
+    "settings.projects.add.local": {
+      "hit": [
+        932.53,
+        112.0,
+        111.47,
+        32.0
+      ],
+      "text": [
+        944.53,
+        119.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        932.53,
+        112.0,
+        111.47,
+        32.0
+      ]
+    },
+    "settings.projects.add.staging": {
+      "hit": [
+        932.53,
+        528.0,
+        111.47,
+        32.0
+      ],
+      "text": [
+        944.53,
+        535.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        932.53,
+        528.0,
+        111.47,
+        32.0
+      ]
+    },
+    "settings.projects.add.wsl-ubuntu": {
+      "hit": [
+        932.53,
+        704.0,
+        111.47,
+        32.0
+      ],
+      "text": [
+        944.53,
+        711.5,
+        87.0,
+        17.0
+      ],
+      "visual": [
+        932.53,
+        704.0,
+        111.47,
+        32.0
+      ]
+    },
+    "settings.projects.discovery.devbox/p1": {
+      "hit": [
+        1008.0,
+        315.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        319.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.projects.discovery.devbox/p2": {
+      "hit": [
+        1008.0,
+        367.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        371.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.projects.discovery.gpu-box/p1": {
+      "hit": [
+        1008.0,
+        471.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        475.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.projects.discovery.local/p1": {
+      "hit": [
+        1008.0,
+        159.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        163.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.projects.discovery.local/p2": {
+      "hit": [
+        1008.0,
+        211.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        215.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.projects.discovery.staging/p1": {
+      "hit": [
+        1008.0,
+        575.0,
+        40.0,
+        26.0
+      ],
+      "visual": [
+        1012.0,
+        579.0,
+        32.0,
+        18.0
+      ]
+    },
+    "settings.projects.generation": {
+      "text": [
+        244.0,
+        778.5,
+        118.25,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        776.0,
+        800.0,
+        24.0
+      ]
+    },
+    "settings.projects.icon.devbox/p1": {
+      "hit": [
+        814.0,
+        315.0,
+        107.56,
+        26.0
+      ],
+      "visual": [
+        814.0,
+        315.0,
+        107.56,
+        26.0
+      ]
+    },
+    "settings.projects.icon.devbox/p2": {
+      "hit": [
+        814.0,
+        367.0,
+        58.78,
+        26.0
+      ],
+      "visual": [
+        814.0,
+        367.0,
+        58.78,
+        26.0
+      ]
+    },
+    "settings.projects.icon.gpu-box/p1": {
+      "hit": [
+        814.0,
+        471.0,
+        107.56,
+        26.0
+      ],
+      "visual": [
+        814.0,
+        471.0,
+        107.56,
+        26.0
+      ]
+    },
+    "settings.projects.icon.local/p1": {
+      "hit": [
+        814.0,
+        159.0,
+        107.56,
+        26.0
+      ],
+      "visual": [
+        814.0,
+        159.0,
+        107.56,
+        26.0
+      ]
+    },
+    "settings.projects.icon.local/p2": {
+      "hit": [
+        814.0,
+        211.0,
+        58.78,
+        26.0
+      ],
+      "visual": [
+        814.0,
+        211.0,
+        58.78,
+        26.0
+      ]
+    },
+    "settings.projects.icon.staging/p1": {
+      "hit": [
+        814.0,
+        575.0,
+        58.78,
+        26.0
+      ],
+      "visual": [
+        814.0,
+        575.0,
+        58.78,
+        26.0
+      ]
+    },
+    "settings.projects.more.devbox/p1": {
+      "hit": [
+        936.78,
+        315.0,
+        28.13,
+        26.0
+      ],
+      "visual": [
+        936.78,
+        315.0,
+        28.13,
+        26.0
+      ]
+    },
+    "settings.projects.more.devbox/p2": {
+      "hit": [
+        936.78,
+        367.0,
+        28.13,
+        26.0
+      ],
+      "visual": [
+        936.78,
+        367.0,
+        28.13,
+        26.0
+      ]
+    },
+    "settings.projects.more.gpu-box/p1": {
+      "hit": [
+        936.78,
+        471.0,
+        28.13,
+        26.0
+      ],
+      "visual": [
+        936.78,
+        471.0,
+        28.13,
+        26.0
+      ]
+    },
+    "settings.projects.more.local/p1": {
+      "hit": [
+        936.78,
+        159.0,
+        28.13,
+        26.0
+      ],
+      "visual": [
+        936.78,
+        159.0,
+        28.13,
+        26.0
+      ]
+    },
+    "settings.projects.more.local/p2": {
+      "hit": [
+        936.78,
+        211.0,
+        28.13,
+        26.0
+      ],
+      "visual": [
+        936.78,
+        211.0,
+        28.13,
+        26.0
+      ]
+    },
+    "settings.projects.more.staging/p1": {
+      "hit": [
+        936.78,
+        575.0,
+        28.13,
+        26.0
+      ],
+      "visual": [
+        936.78,
+        575.0,
+        28.13,
+        26.0
+      ]
+    },
+    "settings.projects.target.devbox": {
+      "text": [
+        244.0,
+        274.5,
+        55.22,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        268.0,
+        680.53,
+        32.0
+      ]
+    },
+    "settings.projects.target.gpu-box": {
+      "text": [
+        244.0,
+        430.5,
+        61.47,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        424.0,
+        680.53,
+        32.0
+      ]
+    },
+    "settings.projects.target.legacy": {
+      "text": [
+        244.0,
+        638.5,
+        48.5,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        632.0,
+        680.53,
+        32.0
+      ]
+    },
+    "settings.projects.target.local": {
+      "text": [
+        244.0,
+        118.5,
+        35.81,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        112.0,
+        680.53,
+        32.0
+      ]
+    },
+    "settings.projects.target.staging": {
+      "text": [
+        244.0,
+        534.5,
+        55.78,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        528.0,
+        680.53,
+        32.0
+      ]
+    },
+    "settings.projects.target.wsl-ubuntu": {
+      "text": [
+        244.0,
+        710.5,
+        88.41,
+        19.0
+      ],
+      "visual": [
+        244.0,
+        704.0,
+        680.53,
+        32.0
+      ]
+    },
+    "settings.projects.title": {
+      "text": [
+        244.0,
+        66.0,
+        77.84,
+        24.0
+      ],
+      "visual": [
+        244.0,
+        64.0,
+        800.0,
+        28.0
+      ]
+    },
+    "settings.scroll": {
+      "hit": [
+        1188.0,
+        40.0,
+        12.0,
+        760.0
+      ],
+      "visual": [
+        1192.0,
+        40.0,
+        4.0,
+        676.35
+      ]
+    },
+    "titlebar.close": {
+      "hit": [
+        1160.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1171.52,
+        10.5,
+        8.97,
+        19.0
+      ],
+      "visual": [
+        1160.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.maximize": {
+      "hit": [
+        1128.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1138.03,
+        10.5,
+        11.94,
+        19.0
+      ],
+      "visual": [
+        1128.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    },
+    "titlebar.minimize": {
+      "hit": [
+        1096.0,
+        4.0,
+        32.0,
+        32.0
+      ],
+      "text": [
+        1106.98,
+        10.5,
+        10.03,
+        19.0
+      ],
+      "visual": [
+        1096.0,
+        4.0,
+        32.0,
+        32.0
+      ]
+    }
+  },
+  "overlaySurfaces": {},
+  "regionOwners": {
+    "settings.back": "settings",
+    "settings.nav.about": "settings",
+    "settings.nav.advanced": "settings",
+    "settings.nav.android": "settings",
+    "settings.nav.appearance": "settings",
+    "settings.nav.approvals": "settings",
+    "settings.nav.hubs": "settings",
+    "settings.nav.keyboard": "settings",
+    "settings.nav.notifications": "settings",
+    "settings.nav.projects": "settings",
+    "settings.nav.providers": "settings",
+    "settings.nav.skills": "settings",
+    "settings.nav.targets": "settings",
+    "settings.nav.terminal": "settings",
+    "settings.nav.window": "settings",
+    "settings.projects.add.devbox": "settings",
+    "settings.projects.add.gpu-box": "settings",
+    "settings.projects.add.legacy": "settings",
+    "settings.projects.add.local": "settings",
+    "settings.projects.add.staging": "settings",
+    "settings.projects.add.wsl-ubuntu": "settings",
+    "settings.projects.discovery.devbox/p1": "settings",
+    "settings.projects.discovery.devbox/p2": "settings",
+    "settings.projects.discovery.gpu-box/p1": "settings",
+    "settings.projects.discovery.local/p1": "settings",
+    "settings.projects.discovery.local/p2": "settings",
+    "settings.projects.discovery.staging/p1": "settings",
+    "settings.projects.generation": "settings",
+    "settings.projects.icon.devbox/p1": "settings",
+    "settings.projects.icon.devbox/p2": "settings",
+    "settings.projects.icon.gpu-box/p1": "settings",
+    "settings.projects.icon.local/p1": "settings",
+    "settings.projects.icon.local/p2": "settings",
+    "settings.projects.icon.staging/p1": "settings",
+    "settings.projects.more.devbox/p1": "settings",
+    "settings.projects.more.devbox/p2": "settings",
+    "settings.projects.more.gpu-box/p1": "settings",
+    "settings.projects.more.local/p1": "settings",
+    "settings.projects.more.local/p2": "settings",
+    "settings.projects.more.staging/p1": "settings",
+    "settings.projects.target.devbox": "settings",
+    "settings.projects.target.gpu-box": "settings",
+    "settings.projects.target.legacy": "settings",
+    "settings.projects.target.local": "settings",
+    "settings.projects.target.staging": "settings",
+    "settings.projects.target.wsl-ubuntu": "settings",
+    "settings.projects.title": "settings",
+    "settings.scroll": "settings",
+    "titlebar.close": "titlebar",
+    "titlebar.maximize": "titlebar",
+    "titlebar.minimize": "titlebar"
+  },
+  "regions": {
+    "settings": [
+      0.0,
+      0.0,
+      1200.0,
+      800.0
+    ],
+    "titlebar": [
+      0.0,
+      0.0,
+      1200.0,
+      40.0
+    ]
+  },
+  "scene": "project-icons-settings",
+  "theme": "dark",
+  "unregisteredForeground": [],
+  "viewport": [
+    1200.0,
+    800.0
+  ]
+}
