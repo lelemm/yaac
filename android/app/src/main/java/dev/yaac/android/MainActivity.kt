@@ -324,7 +324,9 @@ private fun YaacApp(
                 is FrameEffect.TerminalNotice -> side.notice = fx.text
             }
         }
-        var screen by rememberSaveable { mutableStateOf(Screen.List) }
+        var screen by rememberSaveable {
+            mutableStateOf(if (YaacRuntime.connection?.captureScene == null) Screen.List else Screen.Thread)
+        }
         // The compact agent list is an Android destination, independent of controller history.
         var listEntryThread by rememberSaveable { mutableStateOf<String?>(null) }
         val showList = {
