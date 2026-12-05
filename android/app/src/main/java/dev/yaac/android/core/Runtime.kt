@@ -13,7 +13,8 @@ import dev.yaac.android.BuildConfig
  * TCP. Saved once chosen; intent extras override the saved choice.
  */
 data class Connection(val mode: String, val hub: String? = null, val scenario: String = "fleet", val theme: String? = null,
-                      val tcpHost: String? = null, val tcpPort: Int = BuildConfig.DEV_PORT) {
+                      val tcpHost: String? = null, val tcpPort: Int = BuildConfig.DEV_PORT,
+                      val captureScene: String? = null) {
     companion object {
         const val DEFAULT_PORT = 47380
         private const val PREFS = "yaac.connection"
@@ -34,7 +35,10 @@ data class Connection(val mode: String, val hub: String? = null, val scenario: S
             if (intent.getStringExtra("transport") == "tcp")
                 return Connection("tcp", theme = theme, tcpHost = intent.getStringExtra("host") ?: BuildConfig.DEV_HOST, tcpPort = intent.getIntExtra("port", BuildConfig.DEV_PORT))
             intent.getStringExtra("hubAddress")?.let { return Connection("hub", hub = it, theme = theme) }
-            intent.getStringExtra("scenario")?.let { return Connection("demo", scenario = it, theme = theme) }
+            intent.getStringExtra("scenario")?.let {
+                val scene = if (BuildConfig.DEBUG && it == "fleet") intent.getStringExtra("captureScene") else null
+                return Connection("demo", scenario = it, theme = theme, captureScene = scene)
+            }
             return null
         }
 
@@ -304,6 +308,9 @@ object YaacRuntime {
         // The foreground service is this client's tray (P375), so "Keep running in the
         // background" (trayOnClose) applies. Every hub starts hidden until it is selected.
         ctl.send("shell.ready", mapOf("tray" to true))
+        if (native && c.mode == "demo") c.captureScene?.let {
+            ctl.send("shell.captureScene", mapOf("id" to it))
+        }
         ctl.send("shell.visible", mapOf("shown" to false, "hidden" to true))
         systemLight?.let { ctl.send("shell.systemTheme", mapOf("light" to it)) }
         dev.yaac.android.notify.Notifier.attach(context.applicationContext, rt)
