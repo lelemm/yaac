@@ -20,7 +20,11 @@ root = P.Path(tmp.name)
 assets = root / "assets"
 assets.mkdir()
 windows = os.name == "nt"
-names = ["hird.exe" if windows else "hird-hub-linux-x86_64", "hirdd.mjs", "hirdd-mcp.mjs"]
+names = [
+    "hird.exe" if windows else "hird-hub-linux-x86_64",
+    "hirdd.mjs",
+    "hirdd-mcp.mjs",
+]
 if windows:
     names.append("hird-runtime-windows-x86_64.tar.gz")
 for name in names:
@@ -42,9 +46,7 @@ items = [
         "sha256": hashlib.file_digest(p.open("rb"), "sha256").hexdigest(),
         "url": url + "/" + p.name,
     }
-    for p in (
-        assets / n for n in names
-    )
+    for p in (assets / n for n in names)
 ]
 if args.case == "bad-checksum":
     next(entry for entry in items if entry["name"] == "hirdd.mjs")["sha256"] = "0" * 64
@@ -148,13 +150,22 @@ if args.case == "import-conflict":
     conflict = P.Path(env["HIRD_DATA_DIR"]) / "drafts.json"
     conflict.parent.mkdir(parents=True)
     conflict.write_text("existing HIRD data")
-proc = sp.Popen(
-    [yaac, "hub"], env=env, stdout=sys.stderr, stderr=sp.STDOUT
-)
+proc = sp.Popen([yaac, "hub"], env=env, stdout=sys.stderr, stderr=sp.STDOUT)
 
 
-def call(args):
-    return sp.run(args, env=env, capture_output=True, text=True, timeout=330)
+def call(args, timeout=330):
+    # A detached daemon may inherit a stdio handle on Windows. Process exit, not
+    # the lifetime of every descendant holding that handle, completes a command.
+    with tempfile.TemporaryFile() as stdout, tempfile.TemporaryFile() as stderr:
+        result = sp.run(args, env=env, stdout=stdout, stderr=stderr, timeout=timeout)
+        stdout.seek(0)
+        stderr.seek(0)
+        return sp.CompletedProcess(
+            args,
+            result.returncode,
+            stdout.read().decode("utf-8", "replace"),
+            stderr.read().decode("utf-8", "replace"),
+        )
 
 
 try:
@@ -190,15 +201,22 @@ try:
     assert h["hubId"] == "h-e2e" and len(h["targets"]) == int(has_target)
     assert bool((P.Path(env["HIRD_HOME"]) / "state.json").exists()) == has_target
 except Exception:
+    report = P.Path(env["YAAC_DATA_DIR"]) / "hird-migration/e2e"
+    if report.exists():
+        print(report.read_text(encoding="utf-8", errors="replace"), flush=True)
     for brand in ("YAAC", "HIRD"):
         logs = P.Path(env[brand + "_HOME"]) / "logs"
         for file in logs.glob("*d.log"):
-            print(file.name, file.read_text(encoding="utf-8", errors="replace")[-4000:], flush=True)
+            print(
+                file.name,
+                file.read_text(encoding="utf-8", errors="replace")[-4000:],
+                flush=True,
+            )
     raise
 finally:
     if exe.exists():
-        call([exe, "quit"])
-    call([yaac, "quit"])
+        call([exe, "quit"], timeout=30)
+    call([yaac, "quit"], timeout=30)
     proc.wait(timeout=10)
     http.shutdown()
     # A migrated daemon can still be closing its journals after its hub exits.
@@ -207,5 +225,6 @@ finally:
             tmp.cleanup()
             break
         except PermissionError:
-            if attempt == 59: raise
+            if attempt == 59:
+                raise
             time.sleep(1)
