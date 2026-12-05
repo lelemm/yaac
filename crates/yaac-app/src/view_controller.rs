@@ -584,6 +584,18 @@ fn serve_scene(launch: crate::Launch, commands: Connection, mut stdout: impl Wri
                     }
                     continue;
                 }
+                if command == "shell.captureScene" {
+                    let id = string(payload, "id");
+                    if cfg!(debug_assertions) && app.demo.is_some()
+                        && app.ui.platform == yaac_core::input::Platform::Android
+                        && !id.is_empty() && id.len() < 80
+                        && id.bytes().all(|c| c.is_ascii_alphanumeric() || matches!(c, b'-' | b'@'))
+                    {
+                        crate::screenshot::setup(&mut app, id);
+                        once = true;
+                    }
+                    continue;
+                }
                 if command == "shell.systemTheme" {
                     system_theme = Some(if payload["light"] == true { egui::Theme::Light } else { egui::Theme::Dark });
                     once = true;
