@@ -1239,6 +1239,7 @@ struct Cc {
 
 /// The window.
 pub(crate) struct YaacApp {
+    show_hird_notice: bool,
     painting_startup: bool,
     startup_handoff: Option<u64>,
     startup_revision: u64,
@@ -1654,6 +1655,7 @@ impl YaacApp {
             shell.install_tray(&cc.egui_ctx);
         }
         let mut app = Self {
+            show_hird_notice: launch.shots.is_none(),
             painting_startup: false,
             startup_handoff: None,
             startup_revision: 0,
@@ -3800,6 +3802,13 @@ impl eframe::App for YaacApp {
     }
 
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
+        if self.show_hird_notice {
+            if crate::hird_notice::show(ui.ctx()) {
+                self.show_hird_notice = false;
+                ui.ctx().request_repaint();
+            }
+            return;
+        }
         let started = std::time::Instant::now();
         self.ui.history_viewport_drawn = None;
         self.ui.history_page_action = None;

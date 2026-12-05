@@ -185,6 +185,9 @@ class MainActivity : ComponentActivity() {
                     }
                 }
             }
+            YaacTheme(sel?.store?.view("shell") ?: plain, sel?.store?.view("designMetrics")) {
+                dev.yaac.android.ui.HirdNotice()
+            }
         }
         handleOpen(intent)
         handleShare(intent)

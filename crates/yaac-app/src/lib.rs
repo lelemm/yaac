@@ -50,6 +50,7 @@ mod agents_ui;
 mod app_icon;
 mod app;
 mod browser;
+mod hird_notice;
 mod preview_agent;
 mod preview_controller;
 mod preview_ui;

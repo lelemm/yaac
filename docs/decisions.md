@@ -957,3 +957,4 @@ indicator on the icon.
 | Decision | Choice | Why | Docs |
 | --- | --- | --- | --- |
 | Theme export | **Confirmed by the owner, 2026-12-05.** Export each custom theme on egui and Android through the native save/document picker using the original importable JSON schema. | Share and back up themes without another hub connection; the existing catalog already contains the complete definitions. | [07](07-ui.md#appearance--custom-themes), [14](14-android.md#importing-from-the-phone-confirmed-p445) |
+| HIRD transition | **Confirmed by the owner, 2026-12-05.** The final YAAC egui and Android clients offer HIRD installation at launch. | Let each client choose a package for its own operating system. | [Installation](install.md#moving-from-yaac-to-hird) |
