@@ -1586,7 +1586,10 @@ impl YaacApp {
 
     #[cfg(feature = "desktop")]
     pub(crate) fn new(cc: &eframe::CreationContext<'_>, launch: crate::Launch) -> Self {
-        Self::from_ctx(&cc.egui_ctx, launch)
+        let show_hird_notice = launch.shots.is_none();
+        let mut app = Self::from_ctx(&cc.egui_ctx, launch);
+        app.show_hird_notice = show_hird_notice;
+        app
     }
 
     /// The window on an egui context (the real one, or a headless one in tests).
@@ -1656,7 +1659,7 @@ impl YaacApp {
             shell.install_tray(&cc.egui_ctx);
         }
         let mut app = Self {
-            show_hird_notice: launch.shots.is_none(),
+            show_hird_notice: false,
             hird_inventory: Default::default(),
             painting_startup: false,
             startup_handoff: None,
