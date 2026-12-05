@@ -1,0 +1,101 @@
+{
+  "profile": "phone",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 2560,
+  "apkSha256": "0f0fc6ffcd27570f9ca625ea3909305b3567d63c0bc4cbb88be694014fc4c57d",
+  "sourceCommit": "8899cdf5745383e693ba6051fce08824e9f34fcb",
+  "screenshots": {
+    "dark-03-commander": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "03",
+      "action": "Ctrl+Space"
+    },
+    "dark-19-approval-revealed": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "19",
+      "action": "brought approval into view"
+    },
+    "light-03-commander": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "03",
+      "action": "Ctrl+Space"
+    },
+    "light-19-approval-revealed": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "19",
+      "action": "brought approval into view"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 40.536,
+  "display": {
+    "wmSize": "Physical size: 1080x2400",
+    "wmDensity": "Physical density: 420",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "scene": "19",
+      "action": "reveal approval",
+      "expectedLabel": "Allow once",
+      "expectedLabelVisible": true,
+      "swipes": 0,
+      "jumped": true,
+      "boundsPx": [
+        454,
+        989,
+        631,
+        1034
+      ]
+    },
+    {
+      "theme": "light",
+      "scene": "03",
+      "action": "Ctrl+Space",
+      "keySent": true,
+      "catalogueVisible": true
+    },
+    {
+      "theme": "dark",
+      "scene": "19",
+      "action": "reveal approval",
+      "expectedLabel": "Allow once",
+      "expectedLabelVisible": true,
+      "swipes": 0,
+      "jumped": true,
+      "boundsPx": [
+        454,
+        989,
+        631,
+        1034
+      ]
+    },
+    {
+      "theme": "dark",
+      "scene": "03",
+      "action": "Ctrl+Space",
+      "keySent": true,
+      "catalogueVisible": true
+    }
+  ]
+}

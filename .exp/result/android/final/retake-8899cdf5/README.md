@@ -16,3 +16,7 @@ The x86_64 APK SHA-256 is `0f0fc6ffcd27570f9ca625ea3909305b3567d63c0bc4cbb88be69
 - The resting fleet and billing-service thread have no Commander button. Ctrl+Space from the verified billing-service fixture opens the catalogue in both themes when ADB uses its keyboard input source.
 - Both themes show the wake above Running commands, the approval expansion, the open Related agents sheet and the checked Providers Target option.
 - Scene `19` shows the notices and separate Jump to bottom control at rest. One transcript swipe reveals Allow once in each theme, with the jump control still below the transcript.
+
+## Phone action follow-up
+
+The same APK was launched again in a fresh phone profile. In both themes, tapping Jump to bottom reveals Allow once in scene `19` without a swipe. Ctrl+Space with the explicit keyboard input source opens the Commander catalogue from billing-service. The [phone action receipt](phone-actions/receipt.json) records both observed outcomes.
