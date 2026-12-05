@@ -1,5 +1,12 @@
 # Android revamp captures
 
+The [corrected phone and tablet captures](retake-8899cdf5/README.md) cover
+the header, approval reachability, notices, wake card, Related agents, Settings
+and Commander. The [medium-width captures](medium-4eb6544f/README.md) cover
+thread-list focus, retained chat scroll position and Next unseen finished thread.
+
+## Baseline captures
+
 The x86_64 debug APK was built at `dc026dd73a0e5d92ab03c3a7ee8081ddb9b6ea65`. Its SHA-256 is `5a2e89f84edc6133e15c9e4660a447a3bf57eba6db3b75a2f4408dc91efaf2b0`. The captures use the synthetic fleet on an API 36 Google APIs KVM emulator in airplane mode.
 
 ## Phone
