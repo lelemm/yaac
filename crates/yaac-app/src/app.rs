@@ -1240,6 +1240,7 @@ struct Cc {
 /// The window.
 pub(crate) struct YaacApp {
     show_hird_notice: bool,
+    hird_inventory: crate::hird_notice::Inventory,
     painting_startup: bool,
     startup_handoff: Option<u64>,
     startup_revision: u64,
@@ -1656,6 +1657,7 @@ impl YaacApp {
         }
         let mut app = Self {
             show_hird_notice: launch.shots.is_none(),
+            hird_inventory: Default::default(),
             painting_startup: false,
             startup_handoff: None,
             startup_revision: 0,
@@ -3803,7 +3805,7 @@ impl eframe::App for YaacApp {
 
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
         if self.show_hird_notice {
-            if crate::hird_notice::show(ui.ctx()) {
+            if crate::hird_notice::show(ui.ctx(), &mut self.hird_inventory) {
                 self.show_hird_notice = false;
                 ui.ctx().request_repaint();
             }

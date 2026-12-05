@@ -139,6 +139,41 @@ export function defaultHome(env: NodeJS.ProcessEnv = process.env): string {
   return path.resolve(env.YAAC_HOME ?? path.join(os.homedir(), ".yaac"));
 }
 
+/** Stage a clean YAAC daemon image separately from either live installation. */
+export async function exportForHird(home: string, parent: string, env: NodeJS.ProcessEnv = process.env): Promise<string> {
+  home = fs.realpathSync(home);
+  parent = fs.realpathSync(parent);
+  const rel = path.relative(home, parent);
+  if (!(rel === ".." || rel.startsWith(`..${path.sep}`) || path.isAbsolute(rel))) {
+    throw new Error("choose a backup directory outside the YAAC daemon home");
+  }
+  return withOfflineWriter(socketPathFor(home, env), path.join(home, "run"), async () => {
+    const state = readStopState(path.join(home, "state.json"));
+    if (state?.stateFormat !== STATE_FORMAT || !state.clean || state.journalSeal !== 1 ||
+        (state.restoreFence && !state.restoreFence.appliedAt)) {
+      throw new Error("export requires a cleanly stopped format-2 daemon with sealed journals");
+    }
+    const archive = await fs.promises.mkdtemp(path.join(parent, "yaac-hird-"));
+    const staging = path.join(archive, "daemon.partial");
+    const completed = path.join(archive, "daemon");
+    try {
+      await fs.promises.mkdir(staging, { mode: 0o700 });
+      for (const name of await fs.promises.readdir(home)) {
+        // Process endpoints, downloaded Node runtime and installed yaacd bundle are machine-local.
+        if (["run", "runtime", "daemon", "pipe-keys"].includes(name)) continue;
+        await fs.promises.cp(path.join(home, name), path.join(staging, name), {
+          recursive: true, verbatimSymlinks: true, preserveTimestamps: true,
+        });
+      }
+      await fs.promises.rename(staging, completed);
+      return completed;
+    } catch (error) {
+      await fs.promises.rm(archive, { recursive: true, force: true });
+      throw error;
+    }
+  }, true);
+}
+
 /** Publish a required epoch reset without opening any provider, journal or mailbox. */
 export function fenceRestoredHome(home: string, env: NodeJS.ProcessEnv = process.env): Promise<string> {
   const file = path.join(home, "state.json");

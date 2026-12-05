@@ -325,16 +325,6 @@ fn source_wsl(settings: &crate::settings::Settings) -> Option<WslTransport> {
         .or_else(|| std::env::var("WSL_DISTRO_NAME").ok().filter(|d| !d.is_empty()).map(|distro| WslTransport { distro, user: None }))
 }
 
-/// A consistent copy of a SQLite file, through its own read-only connection (the hub keeps
-/// writing to the original meanwhile).
-fn snapshot_file(src: &Path, dest: &Path) -> Result<(), String> {
-    use rusqlite::OpenFlags;
-    let conn = rusqlite::Connection::open_with_flags(src, OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX)
-        .map_err(|e| format!("cannot open {}: {e}", src.display()))?;
-    conn.busy_timeout(Duration::from_secs(5)).map_err(|e| e.to_string())?;
-    crate::transfer::vacuum_into(&conn, dest)
-}
-
 /// Size and SHA-256 of a file.
 fn hash(path: &Path) -> Result<(u64, String), String> {
     let mut file = std::fs::File::open(path).map_err(|e| format!("cannot read {}: {e}", path.display()))?;
@@ -1018,7 +1008,7 @@ impl Core {
             let result = (|| {
                 crate::paths::ensure_private_dir(&dir.join("live")).map_err(|e| e.to_string())?;
                 let dest = dir.join("live").join("cache.sqlite");
-                snapshot_file(&src, &dest)?;
+                crate::transfer::snapshot_file(&src, &dest)?;
                 staged("data/cache.sqlite", dest)
             })();
             let _ = tx.send(CoreEvent::Transfer(Event::LiveCopy { op, result }));
@@ -1149,7 +1139,7 @@ impl Core {
                 match retention_file.try_exists() {
                     Ok(true) => {
                         let dest = fin.join("housekeeping.sqlite");
-                        snapshot_file(&retention_file, &dest)?;
+                        crate::transfer::snapshot_file(&retention_file, &dest)?;
                         out.push(staged("data/housekeeping.sqlite", dest)?);
                     }
                     Ok(false) => {}

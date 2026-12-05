@@ -50,6 +50,8 @@ mod agents_ui;
 mod app_icon;
 mod app;
 mod browser;
+#[cfg(feature = "hub")]
+mod hird_migration;
 mod hird_notice;
 mod preview_agent;
 mod preview_controller;
@@ -197,7 +199,7 @@ pub fn run(args: &[String]) -> ExitCode {
     {
         if args.first().is_some_and(|a| a == "--help" || a == "-h") {
             #[cfg(feature = "hub")]
-            println!("yaac hub [--activate|--retire|--reclaim|--load] | yaac quit | yaac autostart on|off|status|sync [--start] | yaac wsl-hub --distro <name> | yaac local-daemon | yaac --version | yaac --view-controller <fleet|fresh> <theme>");
+            println!("yaac hub [--activate|--retire|--reclaim|--load] | yaac quit | yaac hird-migration inspect|export-hub <backup-dir> | yaac autostart on|off|status|sync [--start] | yaac wsl-hub --distro <name> | yaac local-daemon | yaac --version | yaac --view-controller <fleet|fresh> <theme>");
             #[cfg(not(feature = "hub"))]
             println!("yaac --version | yaac --view-controller <fleet|fresh> <theme>");
             return ExitCode::SUCCESS;
@@ -286,7 +288,7 @@ fn run_window(args: &[String]) -> ExitCode {
             }
             "--help" | "-h" => {
                 let wpf = if cfg!(all(windows, feature = "wpf-preview")) { "|windows-wpf" } else { "" };
-                println!("yaac [--hub <host[:port]>] | yaac hub [--activate|--retire|--reclaim|--load] | yaac --version | yaac quit [--wait-for <exe>] | yaac autostart on|off|status|sync [--start] | yaac remove-data | yaac --demo [fleet|fresh] [--theme dark|light|system] [--host windows|linux] [--screenshots <dir> [--only 01,02] [--offscreen] [--zoom 1.25]] [--capture-ui <png> [--theme-file <json>]] [--renderer auto|dx12|vulkan|wgpu-gl|glow|software{wpf}] | yaac --view-controller <fleet|fresh> <theme>");
+                println!("yaac [--hub <host[:port]>] | yaac hub [--activate|--retire|--reclaim|--load] | yaac --version | yaac quit [--wait-for <exe>] | yaac hird-migration inspect|export-hub <backup-dir> | yaac autostart on|off|status|sync [--start] | yaac remove-data | yaac --demo [fleet|fresh] [--theme dark|light|system] [--host windows|linux] [--screenshots <dir> [--only 01,02] [--offscreen] [--zoom 1.25]] [--capture-ui <png> [--theme-file <json>]] [--renderer auto|dx12|vulkan|wgpu-gl|glow|software{wpf}] | yaac --view-controller <fleet|fresh> <theme>");
                 return ExitCode::SUCCESS;
             }
             other => eprintln!("ignoring unknown argument {other}"),

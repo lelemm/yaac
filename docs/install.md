@@ -21,6 +21,43 @@ or a hub in WSL, is a separate host operation. Plan its cutover with its owner, 
 active work, and avoid binding both hubs to the same address and port. Never purge the
 original installation as part of this handoff.
 
+### Preparing a migration
+
+In the desktop notice, **Ver pastas e serviços desta máquina** lists the source and
+destination directories for config, hub data and daemon state. On a headless host run
+`yaac hird-migration inspect` under the service account with its profile environment.
+The report checks for existing HIRD directories and local startup registrations (Windows
+Run, Linux XDG and systemd unit files). A moved hub record identifies a separate host or
+WSL distro. Repeat the inspection on that host and each target that owns a daemon.
+
+| Current hub startup | HIRD equivalent at cutover |
+| --- | --- |
+| Windows user login entry `YAAC hub` | `HIRD hub` in the same user's Run key, launching the installed HIRD binary |
+| Linux XDG login entry `yaac-hub.desktop` | HIRD's own XDG entry or its user unit, according to the available service manager |
+| Linux systemd user unit `yaac-hub.service` | User unit `hird-hub.service` in the same account, preserving the login preference |
+| WSL system unit `yaac-hub.service` | System unit `hird-hub.service` inside the same distro, running as the hub owner |
+| Manually started hub | Start HIRD manually after import and preserve the user's startup choice |
+
+To stage the daemon's conversation and mesh state, let active turns finish, disconnect
+clients and wait for the daemon to stop cleanly. On each target, as its normal user, run
+`yaacd hird-export <private-backup-directory>` (or invoke the installed YAAC Node runtime
+with `yaacd.mjs hird-export <private-backup-directory>`). Provide an existing private
+directory outside the daemon home. The command takes the offline writer lock and checks
+the journal seal. Each successful export prints a new backup path ending in `daemon`.
+A directory ending in `daemon.partial` after an interruption is incomplete.
+
+For the hub, close its desktop clients, stop the local YAAC hub and run
+`yaac hird-migration export-hub <private-backup-directory>` under the same account
+and profile environment. This takes the hub writer lock and snapshots its five SQLite
+stores when present, including committed WAL content. It also stages hub settings,
+saved hub selections, display preferences, local and per-remote-hub drafts, draft blobs, the move record and
+the hub's SSH directory. The completed path ends in `hub`. Runtime files, installed
+binaries, service definitions and per-remote client caches are outside this export.
+Preserve the original profile until the HIRD import has been verified. On Android, keep local
+drafts in YAAC while configuring the new app. Service handoff, hub database transfer and
+import of the staged daemon into HIRD are pending. Keep using YAAC until those steps are
+available. If you resume work after an export, make a fresh export at cutover.
+
 Publish the first HIRD release with its installers and manifest before distributing the
 final YAAC build. Keep that final build on the YAAC release channel so older installations
 can still discover it. [HIRD installation guide](https://github.com/lelemm/hird/blob/main/docs/install.md)

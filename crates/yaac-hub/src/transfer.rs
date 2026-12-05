@@ -672,6 +672,16 @@ pub(crate) fn rewrite_settings(settings: &Settings, dest: &TargetId, destination
     (out, files)
 }
 
+/// A consistent copy of a SQLite file, through its own read-only connection (the hub keeps
+/// writing to the original meanwhile).
+pub fn snapshot_file(src: &Path, dest: &Path) -> Result<(), String> {
+    use rusqlite::OpenFlags;
+    let conn = rusqlite::Connection::open_with_flags(src, OpenFlags::SQLITE_OPEN_READ_ONLY | OpenFlags::SQLITE_OPEN_NO_MUTEX)
+        .map_err(|e| format!("cannot open {}: {e}", src.display()))?;
+    conn.busy_timeout(std::time::Duration::from_secs(5)).map_err(|e| e.to_string())?;
+    crate::transfer::vacuum_into(&conn, dest)
+}
+
 /// A consistent copy of an open SQLite database into `dest` (`VACUUM INTO`): what the
 /// transfer stages on the new machine.
 pub(crate) fn vacuum_into(conn: &rusqlite::Connection, dest: &Path) -> Result<(), String> {

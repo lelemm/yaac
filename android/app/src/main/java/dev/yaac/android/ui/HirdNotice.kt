@@ -27,7 +27,7 @@ internal fun HirdNotice() {
         title = { Text("YAAC agora é HIRD") },
         text = { Text(when {
             browserUnavailable -> "Abra $address no navegador para consultar as versões."
-            supported -> "Atualize já. Baixe o APK hird-android na release do HIRD e abra-o para instalar. O HIRD aparece como outro aplicativo. Configure seu hub nele e mantenha o YAAC até conferir suas conversas."
+            supported -> "Atualize já. Baixe o APK hird-android na release do HIRD e abra-o para instalar. O HIRD aparece como outro aplicativo. A migração do serviço é feita na máquina do hub. Mantenha o YAAC para acessar seus rascunhos locais."
             else -> "O APK do HIRD é para Android ARM64. Este aparelho usa outra arquitetura. Você pode continuar no YAAC e consultar as próximas versões."
         }) },
         confirmButton = { TextButton(onClick = {

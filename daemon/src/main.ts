@@ -185,6 +185,16 @@ async function main(): Promise<void> {
       process.stdout.write(readLoadReport(defaultHome()));
       return;
     }
+    case "hird-export": {
+      if (args.length !== 1 || !args[0]) {
+        process.stderr.write("usage: yaacd hird-export <existing private backup directory>\n");
+        process.exitCode = 2;
+        return;
+      }
+      const { defaultHome, exportForHird } = await import("./session/daemon.js");
+      process.stdout.write(`${await exportForHird(defaultHome(), args[0])}\n`);
+      return;
+    }
     case "restore": {
       const fence = args.length === 1 && args[0] === "--fence";
       const formatOne = args.length === 3 && args[0] === "--format-1" && args[1] === "--preserved-home";
@@ -209,7 +219,7 @@ async function main(): Promise<void> {
       process.stdout.write(`${BUILD}\n`);
       return;
     default:
-      process.stderr.write("usage: yaacd serve [--idle-timeout <ms>] | yaacd connect | yaacd channel --name <app> | yaacd mcp | yaacd load | yaacd restore --fence | yaacd version\n");
+      process.stderr.write("usage: yaacd serve [--idle-timeout <ms>] | yaacd connect | yaacd channel --name <app> | yaacd mcp | yaacd load | yaacd hird-export <backup-dir> | yaacd restore --fence | yaacd version\n");
       process.exit(2);
   }
 }
