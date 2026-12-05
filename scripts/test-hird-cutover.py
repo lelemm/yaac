@@ -114,11 +114,17 @@ for brand in ("YAAC", "HIRD"):
     )
 env["YAAC_DAEMON_BUNDLE"] = str(args.yaacd.resolve())
 if windows:
+    import winreg
+
     assert not (yaac.parent / "runtime/node.exe").exists()
     for key in ("HIRD_RUNTIME", "HIRD_NODE", "HIRD_DAEMON_BUNDLE", "YAAC_RUNTIME"):
         env.pop(key, None)
     for brand in ("YAAC", "HIRD"):
         env[brand + "_AUTOSTART_KEY"] = "Software\\MigrationTests\\" + root.name + brand
+    with winreg.CreateKey(winreg.HKEY_CURRENT_USER, env["YAAC_AUTOSTART_KEY"]) as key:
+        winreg.SetValueEx(
+            key, "YAAC hub", 0, winreg.REG_SZ, f'"{yaac}" hub --if-wanted'
+        )
 else:
     env["HIRD_DAEMON_BUNDLE"] = str(assets / "hirdd.mjs")
 exe = P.Path(env["HIRD_DATA_DIR"]) / "bin" / ("hird.exe" if windows else "hird")
@@ -194,6 +200,18 @@ try:
     assert cmd.returncode == 0
 
     if windows:
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, env["YAAC_AUTOSTART_KEY"]) as key:
+            try:
+                winreg.QueryValueEx(key, "YAAC hub")
+            except FileNotFoundError:
+                pass
+            else:
+                raise AssertionError(
+                    "YAAC login registration survived the service handoff"
+                )
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, env["HIRD_AUTOSTART_KEY"]) as key:
+            command, _ = winreg.QueryValueEx(key, "HIRD hub")
+            assert str(exe).lower() in command.lower() and "--if-wanted" in command
         node = exe.parent / "runtime" / "node.exe"
         assert call([node, "--version"]).stdout.strip() == "v22.22.3"
         assert (node.parent / "mermaid/render.cjs").is_file()
@@ -219,6 +237,14 @@ finally:
     call([yaac, "quit"], timeout=30)
     proc.wait(timeout=10)
     http.shutdown()
+    if windows:
+        for brand in ("YAAC", "HIRD"):
+            try:
+                winreg.DeleteKey(
+                    winreg.HKEY_CURRENT_USER, env[brand + "_AUTOSTART_KEY"]
+                )
+            except FileNotFoundError:
+                pass
     # A migrated daemon can still be closing its journals after its hub exits.
     for attempt in range(60):
         try:
