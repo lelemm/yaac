@@ -1,0 +1,213 @@
+{
+  "profile": "tablet",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 3072,
+  "apkSha256": "7186e67437be8efb27e1b37be287af3b338acb323177f4468608fed1a2e85266",
+  "sourceCommit": "81deffdb718b33ca84423c6173310b5c3ddb3bfc",
+  "screenshots": {
+    "light-list": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "list"
+    },
+    "light-orchestrator": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "orchestrator"
+    },
+    "light-decoder": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "decoder"
+    },
+    "light-projects-local": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "projects-local"
+    },
+    "light-projects-devbox": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "projects-devbox"
+    },
+    "dark-list": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "list"
+    },
+    "dark-orchestrator": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "orchestrator"
+    },
+    "dark-decoder": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "decoder"
+    },
+    "dark-projects-local": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "projects-local"
+    },
+    "dark-projects-devbox": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "projects-devbox"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 46.819,
+  "display": {
+    "wmSize": "Physical size: 2560x1600",
+    "wmDensity": "Physical density: 320",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        32,
+        641,
+        613,
+        674
+      ],
+      "clickableBoundsPx": [
+        8,
+        626,
+        672,
+        722
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ],
+      "clickableBoundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Projects",
+      "action": "tap",
+      "boundsPx": [
+        40,
+        269,
+        158,
+        307
+      ],
+      "clickableBoundsPx": [
+        0,
+        240,
+        440,
+        336
+      ]
+    },
+    {
+      "theme": "light",
+      "action": "show devbox project",
+      "swipes": 0
+    },
+    {
+      "theme": "dark",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        32,
+        641,
+        613,
+        674
+      ],
+      "clickableBoundsPx": [
+        8,
+        626,
+        672,
+        722
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ],
+      "clickableBoundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Projects",
+      "action": "tap",
+      "boundsPx": [
+        40,
+        269,
+        158,
+        307
+      ],
+      "clickableBoundsPx": [
+        0,
+        240,
+        440,
+        336
+      ]
+    },
+    {
+      "theme": "dark",
+      "action": "show devbox project",
+      "swipes": 0
+    }
+  ]
+}

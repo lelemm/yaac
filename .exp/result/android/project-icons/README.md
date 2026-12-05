@@ -8,3 +8,9 @@ The native APK build passed with the Android Gradle unit suite. All 228 tests ac
 
 - [Phone receipt](phone/receipt.json)
 - [Unit test counts](tests.json)
+
+The landscape tablet shows list and thread header simultaneously, including the synthetic artwork and monograms. Settings Projects shows both types beside the project title and the corresponding icon action. Both local and devbox projects fit on screen. The staging target remains the existing synthetic offline target.
+
+- [Tablet receipt](tablet/receipt.json)
+
+The completed matrix contains 20 visually checked PNGs across both profiles/themes, with zero scene failures.
