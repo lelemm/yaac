@@ -50,8 +50,10 @@ export async function prepareHird(home: string, env: NodeJS.ProcessEnv, tag: str
   await fs.promises.mkdir(parent, { recursive: true, mode: 0o700 });
   const stage = await fs.promises.mkdtemp(path.join(parent, ".prepare-"));
   const bundleDir = path.join(parent, version);
+  const windows = process.platform === "win32";
+  const runtimeAsset = "hird-runtime-windows-x86_64.tar.gz";
   try {
-    for (const name of ["hirdd.mjs", "hirdd-mcp.mjs", ...(windowsBridge ? ["hird.exe"] : [])]) {
+    for (const name of ["hirdd.mjs", "hirdd-mcp.mjs", ...(windows ? ["hird.exe", runtimeAsset] : [])]) {
       const asset = manifest.artifacts.find(a => a.name === name);
       if (!asset || !Number.isSafeInteger(asset.size) || asset.size < 1 || asset.size > 64*1024*1024) throw new Error(`invalid HIRD asset ${name}`);
       const stream = (await get(name)).body;
@@ -71,32 +73,30 @@ export async function prepareHird(home: string, env: NodeJS.ProcessEnv, tag: str
       }
       if (used !== asset.size || createHash("sha256").update(data).digest("hex") !== asset.sha256) throw new Error(`invalid HIRD download: ${name}`);
       await fs.promises.writeFile(path.join(stage, name), data, { mode: 0o600 });
-      if (fs.existsSync(bundleDir) && !data.equals(await fs.promises.readFile(path.join(bundleDir, name)))) throw new Error("installed HIRD bundle differs");
+      if (name !== runtimeAsset && fs.existsSync(bundleDir) && !data.equals(await fs.promises.readFile(path.join(bundleDir, name)))) throw new Error("installed HIRD bundle differs");
     }
-    if (windowsBridge) {
-      // The Windows bridge uses the packaged local connector; keep its Node runtime beside it.
-      const runtime = path.join(stage, "runtime");
-      await fs.promises.mkdir(runtime, { mode: 0o700 });
-      await fs.promises.copyFile(process.execPath, path.join(runtime, "node.exe"));
-      const pty = "pty-1.2.0-beta.18";
-      const source = path.join(path.dirname(process.execPath), pty);
-      if (fs.existsSync(source)) await fs.promises.cp(source, path.join(runtime, pty), { recursive: true });
+    const install = fs.existsSync(bundleDir) ? bundleDir : stage;
+    const bundle = path.join(install, "hirdd.mjs");
+    const runtime = windows ? path.join(install, "runtime", "node.exe") : process.execPath;
+    if (windows) {
+      const archive = path.join(stage, runtimeAsset);
+      await execute(path.join(install, "hird.exe"), ["migration-runtime", archive], { timeout: 120_000 });
+      await fs.promises.unlink(archive);
     }
-    if (!fs.existsSync(bundleDir)) await fs.promises.rename(stage, bundleDir);
-    const bundle = path.join(bundleDir, "hirdd.mjs");
-    const probe = await execute(process.execPath, [bundle, "migration-version"], { timeout: 30_000 });
+    const probe = await execute(runtime, [bundle, "migration-version"], { timeout: 30_000 });
     if (probe.stdout.trim() !== version) throw new Error("HIRD release does not support this migration");
+    if (install === stage) await fs.promises.rename(stage, bundleDir);
     writeJsonAtomic(path.join(dest, "yaac-import-wait.json"), { home, version });
-    writeJsonAtomic(staged, { dest, bundle, migration });
+    writeJsonAtomic(staged, { dest, bundle: path.join(bundleDir, "hirdd.mjs"), runtime: windows ? path.join(bundleDir, "runtime", "node.exe") : runtime, migration });
     return windowsBridge ? { bridge: path.join(bundleDir, "hird.exe") } : {};
   } finally { await fs.promises.rm(stage, { recursive: true, force: true }); }
 }
 
 /** The daemon calls this after sealing its journals and before releasing its writer claim. */
 export async function finishHird(home: string, snapshot: (parent: string) => Promise<string>): Promise<void> {
-  const { dest, bundle } = JSON.parse(await fs.promises.readFile(path.join(home, intent), "utf8")) as {dest: string; bundle: string};
+  const { dest, bundle, runtime } = JSON.parse(await fs.promises.readFile(path.join(home, intent), "utf8")) as {dest: string; bundle: string; runtime?: string};
   const backup = await fs.promises.mkdtemp(path.join(path.dirname(home), ".yaac-cutover-"));
   const archive = await snapshot(backup);
-  await execute(process.execPath, [bundle, "import-yaac", archive], { env: { ...process.env, HIRD_HOME: dest, YAAC_HOME: home } });
+  await execute(runtime ?? process.execPath, [bundle, "import-yaac", archive], { env: { ...process.env, HIRD_HOME: dest, YAAC_HOME: home } });
   await fs.promises.unlink(path.join(home, intent));
 }

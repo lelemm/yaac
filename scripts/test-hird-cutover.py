@@ -19,7 +19,11 @@ tmp = tempfile.TemporaryDirectory(prefix="yaac-hird-test-")
 root = P.Path(tmp.name)
 assets = root / "assets"
 assets.mkdir()
-for name in ("hird-hub-linux-x86_64", "hirdd.mjs", "hirdd-mcp.mjs"):
+windows = os.name == "nt"
+names = ["hird.exe" if windows else "hird-hub-linux-x86_64", "hirdd.mjs", "hirdd-mcp.mjs"]
+if windows:
+    names.append("hird-runtime-windows-x86_64.tar.gz")
+for name in names:
     shutil.copyfile(args.hird_assets / name, assets / name)
 print(root, flush=True)
 http = http.server.ThreadingHTTPServer(
@@ -39,7 +43,7 @@ items = [
         "url": url + "/" + p.name,
     }
     for p in (
-        assets / n for n in ["hird-hub-linux-x86_64", "hirdd.mjs", "hirdd-mcp.mjs"]
+        assets / n for n in names
     )
 ]
 if args.case == "bad-checksum":
@@ -76,7 +80,7 @@ patch.write_text(
 )
 env = {
     **os.environ,
-    "NODE_OPTIONS": "--import " + str(patch),
+    "NODE_OPTIONS": "--import " + patch.as_uri(),
     "YAAC_HIRD_TEST_RELEASE": url + "/latest",
 }
 # A test may itself run as a child of the real desktop hub. Never reach its service manager.
@@ -106,7 +110,15 @@ for brand in ("YAAC", "HIRD"):
         }
     )
 env["YAAC_DAEMON_BUNDLE"] = str(args.yaacd.resolve())
-env["HIRD_DAEMON_BUNDLE"] = str(assets / "hirdd.mjs")
+if windows:
+    assert not (yaac.parent / "runtime/node.exe").exists()
+    for key in ("HIRD_RUNTIME", "HIRD_NODE", "HIRD_DAEMON_BUNDLE", "YAAC_RUNTIME"):
+        env.pop(key, None)
+    for brand in ("YAAC", "HIRD"):
+        env[brand + "_AUTOSTART_KEY"] = "Software\\MigrationTests\\" + root.name + brand
+else:
+    env["HIRD_DAEMON_BUNDLE"] = str(assets / "hirdd.mjs")
+exe = P.Path(env["HIRD_DATA_DIR"]) / "bin" / ("hird.exe" if windows else "hird")
 cfg = P.Path(env["YAAC_CONFIG_DIR"])
 cfg.mkdir(parents=True)
 has_target = args.case != "hub-only"
@@ -168,15 +180,26 @@ try:
         assert not (P.Path(env["YAAC_DATA_DIR"]) / "hird-cutover").exists()
         sys.exit(0)
     assert cmd.returncode == 0
-    exe = P.Path(env["HIRD_DATA_DIR"]) / "bin/hird"
+
+    if windows:
+        node = exe.parent / "runtime" / "node.exe"
+        assert call([node, "--version"]).stdout.strip() == "v22.22.3"
+        assert (node.parent / "mermaid/render.cjs").is_file()
     h = json.loads(call([exe, "migration-health"]).stdout)
     assert h["hubId"] == "h-e2e" and len(h["targets"]) == int(has_target)
     assert bool((P.Path(env["HIRD_HOME"]) / "state.json").exists()) == has_target
 finally:
-    exe = P.Path(env["HIRD_DATA_DIR"]) / "bin/hird"
+
     if exe.exists():
         call([exe, "quit"])
     call([yaac, "quit"])
     proc.wait(timeout=10)
     http.shutdown()
-    tmp.cleanup()
+    # A migrated daemon can still be closing its journals after its hub exits.
+    for attempt in range(60):
+        try:
+            tmp.cleanup()
+            break
+        except PermissionError:
+            if attempt == 59: raise
+            time.sleep(1)

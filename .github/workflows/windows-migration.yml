@@ -1,0 +1,46 @@
+name: Windows migration
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/windows-migration.yml'
+      - 'crates/yaac-app/src/hird*'
+      - 'daemon/src/session/hird-migration.ts'
+      - 'scripts/test-hird-cutover.py'
+permissions:
+  contents: read
+jobs:
+  upgrade:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    env:
+      HIRD_BUILD_ID: 1003
+      YAAC_BUILD_ID: 1001
+      CARGO_PROFILE_DEV_DEBUG: 0
+      CARGO_INCREMENTAL: 0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          path: yaac
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: lelemm/hird
+          ref: 7fa95bb3cc4468c9306bd95968bd3ffb9a4b3473
+          path: hird
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: 22
+      - name: Build both checkouts and stage the HIRD release runtime
+        shell: bash
+        run: |
+          set -eu
+          export CARGO_TARGET_DIR="$(cygpath -w "$PWD/target")"
+          for brand in yaac hird; do
+            (cd "$brand/daemon" && npm ci && npm run build)
+            (cd "$brand" && cargo build --locked -p "$brand-app" --no-default-features --features hub)
+          done
+          mkdir assets
+          sh hird/scripts/stage-windows-runtime.sh stage --runtime-only
+          tar -czf assets/hird-runtime-windows-x86_64.tar.gz -C stage/runtime .
+          cp target/debug/hird.exe hird/daemon/dist/hirdd{,-mcp}.mjs assets/
+      - name: Migrate a native hub from a checkout with Node on PATH
+        run: python yaac/scripts/test-hird-cutover.py target/debug/yaac.exe yaac/daemon/dist/yaacd.mjs assets --case target

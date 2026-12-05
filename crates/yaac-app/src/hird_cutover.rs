@@ -278,18 +278,20 @@ fn cutover(
         for asset in ["hirdd.mjs", "hirdd-mcp.mjs"] {
             fetch_asset(&release, &manifest, asset, &bin, asset)?;
         }
-        let original = cfg
-            .exe
-            .parent()
-            .ok_or("YAAC install directory unavailable")?
-            .join("runtime");
-        if !original.join("node.exe").is_file() {
-            return Err("YAAC Node runtime not found".into());
-        }
-        if !bin.join("runtime").exists() {
-            crate::hird_migration::copy_item(&original, &bin.join("runtime"))
-                .map_err(|e| e.to_string())?;
-        }
+        let runtime = fetch_asset(
+            &release,
+            &manifest,
+            "hird-runtime-windows-x86_64.tar.gz",
+            staging.path(),
+            "runtime.tar.gz",
+        )?;
+        run(
+            &exe,
+            &[
+                "migration-runtime",
+                runtime.to_str().ok_or("invalid runtime archive path")?,
+            ],
+        )?;
     }
     if !system {
         run(&exe, &["migration-service", "check", mode, login])?;

@@ -63,7 +63,7 @@ including the Linux hub inside WSL. Every enabled target must be connected and i
 YAAC daemon can fetch and verify the HIRD bundles itself. A Windows interop target also
 stages the Windows bridge. A disabled target stays disabled and its local profile stays on
 that machine. Hub and target provisioning use standalone assets from the same HIRD release.
-The Windows desktop installer and Android APK are separate client installations.
+A Windows checkout and a Setup installation both download the HIRD Windows runtime from the release manifest. The upgrade installs its own Node, terminal module and Mermaid renderer. The Windows desktop installer and Android APK are separate client installations.
 
 The hub checks for importer support before stopping YAAC. Once HIRD answers with the
 original identity and every enabled target is connected, the migration retires YAAC's
