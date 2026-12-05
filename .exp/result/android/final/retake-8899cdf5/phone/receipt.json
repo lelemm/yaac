@@ -1,0 +1,609 @@
+{
+  "profile": "phone",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 2560,
+  "apkSha256": "0f0fc6ffcd27570f9ca625ea3909305b3567d63c0bc4cbb88be694014fc4c57d",
+  "sourceCommit": "8899cdf5745383e693ba6051fce08824e9f34fcb",
+  "screenshots": {
+    "light": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "fleet"
+    },
+    "light-wake-active": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "wake-active"
+    },
+    "light-01": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "01"
+    },
+    "light-01-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "01",
+      "tap": "Show all 6 lines"
+    },
+    "light-19": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "19"
+    },
+    "light-130": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "130"
+    },
+    "light-130-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "130",
+      "tap": "Related agents"
+    },
+    "light-03": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "03"
+    },
+    "light-03-after-chord": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "03",
+      "action": "Ctrl+Space"
+    },
+    "light-85": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "85"
+    },
+    "light-85-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "85",
+      "tap": "Thread menu"
+    },
+    "light-85-tap-2": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "85",
+      "tap": "Expand all tool lines"
+    },
+    "light-13": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "13"
+    },
+    "light-13-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "13",
+      "tap": "Targets"
+    },
+    "light-17@target": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "17@target"
+    },
+    "light-17@target-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "17@target",
+      "tap": "Providers"
+    },
+    "light-17@target-tap-2": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "17@target",
+      "tap": "Target"
+    },
+    "dark": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "fleet"
+    },
+    "dark-wake-active": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "wake-active"
+    },
+    "dark-01": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "01"
+    },
+    "dark-01-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "01",
+      "tap": "Show all 6 lines"
+    },
+    "dark-19": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "19"
+    },
+    "dark-130": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "130"
+    },
+    "dark-130-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "130",
+      "tap": "Related agents"
+    },
+    "dark-03": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "03"
+    },
+    "dark-03-after-chord": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "03",
+      "action": "Ctrl+Space"
+    },
+    "dark-85": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "85"
+    },
+    "dark-85-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "85",
+      "tap": "Thread menu"
+    },
+    "dark-85-tap-2": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "85",
+      "tap": "Expand all tool lines"
+    },
+    "dark-13": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "13"
+    },
+    "dark-13-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "13",
+      "tap": "Targets"
+    },
+    "dark-17@target": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "17@target"
+    },
+    "dark-17@target-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "17@target",
+      "tap": "Providers"
+    },
+    "dark-17@target-tap-2": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "17@target",
+      "tap": "Target"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 40.518,
+  "display": {
+    "wmSize": "Physical size: 1080x2400",
+    "wmDensity": "Physical density: 420",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "scene": "01",
+      "control": "Show all 6 lines",
+      "action": "tap",
+      "boundsPx": [
+        348,
+        928,
+        593,
+        973
+      ],
+      "clickableBoundsPx": [
+        121,
+        887,
+        819,
+        1013
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "19",
+      "action": "reveal approval",
+      "expectedLabel": "Allow once",
+      "expectedLabelVisible": false,
+      "swipes": 2
+    },
+    {
+      "theme": "light",
+      "scene": "130",
+      "control": "Related agents",
+      "action": "tap",
+      "boundsPx": [
+        933,
+        846,
+        1059,
+        1754
+      ],
+      "clickableBoundsPx": [
+        933,
+        846,
+        1059,
+        1754
+      ],
+      "expectedLabel": "Related agents",
+      "expectedLabelVisible": true,
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "03",
+      "action": "Ctrl+Space",
+      "keySent": true,
+      "catalogueVisible": false
+    },
+    {
+      "theme": "light",
+      "scene": "85",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ],
+      "clickableBoundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "85",
+      "control": "Expand all tool lines",
+      "action": "tap",
+      "boundsPx": [
+        42,
+        1425,
+        363,
+        1470
+      ],
+      "clickableBoundsPx": [
+        0,
+        1384,
+        1080,
+        1510
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "13",
+      "control": "Targets",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        299,
+        177,
+        344
+      ],
+      "clickableBoundsPx": [
+        0,
+        258,
+        1080,
+        384
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "17@target",
+      "control": "Providers",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        425,
+        208,
+        470
+      ],
+      "clickableBoundsPx": [
+        0,
+        384,
+        1080,
+        510
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "17@target",
+      "control": "Target",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        385,
+        145,
+        423
+      ],
+      "clickableBoundsPx": [
+        53,
+        353,
+        1038,
+        500
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "01",
+      "control": "Show all 6 lines",
+      "action": "tap",
+      "boundsPx": [
+        348,
+        928,
+        593,
+        973
+      ],
+      "clickableBoundsPx": [
+        121,
+        887,
+        819,
+        1013
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "19",
+      "action": "reveal approval",
+      "expectedLabel": "Allow once",
+      "expectedLabelVisible": false,
+      "swipes": 2
+    },
+    {
+      "theme": "dark",
+      "scene": "130",
+      "control": "Related agents",
+      "action": "tap",
+      "boundsPx": [
+        933,
+        846,
+        1059,
+        1754
+      ],
+      "clickableBoundsPx": [
+        933,
+        846,
+        1059,
+        1754
+      ],
+      "expectedLabel": "Related agents",
+      "expectedLabelVisible": true,
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "03",
+      "action": "Ctrl+Space",
+      "keySent": true,
+      "catalogueVisible": false
+    },
+    {
+      "theme": "dark",
+      "scene": "85",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ],
+      "clickableBoundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "85",
+      "control": "Expand all tool lines",
+      "action": "tap",
+      "boundsPx": [
+        42,
+        1425,
+        363,
+        1470
+      ],
+      "clickableBoundsPx": [
+        0,
+        1384,
+        1080,
+        1510
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "13",
+      "control": "Targets",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        299,
+        177,
+        344
+      ],
+      "clickableBoundsPx": [
+        0,
+        258,
+        1080,
+        384
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "17@target",
+      "control": "Providers",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        425,
+        208,
+        470
+      ],
+      "clickableBoundsPx": [
+        0,
+        384,
+        1080,
+        510
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "17@target",
+      "control": "Target",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        385,
+        145,
+        423
+      ],
+      "clickableBoundsPx": [
+        53,
+        353,
+        1038,
+        500
+      ],
+      "status": "captured"
+    }
+  ]
+}
