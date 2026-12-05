@@ -11,6 +11,37 @@ use yaac_hub::{HubPaths, client::HubClient};
 use yaac_protocol::attach::names;
 
 type Result<T> = std::result::Result<T, String>;
+#[cfg(windows)]
+fn output(cmd: &mut Command) -> Result<String> {
+    // A detached Windows service can inherit the launcher's output handles. Read the
+    // child's output at process exit without waiting for the service to close a pipe.
+    use std::io::{Read, Seek};
+    let mut capture = || -> std::io::Result<_> {
+        let mut stdout = tempfile::tempfile()?;
+        let mut stderr = tempfile::tempfile()?;
+        let status = cmd
+            .stdout(stdout.try_clone()?)
+            .stderr(stderr.try_clone()?)
+            .status()?;
+        let file = if status.success() {
+            &mut stdout
+        } else {
+            &mut stderr
+        };
+        file.rewind()?;
+        let mut bytes = Vec::new();
+        file.take(16 * 1024 * 1024).read_to_end(&mut bytes)?;
+        Ok((status, String::from_utf8_lossy(&bytes).trim().to_owned()))
+    };
+    let (status, message) = capture().map_err(|e| e.to_string())?;
+    if status.success() {
+        Ok(message)
+    } else {
+        Err(format!("{status}: {message}"))
+    }
+}
+
+#[cfg(not(windows))]
 fn output(cmd: &mut Command) -> Result<String> {
     let result = cmd.output().map_err(|e| e.to_string())?;
     if !result.status.success() {
@@ -383,6 +414,7 @@ fn cutover(
         } else {
             run(&exe, &["migration-service", "start", mode, login])?;
         }
+        progress("Serviço HIRD iniciado. Conferindo as conexões dos alvos.")?;
         let deadline = Instant::now() + Duration::from_secs(240);
         loop {
             if run(&exe, &["migration-health"])
@@ -447,6 +479,7 @@ fn cutover(
             std::thread::sleep(Duration::from_millis(750));
         }
     }
+    progress("Hub e alvos conectados. Confirmando a migração no HIRD.")?;
     run(
         &exe,
         &[
