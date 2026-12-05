@@ -191,3 +191,22 @@ pub struct HubHostReachJumpParams {
 }
 
 pub type HubHostReachJumpResult = Empty;
+
+/// Prepare this existing target's HIRD daemon from the named public release.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize, JsonSchema)]
+#[serde(rename_all = "camelCase")]
+pub struct HirdPrepareParams {
+    pub op_id: OpId,
+    pub tag: String,
+    pub windows_bridge: bool,
+    /// prepare, arm, or cancel the already prepared operation.
+    pub phase: String,
+    pub migration_id: OpId,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize, JsonSchema)]
+#[serde(rename_all = "camelCase")]
+pub struct HirdPrepareResult {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub bridge: Option<String>,
+}

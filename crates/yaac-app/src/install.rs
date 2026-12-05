@@ -41,6 +41,23 @@ const STEP: Duration = Duration::from_secs(20);
 pub fn dispatch(args: &[String], build: &str) -> Option<ExitCode> {
     let rest = args.get(1..).unwrap_or_default();
     let code = match args.first().map(String::as_str)? {
+        "hird-migration" => match rest {
+            [mode, op] if mode == "upgrade" => match crate::hird_cutover::upgrade(op) {
+                Ok(()) => ExitCode::SUCCESS, Err(e) => { eprintln!("{e}"); ExitCode::FAILURE }
+            },
+            [mode] if mode == "inspect" => match crate::hird_migration::inspect() {
+                Ok(report) => { println!("{report}"); ExitCode::SUCCESS }
+                Err(error) => { eprintln!("{error}"); ExitCode::FAILURE }
+            },
+            [mode, parent] if mode == "export-hub" => {
+                let paths = match paths() { Ok(p) => p, Err(code) => return Some(code) };
+                match crate::hird_migration::export_hub(&paths, Path::new(parent)) {
+                    Ok(dir) => { println!("{}", dir.display()); ExitCode::SUCCESS }
+                    Err(error) => { eprintln!("yaac hird-migration: {error}"); ExitCode::FAILURE }
+                }
+            }
+            _ => { eprintln!("usage: yaac hird-migration inspect | export-hub <backup-directory>"); ExitCode::from(2) }
+        },
         "quit" => quit(rest, build),
         "autostart" => autostart(rest),
         #[cfg(target_os = "linux")]

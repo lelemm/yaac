@@ -200,6 +200,11 @@ fn check(_: &Config) -> Result<Found, CheckError> {
     Err(NO_CLIENT.to_owned().into())
 }
 
+#[cfg(feature = "hub")]
+pub(crate) fn hird_release(cfg: &Config) -> Result<Manifest, String> {
+    resolve_release(cfg, None).map(|(_, manifest)| manifest).map_err(|e| e.message)
+}
+
 /// The release of exactly `build`, with its manifest and installer (the phone's request,
 /// [`HubInstaller`]). Blocking: run it on a worker.
 #[cfg(any(feature = "desktop", feature = "hub"))]

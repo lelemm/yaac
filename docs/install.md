@@ -1,5 +1,78 @@
 # Installing YAAC
 
+## Moving from YAAC to HIRD
+
+The final YAAC desktop (egui) and Android clients show a launch notice with a link to
+[HIRD releases](https://github.com/lelemm/hird/releases). Choose the download for the
+machine running the **client**. A Windows window attached to WSL still uses Windows Setup.
+The notice can be dismissed for the current launch.
+
+| Client | Installation |
+| --- | --- |
+| Windows x64 | Download the HIRD Setup executable from the release assets. Run it as the same Windows user and open HIRD from Start. |
+| Linux x86_64 (glibc 2.35+) | Put the desktop archive and its release's manifest in the same directory. Extract the archive and run its install script as the desktop user. The stand-alone hub binary is for a host running a hub. |
+| Android ARM64, Android 10 or newer | Download the signed HIRD APK, open it and confirm Android's installation prompt. If asked, allow that download source to install the app. Open HIRD and configure the intended HIRD hub. |
+| Other architectures or desktop systems | Check the list of supported builds before installing. Continue using YAAC if there is no matching HIRD package. |
+
+HIRD uses separate application identifiers and directories. Installing the client does
+not transfer settings, hub databases, SSH credentials or running sessions. Keep YAAC
+available while checking the new installation. A remote hub, including a Linux service
+or a hub in WSL, is a separate host operation. Plan its cutover with its owner, finish
+active work, and avoid binding both hubs to the same address and port. Never purge the
+original installation as part of this handoff.
+
+### Preparing a migration
+
+In the desktop notice, **Ver pastas e serviços desta máquina** lists the source and
+destination directories for config, hub data and daemon state. On a headless host run
+`yaac hird-migration inspect` under the service account with its profile environment.
+The report checks for existing HIRD directories and local startup registrations (Windows
+Run, Linux XDG and systemd unit files). A moved hub record identifies a separate host or
+WSL distro. Repeat the inspection on that host and each target that owns a daemon.
+
+| Current hub startup | HIRD equivalent at cutover |
+| --- | --- |
+| Windows user login entry `YAAC hub` | `HIRD hub` in the same user's Run key, launching the installed HIRD binary |
+| Linux XDG login entry `yaac-hub.desktop` | HIRD's own XDG entry or its user unit, according to the available service manager |
+| Linux systemd user unit `yaac-hub.service` | User unit `hird-hub.service` in the same account, preserving the login preference |
+| WSL system unit `yaac-hub.service` | System unit `hird-hub.service` inside the same distro, running as the hub owner |
+| Manually started hub | Start HIRD manually after import and preserve the user's startup choice |
+
+To stage the daemon's conversation and mesh state, let active turns finish, disconnect
+clients and wait for the daemon to stop cleanly. On each target, as its normal user, run
+`yaacd hird-export <private-backup-directory>` (or invoke the installed YAAC Node runtime
+with `yaacd.mjs hird-export <private-backup-directory>`). Provide an existing private
+directory outside the daemon home. The command takes the offline writer lock and checks
+the journal seal. Each successful export prints a new backup path ending in `daemon`.
+A directory ending in `daemon.partial` after an interruption is incomplete.
+
+For the hub, close its desktop clients, stop the local YAAC hub and run
+`yaac hird-migration export-hub <private-backup-directory>` under the same account
+and profile environment. This takes the hub writer lock and snapshots its five SQLite
+stores when present, including committed WAL content. It also stages hub settings,
+saved hub selections, display preferences, local and per-remote-hub drafts, draft blobs, the move record and
+the hub's SSH directory. The completed path ends in `hub`. Runtime files, installed
+binaries, service definitions and per-remote client caches are outside this export.
+Preserve the original profile until the HIRD import has been verified. On Android, keep local
+drafts in YAAC while configuring the new app. If you resume work after a manual export, make a fresh export at cutover.
+
+Choosing the migration action in the YAAC window or Android app starts the transfer on the
+selected hub. A headless operator can start the same flow with
+`yaac hird-migration upgrade <unique-operation-id>`. The hub downloads its own HIRD binary,
+including the Linux hub inside WSL. Every enabled target must be connected and idle so its
+YAAC daemon can fetch and verify the HIRD bundles itself. A Windows interop target also
+stages the Windows bridge. A disabled target stays disabled and its local profile stays on
+that machine. Hub and target provisioning use standalone assets from the same HIRD release.
+A Windows checkout and a Setup installation both download the HIRD Windows runtime from the release manifest. The upgrade installs its own Node, terminal module and Mermaid renderer. The Windows desktop installer and Android APK are separate client installations.
+
+The hub checks for importer support before stopping YAAC. Once HIRD answers with the
+original identity and every enabled target is connected, the migration retires YAAC's
+startup registration. Operation logs are under `hird-migration` in the YAAC hub data directory.
+
+Publish the first HIRD release with its installers and manifest before distributing the
+final YAAC build. Keep that final build on the YAAC release channel so older installations
+can still discover it. [HIRD installation guide](https://github.com/lelemm/hird/blob/main/docs/install.md)
+
 ## Linux desktop on Arch
 
 Download `yaac-linux-x86_64.tar.gz` from the same release as the hub, and that release's

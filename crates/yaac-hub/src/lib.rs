@@ -166,6 +166,7 @@ fn run(config: HubConfig, only_if_wanted: bool) -> Result<HubExit, HubError> {
         LockError::Held(_) => HubError::AlreadyRunning(e),
         LockError::Io { .. } => HubError::Lock(e),
     })?;
+    if paths.data_dir.join(paths::HIRD_CUTOVER).try_exists()? { return Err(HubError::LocalHubDisabled); }
     // Under the lock: a hub that moved away never starts here again by itself.
     match paths::moved_tombstone(&paths) {
         Ok(Some(moved)) => return Err(HubError::Moved(moved)),

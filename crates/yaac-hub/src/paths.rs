@@ -20,6 +20,9 @@ use std::path::{Path, PathBuf};
 /// The longest socket path accepted (`sun_path` is 108 bytes on Linux, 104 on macOS).
 pub const MAX_SOCKET_PATH: usize = 100;
 
+/// YAAC has handed this local installation to HIRD.
+pub const HIRD_CUTOVER: &str = "hird-cutover";
+
 /// The hub's directories.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct HubPaths {

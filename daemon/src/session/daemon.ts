@@ -1,3 +1,4 @@
+import { finishHird, prepared } from "./hird-migration.js";
 import { monitorLoad } from "../util/load.js";
 import { terminalUnavailableReason } from "./terminals.js";
 // `yaacd serve`: the persistent per-user daemon (docs/02-architecture.md#daemon-lifecycle).
@@ -137,6 +138,44 @@ export function readStartupError(home: string): string | undefined {
 
 export function defaultHome(env: NodeJS.ProcessEnv = process.env): string {
   return path.resolve(env.YAAC_HOME ?? path.join(os.homedir(), ".yaac"));
+}
+
+/** Stage a clean YAAC daemon image separately from either live installation. */
+export async function exportForHird(home: string, parent: string, env: NodeJS.ProcessEnv = process.env): Promise<string> {
+  home = fs.realpathSync(home);
+  parent = fs.realpathSync(parent);
+  const rel = path.relative(home, parent);
+  if (!(rel === ".." || rel.startsWith(`..${path.sep}`) || path.isAbsolute(rel))) {
+    throw new Error("choose a backup directory outside the YAAC daemon home");
+  }
+  return withOfflineWriter(socketPathFor(home, env), path.join(home, "run"), () => snapshotForHird(home, parent), true);
+}
+
+async function snapshotForHird(home: string, parent: string): Promise<string> {
+    const state = readStopState(path.join(home, "state.json"));
+    if (state?.stateFormat !== STATE_FORMAT || !state.clean || state.journalSeal !== 1 ||
+        (state.restoreFence && !state.restoreFence.appliedAt)) {
+      throw new Error("export requires a cleanly stopped format-2 daemon with sealed journals");
+    }
+    const archive = await fs.promises.mkdtemp(path.join(parent, "yaac-hird-"));
+    const staging = path.join(archive, "daemon.partial");
+    const completed = path.join(archive, "daemon");
+    try {
+      await fs.promises.mkdir(staging, { mode: 0o700 });
+      for (const name of await fs.promises.readdir(home)) {
+        // Process endpoints, downloaded Node runtime and installed yaacd bundle are machine-local.
+        if (["run", "runtime", "daemon", "pipe-keys", "hird-upgrade.json", "hird-upgrade.prepared"].includes(name)) continue;
+        await fs.promises.cp(path.join(home, name), path.join(staging, name), {
+          recursive: true, verbatimSymlinks: true, preserveTimestamps: true,
+        });
+      }
+      await fs.promises.rename(staging, completed);
+      return completed;
+    } catch (error) {
+      await fs.promises.rm(archive, { recursive: true, force: true });
+      throw error;
+    }
+
 }
 
 /** Publish a required epoch reset without opening any provider, journal or mailbox. */
@@ -738,6 +777,10 @@ export class Daemon implements FrozenCoreHost {
     // Registered channels and initialized hosts keep the daemon alive. A liveness probe
     // or connection that never finishes its handshake does not restart the idle period.
     const idle = workIdle && !this.mesh.hasPendingWake && this.hosts.size === 0 && this.core.channels.connected === 0;
+    if (idle && prepared(this.config.home)) {
+      void this.stop("HIRD migration");
+      return;
+    }
     if (idle && !this.idleTimer && this.config.idleTimeoutMs > 0) {
       this.armIdle(this.config.idleTimeoutMs);
     } else if (!idle && this.idleTimer) {
@@ -848,6 +891,10 @@ export class Daemon implements FrozenCoreHost {
         });
         await this.dumpLoad(this.load.lines(), true);
         phaseFinished("state publish");
+        if (reason === "HIRD migration" && prepared(this.config.home)) {
+          try { await finishHird(this.config.home, parent => snapshotForHird(this.config.home, parent)); }
+          catch (e) { this.log(`HIRD import failed: ${(e as Error).message}`); }
+        }
         if (this.server) {
           if (process.platform === "win32") removePipeKey(this.socketPath);
           else if (this.ownsSocket()) fs.rmSync(this.socketPath, { force: true });

@@ -325,7 +325,7 @@ async function withStartupLock<T>(runDir: string, fn: (recoveredRestoreLock: boo
 }
 
 /** Serializes an offline state change against both current and pre-claim daemons. */
-export async function withOfflineWriter<T>(socket: string, runDir: string, apply: (recoveredRestoreLock: boolean) => T | Promise<T>): Promise<T> {
+export async function withOfflineWriter<T>(socket: string, runDir: string, apply: (recoveredRestoreLock: boolean) => T | Promise<T>, preserveRestoreLock = false): Promise<T> {
   ensurePrivateDir(runDir);
   let claim: net.Server;
   try {
@@ -337,6 +337,9 @@ export async function withOfflineWriter<T>(socket: string, runDir: string, apply
     throw new WriterBusy(`${owner} still owns ${path.dirname(runDir)}; stop it before fencing restored state`);
   }
   try {
+    if (preserveRestoreLock && fs.lstatSync(path.join(runDir, "startup.lock"), { throwIfNoEntry: false })?.isFile()) {
+      throw new Error("finish the pending offline recovery before exporting this home");
+    }
     return await withStartupLock(runDir, async (recovered) => {
       await waitForLegacyWriter(runDir, Date.now());
       if (await isServing(socket)) throw new AlreadyServing(`a yaacd is serving on ${socket}; stop it before fencing restored state`);
