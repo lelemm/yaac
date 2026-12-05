@@ -105,7 +105,7 @@
   },
   "sceneFailures": [],
   "completed": true,
-  "bootSeconds": 42.665,
+  "bootSeconds": 42.531,
   "display": {
     "wmSize": "Physical size: 2560x1600",
     "wmDensity": "Physical density: 320",
@@ -146,6 +146,11 @@
         104,
         1536
       ]
+    },
+    {
+      "theme": "light",
+      "action": "scroll Settings",
+      "swipes": 2
     },
     {
       "theme": "light",
@@ -197,6 +202,11 @@
         104,
         1536
       ]
+    },
+    {
+      "theme": "dark",
+      "action": "scroll Settings",
+      "swipes": 2
     },
     {
       "theme": "dark",
