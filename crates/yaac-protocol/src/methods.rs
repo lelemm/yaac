@@ -259,6 +259,9 @@ catalogue! {
             t::TroubleshootParams => t::TroubleshootResult, HostToDaemon, request Control, response Bulk;
 
         // ── Hub transfer ───────────────────────────────────────────────────────────────
+        /// Stage the HIRD daemon on this target at the owner's request.
+        HirdPrepare = "migration/prepareHird" as HIRD_PREPARE:
+            t::HirdPrepareParams => t::HirdPrepareResult, HostToDaemon, request Control, response Control, op;
         /// Read the facts that determine whether this target can host the hub.
         HubHostProbe = "hubHost/probe" as HUB_HOST_PROBE:
             t::HubHostProbeParams => t::HubHostProbeResult, HostToDaemon, request Control, response Control;

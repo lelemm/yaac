@@ -52,6 +52,8 @@ mod app;
 mod browser;
 #[cfg(feature = "hub")]
 mod hird_migration;
+#[cfg(feature = "hub")]
+mod hird_cutover;
 mod hird_notice;
 mod preview_agent;
 mod preview_controller;

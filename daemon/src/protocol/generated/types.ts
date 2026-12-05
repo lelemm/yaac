@@ -2405,6 +2405,24 @@ export interface HarnessSubagent {
 }
 
 /**
+ * Prepare this existing target's HIRD daemon from the named public release.
+ */
+export interface HirdPrepareParams {
+  migrationId: OpId;
+  opId: OpId;
+  /**
+   * prepare, arm, or cancel the already prepared operation.
+   */
+  phase: string;
+  tag: string;
+  windowsBridge: boolean;
+}
+
+export interface HirdPrepareResult {
+  bridge?: string | null;
+}
+
+/**
  * `holdChanged`: the thread was stopped and held, or released.
  */
 export interface HoldChangedEvent {

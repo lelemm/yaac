@@ -50,6 +50,8 @@ import type {
   FsTreeResult,
   GitFileDiffParams,
   GitFileDiffResult,
+  HirdPrepareParams,
+  HirdPrepareResult,
   HousekeepingCommandRef,
   HousekeepingReserveParams,
   HousekeepingStatusParams,
@@ -240,6 +242,7 @@ export const METHODS = {
   PING: "ping",
   DIAGNOSTICS_GET: "diagnostics/get",
   DIAGNOSTICS_TROUBLESHOOT: "diagnostics/troubleshoot",
+  MIGRATION_PREPARE_HIRD: "migration/prepareHird",
   HUB_HOST_PROBE: "hubHost/probe",
   HUB_HOST_REACH_JUMP: "hubHost/reachJump",
   HUB_HOST_CHECK_ROUTE: "hubHost/checkRoute",
@@ -455,6 +458,8 @@ export interface RequestMap {
   "diagnostics/get": { params: Empty; result: DiagnosticsGetResult };
   /** Prepare a developer report for an explicitly supplied symptom. */
   "diagnostics/troubleshoot": { params: TroubleshootParams; result: TroubleshootResult };
+  /** Stage the HIRD daemon on this target at the owner's request. */
+  "migration/prepareHird": { params: HirdPrepareParams; result: HirdPrepareResult };
   /** Read the facts that determine whether this target can host the hub. */
   "hubHost/probe": { params: Empty; result: HubHostProbeResult };
   /** Check whether an SSH server presents the source's locally read host key. */
@@ -781,6 +786,7 @@ export const METHOD_INFO: { readonly [M in keyof RequestMap]: MethodInfo } = {
   "ping": { direction: "hostToDaemon", frozen: false, stateChanging: false, requestClass: "control", responseClass: "control" },
   "diagnostics/get": { direction: "hostToDaemon", frozen: false, stateChanging: false, requestClass: "control", responseClass: "bulk" },
   "diagnostics/troubleshoot": { direction: "hostToDaemon", frozen: false, stateChanging: false, requestClass: "control", responseClass: "bulk" },
+  "migration/prepareHird": { direction: "hostToDaemon", frozen: false, stateChanging: true, requestClass: "control", responseClass: "control" },
   "hubHost/probe": { direction: "hostToDaemon", frozen: false, stateChanging: false, requestClass: "control", responseClass: "control" },
   "hubHost/reachJump": { direction: "hostToDaemon", frozen: false, stateChanging: false, requestClass: "control", responseClass: "control" },
   "hubHost/checkRoute": { direction: "hostToDaemon", frozen: false, stateChanging: false, requestClass: "control", responseClass: "control" },

@@ -15,7 +15,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 
 @Composable
-internal fun HirdNotice() {
+internal fun HirdNotice(migrate: (() -> Unit)?, status: String?) {
     var visible by rememberSaveable { mutableStateOf(true) }
     if (!visible) return
     val context = LocalContext.current
@@ -25,11 +25,17 @@ internal fun HirdNotice() {
     AlertDialog(
         onDismissRequest = { visible = false },
         title = { Text("YAAC agora é HIRD") },
-        text = { Text(when {
+        text = { androidx.compose.foundation.layout.Column {
+            Text(when {
             browserUnavailable -> "Abra $address no navegador para consultar as versões."
             supported -> "Atualize já. Baixe o APK hird-android na release do HIRD e abra-o para instalar. O HIRD aparece como outro aplicativo. A migração do serviço é feita na máquina do hub. Mantenha o YAAC para acessar seus rascunhos locais."
             else -> "O APK do HIRD é para Android ARM64. Este aparelho usa outra arquitetura. Você pode continuar no YAAC e consultar as próximas versões."
-        }) },
+            })
+            if (migrate != null) {
+                TextButton(onClick = migrate) { Text(when { status == null -> "Migrar hub e alvos"; status.lineSequence().any { it.startsWith("Falhou:") } -> "Tentar migrar novamente"; else -> "Consultar progresso" }) }
+            }
+            if (status != null) Text(status)
+        } },
         confirmButton = { TextButton(onClick = {
             try {
                 context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(address)))

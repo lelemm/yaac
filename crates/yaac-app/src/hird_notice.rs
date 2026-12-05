@@ -44,7 +44,7 @@ impl Inventory {
     }
 }
 
-pub(crate) fn show(ctx: &egui::Context, _inventory: &mut Inventory) -> bool {
+pub(crate) fn show(ctx: &egui::Context, _inventory: &mut Inventory, client: &mut yaac_core::client::Client) -> bool {
     let windows = cfg!(target_os = "windows") && cfg!(target_arch = "x86_64");
     let linux = cfg!(target_os = "linux") && cfg!(target_arch = "x86_64");
     let modal = egui::Modal::new(egui::Id::unique("hird-transition")).show(ctx, |ui| {
@@ -57,9 +57,14 @@ pub(crate) fn show(ctx: &egui::Context, _inventory: &mut Inventory) -> bool {
         } else {
             ui.label("A distribuição atual oferece o desktop para Windows x64 e Linux x86_64. Consulte as opções para o seu sistema.");
         }
-        ui.label("O HIRD tem pastas próprias. Se usa um hub remoto ou WSL, combine a troca do hub separadamente. Mantenha o YAAC e seus dados até conferir as conexões, os hubs e as conversas.");
+        ui.label("O HIRD tem pastas próprias. Ao migrar, o hub selecionado e seus alvos ativos baixam os próprios componentes. Mantenha o YAAC e seus dados até conferir as conexões, os hubs e as conversas.");
         #[cfg(feature = "hub")]
         _inventory.draw(ui);
+        if let Some((_, status)) = &client.hird_migration { ui.label(status); }
+        let label = match &client.hird_migration { Some((_, s)) if s.lines().any(|l| l.starts_with("Falhou:")) => "Tentar migrar novamente", Some(_) => "Consultar progresso", None => "Migrar este hub e seus alvos" };
+        if ui.add_enabled(client.state.hub.build.is_some(), egui::Button::new(label)).clicked() {
+            client.hird_migration_action();
+        }
         ui.horizontal_wrapped(|ui| {
             if (windows || linux) && ui.button("Abrir downloads").clicked() {
                 crate::browser::open(RELEASES);

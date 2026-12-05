@@ -1,0 +1,182 @@
+import os, pathlib as P, json, subprocess as sp, tempfile, time, threading, http.server, functools, hashlib, shutil, sys
+
+# Run with debug YAAC + its daemon, and a stripped HIRD hub + daemon bundles
+# built with HIRD_BUILD_ID=1003. All profiles, downloads and sockets are isolated.
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("yaac", type=P.Path)
+parser.add_argument("yaacd", type=P.Path)
+parser.add_argument("hird_assets", type=P.Path)
+parser.add_argument(
+    "--case",
+    choices=["hub-only", "target", "bad-checksum", "import-conflict"],
+    default="target",
+)
+args = parser.parse_args()
+yaac = args.yaac.resolve()
+tmp = tempfile.TemporaryDirectory(prefix="yaac-hird-test-")
+root = P.Path(tmp.name)
+assets = root / "assets"
+assets.mkdir()
+for name in ("hird-hub-linux-x86_64", "hirdd.mjs", "hirdd-mcp.mjs"):
+    shutil.copyfile(args.hird_assets / name, assets / name)
+print(root, flush=True)
+http = http.server.ThreadingHTTPServer(
+    ("127.0.0.1", 0),
+    functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(assets)),
+)
+url = f"http://127.0.0.1:{http.server_port}"
+threading.Thread(target=http.serve_forever, daemon=True).start()
+tag = "v0.1.0-build.1003"
+items = [
+    {
+        "name": p.name,
+        "component": p.name,
+        "version": "0.1.0+1003",
+        "size": p.stat().st_size,
+        "sha256": hashlib.file_digest(p.open("rb"), "sha256").hexdigest(),
+        "url": url + "/" + p.name,
+    }
+    for p in (
+        assets / n for n in ["hird-hub-linux-x86_64", "hirdd.mjs", "hirdd-mcp.mjs"]
+    )
+]
+if args.case == "bad-checksum":
+    next(entry for entry in items if entry["name"] == "hirdd.mjs")["sha256"] = "0" * 64
+(assets / "manifest.json").write_text(
+    json.dumps(
+        dict(
+            schema=1,
+            version="0.1.0",
+            build=1003,
+            tag=tag,
+            releasedAt="2026-12-05T00:00:00Z",
+            artifacts=items,
+        )
+    )
+)
+(assets / "latest").write_text(
+    json.dumps(
+        dict(
+            tag_name=tag,
+            assets=[
+                dict(name="manifest.json", browser_download_url=url + "/manifest.json")
+            ],
+        )
+    )
+)
+patch = root / "fetch.mjs"
+patch.write_text(
+    "const f=globalThis.fetch;globalThis.fetch=(u,...a)=>f(String(u).replace("
+    + json.dumps("https://github.com/lelemm/hird/releases/download/" + tag)
+    + ","
+    + json.dumps(url)
+    + "),...a);"
+)
+env = {
+    **os.environ,
+    "NODE_OPTIONS": "--import " + str(patch),
+    "YAAC_HIRD_TEST_RELEASE": url + "/latest",
+}
+# A test may itself run as a child of the real desktop hub. Never reach its service manager.
+env.update(
+    HOME=str(root),
+    XDG_CONFIG_HOME=str(root / "xdg-config"),
+    XDG_RUNTIME_DIR=str(root / "xdg-run"),
+    DBUS_SESSION_BUS_ADDRESS="unix:path=" + str(root / "no-session-bus"),
+)
+(root / "xdg-run").mkdir(mode=0o700)
+for brand in ("YAAC", "HIRD"):
+    for key, folder in [
+        ("CONFIG_DIR", "c"),
+        ("DATA_DIR", "d"),
+        ("RUNTIME_DIR", "r"),
+        ("HOME", "daemon"),
+        ("AUTOSTART_DIR", "login"),
+    ]:
+        env[brand + "_" + key] = str(root / brand / folder)
+    env.update(
+        {
+            brand + "_FAKE_PROVIDER": "1",
+            brand + "_CODEX_PROVIDER": "0",
+            brand + "_CLAUDE_PROVIDER": "0",
+            brand + "_NODE": shutil.which("node"),
+            brand + "_RUNTIME": shutil.which("node"),
+        }
+    )
+env["YAAC_DAEMON_BUNDLE"] = str(args.yaacd.resolve())
+env["HIRD_DAEMON_BUNDLE"] = str(assets / "hirdd.mjs")
+cfg = P.Path(env["YAAC_CONFIG_DIR"])
+cfg.mkdir(parents=True)
+has_target = args.case != "hub-only"
+(cfg / "hub.json").write_text(
+    json.dumps(
+        {
+            "hubId": "h-e2e",
+            "clientId": "c-e2e",
+            "hub": {"always": True},
+            "targets": (
+                [
+                    {
+                        "id": "target-e2e",
+                        "name": "Here",
+                        "enabled": True,
+                        "transport": {"kind": "local"},
+                    }
+                ]
+                if has_target
+                else []
+            ),
+        }
+    )
+)
+if args.case == "import-conflict":
+    conflict = P.Path(env["HIRD_DATA_DIR"]) / "drafts.json"
+    conflict.parent.mkdir(parents=True)
+    conflict.write_text("existing HIRD data")
+proc = sp.Popen(
+    [yaac, "hub"], env=env, stdout=(root / "hub.log").open("w"), stderr=sp.STDOUT
+)
+
+
+def call(args):
+    return sp.run(args, env=env, capture_output=True, text=True, timeout=330)
+
+
+try:
+    time.sleep(4)
+    if has_target:
+        for i in range(35):
+            if (P.Path(env["YAAC_HOME"]) / "state.json").exists():
+                break
+            time.sleep(1)
+        time.sleep(1)
+    cmd = call([yaac, "hird-migration", "upgrade", "e2e"])
+    print(cmd.returncode, cmd.stderr, flush=True)
+    log = P.Path(env["YAAC_DATA_DIR"]) / "hird-migration/e2e"
+    print(log.read_text(), flush=True)
+    if args.case == "bad-checksum":
+        assert cmd.returncode != 0 and "invalid HIRD download" in log.read_text()
+        assert proc.poll() is None
+        assert not (P.Path(env["YAAC_DATA_DIR"]) / "hird-cutover").exists()
+        assert not (P.Path(env["HIRD_HOME"]) / "state.json").exists()
+        sys.exit(0)
+    if args.case == "import-conflict":
+        assert cmd.returncode != 0 and "YAAC retomou o hub" in log.read_text()
+        assert conflict.read_text() == "existing HIRD data"
+        assert not (P.Path(env["YAAC_DATA_DIR"]) / "hird-cutover").exists()
+        sys.exit(0)
+    assert cmd.returncode == 0
+    exe = P.Path(env["HIRD_DATA_DIR"]) / "bin/hird"
+    h = json.loads(call([exe, "migration-health"]).stdout)
+    assert h["hubId"] == "h-e2e" and len(h["targets"]) == int(has_target)
+    assert bool((P.Path(env["HIRD_HOME"]) / "state.json").exists()) == has_target
+finally:
+    exe = P.Path(env["HIRD_DATA_DIR"]) / "bin/hird"
+    if exe.exists():
+        call([exe, "quit"])
+    call([yaac, "quit"])
+    proc.wait(timeout=10)
+    http.shutdown()
+    tmp.cleanup()

@@ -139,6 +139,13 @@ export class ClientSession implements SessionHandler, ClientLink {
           await core.respondInbox(this, str(p, "requestId"), p.response);
           return {};
         });
+      case METHODS.MIGRATION_PREPARE_HIRD:
+        return core.ops.run(method, p.opId, async () => {
+          const busy = core.busy();
+          if (p.phase !== "cancel" && (busy.runningTurns || busy.runningCommands || busy.pendingRequests)) throw new RpcError("invalid_params", "finish active work before migrating this target");
+          const { prepareHird } = await import("./hird-migration.js");
+          return prepareHird(core.opts.home, core.opts.env, str(p, "tag"), p.windowsBridge === true, str(p, "migrationId"), str(p, "phase"));
+        });
       case METHODS.PING:
         return {};
       case METHODS.HUB_HOST_PROBE:

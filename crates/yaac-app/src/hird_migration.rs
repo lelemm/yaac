@@ -238,7 +238,7 @@ fn linked(metadata: &std::fs::Metadata) -> bool {
     metadata.file_type().is_symlink()
 }
 
-fn copy_item(from: &Path, to: &Path) -> io::Result<()> {
+pub(crate) fn copy_item(from: &Path, to: &Path) -> io::Result<()> {
     use std::fs;
     let meta = from.symlink_metadata()?;
     if linked(&meta) {

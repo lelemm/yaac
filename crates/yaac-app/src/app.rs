@@ -3804,13 +3804,6 @@ impl eframe::App for YaacApp {
     }
 
     fn ui(&mut self, ui: &mut egui::Ui, _frame: &mut eframe::Frame) {
-        if self.show_hird_notice {
-            if crate::hird_notice::show(ui.ctx(), &mut self.hird_inventory) {
-                self.show_hird_notice = false;
-                ui.ctx().request_repaint();
-            }
-            return;
-        }
         let started = std::time::Instant::now();
         self.ui.history_viewport_drawn = None;
         self.ui.history_page_action = None;
@@ -3822,6 +3815,12 @@ impl eframe::App for YaacApp {
             self.preview_startup_thread(&key);
         }
         self.save_startup(false);
+        if self.show_hird_notice {
+            if crate::hird_notice::show(ui.ctx(), &mut self.hird_inventory, &mut self.client) {
+                self.show_hird_notice = false;
+                ui.ctx().request_repaint();
+            }
+        }
         self.client.observe_frame(started.elapsed());
     }
 }

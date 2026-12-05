@@ -54,9 +54,20 @@ saved hub selections, display preferences, local and per-remote-hub drafts, draf
 the hub's SSH directory. The completed path ends in `hub`. Runtime files, installed
 binaries, service definitions and per-remote client caches are outside this export.
 Preserve the original profile until the HIRD import has been verified. On Android, keep local
-drafts in YAAC while configuring the new app. Service handoff, hub database transfer and
-import of the staged daemon into HIRD are pending. Keep using YAAC until those steps are
-available. If you resume work after an export, make a fresh export at cutover.
+drafts in YAAC while configuring the new app. If you resume work after a manual export, make a fresh export at cutover.
+
+Choosing the migration action in the YAAC window or Android app starts the transfer on the
+selected hub. A headless operator can start the same flow with
+`yaac hird-migration upgrade <unique-operation-id>`. The hub downloads its own HIRD binary,
+including the Linux hub inside WSL. Every enabled target must be connected and idle so its
+YAAC daemon can fetch and verify the HIRD bundles itself. A Windows interop target also
+stages the Windows bridge. A disabled target stays disabled and its local profile stays on
+that machine. Hub and target provisioning use standalone assets from the same HIRD release.
+The Windows desktop installer and Android APK are separate client installations.
+
+The hub checks for importer support before stopping YAAC. Once HIRD answers with the
+original identity and every enabled target is connected, the migration retires YAAC's
+startup registration. Operation logs are under `hird-migration` in the YAAC hub data directory.
 
 Publish the first HIRD release with its installers and manifest before distributing the
 final YAAC build. Keep that final build on the YAAC release channel so older installations
