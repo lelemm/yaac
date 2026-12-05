@@ -211,7 +211,8 @@ try:
                 )
         with winreg.OpenKey(winreg.HKEY_CURRENT_USER, env["HIRD_AUTOSTART_KEY"]) as key:
             command, _ = winreg.QueryValueEx(key, "HIRD hub")
-            assert str(exe).lower() in command.lower() and "--if-wanted" in command
+            program, args = command.removeprefix('"').split('"', 1)
+            assert exe.samefile(program) and args.split() == ["hub", "--if-wanted"]
         node = exe.parent / "runtime" / "node.exe"
         assert call([node, "--version"]).stdout.strip() == "v22.22.3"
         assert (node.parent / "mermaid/render.cjs").is_file()
