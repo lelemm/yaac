@@ -1,0 +1,329 @@
+{
+  "profile": "tablet",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 3072,
+  "apkSha256": "92eae5e2d9a5332182291767a057104c00f770adbd6eb0fddbe254f20eb7919c",
+  "sourceCommit": "4eb6544fd8cd4ccbe876237c9a9df9a182ed8539",
+  "screenshots": {
+    "light": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "fleet"
+    },
+    "light-44": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "44"
+    },
+    "light-44-tap-1": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "44",
+      "tap": "Open thread list"
+    },
+    "light-44-list-tab": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "44",
+      "action": "Tab in thread list"
+    },
+    "light-44-tap-2": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "44",
+      "tap": "Close thread list"
+    },
+    "light-44-tap-3": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "44",
+      "tap": "Thread menu"
+    },
+    "light-44-tap-4": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "light",
+      "scene": "44",
+      "tap": "Next unseen finished thread"
+    },
+    "dark": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "fleet"
+    },
+    "dark-44": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "44"
+    },
+    "dark-44-tap-1": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "44",
+      "tap": "Open thread list"
+    },
+    "dark-44-list-tab": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "44",
+      "action": "Tab in thread list"
+    },
+    "dark-44-tap-2": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "44",
+      "tap": "Close thread list"
+    },
+    "dark-44-tap-3": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "44",
+      "tap": "Thread menu"
+    },
+    "dark-44-tap-4": {
+      "sizePx": [
+        1440,
+        1080
+      ],
+      "theme": "dark",
+      "scene": "44",
+      "tap": "Next unseen finished thread"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 46.626,
+  "display": {
+    "wmSize": "Physical size: 2560x1600\nOverride size: 1440x1080",
+    "wmDensity": "Physical density: 320",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "scene": "44",
+      "control": "Open thread list",
+      "action": "tap",
+      "boundsPx": [
+        16,
+        105,
+        112,
+        201
+      ],
+      "clickableBoundsPx": [
+        16,
+        105,
+        112,
+        201
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "44",
+      "action": "Tab in thread list",
+      "listFocused": true,
+      "listOpen": true,
+      "coveredChatHidden": true,
+      "focusedCount": 1,
+      "focusedBoundsPx": [
+        [
+          24,
+          48,
+          120,
+          144
+        ]
+      ]
+    },
+    {
+      "theme": "light",
+      "scene": "44",
+      "control": "Close thread list",
+      "action": "tap",
+      "boundsPx": [
+        24,
+        48,
+        120,
+        144
+      ],
+      "clickableBoundsPx": [
+        24,
+        48,
+        120,
+        144
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "44",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        1336,
+        48,
+        1432,
+        144
+      ],
+      "clickableBoundsPx": [
+        1336,
+        48,
+        1432,
+        144
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "44",
+      "control": "Next unseen finished thread",
+      "action": "tap",
+      "boundsPx": [
+        152,
+        648,
+        502,
+        681
+      ],
+      "clickableBoundsPx": [
+        120,
+        616,
+        1320,
+        712
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "44",
+      "control": "Open thread list",
+      "action": "tap",
+      "boundsPx": [
+        16,
+        105,
+        112,
+        201
+      ],
+      "clickableBoundsPx": [
+        16,
+        105,
+        112,
+        201
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "44",
+      "action": "Tab in thread list",
+      "listFocused": true,
+      "listOpen": true,
+      "coveredChatHidden": true,
+      "focusedCount": 1,
+      "focusedBoundsPx": [
+        [
+          24,
+          48,
+          120,
+          144
+        ]
+      ]
+    },
+    {
+      "theme": "dark",
+      "scene": "44",
+      "control": "Close thread list",
+      "action": "tap",
+      "boundsPx": [
+        24,
+        48,
+        120,
+        144
+      ],
+      "clickableBoundsPx": [
+        24,
+        48,
+        120,
+        144
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "44",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        1336,
+        48,
+        1432,
+        144
+      ],
+      "clickableBoundsPx": [
+        1336,
+        48,
+        1432,
+        144
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "44",
+      "control": "Next unseen finished thread",
+      "action": "tap",
+      "boundsPx": [
+        152,
+        648,
+        502,
+        681
+      ],
+      "clickableBoundsPx": [
+        120,
+        616,
+        1320,
+        712
+      ],
+      "status": "captured"
+    }
+  ]
+}
