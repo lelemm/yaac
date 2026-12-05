@@ -124,7 +124,7 @@ fun SettingsScreen(
                     }
                     Spacer(Modifier.height(metrics.m))
                     val rt = dev.yaac.android.core.YaacRuntime
-                    val hub = rt.selected?.let { sel ->
+                    val hub = dev.yaac.android.core.PolishCapture.hubSummary.takeIf { dev.yaac.android.core.PolishCapture.enabled } ?: rt.selected?.let { sel ->
                         val count = rt.running.size
                         when {
                             sel.hub == null -> "Running the demo"

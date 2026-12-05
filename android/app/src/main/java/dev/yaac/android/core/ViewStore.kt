@@ -216,6 +216,8 @@ class ViewStore {
     /** The latest value of one view, observed by Compose. Main thread only. */
     fun view(name: String): JsonElement? {
         val value = slot(name).value
+        if (name == "sidebar" && PolishCapture.enabled) return PolishCapture.sidebar(value)
+        if (name == "settings" && PolishCapture.requiredUpdate) return PolishCapture.requiredSettings
         if (name != "composer" || value !is JsonObject) return value
         val edit = localEdit ?: return value
         if (!edit.matches(value)) return value

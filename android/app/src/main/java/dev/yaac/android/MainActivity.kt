@@ -122,6 +122,9 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        dev.yaac.android.core.PolishCapture.enabled = BuildConfig.DEBUG && intent.getBooleanExtra("polishFixture", false)
+        dev.yaac.android.core.PolishCapture.requiredUpdate = dev.yaac.android.core.PolishCapture.enabled &&
+            intent.getBooleanExtra("polishRequiredUpdate", false)
         // Before the controllers start: their directories, and the activity the pickers use (A2).
         dev.yaac.android.core.PlatformBridge.init(this)
         YaacRuntime.systemLight = !isDark()
@@ -555,7 +558,7 @@ private fun YaacApp(
                 // Builds that differ, across every saved hub (docs/17-updates.md): this phone to the
                 // newest hub's build, each older hub to this phone's, yaacd waiting for idle.
                 LaunchedEffect(shell) { dev.yaac.android.core.AppUpdates.observe(shell, BuildConfig.VERSION_NAME) }
-                if (conn?.mode == "hub") {
+                if (conn?.mode == "hub" || dev.yaac.android.core.PolishCapture.enabled) {
                     dev.yaac.android.ui.UpdateCardsOverlay(Modifier.align(Alignment.BottomCenter), visible = !settingsCover)
                 }
                 (if (stale && !shell["hub"]["unreachable"].flag()) "Updating…" else store.status)?.let { s ->
