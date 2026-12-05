@@ -1,0 +1,359 @@
+{
+  "profile": "tablet",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 3072,
+  "apkSha256": "f14a2de216479260678f380cbd42eb7540df3b41b3466f54a4eb7a654078c756",
+  "sourceCommit": "945a46c8057f214da86b21e46d3c96a5a54891da",
+  "screenshots": {
+    "light-update-overlay": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "update-overlay"
+    },
+    "light-list": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "list"
+    },
+    "light-settings": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "settings"
+    },
+    "light-targets": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "targets"
+    },
+    "light-updates": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "updates"
+    },
+    "light-updates-bottom": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "updates-bottom"
+    },
+    "light-jump": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "jump"
+    },
+    "light-jump-approval": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "jump-approval"
+    },
+    "light-orchestrator-rail": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "orchestrator-rail"
+    },
+    "light-orchestrator-jump": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "orchestrator-jump"
+    },
+    "dark-update-overlay": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "update-overlay"
+    },
+    "dark-list": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "list"
+    },
+    "dark-settings": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "settings"
+    },
+    "dark-targets": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "targets"
+    },
+    "dark-updates": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "updates"
+    },
+    "dark-updates-bottom": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "updates-bottom"
+    },
+    "dark-jump": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "jump"
+    },
+    "dark-jump-approval": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "jump-approval"
+    },
+    "dark-orchestrator-rail": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "orchestrator-rail"
+    },
+    "dark-orchestrator-jump": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "orchestrator-jump"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 40.734,
+  "display": {
+    "wmSize": "Physical size: 2560x1600",
+    "wmDensity": "Physical density: 320",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "control": "Later",
+      "action": "tap",
+      "boundsPx": [
+        80,
+        1413,
+        155,
+        1451
+      ],
+      "clickableBoundsPx": [
+        56,
+        1384,
+        179,
+        1480
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ],
+      "clickableBoundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ]
+    },
+    {
+      "theme": "light",
+      "action": "scroll Settings",
+      "swipes": 3
+    },
+    {
+      "theme": "light",
+      "action": "scroll Settings to bottom",
+      "swipes": 4,
+      "lastUpdateBoundsPx": [
+        40,
+        650,
+        400,
+        763
+      ],
+      "bottomClearancePx": 837
+    },
+    {
+      "theme": "light",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        32,
+        641,
+        613,
+        674
+      ],
+      "clickableBoundsPx": [
+        8,
+        626,
+        672,
+        722
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Jump to bottom",
+      "action": "tap",
+      "boundsPx": [
+        1500,
+        1115,
+        1703,
+        1148
+      ],
+      "clickableBoundsPx": [
+        1476,
+        1083,
+        1767,
+        1179
+      ]
+    },
+    {
+      "theme": "light",
+      "action": "verify initially selected orchestrator"
+    },
+    {
+      "theme": "dark",
+      "control": "Later",
+      "action": "tap",
+      "boundsPx": [
+        80,
+        1413,
+        155,
+        1451
+      ],
+      "clickableBoundsPx": [
+        56,
+        1384,
+        179,
+        1480
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ],
+      "clickableBoundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ]
+    },
+    {
+      "theme": "dark",
+      "action": "scroll Settings",
+      "swipes": 2
+    },
+    {
+      "theme": "dark",
+      "action": "scroll Settings to bottom",
+      "swipes": 4,
+      "lastUpdateBoundsPx": [
+        40,
+        650,
+        400,
+        763
+      ],
+      "bottomClearancePx": 837
+    },
+    {
+      "theme": "dark",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        32,
+        641,
+        613,
+        674
+      ],
+      "clickableBoundsPx": [
+        8,
+        626,
+        672,
+        722
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Jump to bottom",
+      "action": "tap",
+      "boundsPx": [
+        1500,
+        1115,
+        1703,
+        1148
+      ],
+      "clickableBoundsPx": [
+        1476,
+        1083,
+        1767,
+        1179
+      ]
+    },
+    {
+      "theme": "dark",
+      "action": "verify initially selected orchestrator"
+    }
+  ]
+}
