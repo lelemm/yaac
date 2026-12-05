@@ -11,3 +11,12 @@ The Pixel 8 profile ran at 1080 × 2400 px, 420 dpi and font scale 1.0. The [pho
 - Both Settings scene intents initially opened the Settings landing page on the phone. Provider and Targets screens require taps inside the Android app.
 - The guest's transition and animator scales were set to zero late in the light pass, after its first Related agents tap. The dark pass uses zero scales.
 - Compact thread titles can ellipsize. In scene 19 the Jump to bottom control overlaps part of the approval area while both notices are visible. The expanded approval continues below the visible transcript on the phone.
+
+## Tablet
+
+The Pixel Tablet profile ran at 2560 × 1600 px in landscape, 320 dpi and font scale 1.0. Guest animation scales were zero. The [tablet receipt](tablet/receipt.json) includes the display metrics and Android accessibility bounds.
+
+- The fleet and transcript share the screen. Both themes show the expanded transcript command, six-line approval, notices, unseen list, draft and scheduled wake above Running commands.
+- Both themes show the Related agents sheet and the timeline picker after targeted taps. Tapping the wake delivery divider gives the pinned wake card a visible focus outline.
+- The tablet starts directly in the Targets and Providers screen for the two Settings fixtures. The extra navigation label checks did not find a unique match. The captures show the Providers page with its Target field closed.
+- The Thread menu action measured 88 × 88 px on the tablet, corresponding to 44 × 44 dp. The matched phone action measured 116 × 116 px at 420 dpi.
