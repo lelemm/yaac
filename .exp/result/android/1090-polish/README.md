@@ -14,3 +14,9 @@ The exact fixture source is `6935ca37c8f54d4859c5866d40ca79c28beb34b5` and the x
 The phone capture covers 13 states per theme. It includes the packed list, Settings and Targets, the host update status and required-update page, the floating Jump to bottom pill, the complete approval actions after jumping, the orchestrator rail with and without the pill, the thread menu, the new side-tab picker and Related agents. Only the Jump action was pressed in the approval view. The required-update button was left untouched. Both normal demo side-tab pickers show fixture target availability.
 
 - [Phone receipt](after/phone/receipt.json)
+
+The landscape tablet capture covers eight states per theme. The split list and Settings navigation are visible alongside their content. The floating Jump pill overlays the approval control in the captured scrolled state. The next frame shows all three approval actions accessible after tapping the pill. The required-update action is untouched. The first tablet attempt stopped at the host workload threshold; a fresh disposable emulator completed the exact same APK on retry.
+
+- [Tablet receipt](after/tablet/receipt.json)
+
+The complete matrix is 24 baseline and 42 final candidate synthetic screenshots.
