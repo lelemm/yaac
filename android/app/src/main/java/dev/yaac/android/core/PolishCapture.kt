@@ -27,6 +27,7 @@ internal object PolishCapture {
             put("actions", JsonArray(listOf(action("section.newThread", "New Thread"))))
         }
         put("rows", JsonArray(rows.toList()))
+        put("emptyGroup", rows.isEmpty() && !older)
         if (older) put("older", JsonArray(listOf(action("section.olderFetch", "Show older"))))
     }
 
