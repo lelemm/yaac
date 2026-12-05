@@ -123,6 +123,8 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         dev.yaac.android.core.PolishCapture.enabled = BuildConfig.DEBUG && intent.getBooleanExtra("polishFixture", false)
+        dev.yaac.android.core.PolishCapture.requiredUpdate = dev.yaac.android.core.PolishCapture.enabled &&
+            intent.getBooleanExtra("polishRequiredUpdate", false)
         // Before the controllers start: their directories, and the activity the pickers use (A2).
         dev.yaac.android.core.PlatformBridge.init(this)
         YaacRuntime.systemLight = !isDark()

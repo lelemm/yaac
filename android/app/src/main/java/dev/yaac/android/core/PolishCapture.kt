@@ -5,6 +5,12 @@ import kotlinx.serialization.json.*
 /** Disposable capture builds only. All data is synthetic and actions have no host side effects. */
 internal object PolishCapture {
     var enabled = false
+    var requiredUpdate = false
+    val requiredSettings = buildJsonObject {
+        put("mode", "updateNeeded")
+        put("title", "Update YAAC")
+        put("detail", "The synthetic hub requires a newer version of YAAC before connecting.")
+    }
     private fun action(id: String, label: String) = buildJsonObject {
         put("id", id); put("label", label); put("enabled", true)
     }
@@ -62,7 +68,12 @@ internal object PolishCapture {
         put("detail", "This hub can update after its running work settles.")
         put("actions", JsonArray(listOf(action("updates.host", "Update"))))
     }
-    val cards = listOf(
+    val cards: List<UpdateCards.Card>
+        get() = if (requiredUpdate) listOf(UpdateCards.Card.Phone(
+            requireNotNull(BuildLabel.parse("0.1.0+1091")), UpdateCards.Source.Hub, "Studio",
+        )) else hubCards
+
+    private val hubCards = listOf(
         UpdateCards.Card.Hub("fixture-host", "Example Workstation", "0.1.0+1087", "0.1.0+1090", workstation),
         UpdateCards.Card.Hub("fixture-build", "Example Build Host", "0.1.0+1089", "0.1.0+1090", remote),
         UpdateCards.Card.Daemon("fixture-host", "Example Workstation", "dev", "Dev Target",
