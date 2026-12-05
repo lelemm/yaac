@@ -204,6 +204,7 @@ pub struct HirdPrepareParams {
     pub migration_id: OpId,
 }
 
+/// Result of a HIRD migration phase on the target. A prepared Windows bridge reports its local executable path.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize, JsonSchema)]
 #[serde(rename_all = "camelCase")]
 pub struct HirdPrepareResult {

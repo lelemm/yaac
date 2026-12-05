@@ -2418,6 +2418,9 @@ export interface HirdPrepareParams {
   windowsBridge: boolean;
 }
 
+/**
+ * Result of a HIRD migration phase on the target. A prepared Windows bridge reports its local executable path.
+ */
 export interface HirdPrepareResult {
   bridge?: string | null;
 }
