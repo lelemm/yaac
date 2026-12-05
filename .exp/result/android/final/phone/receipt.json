@@ -1,0 +1,522 @@
+{
+  "profile": "phone",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 2560,
+  "apkSha256": "5a2e89f84edc6133e15c9e4660a447a3bf57eba6db3b75a2f4408dc91efaf2b0",
+  "sourceCommit": "dc026dd73a0e5d92ab03c3a7ee8081ddb9b6ea65",
+  "screenshots": {
+    "light": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "fleet"
+    },
+    "light-85": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "85"
+    },
+    "light-85-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "85",
+      "tap": "Ran ls samples/"
+    },
+    "light-08": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "08"
+    },
+    "light-01": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "01"
+    },
+    "light-01-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "01",
+      "tap": "Show all 6 lines"
+    },
+    "light-19": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "19"
+    },
+    "light-wake-active": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "wake-active"
+    },
+    "light-wake-divider": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "wake-divider"
+    },
+    "light-44": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "44"
+    },
+    "light-44-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "44",
+      "tap": "Back to the list"
+    },
+    "light-130": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "130"
+    },
+    "light-130-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "130",
+      "tap": "more"
+    },
+    "light-timeline-middle": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "timeline-middle"
+    },
+    "light-timeline-middle-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "timeline-middle",
+      "tap": "Thread menu"
+    },
+    "light-timeline-middle-tap-2": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "timeline-middle",
+      "tap": "Message timeline"
+    },
+    "light-timeline-middle-preview": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "timeline-middle",
+      "action": "held timeline gutter for preview"
+    },
+    "light-13": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "13"
+    },
+    "light-17@target": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "17@target"
+    },
+    "dark": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "fleet"
+    },
+    "dark-85": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "85"
+    },
+    "dark-85-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "85",
+      "tap": "Ran ls samples/"
+    },
+    "dark-08": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "08"
+    },
+    "dark-01": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "01"
+    },
+    "dark-01-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "01",
+      "tap": "Show all 6 lines"
+    },
+    "dark-19": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "19"
+    },
+    "dark-wake-active": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "wake-active"
+    },
+    "dark-wake-divider": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "wake-divider"
+    },
+    "dark-44": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "44"
+    },
+    "dark-44-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "44",
+      "tap": "Back to the list"
+    },
+    "dark-130": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "130"
+    },
+    "dark-130-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "130",
+      "tap": "more"
+    },
+    "dark-timeline-middle": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "timeline-middle"
+    },
+    "dark-timeline-middle-tap-1": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "timeline-middle",
+      "tap": "Thread menu"
+    },
+    "dark-timeline-middle-tap-2": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "timeline-middle",
+      "tap": "Message timeline"
+    },
+    "dark-timeline-middle-preview": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "timeline-middle",
+      "action": "held timeline gutter for preview"
+    },
+    "dark-13": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "13"
+    },
+    "dark-17@target": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "17@target"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 40.615,
+  "display": {
+    "wmSize": "Physical size: 1080x2400",
+    "wmDensity": "Physical density: 420",
+    "fontScale": "1.0"
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "scene": "85",
+      "control": "Ran ls samples/",
+      "action": "tap",
+      "boundsPx": [
+        105,
+        716,
+        939,
+        761
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "01",
+      "control": "Show all 6 lines",
+      "action": "tap",
+      "boundsPx": [
+        348,
+        928,
+        593,
+        973
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "wake-divider",
+      "control": "Go to the wake schedule",
+      "action": "tap",
+      "status": "not-available"
+    },
+    {
+      "theme": "light",
+      "scene": "44",
+      "control": "Back to the list",
+      "action": "tap",
+      "boundsPx": [
+        5,
+        143,
+        131,
+        269
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "130",
+      "control": "more",
+      "action": "tap",
+      "boundsPx": [
+        976,
+        1553,
+        1037,
+        1585
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "timeline-middle",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        959,
+        148,
+        1075,
+        264
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "timeline-middle",
+      "control": "Message timeline",
+      "action": "tap",
+      "boundsPx": [
+        42,
+        549,
+        326,
+        594
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "17@target",
+      "control": "Target",
+      "action": "tap",
+      "status": "not-available"
+    },
+    {
+      "theme": "dark",
+      "scene": "85",
+      "control": "Ran ls samples/",
+      "action": "tap",
+      "boundsPx": [
+        105,
+        716,
+        939,
+        761
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "01",
+      "control": "Show all 6 lines",
+      "action": "tap",
+      "boundsPx": [
+        348,
+        928,
+        593,
+        973
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "wake-divider",
+      "control": "Go to the wake schedule",
+      "action": "tap",
+      "status": "not-available"
+    },
+    {
+      "theme": "dark",
+      "scene": "44",
+      "control": "Back to the list",
+      "action": "tap",
+      "boundsPx": [
+        5,
+        143,
+        131,
+        269
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "130",
+      "control": "more",
+      "action": "tap",
+      "boundsPx": [
+        976,
+        1553,
+        1037,
+        1585
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "timeline-middle",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        959,
+        148,
+        1075,
+        264
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "timeline-middle",
+      "control": "Message timeline",
+      "action": "tap",
+      "boundsPx": [
+        42,
+        549,
+        326,
+        594
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "17@target",
+      "control": "Target",
+      "action": "tap",
+      "status": "not-available"
+    }
+  ]
+}
