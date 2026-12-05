@@ -1,0 +1,383 @@
+{
+  "profile": "tablet",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 3072,
+  "apkSha256": "0f0fc6ffcd27570f9ca625ea3909305b3567d63c0bc4cbb88be694014fc4c57d",
+  "sourceCommit": "8899cdf5745383e693ba6051fce08824e9f34fcb",
+  "screenshots": {
+    "light": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "fleet"
+    },
+    "light-wake-active": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "wake-active"
+    },
+    "light-01": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "01"
+    },
+    "light-01-tap-1": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "01",
+      "tap": "Show all 6 lines"
+    },
+    "light-19": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "19"
+    },
+    "light-19-approval-revealed": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "19",
+      "action": "scrolled approval into view"
+    },
+    "light-130": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "130"
+    },
+    "light-130-tap-1": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "130",
+      "tap": "Related agents"
+    },
+    "light-03": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "03"
+    },
+    "light-03-commander": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "03",
+      "action": "Ctrl+Space"
+    },
+    "light-17@target": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "17@target"
+    },
+    "light-17@target-tap-1": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "17@target",
+      "tap": "Target"
+    },
+    "dark": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "fleet"
+    },
+    "dark-wake-active": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "wake-active"
+    },
+    "dark-01": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "01"
+    },
+    "dark-01-tap-1": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "01",
+      "tap": "Show all 6 lines"
+    },
+    "dark-19": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "19"
+    },
+    "dark-19-approval-revealed": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "19",
+      "action": "scrolled approval into view"
+    },
+    "dark-130": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "130"
+    },
+    "dark-130-tap-1": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "130",
+      "tap": "Related agents"
+    },
+    "dark-03": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "03"
+    },
+    "dark-03-commander": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "03",
+      "action": "Ctrl+Space"
+    },
+    "dark-17@target": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "17@target"
+    },
+    "dark-17@target-tap-1": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "17@target",
+      "tap": "Target"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 44.708,
+  "display": {
+    "wmSize": "Physical size: 2560x1600",
+    "wmDensity": "Physical density: 320",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "scene": "01",
+      "control": "Show all 6 lines",
+      "action": "tap",
+      "boundsPx": [
+        1474,
+        601,
+        1662,
+        634
+      ],
+      "clickableBoundsPx": [
+        786,
+        569,
+        2349,
+        665
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "19",
+      "action": "reveal approval",
+      "expectedLabel": "Allow once",
+      "expectedLabelVisible": true,
+      "swipes": 1,
+      "boundsPx": [
+        1555,
+        617,
+        1691,
+        650
+      ]
+    },
+    {
+      "theme": "light",
+      "scene": "130",
+      "control": "Related agents",
+      "action": "tap",
+      "boundsPx": [
+        2448,
+        493,
+        2544,
+        1182
+      ],
+      "clickableBoundsPx": [
+        2448,
+        493,
+        2544,
+        1182
+      ],
+      "expectedLabel": "Related agents",
+      "expectedLabelVisible": true,
+      "status": "captured"
+    },
+    {
+      "theme": "light",
+      "scene": "03",
+      "action": "Ctrl+Space",
+      "keySent": true,
+      "catalogueVisible": true
+    },
+    {
+      "theme": "light",
+      "scene": "17@target",
+      "control": "Target",
+      "action": "tap",
+      "boundsPx": [
+        488,
+        297,
+        558,
+        326
+      ],
+      "clickableBoundsPx": [
+        488,
+        280,
+        2024,
+        376
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "01",
+      "control": "Show all 6 lines",
+      "action": "tap",
+      "boundsPx": [
+        1474,
+        601,
+        1662,
+        634
+      ],
+      "clickableBoundsPx": [
+        786,
+        569,
+        2349,
+        665
+      ],
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "19",
+      "action": "reveal approval",
+      "expectedLabel": "Allow once",
+      "expectedLabelVisible": true,
+      "swipes": 1,
+      "boundsPx": [
+        1555,
+        616,
+        1691,
+        649
+      ]
+    },
+    {
+      "theme": "dark",
+      "scene": "130",
+      "control": "Related agents",
+      "action": "tap",
+      "boundsPx": [
+        2448,
+        493,
+        2544,
+        1182
+      ],
+      "clickableBoundsPx": [
+        2448,
+        493,
+        2544,
+        1182
+      ],
+      "expectedLabel": "Related agents",
+      "expectedLabelVisible": true,
+      "status": "captured"
+    },
+    {
+      "theme": "dark",
+      "scene": "03",
+      "action": "Ctrl+Space",
+      "keySent": true,
+      "catalogueVisible": true
+    },
+    {
+      "theme": "dark",
+      "scene": "17@target",
+      "control": "Target",
+      "action": "tap",
+      "boundsPx": [
+        488,
+        297,
+        558,
+        326
+      ],
+      "clickableBoundsPx": [
+        488,
+        280,
+        2024,
+        376
+      ],
+      "status": "captured"
+    }
+  ]
+}
