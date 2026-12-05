@@ -1,0 +1,219 @@
+{
+  "profile": "tablet",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 3072,
+  "apkSha256": "05182324ccf169683de4497d2245cddc07bbaf99445616c19dddb5ea1d355987",
+  "sourceCommit": "cfe1b8dfe357d7de0e29c3b3e8de1f51ac9ed187",
+  "screenshots": {
+    "light-update-overlay": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "update-overlay"
+    },
+    "light-list": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "list"
+    },
+    "light-settings": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "settings"
+    },
+    "light-targets": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "targets"
+    },
+    "light-updates": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "updates"
+    },
+    "light-jump": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "light",
+      "scene": "jump"
+    },
+    "dark-update-overlay": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "update-overlay"
+    },
+    "dark-list": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "list"
+    },
+    "dark-settings": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "settings"
+    },
+    "dark-targets": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "targets"
+    },
+    "dark-updates": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "updates"
+    },
+    "dark-jump": {
+      "sizePx": [
+        2560,
+        1600
+      ],
+      "theme": "dark",
+      "scene": "jump"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 42.665,
+  "display": {
+    "wmSize": "Physical size: 2560x1600",
+    "wmDensity": "Physical density: 320",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "control": "Later",
+      "action": "tap",
+      "boundsPx": [
+        80,
+        1416,
+        145,
+        1449
+      ],
+      "clickableBoundsPx": [
+        56,
+        1384,
+        169,
+        1480
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ],
+      "clickableBoundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        130,
+        641,
+        355,
+        674
+      ],
+      "clickableBoundsPx": [
+        8,
+        626,
+        672,
+        722
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Later",
+      "action": "tap",
+      "boundsPx": [
+        80,
+        1416,
+        145,
+        1449
+      ],
+      "clickableBoundsPx": [
+        56,
+        1384,
+        169,
+        1480
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ],
+      "clickableBoundsPx": [
+        8,
+        1440,
+        104,
+        1536
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        130,
+        641,
+        355,
+        674
+      ],
+      "clickableBoundsPx": [
+        8,
+        626,
+        672,
+        722
+      ]
+    }
+  ]
+}
