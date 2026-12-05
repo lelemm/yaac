@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "81deffdb718b33ca84423c6173310b5c3ddb3bfc",
+  "apkSha256": "7186e67437be8efb27e1b37be287af3b338acb323177f4468608fed1a2e85266",
+  "tests": {
+    "tests": 228,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "suites": 41,
+  "projectIconTest": {
+    "name": "dev.yaac.android.ui.ProjectIconTest",
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "gradleTask": "app:testDebugUnitTest",
+  "taskStatus": "UP-TO-DATE on final native-only fix"
+}

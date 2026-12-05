@@ -1,0 +1,247 @@
+{
+  "profile": "phone",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 2560,
+  "apkSha256": "7186e67437be8efb27e1b37be287af3b338acb323177f4468608fed1a2e85266",
+  "sourceCommit": "81deffdb718b33ca84423c6173310b5c3ddb3bfc",
+  "screenshots": {
+    "light-list": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "list"
+    },
+    "light-orchestrator": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "orchestrator"
+    },
+    "light-decoder": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "decoder"
+    },
+    "light-projects-local": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "projects-local"
+    },
+    "light-projects-devbox": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "projects-devbox"
+    },
+    "dark-list": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "list"
+    },
+    "dark-orchestrator": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "orchestrator"
+    },
+    "dark-decoder": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "decoder"
+    },
+    "dark-projects-local": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "projects-local"
+    },
+    "dark-projects-devbox": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "projects-devbox"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 46.398,
+  "display": {
+    "wmSize": "Physical size: 1080x2400",
+    "wmDensity": "Physical density: 420",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "control": "Migrate auth module \u00b7 orchestrator",
+      "action": "tap",
+      "boundsPx": [
+        43,
+        438,
+        977,
+        483
+      ],
+      "clickableBoundsPx": [
+        11,
+        408,
+        1069,
+        555
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        43,
+        984,
+        993,
+        1029
+      ],
+      "clickableBoundsPx": [
+        11,
+        954,
+        1069,
+        1101
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ],
+      "clickableBoundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Projects",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        422,
+        207,
+        472
+      ],
+      "clickableBoundsPx": [
+        0,
+        384,
+        1080,
+        510
+      ]
+    },
+    {
+      "theme": "light",
+      "action": "show devbox project",
+      "swipes": 0
+    },
+    {
+      "theme": "dark",
+      "control": "Migrate auth module \u00b7 orchestrator",
+      "action": "tap",
+      "boundsPx": [
+        43,
+        438,
+        977,
+        483
+      ],
+      "clickableBoundsPx": [
+        11,
+        408,
+        1069,
+        555
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        43,
+        984,
+        993,
+        1029
+      ],
+      "clickableBoundsPx": [
+        11,
+        954,
+        1069,
+        1101
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ],
+      "clickableBoundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Projects",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        422,
+        207,
+        472
+      ],
+      "clickableBoundsPx": [
+        0,
+        384,
+        1080,
+        510
+      ]
+    },
+    {
+      "theme": "dark",
+      "action": "show devbox project",
+      "swipes": 0
+    }
+  ]
+}
