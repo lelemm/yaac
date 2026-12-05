@@ -10,12 +10,6 @@ import { writeJsonAtomic } from "../util/fsx.js";
 const execute = promisify(execFile);
 const intent = "hird-upgrade.json";
 
-async function fileHash(file: string): Promise<string> {
-  const hash = createHash("sha256");
-  for await (const chunk of fs.createReadStream(file)) hash.update(chunk);
-  return hash.digest("hex");
-}
-
 export function prepared(home: string): boolean { return fs.existsSync(path.join(home, intent)); }
 
 export async function prepareHird(home: string, env: NodeJS.ProcessEnv, tag: string, windowsBridge: boolean, migration: string, phase: string): Promise<{bridge?: string}> {
@@ -65,25 +59,22 @@ export async function prepareHird(home: string, env: NodeJS.ProcessEnv, tag: str
       if (!asset || !Number.isSafeInteger(asset.size) || asset.size < 1 || asset.size > max) throw new Error(`invalid HIRD asset ${name}`);
       const stream = (await get(name)).body;
       if (!stream) throw new Error(`HIRD download has no body: ${name}`);
+      const data = Buffer.alloc(asset.size);
       const reader = stream.getReader();
-      const file = await fs.promises.open(path.join(stage, name), "wx", 0o600);
-      const hash = createHash("sha256");
       let used = 0;
-      try {
-        for (;;) {
-          const { done, value } = await reader.read();
-          if (done) break;
-          used += value.length;
-          if (used > asset.size) throw new Error(`oversized HIRD download: ${name}`);
-          await file.writeFile(value);
-          hash.update(value);
+      for (;;) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        if (used + value.length > data.length) {
+          await reader.cancel();
+          throw new Error(`oversized HIRD download: ${name}`);
         }
-      } finally {
-        try { await reader.cancel(); } finally { await file.close(); }
+        data.set(value, used);
+        used += value.length;
       }
-      if (used !== asset.size || hash.digest("hex") !== asset.sha256) throw new Error(`invalid HIRD download: ${name}`);
-      if (name !== runtimeAsset && fs.existsSync(bundleDir) && await fileHash(path.join(bundleDir, name)) !== asset.sha256)
-        throw new Error("installed HIRD bundle differs");
+      if (used !== asset.size || createHash("sha256").update(data).digest("hex") !== asset.sha256) throw new Error(`invalid HIRD download: ${name}`);
+      await fs.promises.writeFile(path.join(stage, name), data, { mode: 0o600 });
+      if (name !== runtimeAsset && fs.existsSync(bundleDir) && !data.equals(await fs.promises.readFile(path.join(bundleDir, name)))) throw new Error("installed HIRD bundle differs");
     }
     const install = fs.existsSync(bundleDir) ? bundleDir : stage;
     const bundle = path.join(install, "hirdd.mjs");

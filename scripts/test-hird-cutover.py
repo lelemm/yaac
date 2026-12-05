@@ -103,6 +103,7 @@ for brand in ("YAAC", "HIRD"):
     env.update(
         {
             brand + "_FAKE_PROVIDER": "1",
+            brand + "_IDLE_TIMEOUT_MS": "5000",
             brand + "_CODEX_PROVIDER": "0",
             brand + "_CLAUDE_PROVIDER": "0",
             brand + "_NODE": shutil.which("node"),
@@ -148,7 +149,7 @@ if args.case == "import-conflict":
     conflict.parent.mkdir(parents=True)
     conflict.write_text("existing HIRD data")
 proc = sp.Popen(
-    [yaac, "hub"], env=env, stdout=(root / "hub.log").open("w"), stderr=sp.STDOUT
+    [yaac, "hub"], env=env, stdout=sys.stderr, stderr=sp.STDOUT
 )
 
 
@@ -188,8 +189,13 @@ try:
     h = json.loads(call([exe, "migration-health"]).stdout)
     assert h["hubId"] == "h-e2e" and len(h["targets"]) == int(has_target)
     assert bool((P.Path(env["HIRD_HOME"]) / "state.json").exists()) == has_target
+except Exception:
+    for brand in ("YAAC", "HIRD"):
+        logs = P.Path(env[brand + "_HOME"]) / "logs"
+        for file in logs.glob("*d.log"):
+            print(file.name, file.read_text(encoding="utf-8", errors="replace")[-4000:], flush=True)
+    raise
 finally:
-
     if exe.exists():
         call([exe, "quit"])
     call([yaac, "quit"])
