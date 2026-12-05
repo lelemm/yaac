@@ -1,0 +1,589 @@
+{
+  "profile": "phone",
+  "serial": "emulator-5574",
+  "androidApi": 36,
+  "ramMiB": 2560,
+  "apkSha256": "36826e6ab0a6c73285c42e419edaab8fd09e29dad86baf0f8f9acf65bd241984",
+  "sourceCommit": "6935ca37c8f54d4859c5866d40ca79c28beb34b5",
+  "screenshots": {
+    "light-update-overlay": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "update-overlay"
+    },
+    "light-list": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "list"
+    },
+    "light-settings": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "settings"
+    },
+    "light-targets": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "targets"
+    },
+    "light-updates": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "updates"
+    },
+    "light-jump": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "jump"
+    },
+    "light-jump-approval": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "jump-approval"
+    },
+    "light-orchestrator-rail": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "orchestrator-rail"
+    },
+    "light-orchestrator-jump": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "orchestrator-jump"
+    },
+    "light-thread-menu": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "thread-menu"
+    },
+    "light-side-tabs": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "side-tabs"
+    },
+    "light-related-agents": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "related-agents"
+    },
+    "light-required-update": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "light",
+      "scene": "required-update"
+    },
+    "dark-update-overlay": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "update-overlay"
+    },
+    "dark-list": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "list"
+    },
+    "dark-settings": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "settings"
+    },
+    "dark-targets": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "targets"
+    },
+    "dark-updates": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "updates"
+    },
+    "dark-jump": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "jump"
+    },
+    "dark-jump-approval": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "jump-approval"
+    },
+    "dark-orchestrator-rail": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "orchestrator-rail"
+    },
+    "dark-orchestrator-jump": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "orchestrator-jump"
+    },
+    "dark-thread-menu": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "thread-menu"
+    },
+    "dark-side-tabs": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "side-tabs"
+    },
+    "dark-related-agents": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "related-agents"
+    },
+    "dark-required-update": {
+      "sizePx": [
+        1080,
+        2400
+      ],
+      "theme": "dark",
+      "scene": "required-update"
+    }
+  },
+  "sceneFailures": [],
+  "completed": true,
+  "bootSeconds": 38.419,
+  "display": {
+    "wmSize": "Physical size: 1080x2400",
+    "wmDensity": "Physical density: 420",
+    "fontScale": "1.0",
+    "animationScale": 0
+  },
+  "actions": [
+    {
+      "theme": "light",
+      "control": "Later",
+      "action": "tap",
+      "boundsPx": [
+        106,
+        2175,
+        205,
+        2225
+      ],
+      "clickableBoundsPx": [
+        74,
+        2137,
+        237,
+        2263
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ],
+      "clickableBoundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Targets",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        296,
+        196,
+        346
+      ],
+      "clickableBoundsPx": [
+        0,
+        258,
+        1080,
+        384
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Back",
+      "action": "tap",
+      "boundsPx": [
+        11,
+        132,
+        137,
+        258
+      ],
+      "clickableBoundsPx": [
+        11,
+        132,
+        137,
+        258
+      ]
+    },
+    {
+      "theme": "light",
+      "action": "scroll Settings",
+      "swipes": 1
+    },
+    {
+      "theme": "light",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        145,
+        984,
+        993,
+        1029
+      ],
+      "clickableBoundsPx": [
+        11,
+        954,
+        1069,
+        1101
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Jump to bottom",
+      "action": "tap",
+      "boundsPx": [
+        382,
+        1739,
+        646,
+        1784
+      ],
+      "clickableBoundsPx": [
+        350,
+        1698,
+        731,
+        1824
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Migrate auth module \u00b7 orchestrator",
+      "action": "tap",
+      "boundsPx": [
+        145,
+        438,
+        977,
+        483
+      ],
+      "clickableBoundsPx": [
+        11,
+        408,
+        1069,
+        555
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ],
+      "clickableBoundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ]
+    },
+    {
+      "theme": "light",
+      "action": "inspect thread menu",
+      "visibleNavigationLabels": []
+    },
+    {
+      "theme": "light",
+      "control": "Files, Terminal or Browser",
+      "action": "tap",
+      "boundsPx": [
+        42,
+        2220,
+        462,
+        2265
+      ],
+      "clickableBoundsPx": [
+        0,
+        2179,
+        1080,
+        2305
+      ]
+    },
+    {
+      "theme": "light",
+      "control": "Related agents",
+      "action": "tap",
+      "boundsPx": [
+        933,
+        846,
+        1059,
+        1281
+      ],
+      "clickableBoundsPx": [
+        933,
+        846,
+        1059,
+        1281
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Later",
+      "action": "tap",
+      "boundsPx": [
+        106,
+        2175,
+        205,
+        2225
+      ],
+      "clickableBoundsPx": [
+        74,
+        2137,
+        237,
+        2263
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Settings",
+      "action": "tap",
+      "boundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ],
+      "clickableBoundsPx": [
+        11,
+        2211,
+        137,
+        2337
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Targets",
+      "action": "tap",
+      "boundsPx": [
+        53,
+        296,
+        196,
+        346
+      ],
+      "clickableBoundsPx": [
+        0,
+        258,
+        1080,
+        384
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Back",
+      "action": "tap",
+      "boundsPx": [
+        11,
+        132,
+        137,
+        258
+      ],
+      "clickableBoundsPx": [
+        11,
+        132,
+        137,
+        258
+      ]
+    },
+    {
+      "theme": "dark",
+      "action": "scroll Settings",
+      "swipes": 1
+    },
+    {
+      "theme": "dark",
+      "control": "Fix frame decoder",
+      "action": "tap",
+      "boundsPx": [
+        145,
+        984,
+        993,
+        1029
+      ],
+      "clickableBoundsPx": [
+        11,
+        954,
+        1069,
+        1101
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Jump to bottom",
+      "action": "tap",
+      "boundsPx": [
+        382,
+        1739,
+        646,
+        1784
+      ],
+      "clickableBoundsPx": [
+        350,
+        1698,
+        731,
+        1824
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Migrate auth module \u00b7 orchestrator",
+      "action": "tap",
+      "boundsPx": [
+        145,
+        438,
+        977,
+        483
+      ],
+      "clickableBoundsPx": [
+        11,
+        408,
+        1069,
+        555
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Thread menu",
+      "action": "tap",
+      "boundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ],
+      "clickableBoundsPx": [
+        943,
+        132,
+        1069,
+        258
+      ]
+    },
+    {
+      "theme": "dark",
+      "action": "inspect thread menu",
+      "visibleNavigationLabels": []
+    },
+    {
+      "theme": "dark",
+      "control": "Files, Terminal or Browser",
+      "action": "tap",
+      "boundsPx": [
+        42,
+        2220,
+        462,
+        2265
+      ],
+      "clickableBoundsPx": [
+        0,
+        2179,
+        1080,
+        2305
+      ]
+    },
+    {
+      "theme": "dark",
+      "control": "Related agents",
+      "action": "tap",
+      "boundsPx": [
+        933,
+        846,
+        1059,
+        1281
+      ],
+      "clickableBoundsPx": [
+        933,
+        846,
+        1059,
+        1281
+      ]
+    }
+  ]
+}

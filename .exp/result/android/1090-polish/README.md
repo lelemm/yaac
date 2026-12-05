@@ -6,3 +6,11 @@ The baseline lists show the synthetic projects after tapping Later on the update
 
 - [Phone receipt](before/phone/receipt.json)
 - [Tablet receipt](before/tablet/receipt.json)
+
+## Final candidate
+
+The exact fixture source is `6935ca37c8f54d4859c5866d40ca79c28beb34b5` and the x86_64 debug APK SHA-256 is `36826e6ab0a6c73285c42e419edaab8fd09e29dad86baf0f8f9acf65bd241984`.
+
+The phone capture covers 13 states per theme. It includes the packed list, Settings and Targets, the host update status and required-update page, the floating Jump to bottom pill, the complete approval actions after jumping, the orchestrator rail with and without the pill, the thread menu, the new side-tab picker and Related agents. Only the Jump action was pressed in the approval view. The required-update button was left untouched. Both normal demo side-tab pickers show fixture target availability.
+
+- [Phone receipt](after/phone/receipt.json)
