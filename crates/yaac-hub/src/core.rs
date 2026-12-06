@@ -1250,30 +1250,9 @@ impl Core {
             return Some(Err(err(ErrorCode::InvalidParams,"The hub is moving.")));
         }
         match method {
-            "hub/migration/start" | "hub/migration/status" => {
-                let Some(op) = params["opId"].as_str().filter(|s| crate::transfer::op_id_ok(s)) else {
-                    return Some(Err(err(ErrorCode::InvalidParams, "invalid migration id")));
-                };
-                let file = self.cfg.paths.data_dir.join("hird-migration").join(op);
-                if method.ends_with("/status") || file.is_file() {
-                    let status = std::fs::read_to_string(file).unwrap_or_else(|_| "Aguardando início.".into());
-                    return Some(Ok(json!({"status":status})));
-                }
-                if self.transfer.is_some() || self.host_update.is_some() || self.retiring || self.shutdown_pending {
-                    return Some(Err(err(ErrorCode::InvalidParams, "O hub já está em manutenção.")));
-                }
-                let result = std::env::current_exe().and_then(|exe| {
-                    use std::process::{Command, Stdio};
-                    let mut cmd = Command::new(exe);
-                    cmd.args(["hird-migration","upgrade",op]).stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null());
-                    #[cfg(windows)] { use std::os::windows::process::CommandExt; cmd.creation_flags(0x08000200); }
-                    #[cfg(unix)] { use std::os::unix::process::CommandExt; cmd.process_group(0); }
-                    let mut child = cmd.spawn()?;
-                    std::thread::spawn(move || { let _ = child.wait(); });
-                    Ok(json!({"status":"Preparando migração no host do hub."}))
-                });
-                Some(result.map_err(|e| err(ErrorCode::InternalError, e.to_string())))
-            }
+            "hub/migration/start" | "hub/migration/status" => Some(Err(err(
+                ErrorCode::MethodNotFound, "YAAC agora é HIRD. Baixe em https://github.com/lelemm/hird/releases.",
+            ))),
             attach::names::PROJECT_ICON_FILE_END => {
                 let p=match parse(params){Ok(p)=>p,Err(e)=>return Some(Err(e))};
                 self.icon_file_end(client,id,p)

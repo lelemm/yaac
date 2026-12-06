@@ -2180,7 +2180,6 @@ pub(super) fn command(
             app.updater.download();
             return Ok(());
         }
-        "hird.migrate" => { app.client.hird_migration_action(); return Ok(()); }
         "pc.update" if host_update_pc(app).is_some() => {
             app.client.request_host_update();
             return Ok(());

@@ -200,7 +200,6 @@ enum Call {
     Shutdown,
     /// `hub/update/request` (frozen): update the hub's computer to this build.
     HostUpdate,
-    HirdMigration,
     /// `hub/transfer/candidates`.
     TransferCandidates,
     /// `hub/transfer/start` for this attempt.
@@ -398,7 +397,6 @@ pub struct Client {
     message_device: Option<yaac_protocol::MessageDevice>,
     /// The state everything is drawn from.
     pub state: AppState,
-    pub hird_migration: Option<(OpId, String)>,
     host_update_op: Option<OpId>,
     link: Box<dyn HubLink>,
     next_id: i64,
@@ -588,7 +586,6 @@ impl Client {
             notification_open: Default::default(),
             request_feed: false,
             project_icon_replies: Vec::new(),
-            hird_migration: None,
             preview_replies: Vec::new(),
             troubleshoot_reply: None,
             catalog_reply: None,
@@ -1626,7 +1623,6 @@ impl Client {
                 }
             }
             Call::Shutdown => self.state.hub.shutdown_answered = true,
-            Call::HirdMigration => if let Some((_, status)) = &mut self.hird_migration { *status = result["status"].as_str().unwrap_or("Status indisponível.").into(); },
             Call::HostUpdate => {
                 if let Some(u) = self.state.hub.host_update.as_mut().filter(|u| u.requested_here && u.phase == HostUpdatePhase::Requesting) {
                     u.phase = HostUpdatePhase::Downloading { done: 0, total: result["size"].as_u64().unwrap_or(0) };
@@ -2480,7 +2476,6 @@ impl Client {
                 self.state.hub.last_error = Some(error.message.clone());
             }
             Call::Shutdown => self.state.hub.shutdown_answered = true,
-            Call::HirdMigration => if let Some((_, status)) = &mut self.hird_migration { *status = error.message.clone(); },
             Call::HostUpdate => {
                 if let Some(u) = self.state.hub.host_update.as_mut().filter(|u| u.requested_here && u.phase == HostUpdatePhase::Requesting) {
                     // Never sent again by itself (invariant 10): an unknown outcome is said.
@@ -4472,17 +4467,6 @@ impl Client {
     /// Asks the hub to install this client's build on its computer (`hub/update/request`,
     /// docs/install.md#updating-from-the-phone). Once per tap: nothing while one runs, and
     /// never sent again by itself. Only when [`crate::update::offers_host_update`] holds.
-    pub fn hird_migration_action(&mut self) {
-        let (op, method) = if let Some((op, _)) = self.hird_migration.as_ref().filter(|(_, status)| !status.lines().any(|s| s.starts_with("Falhou:"))) {
-            (op.clone(), "hub/migration/status")
-        } else {
-            let op = self.op_id();
-            self.hird_migration = Some((op.clone(), "Solicitando migração…".into()));
-            (op, "hub/migration/start")
-        };
-        self.request(method, json!({"opId":op}), Call::HirdMigration);
-    }
-
     pub fn request_host_update(&mut self) {
         self.request_host_update_to(self.build.clone());
     }

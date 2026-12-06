@@ -824,7 +824,6 @@ fn view(
     let daemons = yaac_core::update::daemon_offers(state);
     let mut shell = json!({
         "settings": app.ui.settings,
-        "hirdMigration": app.client.hird_migration.as_ref().map(|(_,status)|status),
         "startupStale": app.startup_stale(),
         "startupChat": app.startup_chat(),
         "startupLoading": app.startup_loading(),

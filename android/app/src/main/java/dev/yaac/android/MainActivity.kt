@@ -186,10 +186,7 @@ class MainActivity : ComponentActivity() {
                 }
             }
             YaacTheme(sel?.store?.view("shell") ?: plain, sel?.store?.view("designMetrics")) {
-                dev.yaac.android.ui.HirdNotice(
-                    if (sel?.hub != null && failed == null) ({ sel.controller.send("settings.action", mapOf("id" to "hird.migrate")) }) else null,
-                    (sel?.store?.view("shell")?.get("hirdMigration") as? kotlinx.serialization.json.JsonPrimitive)?.takeIf { it.isString }?.content
-                )
+                dev.yaac.android.ui.HirdNotice()
             }
         }
         handleOpen(intent)

@@ -42,9 +42,6 @@ pub fn dispatch(args: &[String], build: &str) -> Option<ExitCode> {
     let rest = args.get(1..).unwrap_or_default();
     let code = match args.first().map(String::as_str)? {
         "hird-migration" => match rest {
-            [mode, op] if mode == "upgrade" => match crate::hird_cutover::upgrade(op) {
-                Ok(()) => ExitCode::SUCCESS, Err(e) => { eprintln!("{e}"); ExitCode::FAILURE }
-            },
             [mode] if mode == "inspect" => match crate::hird_migration::inspect() {
                 Ok(report) => { println!("{report}"); ExitCode::SUCCESS }
                 Err(error) => { eprintln!("{error}"); ExitCode::FAILURE }
